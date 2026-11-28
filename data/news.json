@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T13:10:34.579Z",
+ "updatedAt": "2026-11-28T22:03:16.812Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -4015,8 +4015,8 @@
   },
   "https://boardgamegeekstore.com/products/clank-travelers-hat": {
    "firstSeen": "2026-04-15T14:24:42.000Z",
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-11-28T22:03:16.812Z",
    "saleAt": null
   },
   "https://boardgamegeekstore.com/products/ito-dice-tower-2025-promo-cards": {
@@ -4333,8 +4333,8 @@
   },
   "https://boardgamegeekstore.com/products/paleo-flash-of-wit": {
    "firstSeen": "2025-11-28T14:36:55.000Z",
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-11-28T22:03:16.812Z",
    "saleAt": null
   },
   "https://boardgamegeekstore.com/products/paleo-new-secrets": {
@@ -5725,8 +5725,8 @@
   },
   "https://boardgamegeekstore.com/products/onitama-moth-and-butterfly-promo-cards": {
    "firstSeen": "2025-04-03T17:44:39.000Z",
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-11-28T22:03:16.812Z",
    "saleAt": null
   },
   "https://boardgamegeekstore.com/products/war-for-chicken-island-not-a-dodo-promo-card": {
