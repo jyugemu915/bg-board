@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T12:09:34.017Z",
+ "updatedAt": "2026-11-29T12:12:24.058Z",
  "status": [
   {
    "name": "ゲームマーケット公式",
@@ -50,17 +50,6 @@
    "kind": "manual",
    "source": "ひよこの杜",
    "pref": "宮城県",
-   "end": "2026-12-02",
-   "title": "推理部",
-   "date": "2026-12-02",
-   "tag": "その他",
-   "place": "ひよこの杜",
-   "url": "https://x.com/hiyoko__forest"
-  },
-  {
-   "kind": "manual",
-   "source": "ひよこの杜",
-   "pref": "宮城県",
    "end": "2026-12-05",
    "title": "ひよ杜クイズイベント（初心者向け）",
    "date": "2026-12-05",
@@ -78,17 +67,6 @@
    "title": "謎解きDAY",
    "date": "2026-12-06",
    "tag": "謎解き",
-   "place": "ひよこの杜",
-   "url": "https://x.com/hiyoko__forest"
-  },
-  {
-   "kind": "manual",
-   "source": "ひよこの杜",
-   "pref": "宮城県",
-   "end": "2026-12-09",
-   "title": "推理部",
-   "date": "2026-12-09",
-   "tag": "その他",
    "place": "ひよこの杜",
    "url": "https://x.com/hiyoko__forest"
   },
@@ -119,17 +97,6 @@
    "image": "https://image-bodoge.cdn-hoobby.net/small_light(dw=1200,dh=630,cw=1200,ch=630,da=s,ds=s,q=90,cc=FFFFFF)/event_image_99ede89c-8fb6-477d-b597-d5a127ba624f.jpeg"
   },
   {
-   "kind": "manual",
-   "source": "ひよこの杜",
-   "pref": "宮城県",
-   "end": "2026-12-16",
-   "title": "推理部",
-   "date": "2026-12-16",
-   "tag": "その他",
-   "place": "ひよこの杜",
-   "url": "https://x.com/hiyoko__forest"
-  },
-  {
    "title": "【12/20】ボードゲーム・テストプレイ会 第7回【ACB仙台】",
    "date": "2026-12-20",
    "end": "2026-12-20",
@@ -150,17 +117,6 @@
    "title": "謎解きDAY",
    "date": "2026-12-20",
    "tag": "謎解き",
-   "place": "ひよこの杜",
-   "url": "https://x.com/hiyoko__forest"
-  },
-  {
-   "kind": "manual",
-   "source": "ひよこの杜",
-   "pref": "宮城県",
-   "end": "2026-12-23",
-   "title": "推理部",
-   "date": "2026-12-23",
-   "tag": "その他",
    "place": "ひよこの杜",
    "url": "https://x.com/hiyoko__forest"
   },
