@@ -27,12 +27,17 @@ const FLAGS = [["unopened", "未開封"], ["untranslated", "未訳"], ["unplayed
 const flagTags = (g, cls = "tag flag") => (g.flags || []).map((f) => FLAGS.find((x) => x[0] === f)).filter(Boolean).map(([k, l]) => `<span class="${cls} f-${k}">${l}</span>`).join("");
 const LS_OVIEW = "bgb.ownedview.v1";
 const OS = { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", n: Infinity, sheet: null, edit: false, adding: false, bulk: false, expN: 8, link: null,
-  sleeveEdit: false, slvTab: "cat", slvQ: "", slvGf: "all", slvOpen: null, slvBgg: false, slvUnopened: false, boxes: "size", meta: "on", ...store.get(LS_OVIEW, { view: "pack", sort: "added" }) };
+  sleeveEdit: false, slvTab: "cat", slvQ: "", slvGf: "all", slvOpen: null, slvBgg: false, slvUnopened: false, boxes: "size", meta: "on", ...store.get(LS_OVIEW, { view: "mosaic", sort: "added", mv: 1 }) };
+if (!OS.mv) { OS.view = "mosaic"; OS.mv = 1; } // 2026-11-29：モザイクを既定に（前の保存があっても一度だけ切り替える）
 if (OS.view === "grid") OS.view = "pack";   // 旧設定（棚表示）→ 詰める表示を既定に
 // 箱絵の縦横比（読み込んだ画像から覚えておき、詰める表示の配置に使う）
 const aspects = store.get("bgb.aspect.v1", {});
+// 箱絵の縦横比：高画質版の情報（余白を切ったあとの比）→ 読み込んだ画像から覚えた比 → 正方形
+const aspectOf = (u) => (u && (hqMeta(u)?.a || aspects[u])) || 1;
+// 箱絵が斜め・立体の写真かもしれない（画面で箱絵を選び直したものは除く）
+const skewArt = (g) => !g.edited?.includes?.("img") && !!hqMeta(ownedImg(g))?.s;
 let aspectSave = 0;
-const saveView = () => store.set(LS_OVIEW, { view: OS.view, sort: OS.sort, boxes: OS.boxes, meta: OS.meta });
+const saveView = () => store.set(LS_OVIEW, { view: OS.view, sort: OS.sort, boxes: OS.boxes, meta: OS.meta, mv: 1 });
 
 // 箱の大きさ（大中小）：手動（g.box）→ 選んだ版の寸法 → BGGの寸法（日本語版優先）。長い辺で判定（17cm未満＝小：オインク・ボーナンザ級、29cm以上＝大：30cm角級、間は中）、寸法がなければ中箱
 const BOXES = [["L", "大箱"], ["M", "中箱"], ["S", "小箱"]];
@@ -149,7 +154,7 @@ function passFilters(g) {
   }
   if (OS.time) { const t = playTime(i); if (!t || !TIMES.find((x) => x[0] === OS.time)[2](t)) return false; }
   if (OS.weight) { const w = i?.weight; if (!w || !WEIGHTS.find((x) => x[0] === OS.weight)[2](w)) return false; }
-  if (OS.flag && !(OS.flag === "fav" ? g.fav : (g.flags || []).includes(OS.flag))) return false;
+  if (OS.flag && !(OS.flag === "fav" ? g.fav : OS.flag === "skew" ? skewArt(g) : (g.flags || []).includes(OS.flag))) return false;
   if (OS.cat && !(i?.categories || []).includes(OS.cat)) return false;
   if (OS.mech && !(i?.mechanics || []).includes(OS.mech)) return false;
   return true;
@@ -220,12 +225,12 @@ function buildOwnedPage(root) {
         <label class="ck"><input type="checkbox" id="oBest">ベスト</label></div>
       <div class="frow"><span class="flbl">時間</span><div class="seg" id="oTime"><button data-v="">指定なし</button>${TIMES.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
       <div class="frow"><span class="flbl">重さ</span><div class="seg" id="oWt"><button data-v="">指定なし</button>${WEIGHTS.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
-      <div class="frow"><span class="flbl">状態</span><div class="seg" id="oFlag"><button data-v="">指定なし</button><button data-v="fav">★お気に入り</button>${FLAGS.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
+      <div class="frow"><span class="flbl">状態</span><div class="seg" id="oFlag"><button data-v="">指定なし</button><button data-v="fav">★お気に入り</button>${FLAGS.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}<button data-v="skew" title="箱絵が斜め・立体の写真かもしれないもの（✎編集で正面の版を選ぶか、写真を送って直す）">箱絵が斜め</button></div></div>
       <div class="frow sel"><select id="oCat"></select><select id="oMech"></select></div>
     </div>
     <div class="obar"><span id="oHits" class="muted"></span><button id="oClear" class="chip ghost" hidden>条件をクリア</button><span style="flex:1"></span>
       <select id="oSort">${SORTS.map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select>
-      <div class="seg sm" id="oView"><button data-v="pack" title="箱絵を詰めて表示">▦</button><button data-v="mosaic" title="モザイク：列に分けず、すきまなく敷き詰める">▩</button><button data-v="shelf" title="棚">棚</button><button data-v="list" title="リスト">☰</button></div></div>
+      <div class="seg sm" id="oView"><button data-v="mosaic" title="モザイク：列に分けず、すきまなく敷き詰める">▩</button><button data-v="pack" title="列ごとに詰めて表示">▦</button><button data-v="shelf" title="棚">棚</button><button data-v="list" title="リスト">☰</button></div></div>
     <div class="obar2"><span class="flbl">表記</span><div class="seg sm" id="oNm">${[["both", "両方"], ["ja", "日本語"], ["en", "English"]].map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div>
       <span class="flbl">箱</span><div class="seg sm" id="oBox"><button data-v="size" title="大箱・中箱・小箱で大きさを変える">大中小</button><button data-v="real" title="箱の実際の大きさ（長い辺）に比例">実寸</button><button data-v="same">そろえる</button></div>
       <span class="flbl">下</span><div class="seg sm" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></div>
@@ -333,7 +338,7 @@ function drawOwned() {
   const $ = (id) => root.querySelector("#" + id);
   const { bases, kids } = ownedGroups();
   $("oCount").textContent = `${bases.length} 本体${owned.length > bases.length ? `・拡張 ${owned.length - bases.length}` : ""}`;
-  $("oFlag").querySelectorAll("button[data-v]").forEach((b) => { const k = b.dataset.v, l = k === "fav" ? "★お気に入り" : k ? FLAGS.find((x) => x[0] === k)[1] : "指定なし"; const n = k === "fav" ? owned.filter((g) => g.fav).length : k ? owned.filter((g) => (g.flags || []).includes(k)).length : 0; b.textContent = n ? `${l} ${n}` : l; });
+  $("oFlag").querySelectorAll("button[data-v]").forEach((b) => { const k = b.dataset.v, l = k === "fav" ? "★お気に入り" : k === "skew" ? "箱絵が斜め" : k ? FLAGS.find((x) => x[0] === k)[1] : "指定なし"; const n = k === "fav" ? owned.filter((g) => g.fav).length : k === "skew" ? owned.filter(skewArt).length : k ? owned.filter((g) => (g.flags || []).includes(k)).length : 0; b.textContent = n ? `${l} ${n}` : l; if (k === "skew") b.hidden = !n && OS.flag !== "skew"; });
   // 操作部品の状態
   if ($("oQ").value !== OS.q) $("oQ").value = OS.q;
   const on = (id, v) => $(id).querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.v === String(v)));
@@ -394,7 +399,7 @@ function packLayout(list, tiles) {
     return H + mh;
   };
   for (const t of packTiles) {
-    const r = Math.min(t.dataset.img ? aspects[t.dataset.img] || 1 : 1, 2.5), sz = OS.boxes === "same" ? "L" : t.dataset.box || "M";
+    const r = Math.min(aspectOf(t.dataset.img), 2.5), sz = OS.boxes === "same" ? "L" : t.dataset.box || "M";
     let long = OS.boxes === "real" ? colW * Math.min(1, (+t.dataset.cm || 24) / 30) : LONG[sz];
     if (OS.boxes === "same") long = colW * Math.max(1, r);
     let tw = r > 1 ? long / r : long;
@@ -428,26 +433,76 @@ function packLayout(list, tiles) {
 }
 let packTimer = 0;
 const repack = () => { clearTimeout(packTimer); packTimer = setTimeout(() => { const l = document.querySelector("#oList.opack"), m = document.querySelector("#oList.omosaic"); if (l) packLayout(l); if (m) mosaicLayout(m); }, 120); };
-// モザイク：細かいマス目（約30px）に、箱の大きさと縦横比に合わせて何マス分かを割り当て、grid の dense で穴を埋めながら敷き詰める。
-// 箱絵はマスの形に合わせて少しトリミング（object-fit: cover）。並ぶ順は穴埋めのため多少前後する
+// モザイク：細かいマス目（約12px）に、箱の大きさと縦横比に合わせて何マス分かを決め、上から空いている所へ詰める（並ぶ順は多少前後する）。
+// 箱絵は切り取らない（マス目に丸めた分だけ、最大1〜2割ほど縦横比を伸び縮みさせて全体を表示）。
+// 詰め方：①各箱は「元の大きさ・少し小さく・少し大きく」などの候補のうち、より上に入るものを選ぶ ②残った穴は、隣の箱を広げて埋める
 let mosTiles = [];
 function mosaicLayout(list, tiles) {
   if (tiles) mosTiles = tiles;
-  const w = list.clientWidth || 360, gap = 3, cols = Math.max(8, Math.round(w / 30)), unit = (w - gap * (cols - 1)) / cols;
-  list.style.gridTemplateColumns = `repeat(${cols}, 1fr)`;
+  const w = list.clientWidth || 360, gap = 3, cols = Math.max(24, Math.round(w / 12)), unit = (w - gap * (cols - 1)) / cols, step = unit + gap;
+  list.style.gridTemplateColumns = `repeat(${cols}, minmax(0, 1fr))`;
   list.style.gridAutoRows = unit.toFixed(2) + "px";
   list.style.gap = gap + "px";
-  const base = Math.max(3, Math.round(cols / 3)); // 大箱の長い辺 ≒ 列の1/3
-  for (const t of mosTiles) {
-    const r = Math.min(t.dataset.img ? aspects[t.dataset.img] || 1 : 1, 2.5), sz = OS.boxes === "same" ? "L" : t.dataset.box || "M";
-    let long = OS.boxes === "real" ? base * Math.min(1, (+t.dataset.cm || 24) / 30) : base * { L: 1, M: 0.75, S: 0.5 }[sz];
-    long = Math.max(2, Math.round(long));
-    const cw = Math.max(1, Math.min(cols, r > 1 ? Math.round(long / r) : long)), ch = Math.max(1, r > 1 ? long : Math.round(long * r));
-    t.style.width = ""; t.style.gridColumn = `span ${cw}`; t.style.gridRow = `span ${ch}`;
-    t.classList.toggle("pnarrow", cw <= 2);
-    if (!t.parentNode) list.appendChild(t);
+  const px = (n) => n * unit + (n - 1) * gap;
+  const occ = [], row = (y) => occ[y] || (occ[y] = new Int16Array(cols).fill(-1));
+  const free = (y, x, cw, ch) => { for (let j = 0; j < ch; j++) { const R = row(y + j); for (let i = 0; i < cw; i++) if (R[x + i] >= 0) return false; } return true; };
+  const fill = (k, y, x, cw, ch) => { for (let j = 0; j < ch; j++) row(y + j).fill(k, x, x + cw); };
+  const distOk = (cw, ch, r, lim) => Math.abs(Math.log(px(ch) / px(cw) / r)) <= lim;
+  const big = w / 3; // 大箱の長い辺 ≒ 画面幅の1/3
+  let top = 0;
+  const rects = [];
+  mosTiles.forEach((t, k) => {
+    const r = Math.min(aspectOf(t.dataset.img), 2.5), sz = OS.boxes === "same" ? "L" : t.dataset.box || "M";
+    const long = OS.boxes === "real" ? big * Math.max(0.4, Math.min(1, (+t.dataset.cm || 24) / 30)) : big * { L: 1, M: 0.78, S: 0.55 }[sz];
+    const W = r > 1 ? long / r : long, H = r > 1 ? long : long * r;
+    // 候補：大きさ ×1・×0.92・×0.85・×1.08、それぞれ幅か高さを1マス増減したもの（縦横比のずれは約15%まで）
+    const cands = new Map();
+    for (const s of [1, 0.92, 0.85, 1.08]) {
+      const cw0 = Math.max(2, Math.round((W * s + gap) / step)), ch0 = Math.max(2, Math.round((H * s + gap) / step));
+      for (const [cw, ch] of [[cw0, ch0], [cw0 + 1, ch0], [cw0 - 1, ch0], [cw0, ch0 + 1], [cw0, ch0 - 1]])
+        if (cw >= 2 && ch >= 2 && cw <= cols && distOk(cw, ch, r, 0.15)) cands.set(cw + "x" + ch, [cw, ch, s]);
+    }
+    if (!cands.size) { const cw = Math.min(cols, Math.max(2, Math.round((W + gap) / step))); cands.set("f", [cw, Math.max(2, Math.round((cw * step * r + gap) / step)), 1]); }
+    const area0 = W * H;
+    let best = null;
+    for (const [cw, ch, s] of cands.values()) {
+      let pos = null;
+      for (let y = top; !pos && y < top + 4000; y++) for (let x = 0; x + cw <= cols; x++) if (free(y, x, cw, ch)) { pos = [y, x]; break; }
+      const score = pos[0] + 8 * Math.abs(1 - px(cw) * px(ch) / area0) + 10 * Math.abs(Math.log(px(ch) / px(cw) / r)) + pos[1] / cols * 0.1;
+      if (!best || score < best.score) best = { score, y: pos[0], x: pos[1], cw, ch };
+    }
+    fill(k, best.y, best.x, best.cw, best.ch);
+    rects[k] = { y: best.y, x: best.x, cw: best.cw, ch: best.ch, r };
+    while (occ[top] && occ[top].every((v) => v >= 0)) top++;
+  });
+  // 穴埋め：下の端（ガタガタの部分）より上にある空きマスを、隣の箱を広げて埋める（縦横比のずれは約20%まで）
+  const colBottom = Array.from({ length: cols }, (_, x) => { let y = occ.length - 1; while (y >= 0 && row(y)[x] < 0) y--; return y; });
+  const limit = Math.min(...colBottom);
+  const grow = (k, dir) => {
+    const q = rects[k]; let { y, x, cw, ch } = q;
+    if (dir === "R") { if (x + cw >= cols) return false; for (let j = 0; j < ch; j++) if (row(y + j)[x + cw] >= 0) return false; cw++; }
+    if (dir === "L") { if (x <= 0) return false; for (let j = 0; j < ch; j++) if (row(y + j)[x - 1] >= 0) return false; x--; cw++; }
+    if (dir === "D") { for (let i = 0; i < cw; i++) if (row(y + ch)[x + i] >= 0) return false; ch++; }
+    if (dir === "U") { if (y <= 0) return false; for (let i = 0; i < cw; i++) if (row(y - 1)[x + i] >= 0) return false; y--; ch++; }
+    if (!distOk(cw, ch, q.r, 0.2)) return false;
+    Object.assign(q, { y, x, cw, ch }); fill(k, y, x, cw, ch); return true;
+  };
+  for (let pass = 0, changed = true; changed && pass < 6; pass++) {
+    changed = false;
+    for (let y = 0; y < limit; y++) for (let x = 0; x < cols; x++) {
+      if (row(y)[x] >= 0) continue;
+      const nb = [[row(y)[x - 1], "R"], [y > 0 ? row(y - 1)[x] : -1, "D"], [row(y)[x + 1], "L"], [row(y + 1)[x], "U"]];
+      for (const [k, dir] of nb) if (k >= 0 && grow(k, dir)) { changed = true; break; }
+    }
   }
+  mosTiles.forEach((t, k) => {
+    const q = rects[k];
+    t.style.width = ""; t.style.gridColumn = `${q.x + 1} / span ${q.cw}`; t.style.gridRow = `${q.y + 1} / span ${q.ch}`;
+    t.classList.toggle("pnarrow", px(q.cw) < 62);
+    if (t.parentNode !== list) list.appendChild(t);
+  });
 }
+
 window.addEventListener("resize", repack);
 function noteAspect(img) {
   const u = img.getAttribute("src");
@@ -562,6 +617,7 @@ function infoBlock(g, i) {
     i.age && ["対象年齢", `${i.age}歳〜`], i.year && ["発売年", `${i.year}年`],
     i.weight && ["重さ", `${i.weight} / 5`], i.rating && ["BGG評価", `${i.rating}${i.rank ? `（${i.rank}位）` : ""}`],
     ((b) => (b.cm || b.manual) && ["箱", [boxLabel(b.t), cmText(b.cm)].filter(Boolean).join("・")])(boxSize(g)),
+    skewArt(g) && ["箱絵", "斜め・立体の写真かもしれません（✎編集で正面の版を選ぶか、箱の写真をチャットに送って直す）"],
   ].filter(Boolean).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`);
   for (const [k, arr] of [["デザイナー", i.designers], ["アーティスト", i.artists], ["出版社", i.publishers]]) if (arr?.length) facts.push(`<dt>${k}</dt><dd class="pchips">${who(arr)}</dd>`);
   const chips = (arr, kind, tr) => (arr || []).map((x) => `<button class="${kind === "cat" ? "cchip" : "mchip"}" data-${kind}="${esc(x)}">${esc(tr(x))}</button>`).join("");

@@ -97,8 +97,14 @@ let hiImg = new Set();
 // 通知（scripts/notify.mjs）の対象にしている気になるゲーム
 let notifyWatch = null;
 fetch("config/notify.json?" + Date.now()).then((r) => r.json()).then((d) => { notifyWatch = (d.watch || []).map(norm); render(); }).catch(() => {});
-fetch("data/img.json?" + Date.now()).then((r) => r.json()).then((d) => { hiImg = new Set(d.ok || []); render(); }).catch(() => {});
-const hq = (u) => { const id = /geekdo-images\.com\/.*\/pic(\d+)\.[a-z]+$/i.exec(u || "")?.[1]; return id && hiImg.has(id) ? `data/img/${id}.webp` : u; };
+let imgMeta = {};
+fetch("data/img.json?" + Date.now()).then((r) => r.json()).then((d) => { hiImg = new Set(d.ok || []); imgMeta = d.meta || {}; render(); }).catch(() => {});
+// キー：BGGは picID、それ以外（ボードゲーマ・ショップの画像など）は "u"＋URLのハッシュ（scripts/img.mjs と同じ計算）
+const fnv36 = (s) => { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(36); };
+const imgKey = (u) => /geekdo-images\.com\/.*\/pic(\d+)\.[a-z]+$/i.exec(u || "")?.[1] || (/^https?:\/\//.test(u || "") ? "u" + fnv36(u) : null);
+const hq = (u) => { const id = imgKey(u); return id && hiImg.has(id) ? `data/img/${id}.webp${imgMeta[id]?.t ? "?t=" + imgMeta[id].t : ""}` : u; };
+// 高画質版の情報（縦÷横 a、斜めかも s）。hq() の結果か元のURLから引く
+const hqMeta = (u) => imgMeta[/^data\/img\/([^.]+)\.webp/.exec(u || "")?.[1] || imgKey(u)] || null;
 // BGGの箱絵：名前（または「：」の前）で引く
 function art(name) {
   const g = bgg?.games;
