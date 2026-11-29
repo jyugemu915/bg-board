@@ -97,8 +97,8 @@ let hiImg = new Set();
 // 通知（scripts/notify.mjs）の対象にしている気になるゲーム
 let notifyWatch = null;
 fetch("config/notify.json?" + Date.now()).then((r) => r.json()).then((d) => { notifyWatch = (d.watch || []).map(norm); render(); }).catch(() => {});
-let imgMeta = {};
-fetch("data/img.json?" + Date.now()).then((r) => r.json()).then((d) => { hiImg = new Set(d.ok || []); imgMeta = d.meta || {}; render(); }).catch(() => {});
+let imgMeta = {}, imgAlt = {};
+fetch("data/img.json?" + Date.now()).then((r) => r.json()).then((d) => { hiImg = new Set(d.ok || []); imgMeta = d.meta || {}; imgAlt = d.alt || {}; render(); }).catch(() => {});
 // キー：BGGは picID、それ以外（ボードゲーマ・ショップの画像など）は "u"＋URLのハッシュ（scripts/img.mjs と同じ計算）
 const fnv36 = (s) => { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(36); };
 const imgKey = (u) => /geekdo-images\.com\/.*\/pic(\d+)\.[a-z]+$/i.exec(u || "")?.[1] || (/^https?:\/\//.test(u || "") ? "u" + fnv36(u) : null);
@@ -278,7 +278,9 @@ let nameMode = store.get("bgb.ownedname.v2", "both");   // both（英語名が�
 const enName = (g) => g.nameEn || oinfo(g)?.en || "";
 // 箱絵：手動（img）→ BGG → ボードゲーマ → 名前で探したBGG箱絵
 const bodogeSlug = (g) => String(g.bodoge || "").match(/(?:games\/)?([a-z0-9][a-z0-9-]*)\/?$/)?.[1] || "";
-const ownedImg = (g) => hq(g.img || oinfo(g)?.thumb || bodogeInfo[bodogeSlug(g)]?.img || art(g.name));
+// 標準の箱絵が斜め・立体で、正面の版の箱絵があればそちら（scripts/img.mjs の alt）
+const altImg = (g) => { const k = !g.img && imgAlt[oinfo(g)?.id]; return k ? `data/img/${k}.webp?t=${imgMeta[k]?.t || 1}` : ""; };
+const ownedImg = (g) => hq(g.img || altImg(g) || oinfo(g)?.thumb || bodogeInfo[bodogeSlug(g)]?.img || art(g.name));
 function playersText(g) {
   if (g.players) return g.players;
   const i = oinfo(g);
