@@ -13345,6 +13345,75 @@
    ],
    "at": "2026-11-27T05:26:21.603Z"
   },
+  "106935": {
+   "v": 4,
+   "id": "106935",
+   "type": "boardgame",
+   "best": "",
+   "rec": "",
+   "minTime": 10,
+   "maxTime": 10,
+   "age": 3,
+   "rating": 5.58,
+   "weight": 1,
+   "rank": 27208,
+   "mechanics": [
+    "Memory"
+   ],
+   "categories": [
+    "Children's Game",
+    "Memory"
+   ],
+   "designers": [],
+   "artists": [],
+   "publishers": [
+    "Sugorokuya"
+   ],
+   "families": [
+    "Animals: Apes / Monkeys"
+   ],
+   "desc": "Ichigorilla is a memory game with each type requires different number to be scored. The title comes from two words, ichigo (\"strawberry\" in Japanese) and gorilla, put together. Ichi means \"one\" and go means \"five\" in Japanese, and that implies that two of the tiles (the strawberry and the gorilla) require one and five tiles to be flipped.\n\nOn your turn, you simply flip tiles until you flip the required number of tiles, or hit wrong tiles. Easy game with cute drawings.",
+   "expansions": [],
+   "bases": [],
+   "en": "Ichigorilla",
+   "ja": "イチゴリラ",
+   "minp": 2,
+   "maxp": 6,
+   "time": 10,
+   "year": 2009,
+   "thumb": "https://cf.geekdo-images.com/V0cdhwd94XVYMaq7RK8nLA__small/img/HklkQhPMt8L8FAdnjhBrNiGU7bE=/fit-in/200x150/filters:strip_icc()/pic1166600.jpg",
+   "image": "https://cf.geekdo-images.com/V0cdhwd94XVYMaq7RK8nLA__original/img/v-nFWBkbY4JczIhjHWzQYVPmmVc=/0x0/filters:format(jpeg)/pic1166600.jpg",
+   "box": [
+    14.3,
+    5.3,
+    2
+   ],
+   "versions": [
+    {
+     "id": "139127",
+     "name": "Japanese second edition",
+     "year": 2010,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/I-gfSjsYRXmXpq-Nopr29Q__small/img/Bfg1aL9PB_nXednZFNYU3wMk884=/fit-in/200x150/filters:strip_icc()/pic1166602.jpg",
+     "image": "https://cf.geekdo-images.com/I-gfSjsYRXmXpq-Nopr29Q__original/img/mvIgTMCE6WLMk1ha8XYRFwwL85k=/0x0/filters:format(jpeg)/pic1166602.jpg",
+     "size": [
+      14.3,
+      5.3,
+      2
+     ]
+    },
+    {
+     "id": "122972",
+     "name": "First edition",
+     "year": 2009,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/V0cdhwd94XVYMaq7RK8nLA__small/img/HklkQhPMt8L8FAdnjhBrNiGU7bE=/fit-in/200x150/filters:strip_icc()/pic1166600.jpg",
+     "image": "https://cf.geekdo-images.com/V0cdhwd94XVYMaq7RK8nLA__original/img/v-nFWBkbY4JczIhjHWzQYVPmmVc=/0x0/filters:format(jpeg)/pic1166600.jpg",
+     "size": null
+    }
+   ],
+   "at": "2026-11-29T05:25:19.690Z"
+  },
   "117959": {
    "v": 4,
    "id": "117959",
@@ -42463,6 +42532,62 @@
    "versions": [],
    "at": "2026-11-27T05:20:10.741Z"
   },
+  "433704": {
+   "v": 4,
+   "id": "433704",
+   "type": "boardgame",
+   "best": "",
+   "rec": "",
+   "minTime": 1,
+   "maxTime": 30,
+   "age": 13,
+   "rating": 7,
+   "weight": null,
+   "rank": null,
+   "mechanics": [
+    "Deck Construction",
+    "Deck, Bag, and Pool Building",
+    "Hand Management",
+    "Player Elimination",
+    "Take That"
+   ],
+   "categories": [
+    "Card Game",
+    "Humor",
+    "Party Game"
+   ],
+   "designers": [
+    "Chris Cieslik"
+   ],
+   "artists": [
+    "Mia Matsuda"
+   ],
+   "publishers": [
+    "Asmadi Games",
+    "Group SNE"
+   ],
+   "families": [
+    "Game: We Didn't Playtest This At All"
+   ],
+   "desc": "Over a series of games, build a progressively more ridiculous 6-card deck out of We Didn't Playtest cards.  Playable on its own or in conjunction with most other Playtest games.\n\nYou start by drawing 8 cards and picking 6 to be your personal deck.  Then you play Playtest almost as normal.  Instead of win and lose instantly ending a game, they award or subtract health.  If anyone hits 0 or 8 health, they are eliminated.  At the end of 3 full rounds, the remaining player with the most health wins.  Then you prepare for a new game with additional cards available to pick your best 6.  Each round gets more and more high level, and allows you to adapt to the other players' decks.\n\nA single game takes 1-5 minutes.  A campaign of games takes 15-30 minutes.",
+   "expansions": [],
+   "bases": [],
+   "en": "We Didn't Build Decks at All",
+   "ja": "デック構築なんてしてないよ",
+   "minp": 2,
+   "maxp": 10,
+   "time": 30,
+   "year": 2020,
+   "thumb": "https://cf.geekdo-images.com/chSpHwtUjjwH4yRlUIruCQ__small/img/Y-ebl0XAPap29pVTNXr1X1ZC8fo=/fit-in/200x150/filters:strip_icc()/pic8567109.jpg",
+   "image": "https://cf.geekdo-images.com/chSpHwtUjjwH4yRlUIruCQ__original/img/og1eT5gdqsOdXj4qZU-06VdP6Vc=/0x0/filters:format(jpeg)/pic8567109.jpg",
+   "box": [
+    15.2,
+    10.2,
+    2.5
+   ],
+   "versions": [],
+   "at": "2026-11-29T05:25:22.359Z"
+  },
   "434172": {
    "v": 4,
    "id": "434172",
@@ -44808,7 +44933,7 @@
    "at": "2026-11-27T13:09:29.707Z"
   }
  },
- "updatedAt": "2026-11-29T04:20:42.987Z",
+ "updatedAt": "2026-11-29T05:25:32.597Z",
  "exps": {
   "453": {
    "id": "453",
@@ -55051,6 +55176,10 @@
     }
    ]
   },
+  "106935": {
+   "at": "2026-11-29T05:25:25.030Z",
+   "sets": []
+  },
   "117959": {
    "at": "2026-11-27T05:47:03.964Z",
    "sets": [
@@ -58474,6 +58603,10 @@
    "at": "2026-11-27T05:45:11.709Z",
    "sets": []
   },
+  "433704": {
+   "at": "2026-11-29T05:25:26.590Z",
+   "sets": []
+  },
   "434172": {
    "at": "2026-11-28T05:16:22.016Z",
    "sets": []
@@ -58835,5 +58968,16 @@
    "sets": []
   }
  },
- "bodoge": {}
+ "bodoge": {
+  "caru-uta-paradigm-shift": {
+   "at": "2026-11-29T05:25:29.781Z",
+   "img": "https://image-bodoge.cdn-hoobby.net/small_light(dw=500,dh=500,da=l,ds=s)/picture_66508fe1-65dc-4e51-89c1-e0581ac59c25.png",
+   "title": "狩歌 パラダイムシフト"
+  },
+  "word-drop": {
+   "at": "2026-11-29T05:25:31.397Z",
+   "img": "https://image-bodoge.cdn-hoobby.net/small_light(dw=500,dh=500,da=l,ds=s)/picture_eef2947e-cac4-40d5-ae71-2b03d3cac1a3.png",
+   "title": "ことば落とし"
+  }
+ }
 }
