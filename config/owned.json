@@ -237,11 +237,6 @@
    "bgg": "https://boardgamegeek.com/boardgame/443697"
   },
   {
-   "name": "16タビーキャッツ",
-   "from": "写真 11/26",
-   "bgg": ""
-  },
-  {
    "name": "ペーパーテイルズ",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/217861"
@@ -373,7 +368,8 @@
    "name": "ひらがじゃん",
    "from": "写真 11/26",
    "bgg": "",
-   "img": "https://image.yodobashi.com/product/100/000/001/009/173/334/100000001009173334_10205.jpg"
+   "img": "https://image.yodobashi.com/product/100/000/001/009/173/335/100000001009173335_10205.jpg",
+   "includes": "牌ばーじょん"
   },
   {
    "name": "モノポリー",
