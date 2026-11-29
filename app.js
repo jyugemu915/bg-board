@@ -94,6 +94,9 @@ fetch("config/owned.json?" + Date.now()).then((r) => r.json()).then((d) => {
 fetch("data/bgg.json?" + Date.now()).then((r) => r.json()).then((d) => { bgg = d; render(); }).catch(() => {});
 // 箱絵の高画質版（scripts/img.mjs が作る data/img/<picID>.webp）。あればBGGの小さいサムネイルの代わりに使う
 let hiImg = new Set();
+// 通知（scripts/notify.mjs）の対象にしている気になるゲーム
+let notifyWatch = null;
+fetch("config/notify.json?" + Date.now()).then((r) => r.json()).then((d) => { notifyWatch = (d.watch || []).map(norm); render(); }).catch(() => {});
 fetch("data/img.json?" + Date.now()).then((r) => r.json()).then((d) => { hiImg = new Set(d.ok || []); render(); }).catch(() => {});
 const hq = (u) => { const id = /geekdo-images\.com\/.*\/pic(\d+)\.[a-z]+$/i.exec(u || "")?.[1]; return id && hiImg.has(id) ? `data/img/${id}.webp` : u; };
 // BGGの箱絵：名前（または「：」の前）で引く
@@ -486,7 +489,7 @@ function watchBox(b) {
     row.className = "wrow";
     const wimg = art(r.w.q) || [...r.items, ...r.rels].map((x) => x.image).find(Boolean);
     row.innerHTML = `<div class="row"><div class="thumb" ${wimg ? `style="background-image:url('${esc(wimg)}')"` : ""}>${wimg ? "" : "⭐"}</div>
-      <div class="rt"><div class="t">${esc(r.w.q)}${fresh ? `<span class="tag new">新着 ${fresh}</span>` : ""}</div><div class="s wrap">${bits.join(" ・ ")}</div></div>
+      <div class="rt"><div class="t">${esc(r.w.q)}${notified(r.w.q) ? `<span class="bell" title="新しい情報をプッシュ通知">🔔</span>` : ""}${fresh ? `<span class="tag new">新着 ${fresh}</span>` : ""}</div><div class="s wrap">${bits.join(" ・ ")}</div></div>
       <button class="x" title="削除">✕</button></div>`;
     row.querySelector(".rt").onclick = () => { st.open = st.open === r.w.q ? null : r.w.q; render(); };
     row.querySelector(".x").onclick = () => { if (confirm(`「${r.w.q}」を気になるリストから外しますか？`)) { watch.splice(r.idx, 1); store.set(LS_WATCH, watch); render(); } };
@@ -501,8 +504,23 @@ function watchBox(b) {
     }
     el.appendChild(row);
   }
+  // 通知の対象に入っていない気になるゲームを、チャットで登録を頼む文章にしてコピー
+  const todo = watch.filter((w) => !notified(w.q));
+  if (watch.length && notifyWatch) {
+    const f = document.createElement("div");
+    f.className = "foot";
+    f.innerHTML = todo.length ? `<button type="button" title="チャットに貼ると、再入荷・販売開始・発売日をプッシュ通知する対象に入れます">🔔 通知の登録をコピー（${todo.length}件）</button>` : `<span class="s">🔔 全部プッシュ通知の対象です</span>`;
+    f.querySelector("button")?.addEventListener("click", async (e) => {
+      const btn = e.currentTarget, txt = `気になるゲームの通知登録依頼（${todo.length}件）\n` + todo.map((w) => "・" + w.q).join("\n");
+      try { await navigator.clipboard.writeText(txt); }
+      catch { const ta = Object.assign(document.createElement("textarea"), { value: txt }); document.body.append(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
+      btn.textContent = "コピーしました";
+    });
+    el.appendChild(f);
+  }
   return el;
 }
+function notified(q) { return !!notifyWatch?.some((k) => k && norm(q).includes(k)); }
 
 // ---- イベント ----
 function evBadge(e) {
