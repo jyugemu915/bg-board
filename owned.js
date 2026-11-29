@@ -225,7 +225,7 @@ function buildOwnedPage(root) {
     </div>
     <div class="obar"><span id="oHits" class="muted"></span><button id="oClear" class="chip ghost" hidden>条件をクリア</button><span style="flex:1"></span>
       <select id="oSort">${SORTS.map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select>
-      <div class="seg sm" id="oView"><button data-v="pack" title="箱絵を詰めて表示">▦</button><button data-v="shelf" title="棚">棚</button><button data-v="list" title="リスト">☰</button></div></div>
+      <div class="seg sm" id="oView"><button data-v="pack" title="箱絵を詰めて表示">▦</button><button data-v="mosaic" title="モザイク：列に分けず、すきまなく敷き詰める">▩</button><button data-v="shelf" title="棚">棚</button><button data-v="list" title="リスト">☰</button></div></div>
     <div class="obar2"><span class="flbl">表記</span><div class="seg sm" id="oNm">${[["both", "両方"], ["ja", "日本語"], ["en", "English"]].map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div>
       <span class="flbl">箱</span><div class="seg sm" id="oBox"><button data-v="size" title="大箱・中箱・小箱で大きさを変える">大中小</button><button data-v="real" title="箱の実際の大きさ（長い辺）に比例">実寸</button><button data-v="same">そろえる</button></div>
       <span class="flbl">下</span><div class="seg sm" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></div>
@@ -355,11 +355,12 @@ function drawOwned() {
   $("oHits").textContent = active ? `${rows.length} 件` : "";
   $("oClear").hidden = !active;
   const list = $("oList");
-  list.className = ({ pack: "opack", shelf: "ogrid" }[OS.view] || "olist") + (OS.meta === "off" && OS.view !== "list" ? " nometa" : "");
-  list.style.gap = "";
+  list.className = ({ pack: "opack", shelf: "ogrid", mosaic: "omosaic" }[OS.view] || "olist") + (OS.meta === "off" && OS.view !== "list" ? " nometa" : "");
+  list.style.gap = ""; list.style.gridTemplateColumns = ""; list.style.gridAutoRows = "";
   list.innerHTML = rows.length ? "" : `<div class="empty">${active ? "条件に合うゲームがありません。" : "まだ登録がありません。「＋ 追加」から登録するか、棚の写真をチャットで送ってください。"}</div>`;
   const shown = rows.slice(0, OS.n);
   if (OS.view === "pack" && shown.length) packLayout(list, shown.map(tile));
+  else if (OS.view === "mosaic" && shown.length) mosaicLayout(list, shown.map(tile));
   else for (const r of shown) list.appendChild(OS.view === "list" ? listRow(r) : tile(r));
   if (rows.length > OS.n) {
     const m = document.createElement("button");
@@ -426,7 +427,27 @@ function packLayout(list, tiles) {
   list.prepend(...cols);
 }
 let packTimer = 0;
-const repack = () => { clearTimeout(packTimer); packTimer = setTimeout(() => { const l = document.querySelector("#oList.opack"); if (l) packLayout(l); }, 120); };
+const repack = () => { clearTimeout(packTimer); packTimer = setTimeout(() => { const l = document.querySelector("#oList.opack"), m = document.querySelector("#oList.omosaic"); if (l) packLayout(l); if (m) mosaicLayout(m); }, 120); };
+// モザイク：細かいマス目（約30px）に、箱の大きさと縦横比に合わせて何マス分かを割り当て、grid の dense で穴を埋めながら敷き詰める。
+// 箱絵はマスの形に合わせて少しトリミング（object-fit: cover）。並ぶ順は穴埋めのため多少前後する
+let mosTiles = [];
+function mosaicLayout(list, tiles) {
+  if (tiles) mosTiles = tiles;
+  const w = list.clientWidth || 360, gap = 3, cols = Math.max(8, Math.round(w / 30)), unit = (w - gap * (cols - 1)) / cols;
+  list.style.gridTemplateColumns = `repeat(${cols}, 1fr)`;
+  list.style.gridAutoRows = unit.toFixed(2) + "px";
+  list.style.gap = gap + "px";
+  const base = Math.max(3, Math.round(cols / 3)); // 大箱の長い辺 ≒ 列の1/3
+  for (const t of mosTiles) {
+    const r = Math.min(t.dataset.img ? aspects[t.dataset.img] || 1 : 1, 2.5), sz = OS.boxes === "same" ? "L" : t.dataset.box || "M";
+    let long = OS.boxes === "real" ? base * Math.min(1, (+t.dataset.cm || 24) / 30) : base * { L: 1, M: 0.75, S: 0.5 }[sz];
+    long = Math.max(2, Math.round(long));
+    const cw = Math.max(1, Math.min(cols, r > 1 ? Math.round(long / r) : long)), ch = Math.max(1, r > 1 ? long : Math.round(long * r));
+    t.style.width = ""; t.style.gridColumn = `span ${cw}`; t.style.gridRow = `span ${ch}`;
+    t.classList.toggle("pnarrow", cw <= 2);
+    if (!t.parentNode) list.appendChild(t);
+  }
+}
 window.addEventListener("resize", repack);
 function noteAspect(img) {
   const u = img.getAttribute("src");
