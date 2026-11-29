@@ -34,13 +34,14 @@ const aspects = store.get("bgb.aspect.v1", {});
 let aspectSave = 0;
 const saveView = () => store.set(LS_OVIEW, { view: OS.view, sort: OS.sort, boxes: OS.boxes });
 
-// 箱の大きさ（大中小）：手動（g.box）→ 選んだ版の寸法 → BGGの寸法（日本語版優先）。面積で判定、寸法がなければ中箱
+// 箱の大きさ（大中小）：手動（g.box）→ 選んだ版の寸法 → BGGの寸法（日本語版優先）。長い辺で判定（17cm未満＝小：オインク・ボーナンザ級、29cm以上＝大：30cm角級、間は中）、寸法がなければ中箱
 const BOXES = [["L", "大箱"], ["M", "中箱"], ["S", "小箱"]];
 function boxSize(g) {
   const i = oinfo(g);
   const v = g.img && (i?.versions || []).find((x) => x.thumb === g.img && x.size);
   const cm = v?.size || i?.box || null;
-  const auto = cm ? (cm[0] * cm[1] < 300 ? "S" : cm[0] * cm[1] < 750 ? "M" : "L") : "M";
+  const L = cm ? Math.max(cm[0], cm[1]) : 0;
+  const auto = cm ? (L < 17 ? "S" : L < 29 ? "M" : "L") : "M";
   return { t: g.box || auto, auto, cm, manual: !!g.box };
 }
 const boxLabel = (t) => BOXES.find((x) => x[0] === t)?.[1] || "";
