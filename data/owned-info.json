@@ -44933,7 +44933,7 @@
    "at": "2026-11-27T13:09:29.707Z"
   }
  },
- "updatedAt": "2026-11-29T10:12:00.779Z",
+ "updatedAt": "2026-11-29T12:10:05.229Z",
  "exps": {
   "453": {
    "id": "453",
@@ -58978,6 +58978,11 @@
    "at": "2026-11-29T05:25:31.397Z",
    "img": "https://image-bodoge.cdn-hoobby.net/small_light(dw=500,dh=500,da=l,ds=s)/picture_eef2947e-cac4-40d5-ae71-2b03d3cac1a3.png",
    "title": "ことば落とし"
+  },
+  "jinro-battle-royal": {
+   "at": "2026-11-29T12:10:04.029Z",
+   "img": "https://image-bodoge.cdn-hoobby.net/small_light(dw=500,dh=500,da=l,ds=s)/picture_213cbe38-198c-485e-8a88-ab2e9ea6cdb7.jpg",
+   "title": "人狼バトルロワイヤル"
   }
  }
 }
