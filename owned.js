@@ -27,12 +27,12 @@ const FLAGS = [["unopened", "未開封"], ["untranslated", "未訳"], ["unplayed
 const flagTags = (g, cls = "tag flag") => (g.flags || []).map((f) => FLAGS.find((x) => x[0] === f)).filter(Boolean).map(([k, l]) => `<span class="${cls} f-${k}">${l}</span>`).join("");
 const LS_OVIEW = "bgb.ownedview.v1";
 const OS = { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", n: Infinity, sheet: null, edit: false, adding: false, bulk: false, expN: 8, link: null,
-  sleeveEdit: false, slvTab: "cat", slvQ: "", slvGf: "all", slvOpen: null, slvBgg: false, slvUnopened: false, boxes: "size", ...store.get(LS_OVIEW, { view: "pack", sort: "added" }) };
+  sleeveEdit: false, slvTab: "cat", slvQ: "", slvGf: "all", slvOpen: null, slvBgg: false, slvUnopened: false, boxes: "size", meta: "on", ...store.get(LS_OVIEW, { view: "pack", sort: "added" }) };
 if (OS.view === "grid") OS.view = "pack";   // 旧設定（棚表示）→ 詰める表示を既定に
 // 箱絵の縦横比（読み込んだ画像から覚えておき、詰める表示の配置に使う）
 const aspects = store.get("bgb.aspect.v1", {});
 let aspectSave = 0;
-const saveView = () => store.set(LS_OVIEW, { view: OS.view, sort: OS.sort, boxes: OS.boxes });
+const saveView = () => store.set(LS_OVIEW, { view: OS.view, sort: OS.sort, boxes: OS.boxes, meta: OS.meta });
 
 // 箱の大きさ（大中小）：手動（g.box）→ 選んだ版の寸法 → BGGの寸法（日本語版優先）。長い辺で判定（17cm未満＝小：オインク・ボーナンザ級、29cm以上＝大：30cm角級、間は中）、寸法がなければ中箱
 const BOXES = [["L", "大箱"], ["M", "中箱"], ["S", "小箱"]];
@@ -227,17 +227,18 @@ function buildOwnedPage(root) {
       <select id="oSort">${SORTS.map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select>
       <div class="seg sm" id="oView"><button data-v="pack" title="箱絵を詰めて表示">▦</button><button data-v="shelf" title="棚">棚</button><button data-v="list" title="リスト">☰</button></div></div>
     <div class="obar2"><span class="flbl">表記</span><div class="seg sm" id="oNm">${[["both", "両方"], ["ja", "日本語"], ["en", "English"]].map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div>
-      <span class="flbl">箱</span><div class="seg sm" id="oBox"><button data-v="size" title="大箱・中箱・小箱で大きさを変える">大中小</button><button data-v="same">そろえる</button></div></div>
+      <span class="flbl">箱</span><div class="seg sm" id="oBox"><button data-v="size" title="大箱・中箱・小箱で大きさを変える">大中小</button><button data-v="real" title="箱の実際の大きさ（長い辺）に比例">実寸</button><button data-v="same">そろえる</button></div>
+      <span class="flbl">下</span><div class="seg sm" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></div>
     <div id="oList"></div>
     <div class="foot"><a href="#sleeves" class="btnlink">スリーブ管理へ</a><button type="button" data-a="req" title="BGGの詳細が取れていないゲームを、チャットで登録を頼むための文章にしてコピー">未登録をコピー</button><button type="button" data-a="exp">書き出し</button><label>読み込み<input type="file" accept=".json" hidden></label></div>
 `;
   const $ = (id) => root.querySelector("#" + id);
-  const segs = [["oPl", "players", (v) => +v], ["oTime", "time"], ["oWt", "weight"], ["oFlag", "flag"], ["oView", "view"], ["oNm", null], ["oBox", "boxes"]];
+  const segs = [["oPl", "players", (v) => +v], ["oTime", "time"], ["oWt", "weight"], ["oFlag", "flag"], ["oView", "view"], ["oNm", null], ["oBox", "boxes"], ["oMeta", "meta"]];
   for (const [id, key, conv] of segs) $(id).onclick = (e) => {
     const btn = e.target.closest("button[data-v]");
     if (!btn) return;
     if (id === "oNm") { nameMode = btn.dataset.v; store.set("bgb.ownedname.v2", nameMode); }
-    else { OS[key] = conv ? conv(btn.dataset.v) : btn.dataset.v; if (key === "view" || key === "boxes") saveView(); }
+    else { OS[key] = conv ? conv(btn.dataset.v) : btn.dataset.v; if (["view", "boxes", "meta", "sort"].includes(key)) saveView(); }
     OS.n = Infinity; drawOwned();
   };
   $("oQ").oninput = (e) => { OS.q = e.target.value; OS.n = Infinity; drawOwned(); };
@@ -336,7 +337,7 @@ function drawOwned() {
   // 操作部品の状態
   if ($("oQ").value !== OS.q) $("oQ").value = OS.q;
   const on = (id, v) => $(id).querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.v === String(v)));
-  on("oPl", OS.players); on("oTime", OS.time); on("oWt", OS.weight); on("oFlag", OS.flag); on("oView", OS.view); on("oNm", nameMode); on("oBox", OS.boxes);
+  on("oPl", OS.players); on("oTime", OS.time); on("oWt", OS.weight); on("oFlag", OS.flag); on("oView", OS.view); on("oNm", nameMode); on("oBox", OS.boxes); on("oMeta", OS.meta);
   $("oBest").checked = OS.best; $("oBest").disabled = !OS.players; $("oSort").value = OS.sort;
   // カテゴリー・メカニクスの候補（多い順）
   const count = (f) => { const m = new Map(); for (const g of bases) for (const x of f(oinfo(g)) || []) m.set(x, (m.get(x) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1]); };
@@ -354,7 +355,8 @@ function drawOwned() {
   $("oHits").textContent = active ? `${rows.length} 件` : "";
   $("oClear").hidden = !active;
   const list = $("oList");
-  list.className = { pack: "opack", shelf: "ogrid" }[OS.view] || "olist";
+  list.className = ({ pack: "opack", shelf: "ogrid" }[OS.view] || "olist") + (OS.meta === "off" && OS.view !== "list" ? " nometa" : "");
+  list.style.gap = "";
   list.innerHTML = rows.length ? "" : `<div class="empty">${active ? "条件に合うゲームがありません。" : "まだ登録がありません。「＋ 追加」から登録するか、棚の写真をチャットで送ってください。"}</div>`;
   const shown = rows.slice(0, OS.n);
   if (OS.view === "pack" && shown.length) packLayout(list, shown.map(tile));
@@ -367,43 +369,58 @@ function drawOwned() {
   }
 }
 // 詰める表示：箱の縦横比に合わせて、いちばん短い列へ順に積む（左上から並ぶ順はおおむね保つ）
-// 大中小のとき：箱の「長い辺」を 大＝列幅・中＝8割・小＝半分 にそろえる（縦長の箱が横幅基準で大きくなりすぎないように）。
-// 幅が列の半分以下になった箱（小箱・縦長の中箱など）は、同じ段に2つ並べる
+// 箱の「長い辺」で大きさを決める：大中小＝大は列幅・中は8割・小は半分／実寸＝長い辺 30cm で列幅（比例）／そろえる＝全部列幅。
+// 幅が列の72%以下の箱（小箱・縦長の箱など）は同じ段に2〜3つ並べ、高さをそろえて列幅いっぱいに広げる（すきまを減らす）
 let packTiles = [];
 function packLayout(list, tiles) {
   if (tiles) packTiles = tiles;
-  const w = list.clientWidth || 360, n = Math.max(3, Math.floor((w + 8) / 128)), gap = 8, pgap = 6, colW = (w - gap * (n - 1)) / n, half = (colW - pgap) / 2;
-  const cols = Array.from({ length: n }, () => { const c = document.createElement("div"); c.className = "pcol"; return c; });
-  const hs = new Array(n).fill(0);
-  const sized = OS.boxes === "size", last = new Array(n).fill(null);
-  const LONG = { L: colW, M: colW * 0.8, S: half };
+  const meta = OS.meta !== "off", w = list.clientWidth || 360, n = Math.max(3, Math.floor((w + 8) / 128));
+  const gap = meta ? 8 : 5, pgap = meta ? 6 : 5, colW = (w - gap * (n - 1)) / n, mh = meta ? 20 : 0;
+  list.style.gap = gap + "px";
+  const cols = Array.from({ length: n }, () => { const c = document.createElement("div"); c.className = "pcol"; c.style.gap = gap + "px"; return c; });
+  const hs = new Array(n).fill(0), last = new Array(n).fill(null);
+  const LONG = { L: colW, M: colW * 0.8, S: (colW - pgap) / 2 };
+  // 段の高さ：2つ以上なら、高さをそろえて列幅いっぱい（広げすぎ・縮めすぎは抑える）
+  const rowH = (row) => {
+    const ts = row._t;
+    if (ts.length < 2) return ts[0]._w * ts[0]._r;
+    const H = (colW - pgap * (ts.length - 1)) / ts.reduce((a, t) => a + 1 / t._r, 0);
+    return Math.min(H, Math.max(...ts.map((t) => t._w * t._r)) * 1.35);
+  };
+  const fitRow = (row) => {
+    const H = rowH(row);
+    for (const t of row._t) t.style.width = (row._t.length < 2 ? t._w : H / t._r).toFixed(1) + "px";
+    return H + mh;
+  };
   for (const t of packTiles) {
-    const r = Math.min(t.dataset.img ? aspects[t.dataset.img] || 1 : 1, 2.5), sz = sized ? t.dataset.box || "M" : "L";
-    // 幅：横長・正方形は長い辺＝幅、縦長は長い辺＝高さ（そろえるときは従来どおり列幅いっぱい）
-    let tw = sized ? (r > 1 ? LONG[sz] / r : LONG[sz]) : colW;
-    tw = Math.min(colW, Math.max(tw, colW * 0.34));
-    const th = tw * r + 20;
+    const r = Math.min(t.dataset.img ? aspects[t.dataset.img] || 1 : 1, 2.5), sz = OS.boxes === "same" ? "L" : t.dataset.box || "M";
+    let long = OS.boxes === "real" ? colW * Math.min(1, (+t.dataset.cm || 24) / 30) : LONG[sz];
+    if (OS.boxes === "same") long = colW * Math.max(1, r);
+    let tw = r > 1 ? long / r : long;
+    tw = Math.min(colW, Math.max(tw, colW * 0.3));
+    t._r = r; t._w = tw;
     t.classList.remove("pS", "pM", "pL"); t.classList.add("p" + sz);
     t.classList.toggle("pnarrow", tw < colW * 0.56);
     t.style.width = tw.toFixed(1) + "px";
-    if (tw <= half + 0.5) {
-      // 空きのある段（入る幅が残っているもの）：いちばん低い列を優先
-      const open = last.map((x, k) => x && +x.dataset.w + pgap + tw <= colW + 0.5 ? k : -1).filter((k) => k >= 0).sort((a, b) => hs[a] - hs[b])[0];
+    if (tw <= colW * 0.72) {
+      // 空きのある段：並べたときの自然な幅の合計が列幅の1.45倍以内、3つまで。いちばん低い列を優先
+      const fits = (x) => x && x._t.length < 3 && x._t.reduce((a, y) => a + y._w, 0) + tw <= colW * 1.45;
+      const open = last.map((x, k) => fits(x) ? k : -1).filter((k) => k >= 0).sort((a, b) => hs[a] - hs[b])[0];
       if (open !== undefined) {
-        const row = last[open];
-        row.appendChild(t); row.dataset.w = +row.dataset.w + pgap + tw;
-        if (th > +row.dataset.h) { hs[open] += th - +row.dataset.h; row.dataset.h = th; }
-        last[open] = null;
+        const row = last[open], before = +row.dataset.h;
+        row.appendChild(t); row._t.push(t);
+        const h = fitRow(row); row.dataset.h = h; hs[open] += h - before;
         continue;
       }
       const k = hs.indexOf(Math.min(...hs)), row = document.createElement("div");
-      row.className = "prow"; row.dataset.h = th; row.dataset.w = tw; row.appendChild(t);
-      cols[k].appendChild(row); hs[k] += th + gap; last[k] = row;
+      row.className = "prow"; row.style.gap = pgap + "px"; row._t = [t]; row.appendChild(t);
+      const h = fitRow(row); row.dataset.h = h;
+      cols[k].appendChild(row); hs[k] += h + gap; last[k] = row;
       continue;
     }
     const k = hs.indexOf(Math.min(...hs));
     cols[k].appendChild(t); last[k] = null;
-    hs[k] += th + gap;
+    hs[k] += tw * r + mh + gap;
   }
   list.querySelectorAll(".pcol").forEach((c) => c.remove());
   list.prepend(...cols);
@@ -435,8 +452,11 @@ function tile({ g, kids, kidHit }) {
       ${kids.length ? `<span class="tbadge${kidHit ? " hit" : ""}">＋拡張${kids.length}</span>` : ""}</span></div>
     <div class="tov">${meta.length ? meta.map((m, k) => `<span class="ic">${k ? "⏱" : "👥"}</span>${esc(m.replace(/〜/g, "-"))}`).join(" ") : "&nbsp;"}</div>`;
   if (img) t.dataset.img = img;
-  t.dataset.box = boxSize(g).t;
-  if (OS.boxes === "size") t.classList.add("b" + t.dataset.box);
+  const bs = boxSize(g);
+  t.dataset.box = bs.t;
+  if (bs.cm && !bs.manual) t.dataset.cm = Math.max(bs.cm[0], bs.cm[1]);
+  else if (bs.manual) t.dataset.cm = { L: 30, M: 24, S: 13 }[bs.t];
+  if (OS.boxes !== "same") t.classList.add("b" + t.dataset.box);
   t.title = tt.main;
   t.onclick = () => openSheet(g);
   return t;

@@ -324,3 +324,6 @@ form.sform select[name=sid]{flex:1;min-width:0;font:inherit;font-size:14px;paddi
 .favmark{color:#e0a100;margin-right:3px}
 .favbtn{border:none;background:none;padding:0 6px 0 0;font-size:20px;line-height:1;color:#b9b2a3;cursor:pointer;vertical-align:-2px}
 .favbtn.on{color:#e0a100}
+/* 人数・時間を出さない（箱絵だけを敷き詰める） */
+.nometa .tov{display:none}
+.opack.nometa .tart img{border-radius:3px}
