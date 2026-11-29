@@ -737,7 +737,9 @@
   {
    "name": "ひらがなポーカー",
    "from": "写真 11/26",
-   "bgg": ""
+   "bgg": "",
+   "img": "https://image-bodoge.cdn-hoobby.net/small_light(dw=500,dh=500,da=l,ds=s)/item_33506bc1-5e2b-4cdf-aa5f-327876211a63.jpg",
+   "link": "https://bodoge.hoobby.net/market/items/8409"
   },
   {
    "name": "お邪魔者",
@@ -810,7 +812,8 @@
   {
    "name": "人狼バトルロイヤル",
    "from": "写真 11/26",
-   "bgg": ""
+   "bgg": "",
+   "bodoge": "https://bodoge.hoobby.net/games/jinro-battle-royal"
   },
   {
    "name": "ヘラス",
@@ -1174,7 +1177,10 @@
   {
    "name": "Kings",
    "from": "写真 11/27",
-   "bgg": ""
+   "bgg": "",
+   "img": "https://img.gamemarket.jp/20240810_082733_kings_stbox1000.jpg",
+   "link": "https://gamemarket.jp/game/181351",
+   "includes": "トリックテイカーズ KINGs（Joyple Games）"
   },
   {
    "name": "私の世界の見方",
