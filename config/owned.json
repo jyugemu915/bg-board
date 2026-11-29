@@ -372,7 +372,8 @@
   {
    "name": "ひらがじゃん",
    "from": "写真 11/26",
-   "bgg": ""
+   "bgg": "",
+   "img": "https://image.yodobashi.com/product/100/000/001/009/173/334/100000001009173334_10205.jpg"
   },
   {
    "name": "モノポリー",
@@ -734,7 +735,8 @@
   {
    "name": "狩歌 パラダイムシフト",
    "from": "写真 11/26",
-   "bgg": ""
+   "bgg": "",
+   "bodoge": "https://bodoge.hoobby.net/games/caru-uta-paradigm-shift"
   },
   {
    "name": "ひらがなポーカー",
@@ -1202,7 +1204,8 @@
   {
    "name": "ことば落とし",
    "from": "写真 11/27",
-   "bgg": ""
+   "bgg": "",
+   "bodoge": "https://bodoge.hoobby.net/games/word-drop"
   },
   {
    "name": "ゆび感クレーンゲーム",
@@ -1274,7 +1277,7 @@
   {
    "name": "いちごりら",
    "from": "写真 11/27",
-   "bgg": ""
+   "bgg": "https://boardgamegeek.com/boardgame/106935"
   },
   {
    "name": "オラパマイン",
@@ -1388,9 +1391,9 @@
    "bgg": "https://boardgamegeek.com/boardgame/31016"
   },
   {
-   "name": "テストプレイなんてしてないよ デッキ構築",
+   "name": "デック構築なんてしてないよ",
    "from": "写真 11/27",
-   "bgg": ""
+   "bgg": "https://boardgamegeek.com/boardgame/433704"
   },
   {
    "name": "ドラダ",
