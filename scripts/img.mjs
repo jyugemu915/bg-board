@@ -3,7 +3,6 @@
 //       ボードゲーマの箱絵（data/owned-info.json の bodoge）と config/owned.json の img（key＝"u"＋URLのハッシュ。app.js の imgKey と同じ計算）
 // 版ごとの箱絵（versions）は数が多いので対象外
 // 一覧は data/img.json：ok＝作成済みのキー、fail＝失敗回数、meta[key]＝{t: 処理の版, a: 縦÷横, s: 1（斜め・立体の写真かもしれない）, c: 1（余白を切った）}
-// alt[ゲームID]＝標準の箱絵が斜めのとき代わりに使う版の箱絵のキー
 // 1回の実行で最大 MAX 件。処理の版（T）を上げると、作成済みのものも順に作り直す
 import fs from "node:fs";
 import sharp from "sharp";
@@ -29,15 +28,7 @@ for (const g of Object.values(info.games || {})) add(g.image);
 for (const g of Object.values(read("data/bgg.json", {}).games || {})) add(g.image);
 for (const b of Object.values(info.bodoge || {})) add(b.img);
 for (const g of read("config/owned.json", {}).games || []) add(g.img);
-// 標準の箱絵が斜め・立体のゲームは、版ごとの箱絵も作る（日本語版→英語版→その他の順に最大10件）。正面のものがあれば alt に入れて画面で代わりに使う
-const LANG = (v) => /japanese/i.test(v.lang || v.name || "") ? 0 : /english/i.test(v.lang || v.name || "") ? 1 : 2;
-const altCands = {};
-for (const [gid, g] of Object.entries(info.games || {})) {
-  if (!meta[keyOf(g.image)]?.s) continue;
-  const vs = (g.versions || []).filter((v) => v.image && keyOf(v.image) !== keyOf(g.image)).sort((a, b) => LANG(a) - LANG(b)).slice(0, 10);
-  altCands[gid] = vs.map((v) => keyOf(v.image));
-  for (const v of vs) add(v.image);
-}
+// 別の版の箱絵への自動切り替えはしない（持っている版をあえて選んでいるため）
 
 // まだ作っていないものを先に
 const list = [...todo].sort((a, b) => ok.has(a[0]) - ok.has(b[0])).slice(0, MAX);
@@ -89,8 +80,6 @@ async function one([id, url]) {
 }
 for (let i = 0; i < list.length; i += CONC) await Promise.all(list.slice(i, i + CONC).map(one));
 
-const alt = {};
-for (const [gid, ks] of Object.entries(altCands)) { const k = ks.find((k) => ok.has(k) && meta[k] && !meta[k].s); if (k) alt[gid] = k; }
 const left = [...todo.keys()].filter((id) => !(ok.has(id) && meta[id]?.t >= T)).length;
-fs.writeFileSync("data/img.json", JSON.stringify({ ok: [...ok].sort(), fail, meta, alt, left, updatedAt: new Date().toISOString() }));
-console.log(`完了：作成済み ${ok.size} 件、残り ${left} 件、余白を切った ${Object.values(meta).filter((m) => m.c).length} 件、斜めかも ${Object.values(meta).filter((m) => m.s).length} 件、正面の版に切り替え ${Object.keys(alt).length}/${Object.keys(altCands).length} 件、失敗中 ${Object.keys(fail).length} 件`);
+fs.writeFileSync("data/img.json", JSON.stringify({ ok: [...ok].sort(), fail, meta, left, updatedAt: new Date().toISOString() }));
+console.log(`完了：作成済み ${ok.size} 件、残り ${left} 件、余白を切った ${Object.values(meta).filter((m) => m.c).length} 件、斜めかも ${Object.values(meta).filter((m) => m.s).length} 件、失敗中 ${Object.keys(fail).length} 件`);

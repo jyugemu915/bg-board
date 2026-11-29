@@ -225,7 +225,7 @@ function buildOwnedPage(root) {
         <label class="ck"><input type="checkbox" id="oBest">ベスト</label></div>
       <div class="frow"><span class="flbl">時間</span><div class="seg" id="oTime"><button data-v="">指定なし</button>${TIMES.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
       <div class="frow"><span class="flbl">重さ</span><div class="seg" id="oWt"><button data-v="">指定なし</button>${WEIGHTS.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
-      <div class="frow"><span class="flbl">状態</span><div class="seg" id="oFlag"><button data-v="">指定なし</button><button data-v="fav">★お気に入り</button>${FLAGS.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}<button data-v="skew" title="箱絵が斜め・立体の写真かもしれないもの（✎編集で正面の版を選ぶか、写真を送って直す）">箱絵が斜め</button></div></div>
+      <div class="frow"><span class="flbl">状態</span><div class="seg" id="oFlag"><button data-v="">指定なし</button><button data-v="fav">★お気に入り</button>${FLAGS.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}<button data-v="skew" title="箱絵が斜め・立体の写真かもしれないもの（箱の写真をチャットに送って直す）">箱絵が斜め</button></div></div>
       <div class="frow sel"><select id="oCat"></select><select id="oMech"></select></div>
     </div>
     <div class="obar"><span id="oHits" class="muted"></span><button id="oClear" class="chip ghost" hidden>条件をクリア</button><span style="flex:1"></span>
@@ -617,7 +617,7 @@ function infoBlock(g, i) {
     i.age && ["対象年齢", `${i.age}歳〜`], i.year && ["発売年", `${i.year}年`],
     i.weight && ["重さ", `${i.weight} / 5`], i.rating && ["BGG評価", `${i.rating}${i.rank ? `（${i.rank}位）` : ""}`],
     ((b) => (b.cm || b.manual) && ["箱", [boxLabel(b.t), cmText(b.cm)].filter(Boolean).join("・")])(boxSize(g)),
-    skewArt(g) && ["箱絵", "斜め・立体の写真かもしれません（✎編集で正面の版を選ぶか、箱の写真をチャットに送って直す）"],
+    skewArt(g) && ["箱絵", "斜め・立体の写真かもしれません（気になるなら箱の写真をチャットに送って直す）"],
   ].filter(Boolean).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`);
   for (const [k, arr] of [["デザイナー", i.designers], ["アーティスト", i.artists], ["出版社", i.publishers]]) if (arr?.length) facts.push(`<dt>${k}</dt><dd class="pchips">${who(arr)}</dd>`);
   const chips = (arr, kind, tr) => (arr || []).map((x) => `<button class="${kind === "cat" ? "cchip" : "mchip"}" data-${kind}="${esc(x)}">${esc(tr(x))}</button>`).join("");
