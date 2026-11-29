@@ -26,7 +26,7 @@ const mechJa = (m) => MECH[m] || m;
 const FLAGS = [["unopened", "未開封"], ["untranslated", "未訳"], ["unplayed", "未プレイ"]];
 const flagTags = (g, cls = "tag flag") => (g.flags || []).map((f) => FLAGS.find((x) => x[0] === f)).filter(Boolean).map(([k, l]) => `<span class="${cls} f-${k}">${l}</span>`).join("");
 const LS_OVIEW = "bgb.ownedview.v1";
-const OS = { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", n: 60, sheet: null, edit: false, adding: false, bulk: false, expN: 8, link: null,
+const OS = { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", n: Infinity, sheet: null, edit: false, adding: false, bulk: false, expN: 8, link: null,
   sleeveEdit: false, slvTab: "cat", slvQ: "", slvGf: "all", slvOpen: null, slvBgg: false, slvUnopened: false, boxes: "size", ...store.get(LS_OVIEW, { view: "pack", sort: "added" }) };
 if (OS.view === "grid") OS.view = "pack";   // 旧設定（棚表示）→ 詰める表示を既定に
 // 箱絵の縦横比（読み込んだ画像から覚えておき、詰める表示の配置に使う）
@@ -149,7 +149,7 @@ function passFilters(g) {
   }
   if (OS.time) { const t = playTime(i); if (!t || !TIMES.find((x) => x[0] === OS.time)[2](t)) return false; }
   if (OS.weight) { const w = i?.weight; if (!w || !WEIGHTS.find((x) => x[0] === OS.weight)[2](w)) return false; }
-  if (OS.flag && !(g.flags || []).includes(OS.flag)) return false;
+  if (OS.flag && !(OS.flag === "fav" ? g.fav : (g.flags || []).includes(OS.flag))) return false;
   if (OS.cat && !(i?.categories || []).includes(OS.cat)) return false;
   if (OS.mech && !(i?.mechanics || []).includes(OS.mech)) return false;
   return true;
@@ -180,7 +180,7 @@ function ownedBox(b) {
   const f = document.createElement("form");
   f.className = "add";
   f.innerHTML = `<div class="r"><input placeholder="名前・メカニクス・デザイナーで検索" enterkeyhint="search"><button>探す</button></div>`;
-  f.onsubmit = (e) => { e.preventDefault(); OS.q = f.querySelector("input").value.trim(); OS.n = 60; location.hash = "#owned"; };
+  f.onsubmit = (e) => { e.preventDefault(); OS.q = f.querySelector("input").value.trim(); OS.n = Infinity; location.hash = "#owned"; };
   el.appendChild(f);
   const recent = [...bases].sort((a, c) => String(c.added || "").localeCompare(String(a.added || ""))).slice(0, 4);
   if (recent.length) el.insertAdjacentHTML("beforeend", `<div class="lbl2">最近の登録</div>`);
@@ -220,7 +220,7 @@ function buildOwnedPage(root) {
         <label class="ck"><input type="checkbox" id="oBest">ベスト</label></div>
       <div class="frow"><span class="flbl">時間</span><div class="seg" id="oTime"><button data-v="">指定なし</button>${TIMES.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
       <div class="frow"><span class="flbl">重さ</span><div class="seg" id="oWt"><button data-v="">指定なし</button>${WEIGHTS.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
-      <div class="frow"><span class="flbl">状態</span><div class="seg" id="oFlag"><button data-v="">指定なし</button>${FLAGS.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
+      <div class="frow"><span class="flbl">状態</span><div class="seg" id="oFlag"><button data-v="">指定なし</button><button data-v="fav">★お気に入り</button>${FLAGS.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
       <div class="frow sel"><select id="oCat"></select><select id="oMech"></select></div>
     </div>
     <div class="obar"><span id="oHits" class="muted"></span><button id="oClear" class="chip ghost" hidden>条件をクリア</button><span style="flex:1"></span>
@@ -238,14 +238,14 @@ function buildOwnedPage(root) {
     if (!btn) return;
     if (id === "oNm") { nameMode = btn.dataset.v; store.set("bgb.ownedname.v2", nameMode); }
     else { OS[key] = conv ? conv(btn.dataset.v) : btn.dataset.v; if (key === "view" || key === "boxes") saveView(); }
-    OS.n = 60; drawOwned();
+    OS.n = Infinity; drawOwned();
   };
-  $("oQ").oninput = (e) => { OS.q = e.target.value; OS.n = 60; drawOwned(); };
+  $("oQ").oninput = (e) => { OS.q = e.target.value; OS.n = Infinity; drawOwned(); };
   $("oBest").onchange = (e) => { OS.best = e.target.checked; drawOwned(); };
   $("oCat").onchange = (e) => { OS.cat = e.target.value; drawOwned(); };
   $("oMech").onchange = (e) => { OS.mech = e.target.value; drawOwned(); };
   $("oSort").onchange = (e) => { OS.sort = e.target.value; saveView(); drawOwned(); };
-  $("oClear").onclick = () => { Object.assign(OS, { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", n: 60 }); drawOwned(); };
+  $("oClear").onclick = () => { Object.assign(OS, { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", n: Infinity }); drawOwned(); };
   $("oAddBtn").onclick = () => { OS.adding = !OS.adding; drawAdd(); };
   root.querySelector("[data-a=req]").onclick = async (e) => {
     const btn = e.currentTarget, txt = unregisteredText();
@@ -268,9 +268,9 @@ function buildOwnedPage(root) {
       // 手持ちのスリーブ：同じIDがなければ追加
       for (const x of d.sleeves || []) if (x?.id && !catById(x.id)) sleeveCat.push(x);
       saveCat();
-      // 同じ名前のゲームは、こちらにないスリーブ・箱の大きさ・状態だけ写す
+      // 同じ名前のゲームは、こちらにないスリーブ・箱の大きさ・状態・お気に入りだけ写す
       const byName = new Map(owned.map((g) => [g.name, g]));
-      for (const x of arr) { const g = byName.get(x?.name); if (g) for (const k of ["sleeves", "box", "flags"]) if (x[k] && !g[k]) g[k] = x[k]; }
+      for (const x of arr) { const g = byName.get(x?.name); if (g) for (const k of ["sleeves", "box", "flags", "fav"]) if (x[k] && !g[k]) g[k] = x[k]; }
       owned = [...owned, ...arr.filter((g) => g?.name && !byName.has(g.name))];
       saveOwned();
     } catch { alert("読み込めないファイルです"); }
@@ -332,7 +332,7 @@ function drawOwned() {
   const $ = (id) => root.querySelector("#" + id);
   const { bases, kids } = ownedGroups();
   $("oCount").textContent = `${bases.length} 本体${owned.length > bases.length ? `・拡張 ${owned.length - bases.length}` : ""}`;
-  $("oFlag").querySelectorAll("button[data-v]").forEach((b) => { const k = b.dataset.v, l = k ? FLAGS.find((x) => x[0] === k)[1] : "指定なし"; const n = k ? owned.filter((g) => (g.flags || []).includes(k)).length : 0; b.textContent = n ? `${l} ${n}` : l; });
+  $("oFlag").querySelectorAll("button[data-v]").forEach((b) => { const k = b.dataset.v, l = k === "fav" ? "★お気に入り" : k ? FLAGS.find((x) => x[0] === k)[1] : "指定なし"; const n = k === "fav" ? owned.filter((g) => g.fav).length : k ? owned.filter((g) => (g.flags || []).includes(k)).length : 0; b.textContent = n ? `${l} ${n}` : l; });
   // 操作部品の状態
   if ($("oQ").value !== OS.q) $("oQ").value = OS.q;
   const on = (id, v) => $(id).querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.v === String(v)));
@@ -423,6 +423,7 @@ function tile({ g, kids, kidHit }) {
   const img = ownedImg(g), tt = ownedTitle(g), meta = [shortPlayers(g), shortTime(g)].filter(Boolean);
   t.innerHTML = `<div class="tart"><span class="tbox">${img ? `<img src="${esc(img)}" alt="" loading="lazy" onload="noteAspect(this)">` : `<span class="tname">${esc(tt.main)}</span>`}
       ${g.flags?.length ? `<div class="tflags">${flagTags(g, "tflag")}</div>` : ""}
+      ${g.fav ? `<span class="tfav" title="お気に入り">★</span>` : ""}
       ${kids.length ? `<span class="tbadge${kidHit ? " hit" : ""}">＋拡張${kids.length}</span>` : ""}</span></div>
     <div class="tov">${meta.length ? meta.map((m, k) => `<span class="ic">${k ? "⏱" : "👥"}</span>${esc(m.replace(/〜/g, "-"))}`).join(" ") : "&nbsp;"}</div>`;
   if (img) t.dataset.img = img;
@@ -438,7 +439,7 @@ function listRow({ g, kids, kidHit }) {
   const img = ownedImg(g), t = ownedTitle(g), i = oinfo(g);
   const meta = [shortPlayers(g) && "👥 " + shortPlayers(g), shortTime(g) && "⏱ " + shortTime(g), i?.weight && "重さ " + i.weight].filter(Boolean).join("　");
   r.innerHTML = `<div class="thumb" ${img ? `style="background-image:url('${esc(img)}')"` : ""}>${img ? "" : "🎲"}</div><div class="rt">
-    <div class="t">${esc(t.main)}${kids.length ? `<span class="tag rel${kidHit ? " hit" : ""}">拡張 ${kids.length}</span>` : ""}${g.includes ? `<span class="tag">${esc(g.includes)}</span>` : ""}${flagTags(g)}</div>
+    <div class="t">${g.fav ? `<span class="favmark">★</span>` : ""}${esc(t.main)}${kids.length ? `<span class="tag rel${kidHit ? " hit" : ""}">拡張 ${kids.length}</span>` : ""}${g.includes ? `<span class="tag">${esc(g.includes)}</span>` : ""}${flagTags(g)}</div>
     ${t.sub ? `<div class="en">${esc(t.sub)}</div>` : ""}<div class="s">${esc(meta || (g.bgg ? "BGGの情報は自動取得のあとに表示" : "BGG未設定"))}</div></div><div class="rd">›</div>`;
   r.style.cursor = "pointer";
   r.onclick = () => openSheet(g);
@@ -460,7 +461,7 @@ function drawSheet() {
   w.innerHTML = `<div class="sback"></div><div class="sheet" role="dialog">
     <div class="shead"><button class="sx" data-a="close" aria-label="閉じる">✕</button></div>
     <div class="shero">${img ? `<img src="${esc(img)}" alt="">` : `<div class="noimg">${base ? "🧩" : "🎲"}</div>`}
-      <div class="sttl"><h2>${esc(t.main)}</h2>${t.sub ? `<div class="en">${esc(t.sub)}</div>` : ""}
+      <div class="sttl"><h2><button class="favbtn${g.fav ? " on" : ""}" data-a="fav" aria-label="お気に入り" title="お気に入り">${g.fav ? "★" : "☆"}</button>${esc(t.main)}</h2>${t.sub ? `<div class="en">${esc(t.sub)}</div>` : ""}
         ${base ? `<button class="plink" data-a="base">本体：${esc(ownedTitle(base).main)} ›</button>` : ""}
         <div class="stags">${flagTags(g)}${OS.memo ? "" : `<button class="memobtn" data-a="memo">${g.includes ? `<span class="tag">${esc(g.includes)}</span> ✎` : "＋メモ"}</button>`}</div>
         ${OS.memo ? `<form class="memoform"><input name="m" value="${esc(g.includes || "")}" placeholder="例：拡張入り・スリーブ済み"><button>保存</button><button type="button" data-a="memox">やめる</button></form>` : ""}
@@ -478,6 +479,7 @@ function drawSheet() {
     if (v !== (g.includes || "")) { if (v) g.includes = v; else delete g.includes; g.edited = [...new Set([...(g.edited || []), "includes"])]; }
     OS.memo = false; saveOwned();
   };
+  w.querySelector("[data-a=fav]").onclick = () => { g.fav = !g.fav; if (!g.fav) delete g.fav; saveOwned(); };
   w.querySelector("[data-a=edit]").onclick = () => { OS.edit = !OS.edit; drawSheet(); };
   w.querySelector("[data-a=base]")?.addEventListener("click", () => { OS.sheet = base; OS.edit = false; OS.sleeveEdit = false; drawSheet(); });
   if (OS.edit) body.appendChild(editPanel(g));
@@ -520,7 +522,7 @@ function infoBlock(g, i) {
     ${i.desc ? `<details class="desc"><summary>説明（BGG・英語）</summary><p>${esc(i.desc).replace(/\n/g, "<br>")}</p></details>`
       : i.v < 3 ? `<div class="s">カテゴリー以外の追加情報（出版社・アーティスト・説明）は次の自動取得で入ります。</div>` : ""}`;
   // タップで絞り込み・検索
-  const jump = (patch) => { Object.assign(OS, { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", n: 60 }, patch); closeSheet(); drawOwned(); window.scrollTo(0, 0); };
+  const jump = (patch) => { Object.assign(OS, { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", n: Infinity }, patch); closeSheet(); drawOwned(); window.scrollTo(0, 0); };
   p.querySelectorAll("[data-cat]").forEach((b) => b.onclick = () => jump({ cat: b.dataset.cat }));
   p.querySelectorAll("[data-mech]").forEach((b) => b.onclick = () => jump({ mech: b.dataset.mech }));
   p.querySelectorAll("[data-q]").forEach((b) => b.onclick = () => jump({ q: b.dataset.q }));
