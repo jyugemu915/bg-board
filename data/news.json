@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T05:48:42.094Z",
+ "updatedAt": "2026-11-29T10:11:27.710Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -56,7 +56,7 @@
    "ok": true,
    "error": "",
    "feed": "https://boardgamegeekstore.com",
-   "total": 1212
+   "total": 1211
   }
  ],
  "items": [
@@ -10211,7 +10211,7 @@
    "failedAt": "2026-11-28T13:04:06.712Z"
   },
   "https://tgiw.info/2026/11/ein-tropfen-der-donau.html": {
-   "failedAt": "2026-11-28T10:10:04.837Z"
+   "failedAt": "2026-11-29T10:11:27.710Z"
   },
   "https://tgiw.info/2026/11/the-travels-of-isabella-lucy-bird.html": {
    "failedAt": "2026-11-29T04:20:12.729Z"
