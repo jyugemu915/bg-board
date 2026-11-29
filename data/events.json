@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T12:16:04.804Z",
+ "updatedAt": "2026-11-29T12:34:13.914Z",
  "status": [
   {
    "name": "ゲームマーケット公式",
@@ -161,11 +161,35 @@
    "kind": "manual",
    "source": "ひよこの杜",
    "pref": "宮城県",
-   "end": "2027-01-03",
-   "title": "特殊営業日（12:00〜21:00）",
+   "end": "2027-01-04",
+   "title": "年始特別営業（12:00〜21:00）",
    "date": "2027-01-02",
    "time": "12:00〜21:00",
    "tag": "営業",
+   "place": "ひよこの杜",
+   "url": "https://x.com/hiyoko__forest"
+  },
+  {
+   "kind": "manual",
+   "source": "ひよこの杜",
+   "pref": "宮城県",
+   "end": "2027-01-05",
+   "title": "ひよ杜親子ボドゲ会",
+   "date": "2027-01-05",
+   "time": "11:00〜",
+   "tag": "その他",
+   "note": "オープンスペース",
+   "place": "ひよこの杜",
+   "url": "https://x.com/hiyoko__forest"
+  },
+  {
+   "kind": "manual",
+   "source": "ひよこの杜",
+   "pref": "宮城県",
+   "end": "2027-01-10",
+   "title": "謎解きDAY",
+   "date": "2027-01-10",
+   "tag": "謎解き",
    "place": "ひよこの杜",
    "url": "https://x.com/hiyoko__forest"
   },
@@ -181,6 +205,65 @@
    "url": "https://bodoge.hoobby.net/events/34163",
    "kind": "local",
    "image": "https://image-bodoge.cdn-hoobby.net/small_light(dw=1200,dh=630,cw=1200,ch=630,da=s,ds=s,q=90,cc=FFFFFF)/event_image_67c7c3b3-54f5-4dca-a7eb-91ac90d3ce32.jpeg"
+  },
+  {
+   "kind": "manual",
+   "source": "ひよこの杜",
+   "pref": "宮城県",
+   "end": "2027-01-17",
+   "title": "謎解きDAY",
+   "date": "2027-01-17",
+   "tag": "謎解き",
+   "place": "ひよこの杜",
+   "url": "https://x.com/hiyoko__forest"
+  },
+  {
+   "kind": "manual",
+   "source": "ひよこの杜",
+   "pref": "宮城県",
+   "end": "2027-01-23",
+   "title": "クイズの日（2027年第1回・初心者歓迎）",
+   "date": "2027-01-23",
+   "time": "12:00〜",
+   "tag": "クイズ",
+   "note": "オープンスペース。今後は毎月開催",
+   "place": "ひよこの杜",
+   "url": "https://x.com/hiyoko__forest"
+  },
+  {
+   "kind": "manual",
+   "source": "ひよこの杜",
+   "pref": "宮城県",
+   "end": "2027-01-27",
+   "title": "謎解きDAY",
+   "date": "2027-01-27",
+   "tag": "謎解き",
+   "place": "ひよこの杜",
+   "url": "https://x.com/hiyoko__forest"
+  },
+  {
+   "kind": "manual",
+   "source": "ひよこの杜",
+   "pref": "宮城県",
+   "end": "2027-01-30",
+   "title": "謎解きDAY",
+   "date": "2027-01-30",
+   "tag": "謎解き",
+   "place": "ひよこの杜",
+   "url": "https://x.com/hiyoko__forest"
+  },
+  {
+   "kind": "manual",
+   "source": "ひよこの杜",
+   "pref": "宮城県",
+   "end": "2027-01-30",
+   "title": "積み謎消化会",
+   "date": "2027-01-30",
+   "time": "10:30〜",
+   "tag": "謎解き",
+   "note": "オープンスペース。奇数月に開催",
+   "place": "ひよこの杜",
+   "url": "https://x.com/hiyoko__forest"
   },
   {
    "title": "ゲームマーケット2027春",
