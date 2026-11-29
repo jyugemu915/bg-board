@@ -367,35 +367,43 @@ function drawOwned() {
   }
 }
 // 詰める表示：箱の縦横比に合わせて、いちばん短い列へ順に積む（左上から並ぶ順はおおむね保つ）
+// 大中小のとき：箱の「長い辺」を 大＝列幅・中＝8割・小＝半分 にそろえる（縦長の箱が横幅基準で大きくなりすぎないように）。
+// 幅が列の半分以下になった箱（小箱・縦長の中箱など）は、同じ段に2つ並べる
 let packTiles = [];
 function packLayout(list, tiles) {
   if (tiles) packTiles = tiles;
-  const w = list.clientWidth || 360, n = Math.max(3, Math.floor((w + 8) / 128)), gap = 8, colW = (w - gap * (n - 1)) / n;
+  const w = list.clientWidth || 360, n = Math.max(3, Math.floor((w + 8) / 128)), gap = 8, pgap = 6, colW = (w - gap * (n - 1)) / n, half = (colW - pgap) / 2;
   const cols = Array.from({ length: n }, () => { const c = document.createElement("div"); c.className = "pcol"; return c; });
   const hs = new Array(n).fill(0);
-  // 大中小のとき：中箱は列幅の8割、小箱は2つ並べて半分ずつ（同じ列の直前が空きのある小箱の段ならそこへ）
   const sized = OS.boxes === "size", last = new Array(n).fill(null);
+  const LONG = { L: colW, M: colW * 0.8, S: half };
   for (const t of packTiles) {
-    const r = Math.min(t.dataset.img ? aspects[t.dataset.img] || 1 : 1, 2), sz = sized ? t.dataset.box || "M" : "L";
+    const r = Math.min(t.dataset.img ? aspects[t.dataset.img] || 1 : 1, 2.5), sz = sized ? t.dataset.box || "M" : "L";
+    // 幅：横長・正方形は長い辺＝幅、縦長は長い辺＝高さ（そろえるときは従来どおり列幅いっぱい）
+    let tw = sized ? (r > 1 ? LONG[sz] / r : LONG[sz]) : colW;
+    tw = Math.min(colW, Math.max(tw, colW * 0.34));
+    const th = tw * r + 20;
     t.classList.remove("pS", "pM", "pL"); t.classList.add("p" + sz);
-    if (sz === "S") {
-      // 空きのある小箱の段：いちばん低い列のものを優先
-      const open = last.map((x, k) => x && x.children.length < 2 ? k : -1).filter((k) => k >= 0).sort((a, b) => hs[a] - hs[b])[0];
+    t.classList.toggle("pnarrow", tw < colW * 0.56);
+    t.style.width = tw.toFixed(1) + "px";
+    if (tw <= half + 0.5) {
+      // 空きのある段（入る幅が残っているもの）：いちばん低い列を優先
+      const open = last.map((x, k) => x && +x.dataset.w + pgap + tw <= colW + 0.5 ? k : -1).filter((k) => k >= 0).sort((a, b) => hs[a] - hs[b])[0];
       if (open !== undefined) {
-        const row = last[open], h = (colW - 6) / 2 * r + 20;
-        row.appendChild(t);
-        if (h > +row.dataset.h) { hs[open] += h - +row.dataset.h; row.dataset.h = h; }
+        const row = last[open];
+        row.appendChild(t); row.dataset.w = +row.dataset.w + pgap + tw;
+        if (th > +row.dataset.h) { hs[open] += th - +row.dataset.h; row.dataset.h = th; }
         last[open] = null;
         continue;
       }
-      const k = hs.indexOf(Math.min(...hs)), row = document.createElement("div"), h = (colW - 6) / 2 * r + 20;
-      row.className = "prow"; row.dataset.h = h; row.appendChild(t);
-      cols[k].appendChild(row); hs[k] += h + gap; last[k] = row;
+      const k = hs.indexOf(Math.min(...hs)), row = document.createElement("div");
+      row.className = "prow"; row.dataset.h = th; row.dataset.w = tw; row.appendChild(t);
+      cols[k].appendChild(row); hs[k] += th + gap; last[k] = row;
       continue;
     }
     const k = hs.indexOf(Math.min(...hs));
-    cols[k].appendChild(t);
-    hs[k] += colW * (sz === "M" ? 0.8 : 1) * r + 20 + gap;
+    cols[k].appendChild(t); last[k] = null;
+    hs[k] += th + gap;
   }
   list.querySelectorAll(".pcol").forEach((c) => c.remove());
   list.prepend(...cols);

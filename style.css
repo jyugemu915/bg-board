@@ -238,12 +238,11 @@ form.oedit .flagck input{width:auto;margin:0}
 .opack .tov{padding-top:3px}
 @media(max-width:359px){.tov .ic{display:none}}
 /* 箱の大中小（詰める表示：中箱は8割・小箱は2つ並び／棚表示：高さの上限を変える） */
-.opack .prow{display:flex;gap:6px;align-items:flex-end}
-.opack .prow .tile{flex:1 1 0;min-width:0}
-.opack .prow .tile:only-child{flex:0 0 calc(50% - 3px)}
-.opack .tile.pM{width:80%;align-self:center}
-.opack .tile.pS .tov{font-size:9.5px}
-.opack .tile.pS .tbadge{font-size:9px;padding:0 3px}
+.opack .prow{display:flex;gap:6px;align-items:flex-end;justify-content:center}
+.opack .prow .tile{flex:0 0 auto;min-width:0}
+.opack .pcol>.tile{align-self:center;max-width:100%}
+.opack .tile.pnarrow .tov{font-size:9.5px}
+.opack .tile.pnarrow .tbadge{font-size:9px;padding:0 3px}
 .ogrid .tile.bM .tart img{max-height:140px;max-width:85%}
 .ogrid .tile.bS .tart img{max-height:95px;max-width:62%}
 /* スリーブ */
@@ -274,7 +273,7 @@ form.sform .ghostbtn{padding:6px 10px}
 .foot button.on{background:var(--dark);color:#fff}
 form.sform .ck{white-space:nowrap;font-size:13px}
 form.sform .ck input{width:auto}
-.opack .tile.pS .tov .ic{display:none}
+.opack .tile.pnarrow .tov .ic{display:none}
 form.sform .bggset select{flex:1;min-width:0;font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff}
 /* スリーブ：手持ち・集計 */
 .ssum .lbl .seg{margin-left:10px;font-weight:400}
