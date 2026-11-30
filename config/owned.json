@@ -93,7 +93,8 @@
    "bgg": "https://boardgamegeek.com/boardgame/271615",
    "parent": "エルドラドを探して",
    "img": "https://cf.geekdo-images.com/Q1hmzzqmeiFU8j-6ILqLZg__original/img/dKlficdHi9Tqnxop8CwSFDIwn5c=/0x0/filters:format(jpeg)/pic4936842.jpg",
-   "includes": "旧版"
+   "includes": "旧版",
+   "standalone": false
   },
   {
    "name": "スノープランナー ビッグボックス",
@@ -286,7 +287,13 @@
   {
    "name": "ローゼンケーニッヒ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/201"
+   "bgg": "https://boardgamegeek.com/boardgame/201",
+   "dims": [
+    15.2,
+    10.2,
+    4.5
+   ],
+   "maker": "Playte"
   },
   {
    "name": "アグリコラ 牧場の動物たち",
@@ -834,12 +841,24 @@
   {
    "name": "バタム",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/448136"
+   "bgg": "https://boardgamegeek.com/boardgame/448136",
+   "dims": [
+    15.2,
+    10.2,
+    4
+   ],
+   "maker": "Playte"
   },
   {
    "name": "ザ・キング・イズ・デッド",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/319966"
+   "bgg": "https://boardgamegeek.com/boardgame/319966",
+   "dims": [
+    15.2,
+    10.2,
+    4
+   ],
+   "maker": "Playte"
   },
   {
    "name": "ゴットファイブ！",
@@ -875,7 +894,12 @@
    "name": "ライアーズダイス（playte）",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/45",
-   "maker": "Playte"
+   "maker": "Playte",
+   "dims": [
+    15.2,
+    10.2,
+    4
+   ]
   },
   {
    "name": "バッファローチェス",
@@ -930,7 +954,13 @@
   {
    "name": "フール！",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/366915"
+   "bgg": "https://boardgamegeek.com/boardgame/366915",
+   "dims": [
+    15.2,
+    10.2,
+    4
+   ],
+   "maker": "Playte"
   },
   {
    "name": "ラスベガス",
@@ -1493,12 +1523,24 @@
    "name": "ローゼンケーニッヒ（playte版）",
    "includes": "Lボード版",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/201"
+   "bgg": "https://boardgamegeek.com/boardgame/201",
+   "dims": [
+    15.2,
+    10.2,
+    4.5
+   ],
+   "maker": "Playte"
   },
   {
    "name": "ステレオマインド クラシック",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/398707"
+   "bgg": "https://boardgamegeek.com/boardgame/398707",
+   "dims": [
+    15.2,
+    10.2,
+    4
+   ],
+   "maker": "Playte"
   },
   {
    "name": "チェスレース",
@@ -1613,7 +1655,13 @@
   {
    "name": "ガチャポントリック",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/430856"
+   "bgg": "https://boardgamegeek.com/boardgame/430856",
+   "dims": [
+    15.2,
+    10.2,
+    1.9
+   ],
+   "maker": "Playte"
   },
   {
    "name": "ボーナンザ",

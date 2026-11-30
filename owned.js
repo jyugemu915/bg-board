@@ -621,37 +621,43 @@ function tile({ g, kids, kidHit }) {
 }
 // 本体＋拡張のまとまり（モザイク）：本体の箱絵の横か下に、拡張の箱絵を小さく並べ、同じ台（トレー）に載せて1つのまとまりに見せる
 // 位置は本体の幅＝1 の単位。本体が縦長（縦÷横 ≥ 1.15）なら右に縦の列、それ以外は下に横の段
-function groupGeom(r0, rs) {
-  const g = 0.035, p = 0.03, side = r0 >= 1.15;
+// 独立拡張（単体でも遊べる拡張。例：フロマージュに対するフォルマッジオ、ドミニオンの陰謀）：手動（g.standalone）→ BGG で拡張ではなくゲームとして登録されている
+const isStandalone = (g) => g.standalone ?? (!!g.parent && oinfo(g)?.type === "boardgame");
+// ss＝独立拡張（単体でも遊べる）の縦横比：本体と同じ高さで本体の横に並べる（11/30）。拡張はその下の段に
+function groupGeom(r0, rs, ss = []) {
+  const g = 0.035, p = 0.03, side = r0 >= 1.15 && !ss.length;
   const clamp = (a) => Math.min(2.5, Math.max(0.4, a));
   // 「下に段を並べる」形で計算（右に並べるときは縦横を入れ替えて同じ計算をする）
-  const below = (A, as) => {
+  const below = (A, as, tops = []) => {
+    const Wb = 1 + tops.reduce((s, a) => s + g + A / a, 0); // 上の段（本体＋独立拡張）の幅
     const hT = A * 0.42 * Math.min(1, Math.sqrt(6 / Math.max(1, as.length))), rows = []; // 拡張が多い（7個以上）ときは小さくして1段に多く並べる
     let cur = [], sw = 0;
-    for (const a of as) { const w = hT / a; if (cur.length && sw + g + w > 1) { rows.push(cur); cur = []; sw = 0; } sw += (cur.length ? g : 0) + w; cur.push(a); }
+    for (const a of as) { const w = hT / a; if (cur.length && sw + g + w > Wb) { rows.push(cur); cur = []; sw = 0; } sw += (cur.length ? g : 0) + w; cur.push(a); }
     if (cur.length) rows.push(cur);
     const parts = [{ x: 0, y: 0, w: 1, h: A }];
+    { let x = 1; for (const a of tops) { x += g; parts.push({ x, y: 0, w: A / a, h: A }); x += A / a; } }
     let y = A;
     for (const row of rows) {
       const inv = row.reduce((s, a) => s + 1 / a, 0), gs = g * (row.length - 1);
-      const fillH = (1 - gs) / inv, nat = hT * inv + gs;
-      const h = nat >= 0.7 ? Math.min(fillH, hT * 1.35) : Math.min(rows.length === 1 ? A * 0.5 : hT, fillH); // 1段だけで少ないときは少し大きく
+      const fillH = (Wb - gs) / inv, nat = hT * inv + gs;
+      const h = nat >= 0.7 * Wb ? Math.min(fillH, hT * 1.35) : Math.min(rows.length === 1 ? A * 0.5 : hT, fillH); // 1段だけで少ないときは少し大きく
       const rw = h * inv + gs;
-      let x = nat >= 0.7 ? (1 - rw) / 2 : 0; y += g; // 少ないときは端（左・上）に寄せる
+      let x = nat >= 0.7 * Wb ? (Wb - rw) / 2 : 0; y += g; // 少ないときは端（左・上）に寄せる
       for (const a of row) { parts.push({ x, y, w: h / a, h }); x += h / a + g; }
       y += h;
     }
-    return { W: 1, H: y, parts };
+    return { W: Wb, H: y, parts };
   };
   let G;
-  if (!side) G = below(r0, rs.map(clamp));
+  if (!side) G = below(r0, rs.map(clamp), ss.map(clamp));
   else {
     const T = below(1 / r0, rs.map((a) => 1 / clamp(a)));
     G = { W: T.H * r0, H: T.W * r0, parts: T.parts.map((q) => ({ x: q.y * r0, y: q.x * r0, w: q.h * r0, h: q.w * r0 })) };
   }
   return { W: G.W + 2 * p, H: G.H + 2 * p, parts: G.parts.map((q) => ({ ...q, x: q.x + p, y: q.y + p })) };
 }
-function groupTile({ g, kids, kidHit }) {
+function groupTile({ g, kids: kids0, kidHit }) {
+  const kids = [...kids0.filter(isStandalone), ...kids0.filter((k) => !isStandalone(k))], nS = kids0.filter(isStandalone).length;
   const t = document.createElement("div");
   t.className = "tile tgroup";
   const terms = OS.q.split(/[\s　]+/).map(norm).filter(Boolean);
@@ -673,7 +679,8 @@ function groupTile({ g, kids, kidHit }) {
   t.title = ownedTitle(g).main;
   // 縦横比は呼ぶたびに読み直す（画像を読み込むと分かるため）。位置は％で入れる
   t._geo = () => {
-    const G = groupGeom(Math.min(aspectOf(img), 2.5), kids.map((k) => aspectOf(ownedImg(k))));
+    const as = kids.map((k) => aspectOf(ownedImg(k)));
+    const G = groupGeom(Math.min(aspectOf(img), 2.5), as.slice(nS), as.slice(0, nS));
     G.parts.forEach((q, i) => Object.assign(parts[i].style, { left: (q.x / G.W * 100).toFixed(2) + "%", top: (q.y / G.H * 100).toFixed(2) + "%", width: (q.w / G.W * 100).toFixed(2) + "%", height: (q.h / G.H * 100).toFixed(2) + "%" }));
     return G;
   };
@@ -842,6 +849,7 @@ function editPanel(g) {
     <label>箱の寸法 cm（BGGの寸法が実物と違うとき。例：11×6.5×3.5。空ならBGG）<input name="dims" value="${esc(g.dims ? g.dims.join("×") : "")}" placeholder="${esc((oinfo(g)?.box || []).join("×"))}" inputmode="decimal"></label>
     <label>箱の大きさ（大中小の表示用）<select name="box"><option value="">自動（${(({ auto, cm }) => boxLabel(auto) + (cm ? `・BGG ${cmText(cm)}` : "・寸法なし"))(boxSize({ ...g, box: "" }))}）</option>${BOXES.map(([k, l]) => `<option value="${k}"${g.box === k ? " selected" : ""}>${l}</option>`).join("")}</select></label>
     <div class="lbl">状態</div><div class="flagck">${FLAGS.map(([k, l, ic]) => `<label><input type="checkbox" name="flag_${k}"${(g.flags || []).includes(k) ? " checked" : ""}>${ic}${l}</label>`).join("")}</div>
+    ${g.parent ? `<label><input type="checkbox" name="standalone"${isStandalone(g) ? " checked" : ""}>独立拡張（単体でも遊べる。まとまりで本体と同じ大きさ）</label>` : ""}
     <label>メモ（名前の後ろに表示）<input name="includes" value="${esc(g.includes || "")}" placeholder="例：拡張入り・スリーブ済み"></label>
     <label>登録元<input name="from" value="${esc(g.from || "")}" placeholder="例：写真 11/26"></label>
     <label>BGGのURL<input name="bgg" value="${esc(g.bgg || "")}" inputmode="url" placeholder="https://boardgamegeek.com/boardgame/…"></label>
@@ -876,6 +884,7 @@ function editPanel(g) {
       if (v !== (g[k] || "")) { if (v) g[k] = v; else delete g[k]; if (["parent", "includes", "bgg", "bodoge", "maker"].includes(k)) edited.add(k); }
     }
     if (f.box !== (g.box || "")) { if (f.box) g.box = f.box; else delete g.box; }
+    if (g.parent && !!f.standalone !== isStandalone(g)) { g.standalone = !!f.standalone; edited.add("standalone"); }
     { const d = String(f.dims || "").split(/[×xX*＊,\s]+/).map((x) => parseFloat(x.replace(/[^\d.]/g, ""))).filter((x) => x > 0); if (d.length >= 2) { g.dims = d.slice(0, 3); edited.add("dims"); } else if (g.dims && !f.dims) { delete g.dims; edited.add("dims"); } }
     const flags = FLAGS.map(([k]) => k).filter((k) => f["flag_" + k]);
     if (flags.join() !== (g.flags || []).join()) { if (flags.length) g.flags = flags; else delete g.flags; edited.add("flags"); }
