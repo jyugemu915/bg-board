@@ -618,7 +618,7 @@ function groupGeom(r0, rs) {
   const clamp = (a) => Math.min(2.5, Math.max(0.4, a));
   // 「下に段を並べる」形で計算（右に並べるときは縦横を入れ替えて同じ計算をする）
   const below = (A, as) => {
-    const hT = A * 0.42, rows = [];
+    const hT = A * 0.42 * Math.min(1, Math.sqrt(6 / Math.max(1, as.length))), rows = []; // 拡張が多い（7個以上）ときは小さくして1段に多く並べる
     let cur = [], sw = 0;
     for (const a of as) { const w = hT / a; if (cur.length && sw + g + w > 1) { rows.push(cur); cur = []; sw = 0; } sw += (cur.length ? g : 0) + w; cur.push(a); }
     if (cur.length) rows.push(cur);
@@ -652,7 +652,8 @@ function groupTile({ g, kids, kidHit }) {
   t.innerHTML = art(g, "gbase") + kids.map((k) => art(k, "gexp" + (hitK(k) ? " hit" : ""))).join("");
   const base = t.firstElementChild;
   base.insertAdjacentHTML("beforeend", `${g.flags?.length ? `<div class="tflags">${flagIcons(g)}</div>` : ""}${g.fav ? `<span class="tfav" title="お気に入り">★</span>` : ""}`);
-  [...t.children].slice(1).forEach((b, i) => { if (kids[i].flags?.length) b.insertAdjacentHTML("beforeend", `<div class="tflags">${flagIcons(kids[i])}</div>`); });
+  // 拡張のアイコンは本体と違う状態だけ（同じ印がずらっと並ばないように）
+  [...t.children].slice(1).forEach((b, i) => { const fl = (kids[i].flags || []).filter((f) => !(g.flags || []).includes(f)); if (fl.length) b.insertAdjacentHTML("beforeend", `<div class="tflags">${flagIcons({ flags: fl })}</div>`); });
   const parts = [...t.children], all = [g, ...kids];
   parts.forEach((b, i) => { b.onclick = () => openSheet(all[i]); });
   const img = ownedImg(g);
