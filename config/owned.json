@@ -1446,7 +1446,8 @@
    "bgg": "https://boardgamegeek.com/boardgame/75",
    "flags": [
     "hiyoko"
-   ]
+   ],
+   "includes": "初版"
   },
   {
    "name": "マジカルアスリート",
@@ -1454,7 +1455,9 @@
    "bgg": "https://boardgamegeek.com/boardgame/454103",
    "flags": [
     "hiyoko"
-   ]
+   ],
+   "includes": "英語版",
+   "maker": "CMYK"
   },
   {
    "name": "ドブル ジャイアント",
@@ -1519,8 +1522,160 @@
    "bgg": "https://boardgamegeek.com/boardgame/36218",
    "flags": [
     "hiyoko"
+   ]
+  },
+  {
+   "name": "ザッツ・ノット・ア・ハット インコグニート",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/435930",
+   "flags": [
+    "hiyoko"
    ],
-   "includes": "拡張すべて"
+   "includes": "Ravensburger 青い箱"
+  },
+  {
+   "name": "ドミニオン 拡張：陰謀",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/40834",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン"
+  },
+  {
+   "name": "ドミニオン 拡張：海辺",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/51811",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン"
+  },
+  {
+   "name": "ドミニオン 拡張：錬金術",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/66098",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン"
+  },
+  {
+   "name": "ドミニオン 拡張：繁栄",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/66690",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン"
+  },
+  {
+   "name": "ドミニオン 拡張：収穫祭",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/90850",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン"
+  },
+  {
+   "name": "ドミニオン 拡張：異郷",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/104557",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン"
+  },
+  {
+   "name": "ドミニオン 拡張：暗黒時代",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/125403",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン"
+  },
+  {
+   "name": "ドミニオン 拡張：ギルド",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/137166",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン"
+  },
+  {
+   "name": "ドミニオン 拡張：冒険",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/171915",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン"
+  },
+  {
+   "name": "ドミニオン 拡張：帝国",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/192951",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン"
+  },
+  {
+   "name": "ドミニオン 拡張：夜想曲",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/232452",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン"
+  },
+  {
+   "name": "ドミニオン 拡張：ルネサンス",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/257673",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン"
+  },
+  {
+   "name": "ドミニオン 拡張：移動動物園",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/298055",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン"
+  },
+  {
+   "name": "ドミニオン 拡張：同盟",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/347307",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン"
+  },
+  {
+   "name": "ドミニオン 拡張：略奪",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/369536",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン"
+  },
+  {
+   "name": "ドミニオン 拡張：旭日",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/420298",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン"
   }
  ]
 }
