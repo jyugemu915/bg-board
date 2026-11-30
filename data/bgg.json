@@ -3948,7 +3948,67 @@
    "query": "id:420298",
    "at": "2026-11-30T06:38:47.986Z",
    "alias": "420298"
+  },
+  "ドミニオン第二版": {
+   "label": "ドミニオン 第二版",
+   "id": "209418",
+   "name": "Dominion: Second Edition",
+   "image": "https://cf.geekdo-images.com/4dmyKfqQm_uxA1-chh4JeQ__original/img/5UxDHPldIiCb0uovIwzngR-jx5M=/0x0/filters:format(jpeg)/pic3187001.jpg",
+   "thumb": "https://cf.geekdo-images.com/4dmyKfqQm_uxA1-chh4JeQ__small/img/Td5CxjO0ZTIbwHNhk2ETEy1qYyg=/fit-in/200x150/filters:strip_icc()/pic3187001.jpg",
+   "query": "id:209418",
+   "at": "2026-11-30T06:47:23.217Z",
+   "alias": "209418"
+  },
+  "ドミニオン拡張陰謀第二版": {
+   "label": "ドミニオン 拡張：陰謀 第二版",
+   "id": "209419",
+   "name": "Dominion: Intrigue (Second Edition)",
+   "image": "https://cf.geekdo-images.com/cONYkcqV1Oq_hfmVb3txUw__original/img/cR-CtbAD0b--DWaHfvGovk7zigQ=/0x0/filters:format(jpeg)/pic4887741.jpg",
+   "thumb": "https://cf.geekdo-images.com/cONYkcqV1Oq_hfmVb3txUw__small/img/8lCsz6k57_ewbJm0Oc11tzWkOOU=/fit-in/200x150/filters:strip_icc()/pic4887741.jpg",
+   "query": "id:209419",
+   "at": "2026-11-30T06:47:25.834Z",
+   "alias": "209419"
+  },
+  "ドミニオン拡張海辺第二版": {
+   "label": "ドミニオン 拡張：海辺 第二版",
+   "id": "355958",
+   "name": "Dominion: Seaside (Second Edition)",
+   "image": "https://cf.geekdo-images.com/b1Wt16vN_Skln_Hlz6S-EQ__original/img/K1fM3fYcB8CCXpY61WZVKtUWLJY=/0x0/filters:format(jpeg)/pic6654841.jpg",
+   "thumb": "https://cf.geekdo-images.com/b1Wt16vN_Skln_Hlz6S-EQ__small/img/CAJrK1OQfaxI9IWaCw4afmze0d8=/fit-in/200x150/filters:strip_icc()/pic6654841.jpg",
+   "query": "id:355958",
+   "at": "2026-11-30T06:47:28.401Z",
+   "alias": "355958"
+  },
+  "ドミニオン拡張繁栄第二版": {
+   "label": "ドミニオン 拡張：繁栄 第二版",
+   "id": "362517",
+   "name": "Dominion: Prosperity (Second Edition)",
+   "image": "https://cf.geekdo-images.com/yyHAfwOS1hBhTUKbD18B-A__original/img/ov2y-pt-r4gae_dbVqzkfY4OXLU=/0x0/filters:format(jpeg)/pic6849008.jpg",
+   "thumb": "https://cf.geekdo-images.com/yyHAfwOS1hBhTUKbD18B-A__small/img/KNhlyYUZjGCQP-upxqnGHjh2TYc=/fit-in/200x150/filters:strip_icc()/pic6849008.jpg",
+   "query": "id:362517",
+   "at": "2026-11-30T06:47:31.016Z",
+   "alias": "362517"
+  },
+  "ドミニオン拡張異郷第二版": {
+   "label": "ドミニオン 拡張：異郷 第二版",
+   "id": "365432",
+   "name": "Dominion: Hinterlands (Second Edition)",
+   "image": "https://cf.geekdo-images.com/S8nAwjjJYIzqveU-qdc8WA__original/img/LipgWnGRpjPYHDgN5nHXTDFWJF4=/0x0/filters:format(jpeg)/pic6924579.jpg",
+   "thumb": "https://cf.geekdo-images.com/S8nAwjjJYIzqveU-qdc8WA__small/img/8mSBi3-mbLw2rtmggpCUkJ2lXc4=/fit-in/200x150/filters:strip_icc()/pic6924579.jpg",
+   "query": "id:365432",
+   "at": "2026-11-30T06:47:33.592Z",
+   "alias": "365432"
+  },
+  "ドミニオン拡張収穫祭&ギルド第二版": {
+   "label": "ドミニオン 拡張：収穫祭＆ギルド 第二版",
+   "id": "415317",
+   "name": "Dominion: Cornucopia & Guilds (Second Edition)",
+   "image": "https://cf.geekdo-images.com/sxHPkNpBf8jJ3XRcvRjRRw__original/img/ZQd4fvhbYJd2b8TMkWcXJK_HmjQ=/0x0/filters:format(jpeg)/pic8049808.jpg",
+   "thumb": "https://cf.geekdo-images.com/sxHPkNpBf8jJ3XRcvRjRRw__small/img/x7hkeZSBZ9ORvlJuztO_eAAVGQ0=/fit-in/200x150/filters:strip_icc()/pic8049808.jpg",
+   "query": "id:415317",
+   "at": "2026-11-30T06:47:36.184Z",
+   "alias": "415317"
   }
  },
- "updatedAt": "2026-11-30T06:38:47.987Z"
+ "updatedAt": "2026-11-30T06:47:36.185Z"
 }

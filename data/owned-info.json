@@ -29191,6 +29191,793 @@
    "maker": "White Goblin Games",
    "at": "2026-11-30T02:42:45.415Z"
   },
+  "209418": {
+   "v": 5,
+   "id": "209418",
+   "type": "boardgame",
+   "best": "2〜3",
+   "rec": "2〜4",
+   "minTime": 30,
+   "maxTime": 30,
+   "age": 14,
+   "rating": 7.82,
+   "weight": 2.18,
+   "rank": 174,
+   "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Delayed Purchase",
+    "Hand Management",
+    "Open Drafting",
+    "Take That",
+    "Variable Set-up"
+   ],
+   "categories": [
+    "Card Game",
+    "Medieval"
+   ],
+   "designers": [
+    "Donald X. Vaccarino"
+   ],
+   "artists": [
+    "Matthias Catrein",
+    "Julien Delval",
+    "Radosław Jaszczuk",
+    "Tomasz Jedruszek"
+   ],
+   "publishers": [
+    "Rio Grande Games",
+    "999 Games",
+    "Conclave Editora",
+    "Delta Vision Publishing",
+    "Devir",
+    "Feelindigo",
+    "Games Factory",
+    "Giochi Uniti",
+    "HaKubia",
+    "Hobby Japan",
+    "IUVI Games",
+    "Korea Boardgames"
+   ],
+   "families": [
+    "Game: Dominion",
+    "Mechanism: Pure Deckbuilding"
+   ],
+   "desc": "\"You are a monarch, like your parents before you, a ruler of a small pleasant kingdom of rivers and evergreens. Unlike your parents, however, you have hopes and dreams! You want a bigger and more pleasant kingdom, with more rivers and a wider variety of trees. You want a Dominion! In all directions lie fiefs, freeholds, and feodums. All are small bits of land, controlled by petty lords and verging on anarchy. You will bring civilization to these people, uniting them under your banner.\n\n\"But wait! It must be something in the air; several other monarchs have had the exact same idea. You must race to get as much of the unclaimed land as possible, fending them off along the way. To do this you will hire minions, construct buildings, spruce up your castle, and fill the coffers of your treasury. Your parents wouldn't be proud, but your grandparents, on your mother's side, would be delighted.'\"'\n\nIn Dominion, each player starts with an identical, very small deck of cards. In the center of the table is a selection of other cards the players can \"buy\" as they can afford them. Through their selection of cards to buy and how they play their hands as they draw them, the players construct their deck on the fly, striving for the most efficient path to the precious victory points by game end.\n\nDominion is not a collectible card game (CCG), but the play of the game is similar to the construction and play of a CCG deck. The game comes with 500 cards. You select 10 of the 26 Kingdom card…",
+   "expansions": [
+    {
+     "id": "283819",
+     "name": "Ancient Times (fan expansion for Dominion)"
+    },
+    {
+     "id": "203184",
+     "name": "Animals (fan expansion for Dominion)"
+    },
+    {
+     "id": "69035",
+     "name": "The Books of Magic (fan expansion for Dominion)"
+    },
+    {
+     "id": "171915",
+     "name": "Dominion: Adventures"
+    },
+    {
+     "id": "172592",
+     "name": "Dominion: Alchemisten & Reiche Ernte – Mixbox"
+    },
+    {
+     "id": "66098",
+     "name": "Dominion: Alchemy"
+    },
+    {
+     "id": "347307",
+     "name": "Dominion: Allies"
+    },
+    {
+     "id": "41105",
+     "name": "Dominion: Black Market Promo Card"
+    },
+    {
+     "id": "285887",
+     "name": "Dominion: Captain Promo Card"
+    },
+    {
+     "id": "285888",
+     "name": "Dominion: Church Promo Card"
+    },
+    {
+     "id": "90850",
+     "name": "Dominion: Cornucopia"
+    },
+    {
+     "id": "416002",
+     "name": "Dominion: Cornucopia & Guilds – Update Pack"
+    },
+    {
+     "id": "415317",
+     "name": "Dominion: Cornucopia & Guilds (Second Edition)"
+    },
+    {
+     "id": "125403",
+     "name": "Dominion: Dark Ages"
+    },
+    {
+     "id": "160673",
+     "name": "Dominion: Die Intrige – Erweiterung"
+    },
+    {
+     "id": "238623",
+     "name": "Dominion: Dismantle Promo Card"
+    },
+    {
+     "id": "192951",
+     "name": "Dominion: Empires"
+    },
+    {
+     "id": "39707",
+     "name": "Dominion: Envoy Promo Card"
+    },
+    {
+     "id": "187740",
+     "name": "Dominion: Fan-Edition I"
+    },
+    {
+     "id": "110831",
+     "name": "Dominion: Governor Promo Card"
+    },
+    {
+     "id": "137166",
+     "name": "Dominion: Guilds"
+    },
+    {
+     "id": "177903",
+     "name": "Dominion: Guilds & Cornucopia"
+    },
+    {
+     "id": "104557",
+     "name": "Dominion: Hinterlands"
+    },
+    {
+     "id": "365192",
+     "name": "Dominion: Hinterlands – Update Pack"
+    },
+    {
+     "id": "365432",
+     "name": "Dominion: Hinterlands (Second Edition)"
+    },
+    {
+     "id": "234892",
+     "name": "Dominion: Höflinge Promo Card"
+    },
+    {
+     "id": "209358",
+     "name": "Dominion: Intrigue – Update Pack"
+    },
+    {
+     "id": "209419",
+     "name": "Dominion: Intrigue (Second Edition)"
+    },
+    {
+     "id": "413562",
+     "name": "Dominion: Marchland Promo Card"
+    },
+    {
+     "id": "298055",
+     "name": "Dominion: Menagerie"
+    },
+    {
+     "id": "232452",
+     "name": "Dominion: Nocturne"
+    },
+    {
+     "id": "369536",
+     "name": "Dominion: Plunder"
+    },
+    {
+     "id": "160943",
+     "name": "Dominion: Prince Promo Card"
+    },
+    {
+     "id": "66690",
+     "name": "Dominion: Prosperity"
+    },
+    {
+     "id": "364019",
+     "name": "Dominion: Prosperity – Update Pack"
+    },
+    {
+     "id": "362517",
+     "name": "Dominion: Prosperity (Second Edition)"
+    },
+    {
+     "id": "257673",
+     "name": "Dominion: Renaissance"
+    },
+    {
+     "id": "420298",
+     "name": "Dominion: Rising Sun"
+    },
+    {
+     "id": "374339",
+     "name": "Dominion: Sammler-Box"
+    },
+    {
+     "id": "209431",
+     "name": "Dominion: Sauna / Avanto Promo Card"
+    },
+    {
+     "id": "51811",
+     "name": "Dominion: Seaside"
+    },
+    {
+     "id": "356205",
+     "name": "Dominion: Seaside – Update Pack"
+    },
+    {
+     "id": "355958",
+     "name": "Dominion: Seaside (Second Edition)"
+    },
+    {
+     "id": "66682",
+     "name": "Dominion: Stash Promo Card"
+    },
+    {
+     "id": "182822",
+     "name": "Dominion: Summon Promo Card"
+    },
+    {
+     "id": "101665",
+     "name": "Dominion: Walled Village Promo Card"
+    },
+    {
+     "id": "141918",
+     "name": "Duel (fan expansion for Dominion)"
+    },
+    {
+     "id": "68281",
+     "name": "Fairy Tale (fan expansion for Dominion)"
+    },
+    {
+     "id": "128915",
+     "name": "Paradox (fan expansion for Dominion)"
+    },
+    {
+     "id": "232930",
+     "name": "Pirate's Life (fan expansion for Dominion)"
+    },
+    {
+     "id": "88046",
+     "name": "Royal Court (fan expansion for Dominion)"
+    },
+    {
+     "id": "80435",
+     "name": "Salvation (fan expansion for Dominion)"
+    },
+    {
+     "id": "123095",
+     "name": "The Scrolls of Power (fan expansion for Dominion)"
+    },
+    {
+     "id": "186885",
+     "name": "Stadt Land Spielt Limitierte Sonderdrucke 2015"
+    },
+    {
+     "id": "210658",
+     "name": "Stadt Land Spielt Minierweiterungen 2016"
+    },
+    {
+     "id": "139778",
+     "name": "Warmonger (fan expansion for Dominion)"
+    }
+   ],
+   "bases": [],
+   "en": "Dominion: Second Edition",
+   "ja": "ドミニオン：第二版",
+   "minp": 2,
+   "maxp": 4,
+   "time": 30,
+   "year": 2016,
+   "thumb": "https://cf.geekdo-images.com/4dmyKfqQm_uxA1-chh4JeQ__small/img/Td5CxjO0ZTIbwHNhk2ETEy1qYyg=/fit-in/200x150/filters:strip_icc()/pic3187001.jpg",
+   "image": "https://cf.geekdo-images.com/4dmyKfqQm_uxA1-chh4JeQ__original/img/5UxDHPldIiCb0uovIwzngR-jx5M=/0x0/filters:format(jpeg)/pic3187001.jpg",
+   "box": [
+    30,
+    30,
+    7
+   ],
+   "versions": [
+    {
+     "id": "376268",
+     "name": "Japanese edition",
+     "year": 2017,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/BR7Xn6yXEK7-YYqkHxCBgg__small/img/-z-9i-Cx8uYeNNZzh_qLgnf3gMo=/fit-in/200x150/filters:strip_icc()/pic7119234.png",
+     "image": "https://cf.geekdo-images.com/BR7Xn6yXEK7-YYqkHxCBgg__original/img/3VOZgB9fAHuyDHEuF4H7-fhAQvU=/0x0/filters:format(png)/pic7119234.png",
+     "size": [
+      30,
+      30,
+      7
+     ],
+     "pub": [
+      "Hobby Japan"
+     ]
+    },
+    {
+     "id": "783855",
+     "name": "French edition",
+     "year": 2025,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/jUTcw7qAen8qiL79keVaSw__small/img/N4mZgsxogKvdmr9zz0XJ4i_5jyY=/fit-in/200x150/filters:strip_icc()/pic9758723.jpg",
+     "image": "https://cf.geekdo-images.com/jUTcw7qAen8qiL79keVaSw__original/img/zeniBsnCPxVQmoPYZE2nKfVXBSA=/0x0/filters:format(jpeg)/pic9758723.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "724795",
+     "name": "Serbian edition",
+     "year": 2024,
+     "lang": "Serbian",
+     "thumb": "https://cf.geekdo-images.com/k1qwD0YWIj8_ZyqXSUQDpg__small/img/IVBPQ-M6xakD0fLkq2shktNKSPo=/fit-in/200x150/filters:strip_icc()/pic8353489.jpg",
+     "image": "https://cf.geekdo-images.com/k1qwD0YWIj8_ZyqXSUQDpg__original/img/KVy-cKYTOaW1QNsuepKLVq5EvRY=/0x0/filters:format(jpeg)/pic8353489.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Laguna"
+     ]
+    },
+    {
+     "id": "701576",
+     "name": "Ukrainian edition",
+     "year": 2024,
+     "lang": "Ukrainian",
+     "thumb": "https://cf.geekdo-images.com/f9L6phbG4aVDSC0inY3bwQ__small/img/lKicbXzxNrit-9IQ8RBpB7J7YYI=/fit-in/200x150/filters:strip_icc()/pic8467792.jpg",
+     "image": "https://cf.geekdo-images.com/f9L6phbG4aVDSC0inY3bwQ__original/img/e0yS7g0Q3SYsSNKavY1yyM60Lwo=/0x0/filters:format(jpeg)/pic8467792.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Feelindigo",
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "618973",
+     "name": "German edition 2022",
+     "year": 2022,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/2r5f3ynjoT5-d1boR7kh2Q__small/img/mtecXbN4hkfVfgPRuak09mOsc5s=/fit-in/200x150/filters:strip_icc()/pic7631788.png",
+     "image": "https://cf.geekdo-images.com/2r5f3ynjoT5-d1boR7kh2Q__original/img/ONLAnS1ZE8eXGf6kayWZ_B-IK50=/0x0/filters:format(png)/pic7631788.png",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "609403",
+     "name": "Hungarian edition",
+     "year": 2022,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/QiA9k7JJHE_kJN_DQj0QCQ__small/img/XqnTHmLXs-N3Kospt8qvGjKPQww=/fit-in/200x150/filters:strip_icc()/pic6819226.jpg",
+     "image": "https://cf.geekdo-images.com/QiA9k7JJHE_kJN_DQj0QCQ__original/img/L9OjRG5Q2KGnGvayubm-PRDELcE=/0x0/filters:format(jpeg)/pic6819226.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Delta Vision Publishing",
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "603813",
+     "name": "IUVI Polish edition",
+     "year": 2022,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/LHmV0HcbLqfIFd2mhyWPCA__small/img/1zldrxEqCLp6d2NPV7z3etw0Bao=/fit-in/200x150/filters:strip_icc()/pic6747124.jpg",
+     "image": "https://cf.geekdo-images.com/LHmV0HcbLqfIFd2mhyWPCA__original/img/Tz5K5bkNbfdTdOOfzscYJ3mrMhw=/0x0/filters:format(jpeg)/pic6747124.jpg",
+     "size": [
+      29.6,
+      29.6,
+      7.3
+     ],
+     "pub": [
+      "IUVI Games"
+     ]
+    },
+    {
+     "id": "565922",
+     "name": "Italian edition",
+     "year": 2021,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/Zr2jOG655-CbWYF6LFDmJg__small/img/V8kEskUK4uS0ajMWWm7DKkXVlYA=/fit-in/200x150/filters:strip_icc()/pic6198458.jpg",
+     "image": "https://cf.geekdo-images.com/Zr2jOG655-CbWYF6LFDmJg__original/img/q8yZOB7Zec-e-51SyHg82JbrUcQ=/0x0/filters:format(jpeg)/pic6198458.jpg",
+     "size": null,
+     "pub": [
+      "Giochi Uniti"
+     ]
+    },
+    {
+     "id": "415949",
+     "name": "Spanish edition",
+     "year": 2019,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/Tv_X0KNyZy8G-0IBy6sfxg__small/img/Ybdm0DXaV9FupLPdp6SU3AwfqIE=/fit-in/200x150/filters:strip_icc()/pic7861247.jpg",
+     "image": "https://cf.geekdo-images.com/Tv_X0KNyZy8G-0IBy6sfxg__original/img/iqE25WPvSgxnkk77bMAMcqk12Mc=/0x0/filters:format(jpeg)/pic7861247.jpg",
+     "size": null,
+     "pub": [
+      "Devir"
+     ]
+    },
+    {
+     "id": "404634",
+     "name": "Games Factory Polish edition",
+     "year": 2018,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/6o6KVT0Ge1qmm3xtGmnzLg__small/img/iYiO0Im4RzWijORN9JSz0txFRNE=/fit-in/200x150/filters:strip_icc()/pic4106710.jpg",
+     "image": "https://cf.geekdo-images.com/6o6KVT0Ge1qmm3xtGmnzLg__original/img/bCwVoTzP99_UMWxXicze7ZTODvE=/0x0/filters:format(jpeg)/pic4106710.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.2
+     ],
+     "pub": [
+      "Games Factory"
+     ]
+    },
+    {
+     "id": "513126",
+     "name": "Korean edition",
+     "year": 2018,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/lZrZukBVZO5tNMtldL61ng__small/img/5qt77rlVYoqTuSEzK24EeeZfQlo=/fit-in/200x150/filters:strip_icc()/pic5478332.png",
+     "image": "https://cf.geekdo-images.com/lZrZukBVZO5tNMtldL61ng__original/img/V7xbgF5mbGBIPmIPfFtXOv_tt7Y=/0x0/filters:format(png)/pic5478332.png",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Korea Boardgames"
+     ]
+    },
+    {
+     "id": "391950",
+     "name": "Dutch edition",
+     "year": 2017,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/SkJDUaLTEMmeybfaZ6cqxw__small/img/a86MEIOqjiTHBab_lXLzmgmgv7I=/fit-in/200x150/filters:strip_icc()/pic3965356.png",
+     "image": "https://cf.geekdo-images.com/SkJDUaLTEMmeybfaZ6cqxw__original/img/ROVZDyPHFYZOrycv3m_Vt2ZypZc=/0x0/filters:format(png)/pic3965356.png",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "999 Games"
+     ]
+    },
+    {
+     "id": "389812",
+     "name": "Portuguese edition",
+     "year": 2017,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/wXnUWHvvNLcz5RwIlG7ZmQ__small/img/sEek6sI9s1ICITzpXYG6bDw_H_Q=/fit-in/200x150/filters:strip_icc()/pic3915933.png",
+     "image": "https://cf.geekdo-images.com/wXnUWHvvNLcz5RwIlG7ZmQ__original/img/9H6wrLArUcU2r2eWkwTMKjNKtlg=/0x0/filters:format(png)/pic3915933.png",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Conclave Editora"
+     ]
+    },
+    {
+     "id": "327024",
+     "name": "English edition",
+     "year": 2016,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/4dmyKfqQm_uxA1-chh4JeQ__small/img/Td5CxjO0ZTIbwHNhk2ETEy1qYyg=/fit-in/200x150/filters:strip_icc()/pic3187001.jpg",
+     "image": "https://cf.geekdo-images.com/4dmyKfqQm_uxA1-chh4JeQ__original/img/5UxDHPldIiCb0uovIwzngR-jx5M=/0x0/filters:format(jpeg)/pic3187001.jpg",
+     "size": [
+      30,
+      30,
+      7
+     ],
+     "pub": [
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "818976",
+     "name": "Hebrew edition",
+     "year": null,
+     "lang": "Hebrew",
+     "thumb": "https://cf.geekdo-images.com/OEv8u94_m5UEmbcDGF0HpQ__small/img/nhkdGtHc-T8hIug7_PL7fCBN_vk=/fit-in/200x150/filters:strip_icc()/pic9299269.jpg",
+     "image": "https://cf.geekdo-images.com/OEv8u94_m5UEmbcDGF0HpQ__original/img/uClMaE5N2UNCpyeKQlE-fyePvho=/0x0/filters:format(jpeg)/pic9299269.jpg",
+     "size": null,
+     "pub": [
+      "HaKubia",
+      "Rio Grande Games"
+     ]
+    }
+   ],
+   "maker": "Hobby Japan",
+   "at": "2026-11-30T06:47:36.371Z"
+  },
+  "209419": {
+   "v": 5,
+   "id": "209419",
+   "type": "boardgameexpansion",
+   "best": "2〜3",
+   "rec": "2〜4",
+   "minTime": 30,
+   "maxTime": 30,
+   "age": 14,
+   "rating": 8.13,
+   "weight": 2.27,
+   "rank": null,
+   "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Delayed Purchase",
+    "Hand Management",
+    "Open Drafting"
+   ],
+   "categories": [
+    "Card Game",
+    "Expansion for Base-game",
+    "Medieval"
+   ],
+   "designers": [
+    "Donald X. Vaccarino"
+   ],
+   "artists": [
+    "Matthias Catrein",
+    "Martin Hoffmann",
+    "Alexander Jung",
+    "Lars-Arne \"Maura\" Kalusky",
+    "Ryan Laukat",
+    "Harald Lieske",
+    "Marcel-André Casasola Merkle",
+    "Lorraine Schleter",
+    "Claus Stephan",
+    "Joshua J. Stewart"
+   ],
+   "publishers": [
+    "Rio Grande Games",
+    "999 Games",
+    "ASS Altenburger Spielkarten",
+    "Conclave Editora",
+    "Devir",
+    "Giochi Uniti",
+    "Hobby Japan",
+    "Korea Boardgames",
+    "Laguna"
+   ],
+   "families": [
+    "Game: Dominion"
+   ],
+   "desc": "\"Something's afoot. The steward smiles at you like he has a secret, or like he thinks you have a secret, or like you think he thinks you have a secret. There are secret plots brewing, you're sure of it. At the very least, there are yours. A passing servant murmurs, \"The eggs are on the plate.\" You frantically search your codebook for the translation before realizing he means that breakfast is ready. Excellent. Everything is going according to plan.\"\n\nDominion: Intrigue (Second Edition), an expansion for Dominion or Dominion (Second Edition), contains 26 Kingdom card types that can be used with the base game. It no longer has Basic cards and thus is no longer a stand-alone expansion; to expand to 5-6 players, use Base Cards.\n\nDominion: Intrigue (Second Edition) replaces six Kingdom card types from the first edition with six new types of Kingdom cards, while also replacing the blank cards in that item with a seventh new Kingdom card; these new cards are also available on their own in the Dominion: Intrigue Update Pack. In addition, the rulebook has been rewritten, one card has had a mild functional change (Masquerade skips players with no cards in hand), and other cards have received updated wording while remaining functionally the same.",
+   "expansions": [
+    {
+     "id": "374339",
+     "name": "Dominion: Sammler-Box"
+    },
+    {
+     "id": "182822",
+     "name": "Dominion: Summon Promo Card"
+    }
+   ],
+   "bases": [
+    {
+     "id": "36218",
+     "name": "Dominion"
+    },
+    {
+     "id": "142131",
+     "name": "Dominion: Big Box"
+    },
+    {
+     "id": "142132",
+     "name": "Dominion: Big Box"
+    },
+    {
+     "id": "275626",
+     "name": "Dominion: Einsteiger-Bigbox"
+    },
+    {
+     "id": "209418",
+     "name": "Dominion: Second Edition"
+    },
+    {
+     "id": "149083",
+     "name": "Dominion: Special Edition"
+    },
+    {
+     "id": "184207",
+     "name": "Het Koninkrijk Dominion"
+    }
+   ],
+   "en": "Dominion: Intrigue (Second Edition)",
+   "ja": "ドミニオン：陰謀 第二版",
+   "minp": 2,
+   "maxp": 4,
+   "time": 30,
+   "year": 2016,
+   "thumb": "https://cf.geekdo-images.com/cONYkcqV1Oq_hfmVb3txUw__small/img/8lCsz6k57_ewbJm0Oc11tzWkOOU=/fit-in/200x150/filters:strip_icc()/pic4887741.jpg",
+   "image": "https://cf.geekdo-images.com/cONYkcqV1Oq_hfmVb3txUw__original/img/cR-CtbAD0b--DWaHfvGovk7zigQ=/0x0/filters:format(jpeg)/pic4887741.jpg",
+   "box": [
+    29.7,
+    29.7,
+    7.1
+   ],
+   "versions": [
+    {
+     "id": "739732",
+     "name": "Japanese edition 2025",
+     "year": 2025,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/Wb-aF2rF72L4Er42I9VZqQ__small/img/3uaoGGindQuVXSVAgd0P7tqbu6Q=/fit-in/200x150/filters:strip_icc()/pic8607620.jpg",
+     "image": "https://cf.geekdo-images.com/Wb-aF2rF72L4Er42I9VZqQ__original/img/ocoExHcQoB_X2PStQbzhKSebgcY=/0x0/filters:format(jpeg)/pic8607620.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Hobby Japan"
+     ]
+    },
+    {
+     "id": "642406",
+     "name": "Japanese edition 2019",
+     "year": 2019,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/fvDzOuSy1LfakZcThqzrLw__small/img/17Ej1vTvnEWK1VOlumzZW_6F204=/fit-in/200x150/filters:strip_icc()/pic7219668.jpg",
+     "image": "https://cf.geekdo-images.com/fvDzOuSy1LfakZcThqzrLw__original/img/aGXauXBLmwZl7Kg4x9J6uuM8kEU=/0x0/filters:format(jpeg)/pic7219668.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Hobby Japan"
+     ]
+    },
+    {
+     "id": "780114",
+     "name": "Serbian edition",
+     "year": 2024,
+     "lang": "Serbian",
+     "thumb": "https://cf.geekdo-images.com/9cZLw0Ss6NExE7hhpppThg__small/img/-iYIUqgt0AkHg-hiQopQPPgxE1k=/fit-in/200x150/filters:strip_icc()/pic9224483.png",
+     "image": "https://cf.geekdo-images.com/9cZLw0Ss6NExE7hhpppThg__original/img/boAKgSu7JT6O9Smq2duSK-aEc6w=/0x0/filters:format(png)/pic9224483.png",
+     "size": [
+      48,
+      29,
+      10
+     ],
+     "pub": [
+      "Laguna",
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "594582",
+     "name": "German edition",
+     "year": 2021,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/m4_9Hu1Ph2-nhnZesauVUg__small/img/K4BTjZaUzRAwNYEV7cMzHkjUsqM=/fit-in/200x150/filters:strip_icc()/pic7528609.png",
+     "image": "https://cf.geekdo-images.com/m4_9Hu1Ph2-nhnZesauVUg__original/img/X_Frk-HTa5rtgqOb0fZvZ_ID32o=/0x0/filters:format(png)/pic7528609.png",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "ASS Altenburger Spielkarten",
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "565921",
+     "name": "Italian edition",
+     "year": 2021,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/dgnopKbrYGxmmmEPQiIgvA__small/img/h0mj7WS03nnyNYsRCE8EjWIxE6s=/fit-in/200x150/filters:strip_icc()/pic6202708.jpg",
+     "image": "https://cf.geekdo-images.com/dgnopKbrYGxmmmEPQiIgvA__original/img/62KCqQh86R43mQ2dduisDqjesh0=/0x0/filters:format(jpeg)/pic6202708.jpg",
+     "size": null,
+     "pub": [
+      "Giochi Uniti"
+     ]
+    },
+    {
+     "id": "561347",
+     "name": "Korean edition",
+     "year": 2021,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/kzj1sZi37RcnUCBCPc2Lnw__small/img/psjqqqgFZQCdryEr8QY6tfaUF7E=/fit-in/200x150/filters:strip_icc()/pic6133847.jpg",
+     "image": "https://cf.geekdo-images.com/kzj1sZi37RcnUCBCPc2Lnw__original/img/UYMzNWG-HPXApUzoVxs0CBz6XvQ=/0x0/filters:format(jpeg)/pic6133847.jpg",
+     "size": [
+      29.5,
+      29.5,
+      6.8
+     ],
+     "pub": [
+      "Korea Boardgames",
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "560127",
+     "name": "Spanish edition",
+     "year": 2021,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/vJBGRT9TNk1jhB325lUXnA__small/img/bCo6adI5URmVW1QqmXA1MoTXfEc=/fit-in/200x150/filters:strip_icc()/pic9354409.jpg",
+     "image": "https://cf.geekdo-images.com/vJBGRT9TNk1jhB325lUXnA__original/img/mPR1MKfCrc25AqE_1uovqDw2G1o=/0x0/filters:format(jpeg)/pic9354409.jpg",
+     "size": null,
+     "pub": [
+      "Devir",
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "408686",
+     "name": "Dutch edition",
+     "year": 2017,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/w1XNlbnZqKq95qKPMZUgng__small/img/31QZeiK1Ur6NJQiDBHdzlWumIrs=/fit-in/200x150/filters:strip_icc()/pic4174065.jpg",
+     "image": "https://cf.geekdo-images.com/w1XNlbnZqKq95qKPMZUgng__original/img/Q4ybUGANq_SRCA93YoV6TN-PrdY=/0x0/filters:format(jpeg)/pic4174065.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "999 Games"
+     ]
+    },
+    {
+     "id": "425156",
+     "name": "Portuguese edition",
+     "year": 2017,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/9hrxr3A-2PsKps_5xQk1iw__small/img/lxEQOWa3ZhGBB46pGG1QoBZG0yo=/fit-in/200x150/filters:strip_icc()/pic9907808.png",
+     "image": "https://cf.geekdo-images.com/9hrxr3A-2PsKps_5xQk1iw__original/img/HM7OghPVAhN7Gag9fjBhiHjumsQ=/0x0/filters:format(png)/pic9907808.png",
+     "size": null,
+     "pub": [
+      "Conclave Editora"
+     ]
+    },
+    {
+     "id": "327025",
+     "name": "English edition",
+     "year": 2016,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/8BexgQqio3A1335MkE-bsw__small/img/X3ZgxR27qXbXkg7WHff4oMoom0Q=/fit-in/200x150/filters:strip_icc()/pic3187003.jpg",
+     "image": "https://cf.geekdo-images.com/8BexgQqio3A1335MkE-bsw__original/img/W7S2VhK-L-6IOzRlWDLbD4db9ac=/0x0/filters:format(jpeg)/pic3187003.jpg",
+     "size": null,
+     "pub": [
+      "Rio Grande Games"
+     ]
+    }
+   ],
+   "maker": "Hobby Japan",
+   "at": "2026-11-30T06:47:38.939Z"
+  },
   "215469": {
    "v": 5,
    "id": "215469",
@@ -45239,6 +46026,182 @@
    "maker": "Engames",
    "at": "2026-11-30T02:41:32.826Z"
   },
+  "355958": {
+   "v": 5,
+   "id": "355958",
+   "type": "boardgameexpansion",
+   "best": "2",
+   "rec": "2〜4",
+   "minTime": 30,
+   "maxTime": 30,
+   "age": 13,
+   "rating": 8.28,
+   "weight": 2.2,
+   "rank": null,
+   "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Hand Management",
+    "Open Drafting"
+   ],
+   "categories": [
+    "Card Game",
+    "Expansion for Base-game",
+    "Medieval",
+    "Nautical"
+   ],
+   "designers": [
+    "Donald X. Vaccarino"
+   ],
+   "artists": [
+    "Matthias Catrein",
+    "Julien Delval",
+    "Alejandro Gutiérrez Franco",
+    "Martin Hoffmann",
+    "Simon Jannerland",
+    "Radosław Jaszczuk",
+    "Tomasz Jedruszek",
+    "Alexander Jung",
+    "Lars-Arne \"Maura\" Kalusky",
+    "Ryan Laukat"
+   ],
+   "publishers": [
+    "Rio Grande Games",
+    "999 Games",
+    "ASS Altenburger Spielkarten",
+    "Devir",
+    "Hobby Japan",
+    "IUVI Games"
+   ],
+   "families": [
+    "Game: Dominion"
+   ],
+   "desc": "Dominion: Seaside is an expansion to both Dominion and Dominion: Intrigue. As such, it does not contain material for a complete game.\n\nFrom the back of the box: \"All you ask is a tall ship and a star to steer her by. And someone who knows how to steer ships using stars. You finally got some of those rivers you'd wanted, and they led to the sea. These are dangerous, pirate-infested waters, and you cautiously send rat-infested ships across them, to establish lucrative trade at far-off merchant-infested ports. First, you will take over some islands, as a foothold. The natives seem friendly enough, crying their peace cries, and giving you spears and poison darts before you are even close enough to accept them properly. When you finally reach those ports you will conquer them, and from there you will look for more rivers.\n\nOne day, all the rivers will be yours.\"\n\nDominion: Seaside (Second Edition) contains nine new types of Kingdom cards, which will be released on their own as an update pack for those who own the first edition of this expansion. A few cards will receive minor errata, but these will not appear in the update pack.",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "36218",
+     "name": "Dominion"
+    },
+    {
+     "id": "216849",
+     "name": "Dominion (Second Edition) Big Box"
+    },
+    {
+     "id": "275626",
+     "name": "Dominion: Einsteiger-Bigbox"
+    },
+    {
+     "id": "40834",
+     "name": "Dominion: Intrigue"
+    },
+    {
+     "id": "209418",
+     "name": "Dominion: Second Edition"
+    },
+    {
+     "id": "149083",
+     "name": "Dominion: Special Edition"
+    }
+   ],
+   "en": "Dominion: Seaside (Second Edition)",
+   "ja": "ドミニオン：海辺 第二版",
+   "minp": 2,
+   "maxp": 4,
+   "time": 30,
+   "year": 2022,
+   "thumb": "https://cf.geekdo-images.com/b1Wt16vN_Skln_Hlz6S-EQ__small/img/CAJrK1OQfaxI9IWaCw4afmze0d8=/fit-in/200x150/filters:strip_icc()/pic6654841.jpg",
+   "image": "https://cf.geekdo-images.com/b1Wt16vN_Skln_Hlz6S-EQ__original/img/K1fM3fYcB8CCXpY61WZVKtUWLJY=/0x0/filters:format(jpeg)/pic6654841.jpg",
+   "box": [
+    29.7,
+    29.7,
+    7.1
+   ],
+   "versions": [
+    {
+     "id": "632736",
+     "name": "Japanese edition",
+     "year": 2022,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/tmtKZWyG-i5k05rxdKwOKA__small/img/lUBWm_SE9E-AoIBBm5WU8mWCujI=/fit-in/200x150/filters:strip_icc()/pic7078517.jpg",
+     "image": "https://cf.geekdo-images.com/tmtKZWyG-i5k05rxdKwOKA__original/img/xn28vWLR_ejHBX2jiCqc_6syqa0=/0x0/filters:format(jpeg)/pic7078517.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Hobby Japan"
+     ]
+    },
+    {
+     "id": "621518",
+     "name": "Dutch edition",
+     "year": 2022,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/PHM_SgrSyLwahL_Ztp33_g__small/img/YzsSDczv43zho2Raxdu66aiYkcc=/fit-in/200x150/filters:strip_icc()/pic6929111.png",
+     "image": "https://cf.geekdo-images.com/PHM_SgrSyLwahL_Ztp33_g__original/img/IFxR2STr1P2TvSzEVrBVRYAr5p0=/0x0/filters:format(png)/pic6929111.png",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "999 Games"
+     ]
+    },
+    {
+     "id": "598230",
+     "name": "English edition",
+     "year": 2022,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/b1Wt16vN_Skln_Hlz6S-EQ__small/img/CAJrK1OQfaxI9IWaCw4afmze0d8=/fit-in/200x150/filters:strip_icc()/pic6654841.jpg",
+     "image": "https://cf.geekdo-images.com/b1Wt16vN_Skln_Hlz6S-EQ__original/img/K1fM3fYcB8CCXpY61WZVKtUWLJY=/0x0/filters:format(jpeg)/pic6654841.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "598719",
+     "name": "German edition",
+     "year": 2022,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/m8ibGobacpitSW0ZH-uYGg__small/img/Bn4xDsVQpkBrF5qAWUgfK75xxgo=/fit-in/200x150/filters:strip_icc()/pic7528604.png",
+     "image": "https://cf.geekdo-images.com/m8ibGobacpitSW0ZH-uYGg__original/img/kpC4JEuHI49pbwveR5JFVoXmwHg=/0x0/filters:format(png)/pic7528604.png",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "ASS Altenburger Spielkarten",
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "634902",
+     "name": "Polish edition",
+     "year": 2022,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/4IpgZFrj5Kt3kObcX_Lepg__small/img/GK1NF649eEKHHfthjXiGBUebsMY=/fit-in/200x150/filters:strip_icc()/pic8558665.jpg",
+     "image": "https://cf.geekdo-images.com/4IpgZFrj5Kt3kObcX_Lepg__original/img/pc09d3w8TQ1PJ9P_iPVHM3Zlij4=/0x0/filters:format(jpeg)/pic8558665.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "IUVI Games"
+     ]
+    }
+   ],
+   "maker": "Hobby Japan",
+   "at": "2026-11-30T06:47:41.510Z"
+  },
   "359871": {
    "v": 5,
    "id": "359871",
@@ -46144,6 +47107,186 @@
    "maker": "Eagle-Gryphon Games",
    "at": "2026-11-30T02:40:11.937Z"
   },
+  "362517": {
+   "v": 5,
+   "id": "362517",
+   "type": "boardgameexpansion",
+   "best": "2",
+   "rec": "2〜4",
+   "minTime": 15,
+   "maxTime": 30,
+   "age": 14,
+   "rating": 8.5,
+   "weight": 2.08,
+   "rank": null,
+   "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Hand Management",
+    "Open Drafting"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Card Game",
+    "Medieval"
+   ],
+   "designers": [
+    "Donald X. Vaccarino"
+   ],
+   "artists": [
+    "Matthias Catrein",
+    "Radosław Jaszczuk",
+    "Harald Lieske"
+   ],
+   "publishers": [
+    "Rio Grande Games",
+    "999 Games",
+    "ASS Altenburger Spielkarten",
+    "Devir",
+    "Hobby Japan",
+    "IUVI Games"
+   ],
+   "families": [
+    "Game: Dominion"
+   ],
+   "desc": "\"Ah, money. There's nothing like the sound of coins clinking in your hands. You vastly prefer it to the sound of coins clinking in someone else's hands, or the sound of coins just sitting there in a pile that no-one can quite reach without getting up. Getting up, that's all behind you now. Life has been good to you. Just ten years ago, you were tilling your own fields in a simple straw hat. Today, your kingdom stretches from sea to sea, and your straw hat is the largest the world has ever known. You also have the world's smallest dog, and a life-sized statue of yourself made out of baklava. Sure, money can't buy happiness, but it can buy envy, anger, and also this kind of blank feeling. You still have problems - troublesome neighbours that must be conquered.\nBut this time, you'll conquer them in style.\"\n\n—description from the back of the box\n\nPart of the Dominion series.\n\nDominion: Prosperity (Second Edition) contains nine new types of Kingdom cards, which will be released on their own as an update pack for those who own the first edition of this expansion. A few cards will receive minor errata, but these will not appear in the update pack.\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "36218",
+     "name": "Dominion"
+    },
+    {
+     "id": "216849",
+     "name": "Dominion (Second Edition) Big Box"
+    },
+    {
+     "id": "142131",
+     "name": "Dominion: Big Box"
+    },
+    {
+     "id": "142132",
+     "name": "Dominion: Big Box"
+    },
+    {
+     "id": "275626",
+     "name": "Dominion: Einsteiger-Bigbox"
+    },
+    {
+     "id": "40834",
+     "name": "Dominion: Intrigue"
+    },
+    {
+     "id": "209418",
+     "name": "Dominion: Second Edition"
+    },
+    {
+     "id": "149083",
+     "name": "Dominion: Special Edition"
+    },
+    {
+     "id": "184207",
+     "name": "Het Koninkrijk Dominion"
+    }
+   ],
+   "en": "Dominion: Prosperity (Second Edition)",
+   "ja": "ドミニオン：繁栄 第二版",
+   "minp": 2,
+   "maxp": 4,
+   "time": 30,
+   "year": 2022,
+   "thumb": "https://cf.geekdo-images.com/yyHAfwOS1hBhTUKbD18B-A__small/img/KNhlyYUZjGCQP-upxqnGHjh2TYc=/fit-in/200x150/filters:strip_icc()/pic6849008.jpg",
+   "image": "https://cf.geekdo-images.com/yyHAfwOS1hBhTUKbD18B-A__original/img/ov2y-pt-r4gae_dbVqzkfY4OXLU=/0x0/filters:format(jpeg)/pic6849008.jpg",
+   "box": [
+    29.7,
+    29.7,
+    7.1
+   ],
+   "versions": [
+    {
+     "id": "647432",
+     "name": "Japanese edition",
+     "year": 2023,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/oeVNkt7cXJhb3Q9LK-YGiw__small/img/2IMLky25H9Rf9PP9oTlC3lJfpgQ=/fit-in/200x150/filters:strip_icc()/pic7301160.jpg",
+     "image": "https://cf.geekdo-images.com/oeVNkt7cXJhb3Q9LK-YGiw__original/img/7vDU1wpEHBmk1plNXL0XkVIoXf0=/0x0/filters:format(jpeg)/pic7301160.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Hobby Japan"
+     ]
+    },
+    {
+     "id": "692392",
+     "name": "Dutch edition",
+     "year": 2023,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/VIAHu6hR-gIXDQMBAzS5Ow__small/img/BZGrff68Kwb2mGeFOMV2bJiMDiY=/fit-in/200x150/filters:strip_icc()/pic7911039.png",
+     "image": "https://cf.geekdo-images.com/VIAHu6hR-gIXDQMBAzS5Ow__original/img/2njnB6fEAyyNaZhGkYlG_3yOduE=/0x0/filters:format(png)/pic7911039.png",
+     "size": [
+      29.7,
+      29.7,
+      7.2
+     ],
+     "pub": [
+      "999 Games"
+     ]
+    },
+    {
+     "id": "613377",
+     "name": "English edition",
+     "year": 2022,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/yyHAfwOS1hBhTUKbD18B-A__small/img/KNhlyYUZjGCQP-upxqnGHjh2TYc=/fit-in/200x150/filters:strip_icc()/pic6849008.jpg",
+     "image": "https://cf.geekdo-images.com/yyHAfwOS1hBhTUKbD18B-A__original/img/ov2y-pt-r4gae_dbVqzkfY4OXLU=/0x0/filters:format(jpeg)/pic6849008.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "644808",
+     "name": "German edition",
+     "year": 2022,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/StVDz09evMt3dq5y-JZM5w__small/img/GPgmY57OWRkGqvNER01Jj-dOsTM=/fit-in/200x150/filters:strip_icc()/pic7528593.png",
+     "image": "https://cf.geekdo-images.com/StVDz09evMt3dq5y-JZM5w__original/img/C8eVLnaUim0cqkAmmbnClDrdOqQ=/0x0/filters:format(png)/pic7528593.png",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "ASS Altenburger Spielkarten",
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "639662",
+     "name": "Polish edition",
+     "year": 2022,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/vVE39GWijBnf1w9Km2H3Og__small/img/96FCwpEM_jqyksNTQrhOC73GjNM=/fit-in/200x150/filters:strip_icc()/pic8558673.jpg",
+     "image": "https://cf.geekdo-images.com/vVE39GWijBnf1w9Km2H3Og__original/img/ZizH0Pbny3jTYXJs2UbjRFGppu8=/0x0/filters:format(jpeg)/pic8558673.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "IUVI Games"
+     ]
+    }
+   ],
+   "maker": "Hobby Japan",
+   "at": "2026-11-30T06:47:44.075Z"
+  },
   "362976": {
    "v": 5,
    "id": "362976",
@@ -46751,6 +47894,169 @@
    ],
    "maker": "Hobby Japan",
    "at": "2026-11-30T02:38:58.366Z"
+  },
+  "365432": {
+   "v": 5,
+   "id": "365432",
+   "type": "boardgameexpansion",
+   "best": "2",
+   "rec": "2〜4",
+   "minTime": 30,
+   "maxTime": 30,
+   "age": 14,
+   "rating": 8.28,
+   "weight": 2.18,
+   "rank": null,
+   "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Hand Management",
+    "Open Drafting"
+   ],
+   "categories": [
+    "Card Game",
+    "Expansion for Base-game",
+    "Medieval"
+   ],
+   "designers": [
+    "Donald X. Vaccarino"
+   ],
+   "artists": [
+    "Matthias Catrein",
+    "Radosław Jaszczuk",
+    "Marcel-André Casasola Merkle",
+    "Jay Tummelson"
+   ],
+   "publishers": [
+    "Rio Grande Games",
+    "ASS Altenburger Spielkarten",
+    "Hobby Japan",
+    "IUVI Games"
+   ],
+   "families": [
+    "Game: Dominion"
+   ],
+   "desc": "The world is big and your kingdom small. Small when compared to the world, that is; it's moderate-sized when compared to other kingdoms. But in a big world like this one - big when compared to smaller worlds anyway, if such things exist; it's moderate-sized when compared to worlds of roughly the same size, and a little small when compared to worlds just a little larger - well, to make a long story short - short when compared to longer stories anyway - it is time to stretch your borders. You've heard of far-off places - exotic countries, where they have pancakes but not waffles, where the people wear the wrong number of shirts, and don't even have a word for the look two people give each other when they each hope that the other will do something that they both want done but which neither of them wants to do. It is to these lands that you now turn your gaze.\n\nDominion: Hinterlands is the sixth addition to the game of Dominion. It adds 26 new Kingdom cards to Dominion, including 20 Actions, 3 Treasures, 3 Victory cards, and 3 Reactions. The central theme is cards that do something immediately when you buy them or gain them.\n\nDominion: Hinterlands (Second Edition) contains nine new types of Kingdom cards, which will be released on their own as an update pack (Dominion: Hinterlands – Update Pack) for those who own the first edition of this expansion.\n\n-description from publisher",
+   "expansions": [
+    {
+     "id": "413562",
+     "name": "Dominion: Marchland Promo Card"
+    }
+   ],
+   "bases": [
+    {
+     "id": "36218",
+     "name": "Dominion"
+    },
+    {
+     "id": "216849",
+     "name": "Dominion (Second Edition) Big Box"
+    },
+    {
+     "id": "142131",
+     "name": "Dominion: Big Box"
+    },
+    {
+     "id": "142132",
+     "name": "Dominion: Big Box"
+    },
+    {
+     "id": "275626",
+     "name": "Dominion: Einsteiger-Bigbox"
+    },
+    {
+     "id": "40834",
+     "name": "Dominion: Intrigue"
+    },
+    {
+     "id": "209418",
+     "name": "Dominion: Second Edition"
+    },
+    {
+     "id": "149083",
+     "name": "Dominion: Special Edition"
+    }
+   ],
+   "en": "Dominion: Hinterlands (Second Edition)",
+   "ja": "ドミニオン：異郷 第二版",
+   "minp": 2,
+   "maxp": 4,
+   "time": 30,
+   "year": 2022,
+   "thumb": "https://cf.geekdo-images.com/S8nAwjjJYIzqveU-qdc8WA__small/img/8mSBi3-mbLw2rtmggpCUkJ2lXc4=/fit-in/200x150/filters:strip_icc()/pic6924579.jpg",
+   "image": "https://cf.geekdo-images.com/S8nAwjjJYIzqveU-qdc8WA__original/img/LipgWnGRpjPYHDgN5nHXTDFWJF4=/0x0/filters:format(jpeg)/pic6924579.jpg",
+   "box": [
+    29.7,
+    29.7,
+    7.1
+   ],
+   "versions": [
+    {
+     "id": "633918",
+     "name": "Japanese edition",
+     "year": 2022,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/GJUMI44g7-wksSuDiV9YDw__small/img/CSBHDs80KGvwAAhuQkgi3EJzBJg=/fit-in/200x150/filters:strip_icc()/pic7096664.jpg",
+     "image": "https://cf.geekdo-images.com/GJUMI44g7-wksSuDiV9YDw__original/img/c_B7elkNWw6jduwzhjNNnF8qot0=/0x0/filters:format(jpeg)/pic7096664.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Hobby Japan"
+     ]
+    },
+    {
+     "id": "719559",
+     "name": "Polish edition",
+     "year": 2024,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/GyVyZbcTRuTNBtw1p6_1Tg__small/img/xuazj_hq3Tnb-z74pf4YmL1C7Uw=/fit-in/200x150/filters:strip_icc()/pic8558668.jpg",
+     "image": "https://cf.geekdo-images.com/GyVyZbcTRuTNBtw1p6_1Tg__original/img/-zWvu-NKzP89NYZ6HNfp1BuKoTY=/0x0/filters:format(jpeg)/pic8558668.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "IUVI Games"
+     ]
+    },
+    {
+     "id": "620705",
+     "name": "English edition",
+     "year": 2022,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/S8nAwjjJYIzqveU-qdc8WA__small/img/8mSBi3-mbLw2rtmggpCUkJ2lXc4=/fit-in/200x150/filters:strip_icc()/pic6924579.jpg",
+     "image": "https://cf.geekdo-images.com/S8nAwjjJYIzqveU-qdc8WA__original/img/LipgWnGRpjPYHDgN5nHXTDFWJF4=/0x0/filters:format(jpeg)/pic6924579.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "644807",
+     "name": "German edition",
+     "year": 2022,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/AKuYNbCbHzgl9EF7AdRb2A__small/img/3SGzXtddnPEKg-_WW-2laiPS9SU=/fit-in/200x150/filters:strip_icc()/pic7259046.jpg",
+     "image": "https://cf.geekdo-images.com/AKuYNbCbHzgl9EF7AdRb2A__original/img/EDuhPoJdi2Adhjz5Xw5fAGFftTU=/0x0/filters:format(jpeg)/pic7259046.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "ASS Altenburger Spielkarten"
+     ]
+    }
+   ],
+   "maker": "Hobby Japan",
+   "at": "2026-11-30T06:47:46.648Z"
   },
   "366915": {
    "v": 5,
@@ -52065,6 +53371,126 @@
    ],
    "maker": "Moon Saga Workshop",
    "at": "2026-11-30T02:39:19.003Z"
+  },
+  "415317": {
+   "v": 5,
+   "id": "415317",
+   "type": "boardgameexpansion",
+   "best": "2",
+   "rec": "2〜4",
+   "minTime": 30,
+   "maxTime": 30,
+   "age": 14,
+   "rating": 8.35,
+   "weight": 2,
+   "rank": null,
+   "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Delayed Purchase",
+    "Hand Management",
+    "Open Drafting",
+    "Take That",
+    "Variable Set-up"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Card Game",
+    "Medieval"
+   ],
+   "designers": [
+    "Donald X. Vaccarino"
+   ],
+   "artists": [
+    "Eric J. Carter",
+    "Garret DeChellis",
+    "Julien Delval",
+    "Jeff Himmelman",
+    "Martin Hoffmann",
+    "Lynell Ingram",
+    "Hans Krill",
+    "Ryan Laukat",
+    "Alayna Lemmer-Danner",
+    "Kurt Miller"
+   ],
+   "publishers": [
+    "Rio Grande Games"
+   ],
+   "families": [
+    "Game: Dominion"
+   ],
+   "desc": "Dominion: Cornucopia & Guilds combines the 5th (Cornucopia) and 8th (Guilds) Dominion expansions. Together they add 26 new Kingdom cards to Dominion. Cornucopia's central theme is variety, while Guilds has coin tokens you can save and spend later, and cards that you get more out of by paying extra for them.\n\nThis is the second edition of Cornucopia & Guilds, replacing 8 Kingdom cards and the Prizes from the first edition.\n\nPart of the Dominion series.",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "36218",
+     "name": "Dominion"
+    },
+    {
+     "id": "216849",
+     "name": "Dominion (Second Edition) Big Box"
+    },
+    {
+     "id": "142131",
+     "name": "Dominion: Big Box"
+    },
+    {
+     "id": "142132",
+     "name": "Dominion: Big Box"
+    },
+    {
+     "id": "275626",
+     "name": "Dominion: Einsteiger-Bigbox"
+    },
+    {
+     "id": "40834",
+     "name": "Dominion: Intrigue"
+    },
+    {
+     "id": "209418",
+     "name": "Dominion: Second Edition"
+    },
+    {
+     "id": "149083",
+     "name": "Dominion: Special Edition"
+    },
+    {
+     "id": "184207",
+     "name": "Het Koninkrijk Dominion"
+    }
+   ],
+   "en": "Dominion: Cornucopia & Guilds (Second Edition)",
+   "ja": "",
+   "minp": 2,
+   "maxp": 4,
+   "time": 30,
+   "year": 2024,
+   "thumb": "https://cf.geekdo-images.com/sxHPkNpBf8jJ3XRcvRjRRw__small/img/x7hkeZSBZ9ORvlJuztO_eAAVGQ0=/fit-in/200x150/filters:strip_icc()/pic8049808.jpg",
+   "image": "https://cf.geekdo-images.com/sxHPkNpBf8jJ3XRcvRjRRw__original/img/ZQd4fvhbYJd2b8TMkWcXJK_HmjQ=/0x0/filters:format(jpeg)/pic8049808.jpg",
+   "box": [
+    29.7,
+    29.7,
+    7.1
+   ],
+   "versions": [
+    {
+     "id": "703404",
+     "name": "English second edition",
+     "year": 2024,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/sxHPkNpBf8jJ3XRcvRjRRw__small/img/x7hkeZSBZ9ORvlJuztO_eAAVGQ0=/fit-in/200x150/filters:strip_icc()/pic8049808.jpg",
+     "image": "https://cf.geekdo-images.com/sxHPkNpBf8jJ3XRcvRjRRw__original/img/ZQd4fvhbYJd2b8TMkWcXJK_HmjQ=/0x0/filters:format(jpeg)/pic8049808.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Rio Grande Games"
+     ]
+    }
+   ],
+   "maker": "Rio Grande Games",
+   "at": "2026-11-30T06:47:49.212Z"
   },
   "415780": {
    "v": 5,
@@ -58372,7 +59798,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-11-30T06:39:59.876Z",
+ "updatedAt": "2026-11-30T06:48:01.203Z",
  "exps": {
   "453": {
    "id": "453",
@@ -70378,6 +71804,44 @@
    "at": "2026-11-27T05:46:34.040Z",
    "sets": []
   },
+  "209418": {
+   "at": "2026-11-30T06:47:51.814Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 59,
+       "h": 91,
+       "n": 500,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "209419": {
+   "at": "2026-11-30T06:47:53.395Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 59,
+       "h": 91,
+       "n": 300,
+       "note": "Including 26 randomizer cards and six blank cards."
+      }
+     ]
+    }
+   ]
+  },
   "215469": {
    "at": "2026-11-27T11:58:21.716Z",
    "sets": []
@@ -72065,6 +73529,25 @@
     }
    ]
   },
+  "355958": {
+   "at": "2026-11-30T06:47:54.947Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 59,
+       "h": 91,
+       "n": 300,
+       "note": "Including 27 randomizer cards and one blank card."
+      }
+     ]
+    }
+   ]
+  },
   "359871": {
    "at": "2026-11-27T05:45:41.723Z",
    "sets": [
@@ -72141,6 +73624,25 @@
    "at": "2026-11-27T05:43:44.671Z",
    "sets": []
   },
+  "362517": {
+   "at": "2026-11-30T06:47:56.523Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 59,
+       "h": 91,
+       "n": 300,
+       "note": "Including 25 randomizer cards and one blank card."
+      }
+     ]
+    }
+   ]
+  },
   "362976": {
    "at": "2026-11-27T05:42:49.103Z",
    "sets": [
@@ -72200,6 +73702,25 @@
        "h": 67,
        "n": 71,
        "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "365432": {
+   "at": "2026-11-30T06:47:58.101Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 59,
+       "h": 91,
+       "n": 300,
+       "note": "Including 26 randomizer cards and ten blank cards."
       }
      ]
     }
@@ -72756,6 +74277,25 @@
        "h": 88,
        "n": 71,
        "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "415317": {
+   "at": "2026-11-30T06:47:59.702Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 59,
+       "h": 91,
+       "n": 300,
+       "note": "Including 26 randomizer cards."
       }
      ]
     }
