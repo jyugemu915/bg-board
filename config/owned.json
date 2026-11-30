@@ -1522,7 +1522,9 @@
    "bgg": "https://boardgamegeek.com/boardgame/36218",
    "flags": [
     "hiyoko"
-   ]
+   ],
+   "img": "https://cf.geekdo-images.com/669rYRlMOgDonnr32azdyQ__original/img/W9Bp-DmGM5-YrN8OArEDFEseouE=/0x0/filters:format(jpeg)/pic7155655.jpg",
+   "includes": "日本語版"
   },
   {
    "name": "ザッツ・ノット・ア・ハット インコグニート",
@@ -1540,7 +1542,9 @@
    "flags": [
     "hiyoko"
    ],
-   "parent": "ドミニオン"
+   "parent": "ドミニオン",
+   "img": "https://cf.geekdo-images.com/CpGO2kBKzLaq3eh8F5JirA__original/img/mdEolq2fU3Gut1mUhiYBnmZpdpM=/0x0/filters:format(jpeg)/pic1918813.jpg",
+   "includes": "日本語版"
   },
   {
    "name": "ドミニオン 拡張：海辺",
@@ -1549,7 +1553,9 @@
    "flags": [
     "hiyoko"
    ],
-   "parent": "ドミニオン"
+   "parent": "ドミニオン",
+   "img": "https://cf.geekdo-images.com/wnn4TlqTjuD1CW9HiRPetA__original/img/VsQZ1sU22cGXT4RVW9J0T4Bt1n4=/0x0/filters:format(png)/pic7219642.png",
+   "includes": "日本語版"
   },
   {
    "name": "ドミニオン 拡張：錬金術",
@@ -1558,7 +1564,9 @@
    "flags": [
     "hiyoko"
    ],
-   "parent": "ドミニオン"
+   "parent": "ドミニオン",
+   "img": "https://cf.geekdo-images.com/YYNhkDaarxsHE1wnadXCJw__original/img/l-50YdednVgOOgj5jOm2dLdgH7o=/0x0/filters:format(jpeg)/pic755185.jpg",
+   "includes": "日本語版"
   },
   {
    "name": "ドミニオン 拡張：繁栄",
@@ -1567,7 +1575,9 @@
    "flags": [
     "hiyoko"
    ],
-   "parent": "ドミニオン"
+   "parent": "ドミニオン",
+   "img": "https://cf.geekdo-images.com/y7tW2ljcpblANVvrxy_xZQ__original/img/2bc8cA0Jw3hqUKw_96QFEmil0zk=/0x0/filters:format(jpeg)/pic1918815.jpg",
+   "includes": "日本語版"
   },
   {
    "name": "ドミニオン 拡張：収穫祭",
@@ -1576,7 +1586,9 @@
    "flags": [
     "hiyoko"
    ],
-   "parent": "ドミニオン"
+   "parent": "ドミニオン",
+   "img": "https://cf.geekdo-images.com/nOAsY4e887P5iS0oRZ6YLw__original/img/noe6NksNeI2GodG1jQmgbm3J-v4=/0x0/filters:format(jpeg)/pic7219662.jpg",
+   "includes": "日本語版"
   },
   {
    "name": "ドミニオン 拡張：異郷",
@@ -1585,7 +1597,9 @@
    "flags": [
     "hiyoko"
    ],
-   "parent": "ドミニオン"
+   "parent": "ドミニオン",
+   "img": "https://cf.geekdo-images.com/VL6eAD50revhly-8xwa5QQ__original/img/REx-Bmrm9RcMOjgrgFDOchNft5M=/0x0/filters:format(jpeg)/pic7219646.jpg",
+   "includes": "日本語版"
   },
   {
    "name": "ドミニオン 拡張：暗黒時代",
@@ -1594,7 +1608,9 @@
    "flags": [
     "hiyoko"
    ],
-   "parent": "ドミニオン"
+   "parent": "ドミニオン",
+   "img": "https://cf.geekdo-images.com/JJWt4uRHPYeDLJBRiGKFmg__original/img/2TrajvsF5K9M_opub56Oy1OfoH0=/0x0/filters:format(jpeg)/pic7219665.jpg",
+   "includes": "日本語版"
   },
   {
    "name": "ドミニオン 拡張：ギルド",
@@ -1603,7 +1619,9 @@
    "flags": [
     "hiyoko"
    ],
-   "parent": "ドミニオン"
+   "parent": "ドミニオン",
+   "img": "https://cf.geekdo-images.com/ysrkd-IuAdudPmqJC_vW3g__original/img/dvf_sMcnDgSEkInmmUTDgimBh9k=/0x0/filters:format(jpeg)/pic7222568.jpg",
+   "includes": "日本語版"
   },
   {
    "name": "ドミニオン 拡張：冒険",
@@ -1612,7 +1630,9 @@
    "flags": [
     "hiyoko"
    ],
-   "parent": "ドミニオン"
+   "parent": "ドミニオン",
+   "img": "https://cf.geekdo-images.com/nuIeCig6yAEZnKUbnTfyTA__original/img/0oiBfB_HxaEOVLI9PjyQrLAV71k=/0x0/filters:format(jpeg)/pic7219655.jpg",
+   "includes": "日本語版"
   },
   {
    "name": "ドミニオン 拡張：帝国",
@@ -1621,7 +1641,9 @@
    "flags": [
     "hiyoko"
    ],
-   "parent": "ドミニオン"
+   "parent": "ドミニオン",
+   "img": "https://cf.geekdo-images.com/O48aWwsoRLK34R83cNihRA__original/img/45Xi-gEKv2a8H9rUX9VRRODh3Qw=/0x0/filters:format(jpeg)/pic7219657.jpg",
+   "includes": "日本語版"
   },
   {
    "name": "ドミニオン 拡張：夜想曲",
@@ -1630,7 +1652,9 @@
    "flags": [
     "hiyoko"
    ],
-   "parent": "ドミニオン"
+   "parent": "ドミニオン",
+   "img": "https://cf.geekdo-images.com/h-9lD9yYkZUenUccPysHxQ__original/img/sLbaFJdrjA1RRUA-TgiCKRqk3s8=/0x0/filters:format(jpeg)/pic7219680.jpg",
+   "includes": "日本語版"
   },
   {
    "name": "ドミニオン 拡張：ルネサンス",
@@ -1639,7 +1663,9 @@
    "flags": [
     "hiyoko"
    ],
-   "parent": "ドミニオン"
+   "parent": "ドミニオン",
+   "img": "https://cf.geekdo-images.com/HPsYNjYlcWfrf-xAVUp8Sg__original/img/A42FrxifzFkFHwTX1L0tMzCz1b0=/0x0/filters:format(jpeg)/pic5974474.jpg",
+   "includes": "日本語版"
   },
   {
    "name": "ドミニオン 拡張：移動動物園",
@@ -1648,7 +1674,9 @@
    "flags": [
     "hiyoko"
    ],
-   "parent": "ドミニオン"
+   "parent": "ドミニオン",
+   "img": "https://cf.geekdo-images.com/PV4Vcq3ZPQZViaQJzP8jpg__original/img/o-VFREfIgWyYrhuExxAcYNKMe1o=/0x0/filters:format(jpeg)/pic5974388.jpg",
+   "includes": "日本語版"
   },
   {
    "name": "ドミニオン 拡張：同盟",
@@ -1657,7 +1685,9 @@
    "flags": [
     "hiyoko"
    ],
-   "parent": "ドミニオン"
+   "parent": "ドミニオン",
+   "img": "https://cf.geekdo-images.com/IwRUywBS_60aVYtFV_bKCA__original/img/P9IJuTbVVZ0r0CW7e_EB7s1LxrM=/0x0/filters:format(jpeg)/pic7078532.jpg",
+   "includes": "日本語版"
   },
   {
    "name": "ドミニオン 拡張：略奪",
@@ -1666,7 +1696,9 @@
    "flags": [
     "hiyoko"
    ],
-   "parent": "ドミニオン"
+   "parent": "ドミニオン",
+   "img": "https://cf.geekdo-images.com/mP-y5hdX2zqUA9xTKn9KUA__original/img/VUNXoKFrsJDA2ZjvI8mUXuRCk40=/0x0/filters:format(jpeg)/pic7374986.jpg",
+   "includes": "日本語版"
   },
   {
    "name": "ドミニオン 拡張：旭日",
@@ -1675,7 +1707,69 @@
    "flags": [
     "hiyoko"
    ],
-   "parent": "ドミニオン"
+   "parent": "ドミニオン",
+   "img": "https://cf.geekdo-images.com/rx2CNR0VUosUJ0ldzitFdg__original/img/s5QFoPifl9Z4w2nofleIPPu-E6o=/0x0/filters:format(jpeg)/pic8481603.jpg",
+   "includes": "日本語版"
+  },
+  {
+   "name": "ドミニオン 第二版",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/209418",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン",
+   "includes": "日本語版"
+  },
+  {
+   "name": "ドミニオン 拡張：陰謀 第二版",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/209419",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン",
+   "includes": "日本語版"
+  },
+  {
+   "name": "ドミニオン 拡張：海辺 第二版",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/355958",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン",
+   "includes": "日本語版"
+  },
+  {
+   "name": "ドミニオン 拡張：繁栄 第二版",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/362517",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン",
+   "includes": "日本語版"
+  },
+  {
+   "name": "ドミニオン 拡張：異郷 第二版",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/365432",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン",
+   "includes": "日本語版"
+  },
+  {
+   "name": "ドミニオン 拡張：収穫祭＆ギルド 第二版",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/415317",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "ドミニオン",
+   "includes": "日本語版"
   }
  ]
 }

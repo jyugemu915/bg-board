@@ -47,8 +47,9 @@ const saveView = () => store.set(LS_OVIEW, { view: OS.view, sort: OS.sort, boxes
 const BOXES = [["L", "大箱"], ["M", "中箱"], ["S", "小箱"]];
 function boxSize(g) {
   const i = oinfo(g);
-  const v = g.img && (i?.versions || []).find((x) => x.thumb === g.img && x.size);
-  const cm = v?.size || i?.box || null;
+  const v = g.img && (i?.versions || []).find((x) => (x.thumb === g.img || x.image === g.img) && x.size);
+  // 手動の寸法（g.dims）→ 選んだ版 → BGG。BGG は縦横厚さの順がばらばらなことがあるので大きい順に並べ直す（例：トロイカ 10.9×3.8×6.6）
+  const raw = g.dims || v?.size || i?.box || null, cm = raw ? [...raw].sort((a, b) => b - a) : null;
   const L = cm ? Math.max(cm[0], cm[1]) : 0;
   const auto = cm ? (L < 17 ? "S" : L < 29 ? "M" : "L") : "M";
   return { t: g.box || auto, auto, cm, manual: !!g.box };
@@ -56,7 +57,7 @@ function boxSize(g) {
 // メーカー（整列表示用）：手動・config（g.maker）→ 編集で選んだ版の出版社 → 日本語版の出版社（owned-info の maker）
 function makerOf(g) {
   if (g.maker) return g.maker;
-  const i = oinfo(g), v = g.img && (i?.versions || []).find((x) => x.thumb === g.img && x.pub?.length);
+  const i = oinfo(g), v = g.img && (i?.versions || []).find((x) => (x.thumb === g.img || x.image === g.img) && x.pub?.length);
   return v?.pub[0] || i?.maker || "";
 }
 const boxLabel = (t) => BOXES.find((x) => x[0] === t)?.[1] || "";
@@ -468,7 +469,14 @@ function alignLayout(list, rows) {
     sec.innerHTML = `<h3>${label}<span>${gs.length}</span></h3><div class="amks"></div>`;
     const wrap = sec.lastElementChild;
     for (const [m, arr] of mks) {
-      const face = (g) => { const cm = boxSize(g).cm, r = aspectOf(ownedImg(g)); if (!cm) return { w: r > 1 ? 24 / r : 24, h: r > 1 ? 24 : 24 * r, none: true }; const L = Math.max(cm[0], cm[1]), S = Math.min(cm[0], cm[1]); return r > 1.04 ? { w: S, h: L } : r < 0.96 ? { w: L, h: S } : { w: L, h: S }; };
+      let face = (g) => { const cm = boxSize(g).cm, r = aspectOf(ownedImg(g)); if (!cm) return { w: r > 1 ? 24 / r : 24, h: r > 1 ? 24 : 24 * r, none: true }; const L = Math.max(cm[0], cm[1]), S = Math.min(cm[0], cm[1]); return r > 1.04 ? { w: S, h: L } : r < 0.96 ? { w: L, h: S } : { w: L, h: S }; };
+      // BGGの寸法は登録した人によって少しずつ違う（6cm と 6.5cm など）。同じメーカーでいちばん多い面の大きさから 8% 以内なら、それに合わせる
+      const raw = face, cnt = new Map();
+      for (const g of arr) { const f = raw(g); if (f.none) continue; const k = Math.round(f.w * 2) / 2 + "×" + Math.round(f.h * 2) / 2; cnt.set(k, (cnt.get(k) || 0) + 1); }
+      const [mk] = [...cnt].sort((a, b) => b[1] - a[1])[0] || [];
+      const [mw, mh] = mk ? mk.split("×").map(Number) : [];
+      const near = (a, b) => Math.abs(a - b) / b <= 0.08;
+      face = (g) => { const f = raw(g); return mk && !f.none && !g.dims && cnt.get(mk) >= 3 && near(f.w, mw) && near(f.h, mh) ? { w: mw, h: mh } : f; };
       arr.sort((a, b) => { const A = face(a), B = face(b); return B.h - A.h || B.w - A.w || ownedTitle(a).main.localeCompare(ownedTitle(b).main); });
       const c = document.createElement("div");
       c.className = "amk";
@@ -831,6 +839,7 @@ function editPanel(g) {
     <div class="r"><label>本体（拡張のとき）<input name="parent" list="ownedBases2" value="${esc(g.parent || "")}"></label>
       <label>人数・時間<input name="players" value="${esc(g.players || "")}" placeholder="${esc(playersText({ ...g, players: "" }) || "例：2〜4人・45分")}"></label></div>
     <datalist id="ownedBases2">${baseNames.map((n) => `<option value="${esc(n)}">`).join("")}</datalist>
+    <label>箱の寸法 cm（BGGの寸法が実物と違うとき。例：11×6.5×3.5。空ならBGG）<input name="dims" value="${esc(g.dims ? g.dims.join("×") : "")}" placeholder="${esc((oinfo(g)?.box || []).join("×"))}" inputmode="decimal"></label>
     <label>箱の大きさ（大中小の表示用）<select name="box"><option value="">自動（${(({ auto, cm }) => boxLabel(auto) + (cm ? `・BGG ${cmText(cm)}` : "・寸法なし"))(boxSize({ ...g, box: "" }))}）</option>${BOXES.map(([k, l]) => `<option value="${k}"${g.box === k ? " selected" : ""}>${l}</option>`).join("")}</select></label>
     <div class="lbl">状態</div><div class="flagck">${FLAGS.map(([k, l, ic]) => `<label><input type="checkbox" name="flag_${k}"${(g.flags || []).includes(k) ? " checked" : ""}>${ic}${l}</label>`).join("")}</div>
     <label>メモ（名前の後ろに表示）<input name="includes" value="${esc(g.includes || "")}" placeholder="例：拡張入り・スリーブ済み"></label>
@@ -867,6 +876,7 @@ function editPanel(g) {
       if (v !== (g[k] || "")) { if (v) g[k] = v; else delete g[k]; if (["parent", "includes", "bgg", "bodoge", "maker"].includes(k)) edited.add(k); }
     }
     if (f.box !== (g.box || "")) { if (f.box) g.box = f.box; else delete g.box; }
+    { const d = String(f.dims || "").split(/[×xX*＊,\s]+/).map((x) => parseFloat(x.replace(/[^\d.]/g, ""))).filter((x) => x > 0); if (d.length >= 2) { g.dims = d.slice(0, 3); edited.add("dims"); } else if (g.dims && !f.dims) { delete g.dims; edited.add("dims"); } }
     const flags = FLAGS.map(([k]) => k).filter((k) => f["flag_" + k]);
     if (flags.join() !== (g.flags || []).join()) { if (flags.length) g.flags = flags; else delete g.flags; edited.add("flags"); }
     const img = f.img.trim() || (pick && pick !== i?.thumb ? pick : "");

@@ -81,7 +81,7 @@ fetch("config/owned.json?" + Date.now()).then((r) => r.json()).then((d) => {
     const cur = have.get(norm(g?.name));
     if (!cur) continue;
     // 本体との紐づけ・同梱メモ・BGGリンクはファイルに合わせる（画面で変えたものは除く）
-    for (const f of ["parent", "includes", "bgg", "flags", "img", "bodoge", "maker"]) if (g[f] && JSON.stringify(cur[f]) !== JSON.stringify(g[f]) && !(cur.edited || []).includes(f)) { cur[f] = g[f]; changed = true; }
+    for (const f of ["parent", "includes", "bgg", "flags", "img", "bodoge", "maker", "dims"]) if (g[f] && JSON.stringify(cur[f]) !== JSON.stringify(g[f]) && !(cur.edited || []).includes(f)) { cur[f] = g[f]; changed = true; }
   }
   // 画面の「＋所持」で先に登録した拡張（同じBGG ID）は、もう一度取り込まない
   const uiIds = new Set(owned.filter((g) => g.from === "拡張一覧から追加").map(bggId).filter(Boolean));
