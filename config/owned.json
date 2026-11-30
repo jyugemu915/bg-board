@@ -289,11 +289,12 @@
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/201",
    "dims": [
-    15.2,
-    10.2,
-    4.5
+    19.8,
+    19.8,
+    3.2
    ],
-   "maker": "Playte"
+   "maker": "KOSMOS",
+   "includes": "コスモス版"
   },
   {
    "name": "アグリコラ 牧場の動物たち",
@@ -1529,7 +1530,8 @@
     10.2,
     4.5
    ],
-   "maker": "Playte"
+   "maker": "Playte",
+   "img": "https://cf.geekdo-images.com/-Hg4j3Ddi0OBbaarpphM1g__original/img/Ry5zRExcM5VZeSJ_k1GxlzD7sRU=/0x0/filters:format(jpeg)/pic8905600.jpg"
   },
   {
    "name": "ステレオマインド クラシック",
