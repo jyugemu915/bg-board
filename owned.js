@@ -441,7 +441,7 @@ const repack = () => { clearTimeout(packTimer); packTimer = setTimeout(() => { c
 let mosTiles = [];
 function mosaicLayout(list, tiles) {
   if (tiles) mosTiles = tiles;
-  const w = list.clientWidth || 360, gap = 3, cols = Math.max(24, Math.round(w / 12)), unit = (w - gap * (cols - 1)) / cols, step = unit + gap;
+  const w = list.clientWidth || 360, gap = 3, cols = Math.max(40, Math.round(w / 7)), unit = (w - gap * (cols - 1)) / cols, step = unit + gap;
   list.style.gridTemplateColumns = `repeat(${cols}, minmax(0, 1fr))`;
   list.style.gridAutoRows = unit.toFixed(2) + "px";
   list.style.gap = gap + "px";
@@ -449,7 +449,8 @@ function mosaicLayout(list, tiles) {
   const occ = [], row = (y) => occ[y] || (occ[y] = new Int16Array(cols).fill(-1));
   const free = (y, x, cw, ch) => { for (let j = 0; j < ch; j++) { const R = row(y + j); for (let i = 0; i < cw; i++) if (R[x + i] >= 0) return false; } return true; };
   const fill = (k, y, x, cw, ch) => { for (let j = 0; j < ch; j++) row(y + j).fill(k, x, x + cw); };
-  const distOk = (cw, ch, r, lim) => Math.abs(Math.log(px(ch) / px(cw) / r)) <= lim;
+  // 正方形に近い箱は伸び縮みが目立つので、ずれの上限を半分にする
+  const distOk = (cw, ch, r, lim) => Math.abs(Math.log(px(ch) / px(cw) / r)) <= (Math.abs(Math.log(r)) < 0.12 ? lim / 2 : lim);
   const big = w / 3; // 大箱の長い辺 ≒ 画面幅の1/3
   let top = 0;
   const rects = [];
@@ -457,12 +458,12 @@ function mosaicLayout(list, tiles) {
     const r = Math.min(aspectOf(t.dataset.img), 2.5), sz = OS.boxes === "same" ? "L" : t.dataset.box || "M";
     const long = OS.boxes === "real" ? big * Math.max(0.4, Math.min(1, (+t.dataset.cm || 24) / 30)) : big * { L: 1, M: 0.78, S: 0.55 }[sz];
     const W = r > 1 ? long / r : long, H = r > 1 ? long : long * r;
-    // 候補：大きさ ×1・×0.92・×0.85・×1.08、それぞれ幅か高さを1マス増減したもの（縦横比のずれは約15%まで）
+    // 候補：大きさ ×1・×0.92・×0.85・×1.08、それぞれ幅か高さを1マス増減したもの（縦横比のずれは約6%まで・正方形に近い箱は3%まで。11/30：正方形が横長に見えるとの指摘で 15%→5%、マス目も約12px→約7px に細かく）
     const cands = new Map();
-    for (const s of [1, 0.92, 0.85, 1.08]) {
+    for (const s of [1, 0.96, 0.92, 0.88, 0.85, 1.04, 1.08]) {
       const cw0 = Math.max(2, Math.round((W * s + gap) / step)), ch0 = Math.max(2, Math.round((H * s + gap) / step));
       for (const [cw, ch] of [[cw0, ch0], [cw0 + 1, ch0], [cw0 - 1, ch0], [cw0, ch0 + 1], [cw0, ch0 - 1]])
-        if (cw >= 2 && ch >= 2 && cw <= cols && distOk(cw, ch, r, 0.15)) cands.set(cw + "x" + ch, [cw, ch, s]);
+        if (cw >= 2 && ch >= 2 && cw <= cols && distOk(cw, ch, r, 0.06)) cands.set(cw + "x" + ch, [cw, ch, s]);
     }
     if (!cands.size) { const cw = Math.min(cols, Math.max(2, Math.round((W + gap) / step))); cands.set("f", [cw, Math.max(2, Math.round((cw * step * r + gap) / step)), 1]); }
     const area0 = W * H;
@@ -477,19 +478,31 @@ function mosaicLayout(list, tiles) {
     rects[k] = { y: best.y, x: best.x, cw: best.cw, ch: best.ch, r };
     while (occ[top] && occ[top].every((v) => v >= 0)) top++;
   });
-  // 穴埋め：下の端（ガタガタの部分）より上にある空きマスを、隣の箱を広げて埋める（縦横比のずれは約20%まで）
+  // 穴埋め：下の端（ガタガタの部分）より上にある空きマスを、隣の箱を広げて埋める（縦横比のずれは約8%まで・正方形に近い箱は4%まで）
   const colBottom = Array.from({ length: cols }, (_, x) => { let y = occ.length - 1; while (y >= 0 && row(y)[x] < 0) y--; return y; });
   const limit = Math.min(...colBottom);
-  const grow = (k, dir) => {
-    const q = rects[k]; let { y, x, cw, ch } = q;
-    if (dir === "R") { if (x + cw >= cols) return false; for (let j = 0; j < ch; j++) if (row(y + j)[x + cw] >= 0) return false; cw++; }
-    if (dir === "L") { if (x <= 0) return false; for (let j = 0; j < ch; j++) if (row(y + j)[x - 1] >= 0) return false; x--; cw++; }
-    if (dir === "D") { for (let i = 0; i < cw; i++) if (row(y + ch)[x + i] >= 0) return false; ch++; }
-    if (dir === "U") { if (y <= 0) return false; for (let i = 0; i < cw; i++) if (row(y - 1)[x + i] >= 0) return false; y--; ch++; }
-    if (!distOk(cw, ch, q.r, 0.2)) return false;
-    Object.assign(q, { y, x, cw, ch }); fill(k, y, x, cw, ch); return true;
+  // 1方向に1マス広げられるか（広げた後の位置と大きさを返す。縦横比は見ない）
+  const ext = (q, dir) => {
+    let { y, x, cw, ch } = q;
+    if (dir === "R") { if (x + cw >= cols) return null; for (let j = 0; j < ch; j++) if (row(y + j)[x + cw] >= 0) return null; cw++; }
+    if (dir === "L") { if (x <= 0) return null; for (let j = 0; j < ch; j++) if (row(y + j)[x - 1] >= 0) return null; x--; cw++; }
+    if (dir === "D") { for (let i = 0; i < cw; i++) if (row(y + ch)[x + i] >= 0) return null; ch++; }
+    if (dir === "U") { if (y <= 0) return null; for (let i = 0; i < cw; i++) if (row(y - 1)[x + i] >= 0) return null; y--; ch++; }
+    return { y, x, cw, ch, r: q.r };
   };
-  for (let pass = 0, changed = true; changed && pass < 6; pass++) {
+  // 穴の方向へ広げる。縦横比がずれすぎるときは、直角の方向にも1マス広げて比率を保つ
+  const grow = (k, dir) => {
+    const q = rects[k], a = ext(q, dir);
+    if (!a) return false;
+    let n = distOk(a.cw, a.ch, q.r, 0.08) ? a : null;
+    if (!n) for (const d2 of /[RL]/.test(dir) ? ["D", "U"] : ["R", "L"]) {
+      const b = ext(a, d2);
+      if (b && distOk(b.cw, b.ch, q.r, 0.08)) { n = b; break; }
+    }
+    if (!n) return false;
+    Object.assign(q, n); fill(k, n.y, n.x, n.cw, n.ch); return true;
+  };
+  for (let pass = 0, changed = true; changed && pass < 10; pass++) {
     changed = false;
     for (let y = 0; y < limit; y++) for (let x = 0; x < cols; x++) {
       if (row(y)[x] >= 0) continue;
