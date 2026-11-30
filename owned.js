@@ -23,11 +23,12 @@ const catJa = (c) => CAT[c] || c;
 const mechJa = (m) => MECH[m] || m;
 
 // 状態タグ（✎編集でチェック。一覧のタグと絞り込みに使う）
-const FLAGS = [["unopened", "未開封"], ["untranslated", "未訳"], ["unplayed", "未プレイ"]];
+// hiyoko＝ひよこの杜に預けている（2026-11-30）
+const FLAGS = [["unopened", "未開封"], ["untranslated", "未訳"], ["unplayed", "未プレイ"], ["hiyoko", "ひよこの杜"]];
 const flagTags = (g, cls = "tag flag") => (g.flags || []).map((f) => FLAGS.find((x) => x[0] === f)).filter(Boolean).map(([k, l]) => `<span class="${cls} f-${k}">${l}</span>`).join("");
 const LS_OVIEW = "bgb.ownedview.v1";
 const OS = { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", n: Infinity, sheet: null, edit: false, adding: false, bulk: false, expN: 8, link: null,
-  sleeveEdit: false, slvTab: "cat", slvQ: "", slvGf: "all", slvOpen: null, slvBgg: false, slvUnopened: false, boxes: "size", meta: "on", ...store.get(LS_OVIEW, { view: "mosaic", sort: "added", mv: 1 }) };
+  sleeveEdit: false, slvTab: "cat", slvQ: "", slvGf: "all", slvOpen: null, slvBgg: false, slvUnopened: false, boxes: "size", meta: "on", exps: "show", ...store.get(LS_OVIEW, { view: "mosaic", sort: "added", mv: 1 }) };
 if (!OS.mv) { OS.view = "mosaic"; OS.mv = 1; } // 2026-11-29：モザイクを既定に（前の保存があっても一度だけ切り替える）
 if (OS.view === "grid") OS.view = "pack";   // 旧設定（棚表示）→ 詰める表示を既定に
 // 箱絵の縦横比（読み込んだ画像から覚えておき、詰める表示の配置に使う）
@@ -37,7 +38,7 @@ const aspectOf = (u) => (u && (hqMeta(u)?.a || aspects[u])) || 1;
 // 箱絵が斜め・立体の写真かもしれない（画面で箱絵を選び直したものは除く）
 const skewArt = (g) => !g.edited?.includes?.("img") && !!hqMeta(ownedImg(g))?.s;
 let aspectSave = 0;
-const saveView = () => store.set(LS_OVIEW, { view: OS.view, sort: OS.sort, boxes: OS.boxes, meta: OS.meta, mv: 1 });
+const saveView = () => store.set(LS_OVIEW, { view: OS.view, sort: OS.sort, boxes: OS.boxes, meta: OS.meta, exps: OS.exps, mv: 1 });
 
 // 箱の大きさ（大中小）：手動（g.box）→ 選んだ版の寸法 → BGGの寸法（日本語版優先）。長い辺で判定（17cm未満＝小：オインク・ボーナンザ級、29cm以上＝大：30cm角級、間は中）、寸法がなければ中箱
 const BOXES = [["L", "大箱"], ["M", "中箱"], ["S", "小箱"]];
@@ -233,17 +234,18 @@ function buildOwnedPage(root) {
       <div class="seg sm" id="oView"><button data-v="mosaic" title="モザイク：列に分けず、すきまなく敷き詰める">▩</button><button data-v="pack" title="列ごとに詰めて表示">▦</button><button data-v="shelf" title="棚">棚</button><button data-v="list" title="リスト">☰</button></div></div>
     <div class="obar2"><span class="ogrp" id="gNm"><span class="flbl">表記</span><div class="seg sm" id="oNm">${[["both", "両方"], ["ja", "日本語"], ["en", "English"]].map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></span>
       <span class="ogrp" id="gBox"><span class="flbl">箱</span><div class="seg sm" id="oBox"><button data-v="size" title="大箱・中箱・小箱で大きさを変える">大中小</button><button data-v="real" title="箱の実際の大きさ（長い辺）に比例">実寸</button><button data-v="same">そろえる</button></div></span>
-      <span class="ogrp" id="gMeta"><span class="flbl">下</span><div class="seg sm" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></span></div>
+      <span class="ogrp" id="gMeta"><span class="flbl">下</span><div class="seg sm" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></span>
+      <span class="ogrp" id="gExp"><span class="flbl">拡張</span><div class="seg sm" id="oExp"><button data-v="show" title="拡張の箱も本体の横・下に並べる">並べる</button><button data-v="badge" title="本体の箱だけ（右上に＋拡張n）">本体だけ</button></div></span></div>
     <div id="oList"></div>
     <div class="foot"><a href="#sleeves" class="btnlink">スリーブ管理へ</a><button type="button" data-a="req" title="BGGの詳細が取れていないゲームを、チャットで登録を頼むための文章にしてコピー">未登録をコピー</button><button type="button" data-a="exp">書き出し</button><label>読み込み<input type="file" accept=".json" hidden></label></div>
 `;
   const $ = (id) => root.querySelector("#" + id);
-  const segs = [["oPl", "players", (v) => +v], ["oTime", "time"], ["oWt", "weight"], ["oFlag", "flag"], ["oView", "view"], ["oNm", null], ["oBox", "boxes"], ["oMeta", "meta"]];
+  const segs = [["oPl", "players", (v) => +v], ["oTime", "time"], ["oWt", "weight"], ["oFlag", "flag"], ["oView", "view"], ["oNm", null], ["oBox", "boxes"], ["oMeta", "meta"], ["oExp", "exps"]];
   for (const [id, key, conv] of segs) $(id).onclick = (e) => {
     const btn = e.target.closest("button[data-v]");
     if (!btn) return;
     if (id === "oNm") { nameMode = btn.dataset.v; store.set("bgb.ownedname.v2", nameMode); }
-    else { OS[key] = conv ? conv(btn.dataset.v) : btn.dataset.v; if (["view", "boxes", "meta", "sort"].includes(key)) saveView(); }
+    else { OS[key] = conv ? conv(btn.dataset.v) : btn.dataset.v; if (["view", "boxes", "meta", "sort", "exps"].includes(key)) saveView(); }
     OS.n = Infinity; drawOwned();
   };
   $("oQ").oninput = (e) => { OS.q = e.target.value; OS.n = Infinity; drawOwned(); };
@@ -342,9 +344,9 @@ function drawOwned() {
   // 操作部品の状態
   if ($("oQ").value !== OS.q) $("oQ").value = OS.q;
   const on = (id, v) => $(id).querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.v === String(v)));
-  on("oPl", OS.players); on("oTime", OS.time); on("oWt", OS.weight); on("oFlag", OS.flag); on("oView", OS.view); on("oNm", nameMode); on("oBox", OS.boxes); on("oMeta", OS.meta);
+  on("oPl", OS.players); on("oTime", OS.time); on("oWt", OS.weight); on("oFlag", OS.flag); on("oView", OS.view); on("oNm", nameMode); on("oBox", OS.boxes); on("oMeta", OS.meta); on("oExp", OS.exps);
   // モザイクは名前も人数・時間も出さないので、表記・下の切り替えは隠す。リストは箱の大きさを使わない
-  $("gNm").hidden = $("gMeta").hidden = OS.view === "mosaic"; $("gBox").hidden = OS.view === "list";
+  $("gNm").hidden = $("gMeta").hidden = OS.view === "mosaic"; $("gBox").hidden = OS.view === "list"; $("gExp").hidden = OS.view !== "mosaic";
   $("oBest").checked = OS.best; $("oBest").disabled = !OS.players; $("oSort").value = OS.sort;
   // カテゴリー・メカニクスの候補（多い順）
   const count = (f) => { const m = new Map(); for (const g of bases) for (const x of f(oinfo(g)) || []) m.set(x, (m.get(x) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1]); };
@@ -367,7 +369,7 @@ function drawOwned() {
   list.innerHTML = rows.length ? "" : `<div class="empty">${active ? "条件に合うゲームがありません。" : "まだ登録がありません。「＋ 追加」から登録するか、棚の写真をチャットで送ってください。"}</div>`;
   const shown = rows.slice(0, OS.n);
   if (OS.view === "pack" && shown.length) packLayout(list, shown.map(tile));
-  else if (OS.view === "mosaic" && shown.length) mosaicLayout(list, shown.map(tile));
+  else if (OS.view === "mosaic" && shown.length) mosaicLayout(list, shown.map((r) => OS.exps !== "badge" && r.kids.length ? groupTile(r) : tile(r)));
   else for (const r of shown) list.appendChild(OS.view === "list" ? listRow(r) : tile(r));
   if (rows.length > OS.n) {
     const m = document.createElement("button");
@@ -455,9 +457,11 @@ function mosaicLayout(list, tiles) {
   let top = 0;
   const rects = [];
   mosTiles.forEach((t, k) => {
-    const r = Math.min(aspectOf(t.dataset.img), 2.5), sz = OS.boxes === "same" ? "L" : t.dataset.box || "M";
+    const r0 = Math.min(aspectOf(t.dataset.img), 2.5), sz = OS.boxes === "same" ? "L" : t.dataset.box || "M";
     const long = OS.boxes === "real" ? big * Math.max(0.4, Math.min(1, (+t.dataset.cm || 24) / 30)) : big * { L: 1, M: 0.78, S: 0.55 }[sz];
-    const W = r > 1 ? long / r : long, H = r > 1 ? long : long * r;
+    let r = r0, W = r0 > 1 ? long / r0 : long, H = r0 > 1 ? long : long * r0;
+    // 本体＋拡張のまとまり：本体の大きさはそのままで、拡張の分だけ広げる（画面幅を超えるなら縮める）
+    if (t._geo) { const G = t._geo(); r = G.H / G.W; const s = Math.min(1, (w * 0.98) / (W * G.W)); H = W * G.H * s; W = W * G.W * s; }
     // 候補：大きさ ×1・×0.92・×0.85・×1.08、それぞれ幅か高さを1マス増減したもの（縦横比のずれは約6%まで・正方形に近い箱は3%まで。11/30：正方形が横長に見えるとの指摘で 15%→5%、マス目も約12px→約7px に細かく）
     const cands = new Map();
     for (const s of [1, 0.96, 0.92, 0.88, 0.85, 1.04, 1.08]) {
@@ -550,6 +554,64 @@ function tile({ g, kids, kidHit }) {
   if (OS.boxes !== "same") t.classList.add("b" + t.dataset.box);
   t.title = tt.main;
   t.onclick = () => openSheet(g);
+  return t;
+}
+// 本体＋拡張のまとまり（モザイク）：本体の箱絵の横か下に、拡張の箱絵を小さく並べ、同じ台（トレー）に載せて1つのまとまりに見せる
+// 位置は本体の幅＝1 の単位。本体が縦長（縦÷横 ≥ 1.15）なら右に縦の列、それ以外は下に横の段
+function groupGeom(r0, rs) {
+  const g = 0.035, p = 0.03, side = r0 >= 1.15;
+  const clamp = (a) => Math.min(2.5, Math.max(0.4, a));
+  // 「下に段を並べる」形で計算（右に並べるときは縦横を入れ替えて同じ計算をする）
+  const below = (A, as) => {
+    const hT = A * 0.42, rows = [];
+    let cur = [], sw = 0;
+    for (const a of as) { const w = hT / a; if (cur.length && sw + g + w > 1) { rows.push(cur); cur = []; sw = 0; } sw += (cur.length ? g : 0) + w; cur.push(a); }
+    if (cur.length) rows.push(cur);
+    const parts = [{ x: 0, y: 0, w: 1, h: A }];
+    let y = A;
+    for (const row of rows) {
+      const inv = row.reduce((s, a) => s + 1 / a, 0), gs = g * (row.length - 1);
+      const fillH = (1 - gs) / inv, nat = hT * inv + gs;
+      const h = nat >= 0.7 ? Math.min(fillH, hT * 1.35) : Math.min(rows.length === 1 ? A * 0.5 : hT, fillH); // 1段だけで少ないときは少し大きく
+      const rw = h * inv + gs;
+      let x = nat >= 0.7 ? (1 - rw) / 2 : 0; y += g; // 少ないときは端（左・上）に寄せる
+      for (const a of row) { parts.push({ x, y, w: h / a, h }); x += h / a + g; }
+      y += h;
+    }
+    return { W: 1, H: y, parts };
+  };
+  let G;
+  if (!side) G = below(r0, rs.map(clamp));
+  else {
+    const T = below(1 / r0, rs.map((a) => 1 / clamp(a)));
+    G = { W: T.H * r0, H: T.W * r0, parts: T.parts.map((q) => ({ x: q.y * r0, y: q.x * r0, w: q.h * r0, h: q.w * r0 })) };
+  }
+  return { W: G.W + 2 * p, H: G.H + 2 * p, parts: G.parts.map((q) => ({ ...q, x: q.x + p, y: q.y + p })) };
+}
+function groupTile({ g, kids, kidHit }) {
+  const t = document.createElement("div");
+  t.className = "tile tgroup";
+  const terms = OS.q.split(/[\s　]+/).map(norm).filter(Boolean);
+  const hitK = (k) => kidHit && terms.every((x) => hay(k).includes(x));
+  const art = (x, cls) => { const img = ownedImg(x), tt = ownedTitle(x); return `<button type="button" class="gpart ${cls}" title="${esc(tt.main)}">${img ? `<img src="${esc(img)}" alt="" loading="lazy" onload="noteAspect(this)">` : `<span class="tname">${esc(tt.main)}</span>`}</button>`; };
+  t.innerHTML = art(g, "gbase") + kids.map((k) => art(k, "gexp" + (hitK(k) ? " hit" : ""))).join("");
+  const base = t.firstElementChild;
+  base.insertAdjacentHTML("beforeend", `${g.flags?.length ? `<div class="tflags">${flagTags(g, "tflag")}</div>` : ""}${g.fav ? `<span class="tfav" title="お気に入り">★</span>` : ""}`);
+  const parts = [...t.children], all = [g, ...kids];
+  parts.forEach((b, i) => { b.onclick = () => openSheet(all[i]); });
+  const img = ownedImg(g);
+  if (img) t.dataset.img = img;
+  const bs = boxSize(g);
+  t.dataset.box = bs.t;
+  if (bs.cm && !bs.manual) t.dataset.cm = Math.max(bs.cm[0], bs.cm[1]);
+  else if (bs.manual) t.dataset.cm = { L: 30, M: 24, S: 13 }[bs.t];
+  t.title = ownedTitle(g).main;
+  // 縦横比は呼ぶたびに読み直す（画像を読み込むと分かるため）。位置は％で入れる
+  t._geo = () => {
+    const G = groupGeom(Math.min(aspectOf(img), 2.5), kids.map((k) => aspectOf(ownedImg(k))));
+    G.parts.forEach((q, i) => Object.assign(parts[i].style, { left: (q.x / G.W * 100).toFixed(2) + "%", top: (q.y / G.H * 100).toFixed(2) + "%", width: (q.w / G.W * 100).toFixed(2) + "%", height: (q.h / G.H * 100).toFixed(2) + "%" }));
+    return G;
+  };
   return t;
 }
 function listRow({ g, kids, kidHit }) {
