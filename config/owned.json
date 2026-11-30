@@ -83,13 +83,17 @@
   {
    "name": "エルドラドを探して",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/217372"
+   "bgg": "https://boardgamegeek.com/boardgame/217372",
+   "img": "https://cf.geekdo-images.com/EUYUc9XvVK2a1fe3hQk6gg__original/img/9D33nCVQGGVnqJaWwlQZXLMOjrs=/0x0/filters:format(jpeg)/pic6003851.jpg",
+   "includes": "旧版（日本語版 2020）"
   },
   {
    "name": "エルドラドを探して 拡張：黄金の神殿",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/271615",
-   "parent": "エルドラドを探して"
+   "parent": "エルドラドを探して",
+   "img": "https://cf.geekdo-images.com/Q1hmzzqmeiFU8j-6ILqLZg__original/img/dKlficdHi9Tqnxop8CwSFDIwn5c=/0x0/filters:format(jpeg)/pic4936842.jpg",
+   "includes": "旧版（英語/ドイツ語版 2019）"
   },
   {
    "name": "スノープランナー ビッグボックス",
