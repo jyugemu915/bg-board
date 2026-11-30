@@ -1689,11 +1689,11 @@
   {
    "name": "フォーリング",
    "from": "ひよこの杜 11/30",
-   "bgg": "https://boardgamegeek.com/boardgame/75",
+   "bgg": "https://boardgamegeek.com/boardgame/425024",
    "flags": [
     "hiyoko"
    ],
-   "includes": "初版"
+   "maker": "SUNNY BIRD"
   },
   {
    "name": "マジカルアスリート",
@@ -2011,6 +2011,12 @@
    "parent": "ドミニオン",
    "includes": "日本語版",
    "img": "https://cf.geekdo-images.com/GJUMI44g7-wksSuDiV9YDw__original/img/c_B7elkNWw6jduwzhjNNnF8qot0=/0x0/filters:format(jpeg)/pic7096664.jpg"
+  },
+  {
+   "name": "デッコ",
+   "nameEn": "DECKO",
+   "from": "チャット 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/449146"
   }
  ],
  "remove": [
