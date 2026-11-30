@@ -55422,6 +55422,99 @@
    "maker": "Tricktakers Games",
    "at": "2026-11-30T02:38:11.727Z"
   },
+  "425024": {
+   "v": 5,
+   "id": "425024",
+   "type": "boardgame",
+   "best": "3〜4",
+   "rec": "1〜4",
+   "minTime": 90,
+   "maxTime": 120,
+   "age": 12,
+   "rating": 7.97,
+   "weight": 2.52,
+   "rank": 3673,
+   "mechanics": [
+    "Area Movement",
+    "Modular Board",
+    "Variable Player Powers"
+   ],
+   "categories": [
+    "Exploration",
+    "Fantasy"
+   ],
+   "designers": [
+    "Kentaro Yazawa (矢沢 賢太郎)"
+   ],
+   "artists": [
+    "別府さい (Sai Beppu)",
+    "Tomohiro Tsugawa"
+   ],
+   "publishers": [
+    "SUNNY BIRD",
+    "Capstone Games"
+   ],
+   "families": [
+    "Theme: Anime / Manga"
+   ],
+   "desc": "One day, a tower fell from the sky, and in Falling you are an explorer searching for valuable relics and other items in that crumbling tower. By placing special devices in the tower, you increase the income of certain resources in the game, but as the round progresses, the towers collapse and these devices are returned to the players, granting them an even larger bonus! Additional bonuses can be obtained by converting resources using cards to create combos or by scoring victory points.\n\nDuring set-up, players choose one of twelve sidekicks that each provide a unique ability. Solo play is also available.",
+   "expansions": [
+    {
+     "id": "476926",
+     "name": "Falling: Kickstarter Pack"
+    }
+   ],
+   "bases": [],
+   "en": "Falling",
+   "ja": "",
+   "minp": 1,
+   "maxp": 4,
+   "time": 120,
+   "year": 2026,
+   "thumb": "https://cf.geekdo-images.com/g3FmRjNNBX3RBb7oa0w9iw__small/img/b3Xgfrj-N_KYIpgbqRV0iVi1mxQ=/fit-in/200x150/filters:strip_icc()/pic8317240.png",
+   "image": "https://cf.geekdo-images.com/g3FmRjNNBX3RBb7oa0w9iw__original/img/ToIKRch-H0_mHk0HZP21uZzHSx4=/0x0/filters:format(png)/pic8317240.png",
+   "box": [
+    31.5,
+    22.5,
+    8
+   ],
+   "versions": [
+    {
+     "id": "721207",
+     "name": "English/Japanese edition",
+     "year": 2026,
+     "lang": "English・Japanese",
+     "thumb": "https://cf.geekdo-images.com/g3FmRjNNBX3RBb7oa0w9iw__small/img/b3Xgfrj-N_KYIpgbqRV0iVi1mxQ=/fit-in/200x150/filters:strip_icc()/pic8317240.png",
+     "image": "https://cf.geekdo-images.com/g3FmRjNNBX3RBb7oa0w9iw__original/img/ToIKRch-H0_mHk0HZP21uZzHSx4=/0x0/filters:format(png)/pic8317240.png",
+     "size": [
+      31.5,
+      22.5,
+      8
+     ],
+     "pub": [
+      "SUNNY BIRD"
+     ]
+    },
+    {
+     "id": "747990",
+     "name": "Capstone Games English edition",
+     "year": 2026,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/0oEYdDvZ-44MMfL2klXwpg__small/img/pscEie0ZbwlpsrbzMXTXiaumvWs=/fit-in/200x150/filters:strip_icc()/pic8728167.jpg",
+     "image": "https://cf.geekdo-images.com/0oEYdDvZ-44MMfL2klXwpg__original/img/Uz1ruzmE6MEybqMnwl1B4Eulm70=/0x0/filters:format(jpeg)/pic8728167.jpg",
+     "size": [
+      31.5,
+      22.5,
+      8
+     ],
+     "pub": [
+      "Capstone Games"
+     ]
+    }
+   ],
+   "maker": "SUNNY BIRD",
+   "at": "2026-11-30T13:44:37.051Z"
+  },
   "425445": {
    "v": 5,
    "id": "425445",
@@ -58119,6 +58212,80 @@
    "maker": "Playte",
    "at": "2026-11-30T02:42:47.980Z"
   },
+  "449146": {
+   "v": 5,
+   "id": "449146",
+   "type": "boardgame",
+   "best": "4〜5",
+   "rec": "3〜5",
+   "minTime": 20,
+   "maxTime": 60,
+   "age": 14,
+   "rating": 7.82,
+   "weight": 2.31,
+   "rank": 5733,
+   "mechanics": [
+    "Betting and Bluffing",
+    "Deck, Bag, and Pool Building",
+    "Variable Player Powers"
+   ],
+   "categories": [
+    "Card Game"
+   ],
+   "designers": [
+    "Haakon Gaarder"
+   ],
+   "artists": [
+    "Haakon Gaarder"
+   ],
+   "publishers": [
+    "GEM Games"
+   ],
+   "families": [
+    "Traditional Card Games: Poker"
+   ],
+   "desc": "To win in this surreal deckbuilding game players buy supernatural poker cards, burn cards to thin their decks and bend the rules using a plethora of jokers.\n\nThe game is structured like a traditional poker game, players bet chips on their poker hands by raising or calling the bet, or fold to get a free new card. Players also get to permanently remove one card from their deck per hand by doing the burn action. After each hand is played all players that didn't win or fold get to buy new special playing cards and jokers, increasing their chances of winning in later rounds.\n\nAs the game progresses players will become increasingly powerful and asymmetric in their abilities. The player who has the most poker chips after twelve rounds wins the game.\n\n—description from the designer",
+   "expansions": [
+    {
+     "id": "478323",
+     "name": "DECKO: Pistachio expansion"
+    }
+   ],
+   "bases": [],
+   "en": "DECKO",
+   "ja": "",
+   "minp": 2,
+   "maxp": 5,
+   "time": 60,
+   "year": 2026,
+   "thumb": "https://cf.geekdo-images.com/2SSZomgqIgHr5GbDFCu5xg__small/img/r0BhX79XPKT11YT3chScvnb8dAg=/fit-in/200x150/filters:strip_icc()/pic9083318.png",
+   "image": "https://cf.geekdo-images.com/2SSZomgqIgHr5GbDFCu5xg__original/img/l-Qsoy860ZXp1HsKK5oo6k9fK8w=/0x0/filters:format(png)/pic9083318.png",
+   "box": [
+    29.7,
+    29.7,
+    7.1
+   ],
+   "versions": [
+    {
+     "id": "763619",
+     "name": "First edition",
+     "year": 2026,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/2SSZomgqIgHr5GbDFCu5xg__small/img/r0BhX79XPKT11YT3chScvnb8dAg=/fit-in/200x150/filters:strip_icc()/pic9083318.png",
+     "image": "https://cf.geekdo-images.com/2SSZomgqIgHr5GbDFCu5xg__original/img/l-Qsoy860ZXp1HsKK5oo6k9fK8w=/0x0/filters:format(png)/pic9083318.png",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "GEM Games"
+     ]
+    }
+   ],
+   "maker": "GEM Games",
+   "at": "2026-11-30T13:44:39.770Z"
+  },
   "450967": {
    "v": 5,
    "id": "450967",
@@ -59798,7 +59965,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-11-30T13:43:23.923Z",
+ "updatedAt": "2026-11-30T13:44:48.281Z",
  "exps": {
   "453": {
    "id": "453",
@@ -69520,6 +69687,16 @@
    "time": null,
    "at": "2026-11-26T02:47:06.217Z"
   },
+  "476926": {
+   "id": "476926",
+   "en": "Falling: Kickstarter Pack",
+   "thumb": "https://cf.geekdo-images.com/Pmk-Kml7VgbI7bmkfeNARA__small/img/VuAgog8J4qaEip5-E6R-L-ELGuc=/fit-in/200x150/filters:strip_icc()/pic9746724.jpg",
+   "year": 2026,
+   "minp": 1,
+   "maxp": 4,
+   "time": null,
+   "at": "2026-11-30T13:44:42.574Z"
+  },
   "477459": {
    "id": "477459",
    "en": "Got Five: Ghost!",
@@ -69529,6 +69706,16 @@
    "maxp": 4,
    "time": 20,
    "at": "2026-11-26T14:10:51.782Z"
+  },
+  "478323": {
+   "id": "478323",
+   "en": "DECKO: Pistachio expansion",
+   "thumb": "https://cf.geekdo-images.com/jm9tm1Zb8rvZTFL0jDWzgA__small/img/sxL65VKA69Eh0hyWfdCxww-gMxY=/fit-in/200x150/filters:strip_icc()/pic9779810.png",
+   "year": 2027,
+   "minp": 2,
+   "maxp": 5,
+   "time": null,
+   "at": "2026-11-30T13:44:42.575Z"
   },
   "478412": {
    "id": "478412",
@@ -74593,6 +74780,39 @@
     }
    ]
   },
+  "425024": {
+   "at": "2026-11-30T13:44:45.202Z",
+   "sets": [
+    {
+     "name": "Capstone Games English edition (2026)",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "Randomizer, Skill, and Supply cards",
+       "w": 59,
+       "h": 91,
+       "n": 58,
+       "note": ""
+      },
+      {
+       "name": "Reference cards",
+       "w": 70,
+       "h": 100,
+       "n": 4,
+       "note": ""
+      },
+      {
+       "name": "Solo Play and Victory Point cards",
+       "w": 41,
+       "h": 63,
+       "n": 143,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
   "425445": {
    "at": "2026-11-30T05:13:38.808Z",
    "sets": [
@@ -75056,6 +75276,32 @@
   "448136": {
    "at": "2026-11-27T05:46:35.601Z",
    "sets": []
+  },
+  "449146": {
+   "at": "2026-11-30T13:44:46.779Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 63,
+       "h": 88,
+       "n": 164,
+       "note": ""
+      },
+      {
+       "name": "",
+       "w": 44.5,
+       "h": 63.5,
+       "n": 19,
+       "note": ""
+      }
+     ]
+    }
+   ]
   },
   "450967": {
    "at": "2026-11-27T05:43:23.733Z",
