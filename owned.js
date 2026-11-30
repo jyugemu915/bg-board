@@ -24,8 +24,9 @@ const mechJa = (m) => MECH[m] || m;
 
 // 状態タグ（✎編集でチェック。一覧のタグと絞り込みに使う）
 // hiyoko＝ひよこの杜に預けている（2026-11-30）
-// 3つ目はアイコン（11/30：箱の上は文字だとかっこ悪いのでアイコンだけ。一覧・詳細・絞り込みはアイコン＋文字）
-const FLAGS = [["unopened", "未開封", "🎁"], ["untranslated", "未訳", "🔤"], ["unplayed", "未プレイ", "✨"], ["hiyoko", "ひよこの杜", "🐤"]];
+// 3つ目はアイコン（11/30：単色の線のSVG。色は CSS の color。箱の上はアイコンだけ、一覧・詳細・絞り込みはアイコン＋文字）
+const ICO = (b) => `<svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${b}</g></svg>`;
+const FLAGS = [["unopened", "未開封", ICO('<g><path d="M4 8.5 12 5l8 3.5v8L12 20l-8-3.5z"/><path d="M4 8.5 12 12l8-3.5M12 12v8"/><path d="M8 6.8l8 3.5v3"/></g>')], ["untranslated", "未訳", ICO('<g><path d="M5 5h9a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H9l-3 2.5V14H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M7 11.5 9.5 7.5l2.5 4M7.9 10h3.2"/><path d="M18 10h1a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5v2L16 18h-3"/></g>')], ["unplayed", "未プレイ", ICO('<g><path d="M10 4.5a2.3 2.3 0 0 1 2.3 2.3c0 .8-.4 1.4-.9 1.8 2.3.4 5.6 1.5 5.6 3.1 0 .9-1.3 1.2-2.6.9l1.8 5.4c.2.6-.2 1-.8 1h-2.6L10 15.8 7.2 19h-2.6c-.6 0-1-.4-.8-1l1.8-5.4C4.3 12.9 3 12.6 3 11.7 3 10.1 6.3 9 8.6 8.6c-.5-.4-.9-1-.9-1.8A2.3 2.3 0 0 1 10 4.5z"/><path d="M19 2.8v3.4M17.3 4.5h3.4"/></g>')], ["hiyoko", "ひよこの杜", ICO('<g><path d="M9.5 9.2A3.6 3.6 0 1 1 15.6 8c2.6.9 4.4 3.3 4.4 6.2 0 3.4-2.9 5.8-7 5.8s-8-2-8-5.5c0-2.4 1.8-4.4 4.5-5.3z"/><path d="M16.8 7.6l2.4.6-2 1.4"/><path d="M7.6 12.6c2.2-.3 4.2.8 4.9 2.9-1.9.9-4.3.4-4.9-2.9z"/><path d="M10 20.3v1.2M14 20.3v1.2"/></g><circle cx="14.2" cy="7.4" r=".95" fill="currentColor"/>')]];
 const flagIcons = (g) => (g.flags || []).map((f) => FLAGS.find((x) => x[0] === f)).filter(Boolean).map(([k, l, ic]) => `<span class="tflag f-${k}" title="${l}">${ic}</span>`).join("");
 const flagTags = (g, cls = "tag flag") => (g.flags || []).map((f) => FLAGS.find((x) => x[0] === f)).filter(Boolean).map(([k, l, ic]) => `<span class="${cls} f-${k}">${ic} ${l}</span>`).join("");
 const LS_OVIEW = "bgb.ownedview.v1";
@@ -348,7 +349,7 @@ function drawOwned() {
   const $ = (id) => root.querySelector("#" + id);
   const { bases, kids } = ownedGroups();
   $("oCount").textContent = `${bases.length} 本体${owned.length > bases.length ? `・拡張 ${owned.length - bases.length}` : ""}`;
-  $("oFlag").querySelectorAll("button[data-v]").forEach((b) => { const k = b.dataset.v, l = k === "fav" ? "★お気に入り" : k === "skew" ? "箱絵が斜め" : k ? FLAGS.find((x) => x[0] === k).slice(1).reverse().join("") : "指定なし"; const n = k === "fav" ? owned.filter((g) => g.fav).length : k === "skew" ? owned.filter(skewArt).length : k ? owned.filter((g) => (g.flags || []).includes(k)).length : 0; b.textContent = n ? `${l} ${n}` : l; if (k === "skew") b.hidden = !n && OS.flag !== "skew"; });
+  $("oFlag").querySelectorAll("button[data-v]").forEach((b) => { const k = b.dataset.v, l = k === "fav" ? "★お気に入り" : k === "skew" ? "箱絵が斜め" : k ? FLAGS.find((x) => x[0] === k).slice(1).reverse().join("") : "指定なし", html = l.includes("<svg"); const n = k === "fav" ? owned.filter((g) => g.fav).length : k === "skew" ? owned.filter(skewArt).length : k ? owned.filter((g) => (g.flags || []).includes(k)).length : 0; if (html) b.innerHTML = n ? `${l} ${n}` : l; else b.textContent = n ? `${l} ${n}` : l; if (k === "skew") b.hidden = !n && OS.flag !== "skew"; });
   // 操作部品の状態
   if ($("oQ").value !== OS.q) $("oQ").value = OS.q;
   const on = (id, v) => $(id).querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.v === String(v)));

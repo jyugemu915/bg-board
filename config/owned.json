@@ -1439,6 +1439,88 @@
    "name": "ザ・クルー 深海に眠る遺跡",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/324856"
+  },
+  {
+   "name": "フォーリング",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/75",
+   "flags": [
+    "hiyoko"
+   ]
+  },
+  {
+   "name": "マジカルアスリート",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/454103",
+   "flags": [
+    "hiyoko"
+   ]
+  },
+  {
+   "name": "ドブル ジャイアント",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/431838",
+   "flags": [
+    "hiyoko"
+   ]
+  },
+  {
+   "name": "フロマージュ",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/384213",
+   "flags": [
+    "hiyoko"
+   ]
+  },
+  {
+   "name": "フォルマッジオ",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/430533",
+   "flags": [
+    "hiyoko"
+   ],
+   "parent": "フロマージュ"
+  },
+  {
+   "name": "ドレッドフルサーカス",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/329714",
+   "flags": [
+    "hiyoko"
+   ]
+  },
+  {
+   "name": "ザ・ゲームメーカーズ",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/447776",
+   "flags": [
+    "hiyoko"
+   ]
+  },
+  {
+   "name": "スイートランド",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/425445",
+   "flags": [
+    "hiyoko"
+   ]
+  },
+  {
+   "name": "ルドフィール",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/8394",
+   "flags": [
+    "hiyoko"
+   ]
+  },
+  {
+   "name": "ドミニオン",
+   "from": "ひよこの杜 11/30",
+   "bgg": "https://boardgamegeek.com/boardgame/36218",
+   "flags": [
+    "hiyoko"
+   ],
+   "includes": "拡張すべて"
   }
  ]
 }

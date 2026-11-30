@@ -373,3 +373,9 @@ form.sform select[name=sid]{flex:1;min-width:0;font:inherit;font-size:14px;paddi
 .abox.nodim{outline:1.5px dashed #a89878;outline-offset:-1.5px}
 .abox .tflags{top:2px;left:2px}
 .abox .tflags .tflag{width:14px;height:14px;font-size:8px}
+.tflags .tflag[class]{color:#8a7356;background:#fbf8f1f2}
+/* 状態アイコン（11/30）：単色の線（ベージュ系の茶色）。白っぽい丸に細い縁 */
+.fi{width:1.15em;height:1.15em;vertical-align:-0.2em;color:#8a7356;flex:none}
+.tflags .tflag[class]{box-shadow:0 0 0 1px #d8ccb4,0 1px 2px #0002}
+.tflags .tflag .fi{width:72%;height:72%;vertical-align:0}
+.seg .fi,.tag .fi,label .fi{margin-right:2px}
