@@ -148,6 +148,11 @@ a.more{text-align:center;width:max-content}
 .frow.sel select.on{border-color:var(--ink);font-weight:600}
 .obar,.obar2{display:flex;align-items:center;gap:8px;margin:8px 0}
 .obar2{margin-top:0}
+.obar,.obar2{flex-wrap:wrap;row-gap:6px;max-width:100%}
+.ogrp{display:flex;align-items:center;gap:6px;flex:none}
+.ogrp[hidden]{display:none}
+.obar select{max-width:42vw}
+@media (max-width:420px){.seg.sm button{padding:3px 7px;font-size:11.5px}.obar,.obar2{gap:6px}.ogrp .flbl{width:auto}}
 .olist{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .olist .row:first-child{border-top:0}
 .tag.hit{background:#fbe9e3;color:var(--accent)}
