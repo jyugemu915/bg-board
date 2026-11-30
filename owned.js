@@ -24,8 +24,10 @@ const mechJa = (m) => MECH[m] || m;
 
 // 状態タグ（✎編集でチェック。一覧のタグと絞り込みに使う）
 // hiyoko＝ひよこの杜に預けている（2026-11-30）
-const FLAGS = [["unopened", "未開封"], ["untranslated", "未訳"], ["unplayed", "未プレイ"], ["hiyoko", "ひよこの杜"]];
-const flagTags = (g, cls = "tag flag") => (g.flags || []).map((f) => FLAGS.find((x) => x[0] === f)).filter(Boolean).map(([k, l]) => `<span class="${cls} f-${k}">${l}</span>`).join("");
+// 3つ目はアイコン（11/30：箱の上は文字だとかっこ悪いのでアイコンだけ。一覧・詳細・絞り込みはアイコン＋文字）
+const FLAGS = [["unopened", "未開封", "🎁"], ["untranslated", "未訳", "🔤"], ["unplayed", "未プレイ", "✨"], ["hiyoko", "ひよこの杜", "🐤"]];
+const flagIcons = (g) => (g.flags || []).map((f) => FLAGS.find((x) => x[0] === f)).filter(Boolean).map(([k, l, ic]) => `<span class="tflag f-${k}" title="${l}">${ic}</span>`).join("");
+const flagTags = (g, cls = "tag flag") => (g.flags || []).map((f) => FLAGS.find((x) => x[0] === f)).filter(Boolean).map(([k, l, ic]) => `<span class="${cls} f-${k}">${ic} ${l}</span>`).join("");
 const LS_OVIEW = "bgb.ownedview.v1";
 const OS = { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", n: Infinity, sheet: null, edit: false, adding: false, bulk: false, expN: 8, link: null,
   sleeveEdit: false, slvTab: "cat", slvQ: "", slvGf: "all", slvOpen: null, slvBgg: false, slvUnopened: false, boxes: "size", meta: "on", exps: "show", ...store.get(LS_OVIEW, { view: "mosaic", sort: "added", mv: 1 }) };
@@ -226,7 +228,7 @@ function buildOwnedPage(root) {
         <label class="ck"><input type="checkbox" id="oBest">ベスト</label></div>
       <div class="frow"><span class="flbl">時間</span><div class="seg" id="oTime"><button data-v="">指定なし</button>${TIMES.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
       <div class="frow"><span class="flbl">重さ</span><div class="seg" id="oWt"><button data-v="">指定なし</button>${WEIGHTS.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
-      <div class="frow"><span class="flbl">状態</span><div class="seg" id="oFlag"><button data-v="">指定なし</button><button data-v="fav">★お気に入り</button>${FLAGS.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}<button data-v="skew" title="箱絵が斜め・立体の写真かもしれないもの（箱の写真をチャットに送って直す）">箱絵が斜め</button></div></div>
+      <div class="frow"><span class="flbl">状態</span><div class="seg" id="oFlag"><button data-v="">指定なし</button><button data-v="fav">★お気に入り</button>${FLAGS.map(([k, l, ic]) => `<button data-v="${k}">${ic}${l}</button>`).join("")}<button data-v="skew" title="箱絵が斜め・立体の写真かもしれないもの（箱の写真をチャットに送って直す）">箱絵が斜め</button></div></div>
       <div class="frow sel"><select id="oCat"></select><select id="oMech"></select></div>
     </div>
     <div class="obar"><span id="oHits" class="muted"></span><button id="oClear" class="chip ghost" hidden>条件をクリア</button><span style="flex:1"></span>
@@ -340,7 +342,7 @@ function drawOwned() {
   const $ = (id) => root.querySelector("#" + id);
   const { bases, kids } = ownedGroups();
   $("oCount").textContent = `${bases.length} 本体${owned.length > bases.length ? `・拡張 ${owned.length - bases.length}` : ""}`;
-  $("oFlag").querySelectorAll("button[data-v]").forEach((b) => { const k = b.dataset.v, l = k === "fav" ? "★お気に入り" : k === "skew" ? "箱絵が斜め" : k ? FLAGS.find((x) => x[0] === k)[1] : "指定なし"; const n = k === "fav" ? owned.filter((g) => g.fav).length : k === "skew" ? owned.filter(skewArt).length : k ? owned.filter((g) => (g.flags || []).includes(k)).length : 0; b.textContent = n ? `${l} ${n}` : l; if (k === "skew") b.hidden = !n && OS.flag !== "skew"; });
+  $("oFlag").querySelectorAll("button[data-v]").forEach((b) => { const k = b.dataset.v, l = k === "fav" ? "★お気に入り" : k === "skew" ? "箱絵が斜め" : k ? FLAGS.find((x) => x[0] === k).slice(1).reverse().join("") : "指定なし"; const n = k === "fav" ? owned.filter((g) => g.fav).length : k === "skew" ? owned.filter(skewArt).length : k ? owned.filter((g) => (g.flags || []).includes(k)).length : 0; b.textContent = n ? `${l} ${n}` : l; if (k === "skew") b.hidden = !n && OS.flag !== "skew"; });
   // 操作部品の状態
   if ($("oQ").value !== OS.q) $("oQ").value = OS.q;
   const on = (id, v) => $(id).querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.v === String(v)));
@@ -542,7 +544,7 @@ function tile({ g, kids, kidHit }) {
   t.className = "tile";
   const img = ownedImg(g), tt = ownedTitle(g), meta = [shortPlayers(g), shortTime(g)].filter(Boolean);
   t.innerHTML = `<div class="tart"><span class="tbox">${img ? `<img src="${esc(img)}" alt="" loading="lazy" onload="noteAspect(this)">` : `<span class="tname">${esc(tt.main)}</span>`}
-      ${g.flags?.length ? `<div class="tflags">${flagTags(g, "tflag")}</div>` : ""}
+      ${g.flags?.length ? `<div class="tflags">${flagIcons(g)}</div>` : ""}
       ${g.fav ? `<span class="tfav" title="お気に入り">★</span>` : ""}
       ${kids.length ? `<span class="tbadge${kidHit ? " hit" : ""}">＋拡張${kids.length}</span>` : ""}</span></div>
     <div class="tov">${meta.length ? meta.map((m, k) => `<span class="ic">${k ? "⏱" : "👥"}</span>${esc(m.replace(/〜/g, "-"))}`).join(" ") : "&nbsp;"}</div>`;
@@ -596,7 +598,8 @@ function groupTile({ g, kids, kidHit }) {
   const art = (x, cls) => { const img = ownedImg(x), tt = ownedTitle(x); return `<button type="button" class="gpart ${cls}" title="${esc(tt.main)}">${img ? `<img src="${esc(img)}" alt="" loading="lazy" onload="noteAspect(this)">` : `<span class="tname">${esc(tt.main)}</span>`}</button>`; };
   t.innerHTML = art(g, "gbase") + kids.map((k) => art(k, "gexp" + (hitK(k) ? " hit" : ""))).join("");
   const base = t.firstElementChild;
-  base.insertAdjacentHTML("beforeend", `${g.flags?.length ? `<div class="tflags">${flagTags(g, "tflag")}</div>` : ""}${g.fav ? `<span class="tfav" title="お気に入り">★</span>` : ""}`);
+  base.insertAdjacentHTML("beforeend", `${g.flags?.length ? `<div class="tflags">${flagIcons(g)}</div>` : ""}${g.fav ? `<span class="tfav" title="お気に入り">★</span>` : ""}`);
+  [...t.children].slice(1).forEach((b, i) => { if (kids[i].flags?.length) b.insertAdjacentHTML("beforeend", `<div class="tflags">${flagIcons(kids[i])}</div>`); });
   const parts = [...t.children], all = [g, ...kids];
   parts.forEach((b, i) => { b.onclick = () => openSheet(all[i]); });
   const img = ownedImg(g);
@@ -775,7 +778,7 @@ function editPanel(g) {
       <label>人数・時間<input name="players" value="${esc(g.players || "")}" placeholder="${esc(playersText({ ...g, players: "" }) || "例：2〜4人・45分")}"></label></div>
     <datalist id="ownedBases2">${baseNames.map((n) => `<option value="${esc(n)}">`).join("")}</datalist>
     <label>箱の大きさ（大中小の表示用）<select name="box"><option value="">自動（${(({ auto, cm }) => boxLabel(auto) + (cm ? `・BGG ${cmText(cm)}` : "・寸法なし"))(boxSize({ ...g, box: "" }))}）</option>${BOXES.map(([k, l]) => `<option value="${k}"${g.box === k ? " selected" : ""}>${l}</option>`).join("")}</select></label>
-    <div class="lbl">状態</div><div class="flagck">${FLAGS.map(([k, l]) => `<label><input type="checkbox" name="flag_${k}"${(g.flags || []).includes(k) ? " checked" : ""}>${l}</label>`).join("")}</div>
+    <div class="lbl">状態</div><div class="flagck">${FLAGS.map(([k, l, ic]) => `<label><input type="checkbox" name="flag_${k}"${(g.flags || []).includes(k) ? " checked" : ""}>${ic}${l}</label>`).join("")}</div>
     <label>メモ（名前の後ろに表示）<input name="includes" value="${esc(g.includes || "")}" placeholder="例：拡張入り・スリーブ済み"></label>
     <label>登録元<input name="from" value="${esc(g.from || "")}" placeholder="例：写真 11/26"></label>
     <label>BGGのURL<input name="bgg" value="${esc(g.bgg || "")}" inputmode="url" placeholder="https://boardgamegeek.com/boardgame/…"></label>
