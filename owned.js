@@ -446,7 +446,11 @@ function packLayout(list, tiles) {
 }
 // 整列：大箱・中箱・小箱の見出しごとに、同じメーカーをひとかたまりにして、箱を実際の大きさの比（cm）で下そろえに並べる。
 // 拡張も1つの箱として並べる。寸法がない箱は点線の枠（長い辺 24cm 扱い）。目的：同じシリーズ・メーカーの箱の形がそろっているか確かめる
+let alignBoxes = [];
+// 画像を読み込んで縦横比が分かったら、箱の向き（縦長・横長）だけ直す（並べ直しはしない）
+function alignResize() { for (const b of alignBoxes) { const f = b._face(b._g); b.style.width = (f.w * b._px).toFixed(1) + "px"; b.style.height = (f.h * b._px).toFixed(1) + "px"; } }
 function alignLayout(list, rows) {
+  alignBoxes = [];
   const { kids } = ownedGroups();
   const items = [];
   for (const r of rows) { items.push(r.g); for (const k of kids.get(r.g) || []) items.push(k); }
@@ -477,6 +481,7 @@ function alignLayout(list, rows) {
         b.innerHTML = img ? `<img src="${esc(img)}" alt="" loading="lazy" onload="noteAspect(this)">` : `<span class="tname">${esc(ownedTitle(g).main)}</span>`;
         if (g.flags?.length) b.insertAdjacentHTML("beforeend", `<div class="tflags">${flagIcons(g)}</div>`);
         b.onclick = () => openSheet(g);
+        b._g = g; b._face = face; b._px = pxcm; alignBoxes.push(b);
         bx.appendChild(b);
       }
       wrap.appendChild(c);
@@ -485,7 +490,7 @@ function alignLayout(list, rows) {
   }
 }
 let packTimer = 0;
-const repack = () => { clearTimeout(packTimer); packTimer = setTimeout(() => { const l = document.querySelector("#oList.opack"), m = document.querySelector("#oList.omosaic"); if (l) packLayout(l); if (m) mosaicLayout(m); if (document.querySelector("#oList.oalign")) drawOwned(); }, 120); };
+const repack = () => { clearTimeout(packTimer); packTimer = setTimeout(() => { const l = document.querySelector("#oList.opack"), m = document.querySelector("#oList.omosaic"); if (l) packLayout(l); if (m) mosaicLayout(m); if (document.querySelector("#oList.oalign")) alignResize(); }, 120); };
 // モザイク：細かいマス目（約12px）に、箱の大きさと縦横比に合わせて何マス分かを決め、上から空いている所へ詰める（並ぶ順は多少前後する）。
 // 箱絵は切り取らない（マス目に丸めた分だけ、最大1〜2割ほど縦横比を伸び縮みさせて全体を表示）。
 // 詰め方：①各箱は「元の大きさ・少し小さく・少し大きく」などの候補のうち、より上に入るものを選ぶ ②残った穴は、隣の箱を広げて埋める
