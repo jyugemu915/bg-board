@@ -205,9 +205,9 @@
    "name": "Dominion",
    "image": "https://cf.geekdo-images.com/j6iQpZ4XkemZP07HNCODBA__original/img/96COuakNiLRrjDLc1sM4Zxsw4WE=/0x0/filters:format(jpeg)/pic394356.jpg",
    "thumb": "https://cf.geekdo-images.com/j6iQpZ4XkemZP07HNCODBA__small/img/B2u2ghwlmI_qsUtCwuvcbnBcIqU=/fit-in/200x150/filters:strip_icc()/pic394356.jpg",
-   "query": "Dominion",
-   "at": "2026-11-25T01:55:45.292Z",
-   "alias": "Dominion"
+   "query": "id:36218",
+   "at": "2026-11-30T05:12:25.974Z",
+   "alias": "36218"
   },
   "sushigopartypickledgingerpromo": {
    "label": "Sushi Go Party!: Pickled Ginger Promo",
@@ -3688,7 +3688,97 @@
    "query": "id:468799",
    "at": "2026-11-30T01:19:39.906Z",
    "alias": "468799"
+  },
+  "フォーリング": {
+   "label": "フォーリング",
+   "id": "75",
+   "name": "Falling",
+   "image": "https://cf.geekdo-images.com/BU7RlhGtYA98hIDC2saPcg__original/img/5If9_SBaqB7j6dshJyrBY--eIQ8=/0x0/filters:format(jpeg)/pic5305220.jpg",
+   "thumb": "https://cf.geekdo-images.com/BU7RlhGtYA98hIDC2saPcg__small/img/ZDzua76-Ctq8_QFWFSWvM8Cy5aA=/fit-in/200x150/filters:strip_icc()/pic5305220.jpg",
+   "query": "id:75",
+   "at": "2026-11-30T05:12:28.550Z",
+   "alias": "75"
+  },
+  "マジカルアスリート": {
+   "label": "マジカルアスリート",
+   "id": "454103",
+   "name": "Magical Athlete",
+   "image": "https://cf.geekdo-images.com/1uW8t9AkuqOF0xjv_sXKgw__original/img/iBRrCDdqyVY1ckqWIjo0xQ_k70A=/0x0/filters:format(png)/pic9106864.png",
+   "thumb": "https://cf.geekdo-images.com/1uW8t9AkuqOF0xjv_sXKgw__small/img/tWEmoT1EaoYUpbwrTGCLMHaaZGs=/fit-in/200x150/filters:strip_icc()/pic9106864.png",
+   "query": "id:454103",
+   "at": "2026-11-30T05:12:31.128Z",
+   "alias": "454103"
+  },
+  "ドブルジャイアント": {
+   "label": "ドブル ジャイアント",
+   "id": "431838",
+   "name": "Spot it!: GIANT",
+   "image": "https://cf.geekdo-images.com/YVcXloBFxn0tEuui9LYPjw__original/img/w_mt_inSAwTNI2Ix3n7ElDRUjV4=/0x0/filters:format(jpeg)/pic8687499.jpg",
+   "thumb": "https://cf.geekdo-images.com/YVcXloBFxn0tEuui9LYPjw__small/img/9drQiODtYq9QxFtoXy3M2jzY70k=/fit-in/200x150/filters:strip_icc()/pic8687499.jpg",
+   "query": "id:431838",
+   "at": "2026-11-30T05:12:33.709Z",
+   "alias": "431838"
+  },
+  "フロマージュ": {
+   "label": "フロマージュ",
+   "id": "384213",
+   "name": "Fromage",
+   "image": "https://cf.geekdo-images.com/h87Ft6qXbzwPifN7WGnx2Q__original/img/X5va643QzqHpbIJIPUGv5jp4qGs=/0x0/filters:format(jpeg)/pic7452200.jpg",
+   "thumb": "https://cf.geekdo-images.com/h87Ft6qXbzwPifN7WGnx2Q__small/img/0qK0Iu8ahtXtY4E8UFJib4hQ1hw=/fit-in/200x150/filters:strip_icc()/pic7452200.jpg",
+   "query": "id:384213",
+   "at": "2026-11-30T05:12:36.274Z",
+   "alias": "384213"
+  },
+  "フォルマッジオ": {
+   "label": "フォルマッジオ",
+   "id": "430533",
+   "name": "Formaggio",
+   "image": "https://cf.geekdo-images.com/mXiTvpepFQ3pxUigznkVSA__original/img/V1eLDjTSkavE_J5UU9Mx61dWfCo=/0x0/filters:format(jpeg)/pic8473381.jpg",
+   "thumb": "https://cf.geekdo-images.com/mXiTvpepFQ3pxUigznkVSA__small/img/PIxnC_o2qp0Fscqu0b8ya_MrlsE=/fit-in/200x150/filters:strip_icc()/pic8473381.jpg",
+   "query": "id:430533",
+   "at": "2026-11-30T05:12:39.159Z",
+   "alias": "430533"
+  },
+  "ドレッドフルサーカス": {
+   "label": "ドレッドフルサーカス",
+   "id": "329714",
+   "name": "Dreadful Circus",
+   "image": "https://cf.geekdo-images.com/XWUiHzo4CbR_Pf5nYWVwQA__original/img/tB6BurvKFPNaAE4X2Nyldo1WOw0=/0x0/filters:format(jpeg)/pic6234060.jpg",
+   "thumb": "https://cf.geekdo-images.com/XWUiHzo4CbR_Pf5nYWVwQA__small/img/dLMk-aqrVf7gHqJm5BohUxeZEuM=/fit-in/200x150/filters:strip_icc()/pic6234060.jpg",
+   "query": "id:329714",
+   "at": "2026-11-30T05:12:41.725Z",
+   "alias": "329714"
+  },
+  "ザゲームメーカーズ": {
+   "label": "ザ・ゲームメーカーズ",
+   "id": "447776",
+   "name": "The Game Makers",
+   "image": "https://cf.geekdo-images.com/8QHeUwQXYEW9Qr8Al-Dc5Q__original/img/sAloJ7ZaXBI1RMxdhi96iIuQqxM=/0x0/filters:format(jpeg)/pic9338564.jpg",
+   "thumb": "https://cf.geekdo-images.com/8QHeUwQXYEW9Qr8Al-Dc5Q__small/img/sR-ZG2I7iLK_gDp5Y0adBeZtWHo=/fit-in/200x150/filters:strip_icc()/pic9338564.jpg",
+   "query": "id:447776",
+   "at": "2026-11-30T05:12:44.319Z",
+   "alias": "447776"
+  },
+  "スイートランド": {
+   "label": "スイートランド",
+   "id": "425445",
+   "name": "Sweet Lands",
+   "image": "https://cf.geekdo-images.com/qmCyTIgGhdSON0bMUk8qjQ__original/img/NEfd_QHVVzORADKrXdkffvIYBVw=/0x0/filters:format(jpeg)/pic8329173.jpg",
+   "thumb": "https://cf.geekdo-images.com/qmCyTIgGhdSON0bMUk8qjQ__small/img/7NwXv2G1UPErGTvHHm-R6wdYsoY=/fit-in/200x150/filters:strip_icc()/pic8329173.jpg",
+   "query": "id:425445",
+   "at": "2026-11-30T05:12:46.881Z",
+   "alias": "425445"
+  },
+  "ルドフィール": {
+   "label": "ルドフィール",
+   "id": "8394",
+   "name": "Ludoviel",
+   "image": "https://cf.geekdo-images.com/Q7k0QIzVp251txP9-TJxsw__original/img/St9yhpQaE30Xf_0gDCCvukNUPm4=/0x0/filters:format(jpeg)/pic34862.jpg",
+   "thumb": "https://cf.geekdo-images.com/Q7k0QIzVp251txP9-TJxsw__small/img/A0Y0Jc7NHbPTnQqjoeeaxQRzOeo=/fit-in/200x150/filters:strip_icc()/pic34862.jpg",
+   "query": "id:8394",
+   "at": "2026-11-30T05:12:49.481Z",
+   "alias": "8394"
   }
  },
- "updatedAt": "2026-11-30T05:10:34.171Z"
+ "updatedAt": "2026-11-30T05:12:49.482Z"
 }
