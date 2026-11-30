@@ -685,7 +685,13 @@
   {
    "name": "スカウト",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/291453"
+   "bgg": "https://boardgamegeek.com/boardgame/291453",
+   "maker": "Oink Games",
+   "dims": [
+    11,
+    6.5,
+    2.3
+   ]
   },
   {
    "name": "ラブレター",
@@ -868,7 +874,8 @@
   {
    "name": "ライアーズダイス（playte）",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/45"
+   "bgg": "https://boardgamegeek.com/boardgame/45",
+   "maker": "Playte"
   },
   {
    "name": "バッファローチェス",
@@ -938,117 +945,226 @@
   {
    "name": "ダイイングメッセージ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/418855"
+   "bgg": "https://boardgamegeek.com/boardgame/418855",
+   "maker": "Oink Games"
   },
   {
    "name": "ペチケ",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/443982"
+   "bgg": "https://boardgamegeek.com/boardgame/443982",
+   "dims": [
+    11,
+    6.5,
+    3.7
+   ]
   },
   {
    "name": "ウナギかヘビか",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/443829"
+   "bgg": "https://boardgamegeek.com/boardgame/443829",
+   "dims": [
+    11,
+    6.5,
+    3.7
+   ]
   },
   {
    "name": "ベネチアのおみやげ",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/427865"
+   "bgg": "https://boardgamegeek.com/boardgame/427865",
+   "dims": [
+    11,
+    6.5,
+    3.6
+   ]
   },
   {
    "name": "ゆくカバくるカバ",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/423270"
+   "bgg": "https://boardgamegeek.com/boardgame/423270",
+   "dims": [
+    11,
+    6.5,
+    3.6
+   ]
   },
   {
    "name": "ヒュードロドロップ",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/405537"
+   "bgg": "https://boardgamegeek.com/boardgame/405537",
+   "dims": [
+    11,
+    6.5,
+    4
+   ]
   },
   {
    "name": "いかだの５人",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/405538"
+   "bgg": "https://boardgamegeek.com/boardgame/405538",
+   "dims": [
+    11,
+    6.5,
+    3.3
+   ]
   },
   {
    "name": "クジラオルカ",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/388413"
+   "bgg": "https://boardgamegeek.com/boardgame/388413",
+   "dims": [
+    11,
+    6.5,
+    3.8
+   ]
   },
   {
    "name": "テキパキもぎもぎ",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/372433"
+   "bgg": "https://boardgamegeek.com/boardgame/372433",
+   "maker": "Oink Games",
+   "dims": [
+    11,
+    6.5,
+    3.8
+   ]
   },
   {
    "name": "タウンロクロク",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/361212"
+   "bgg": "https://boardgamegeek.com/boardgame/361212",
+   "dims": [
+    11,
+    6.5,
+    3.7
+   ]
   },
   {
    "name": "タイガー＆ドラゴン",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/349992"
+   "bgg": "https://boardgamegeek.com/boardgame/349992",
+   "maker": "Oink Games"
   },
   {
    "name": "すりかえダイヤ",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/352234"
+   "bgg": "https://boardgamegeek.com/boardgame/352234",
+   "dims": [
+    11,
+    6.5,
+    3.5
+   ]
   },
   {
    "name": "月面探険 宇宙兄弟スペシャルエディション",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/330403"
+   "bgg": "https://boardgamegeek.com/boardgame/330403",
+   "dims": [
+    11,
+    6.5,
+    3.2
+   ]
   },
   {
    "name": "ドコジャン",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/330401"
+   "bgg": "https://boardgamegeek.com/boardgame/330401",
+   "dims": [
+    11,
+    6.5,
+    2
+   ]
   },
   {
    "name": "藪の中 新版",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/102181"
+   "bgg": "https://boardgamegeek.com/boardgame/102181",
+   "dims": [
+    11,
+    6.5,
+    2
+   ]
   },
   {
    "name": "ヘイヨー",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/324467"
+   "bgg": "https://boardgamegeek.com/boardgame/324467",
+   "dims": [
+    11,
+    6.5,
+    3.5
+   ]
   },
   {
    "name": "ドリアン",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/307963"
+   "bgg": "https://boardgamegeek.com/boardgame/307963",
+   "dims": [
+    11,
+    6.5,
+    3.8
+   ]
   },
   {
    "name": "忍者猫足の隠密大作戦",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/311457"
+   "bgg": "https://boardgamegeek.com/boardgame/311457",
+   "dims": [
+    11,
+    6.5,
+    4
+   ]
   },
   {
    "name": "インサイダーゲーム ブラック",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/307997"
+   "bgg": "https://boardgamegeek.com/boardgame/307997",
+   "maker": "Oink Games",
+   "dims": [
+    11,
+    6.5,
+    3.5
+   ]
   },
   {
    "name": "ファフニル",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/294233"
+   "bgg": "https://boardgamegeek.com/boardgame/294233",
+   "dims": [
+    11,
+    6.5,
+    3.4
+   ]
   },
   {
    "name": "ナインタイルパニック",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/279869"
+   "bgg": "https://boardgamegeek.com/boardgame/279869",
+   "dims": [
+    11,
+    6.5,
+    5.1
+   ]
   },
   {
    "name": "デュアルクラッシュ・ポーカー",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/274635"
+   "bgg": "https://boardgamegeek.com/boardgame/274635",
+   "dims": [
+    11,
+    6.5,
+    2
+   ]
   },
   {
    "name": "がんめんマン",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/267945"
+   "bgg": "https://boardgamegeek.com/boardgame/267945",
+   "dims": [
+    11,
+    6.5,
+    3.5
+   ]
   },
   {
    "name": "トリックと怪人",
@@ -1058,84 +1174,164 @@
   {
    "name": "ボイド",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/255739"
+   "bgg": "https://boardgamegeek.com/boardgame/255739",
+   "dims": [
+    11,
+    6.5,
+    3.5
+   ]
   },
   {
    "name": "フロッサムファイト",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/256478"
+   "bgg": "https://boardgamegeek.com/boardgame/256478",
+   "dims": [
+    11,
+    6.5,
+    3.6
+   ]
   },
   {
    "name": "トマトマト",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/256479"
+   "bgg": "https://boardgamegeek.com/boardgame/256479",
+   "dims": [
+    11,
+    6.5,
+    3.6
+   ]
   },
   {
    "name": "ふくろと金貨",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/251622"
+   "bgg": "https://boardgamegeek.com/boardgame/251622",
+   "dims": [
+    11,
+    6.5,
+    5.6
+   ]
   },
   {
    "name": "ゾーゲン",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/249289"
+   "bgg": "https://boardgamegeek.com/boardgame/249289",
+   "dims": [
+    11,
+    6.5,
+    3.5
+   ]
   },
   {
    "name": "トロイカ",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/240822"
+   "bgg": "https://boardgamegeek.com/boardgame/240822",
+   "dims": [
+    11,
+    6.5,
+    3.8
+   ]
   },
   {
    "name": "ダンジョンオブマンダムエイト",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/227110"
+   "bgg": "https://boardgamegeek.com/boardgame/227110",
+   "dims": [
+    11,
+    6.5,
+    3.5
+   ]
   },
   {
    "name": "マスクメン",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/159581"
+   "bgg": "https://boardgamegeek.com/boardgame/159581",
+   "dims": [
+    11,
+    6.5,
+    4
+   ]
   },
   {
    "name": "注文の多すぎるゲーム カフェ",
    "from": "オインク一覧 11/27（実物でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/361214"
+   "bgg": "https://boardgamegeek.com/boardgame/361214",
+   "dims": [
+    11,
+    6.5,
+    3.5
+   ]
   },
   {
    "name": "スタータップス",
    "from": "オインク一覧 11/27（実物でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/223770"
+   "bgg": "https://boardgamegeek.com/boardgame/223770",
+   "dims": [
+    11,
+    6.5,
+    3.4
+   ]
   },
   {
    "name": "死ぬまでにピラミッド",
    "from": "オインク一覧 11/27（実物でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/215469"
+   "bgg": "https://boardgamegeek.com/boardgame/215469",
+   "dims": [
+    11,
+    6.5,
+    2.5
+   ]
   },
   {
    "name": "インサイダーゲーム",
    "from": "オインク一覧 11/27（実物でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/206051"
+   "bgg": "https://boardgamegeek.com/boardgame/206051",
+   "dims": [
+    11,
+    6.5,
+    3.5
+   ]
   },
   {
    "name": "カブラン",
    "from": "オインク一覧 11/27（実物でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/402310"
+   "bgg": "https://boardgamegeek.com/boardgame/402310",
+   "dims": [
+    11,
+    6.5,
+    3.5
+   ]
   },
   {
    "name": "オインクゲームズ キャッチフレーズカルタ",
    "from": "オインク一覧 11/27（実物でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/446828"
+   "bgg": "https://boardgamegeek.com/boardgame/446828",
+   "dims": [
+    11,
+    6.5,
+    3
+   ]
   },
   {
    "name": "海底探険",
    "from": "オインク一覧 11/27（実物でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/169654"
+   "bgg": "https://boardgamegeek.com/boardgame/169654",
+   "dims": [
+    11,
+    6.5,
+    3.5
+   ]
   },
   {
    "name": "海底探険 拡張ダイス",
    "parent": "海底探険",
    "includes": "ダイス・ダイストレイ",
    "from": "オインク一覧 11/27（実物でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgameexpansion/349150"
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/349150",
+   "dims": [
+    11,
+    6.5,
+    2.1
+   ]
   },
   {
    "name": "ル・アーヴル",
@@ -1765,15 +1961,9 @@
    "parent": "ドミニオン",
    "includes": "日本語版",
    "img": "https://cf.geekdo-images.com/GJUMI44g7-wksSuDiV9YDw__original/img/c_B7elkNWw6jduwzhjNNnF8qot0=/0x0/filters:format(jpeg)/pic7096664.jpg"
-  },
-  {
-   "name": "ドミニオン 拡張：収穫祭＆ギルド 第二版",
-   "from": "ひよこの杜 11/30",
-   "bgg": "https://boardgamegeek.com/boardgame/415317",
-   "flags": [
-    "hiyoko"
-   ],
-   "parent": "ドミニオン"
   }
+ ],
+ "remove": [
+  "ドミニオン 拡張：収穫祭＆ギルド 第二版"
  ]
 }
