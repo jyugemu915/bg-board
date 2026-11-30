@@ -3778,7 +3778,177 @@
    "query": "id:8394",
    "at": "2026-11-30T05:12:49.481Z",
    "alias": "8394"
+  },
+  "ザッツノットアハットインコグニート": {
+   "label": "ザッツ・ノット・ア・ハット インコグニート",
+   "id": "435930",
+   "name": "That&#039;s Not a Hat: Incognito",
+   "image": "https://cf.geekdo-images.com/8tNZCjC7gsgBzXedBd1mQw__original/img/srtYkOv7H7VuG8oo7fdBFeaBzyM=/0x0/filters:format(jpeg)/pic8684355.jpg",
+   "thumb": "https://cf.geekdo-images.com/8tNZCjC7gsgBzXedBd1mQw__small/img/bqthma41z4Sprc6upaD4N_djpPY=/fit-in/200x150/filters:strip_icc()/pic8684355.jpg",
+   "query": "id:435930",
+   "at": "2026-11-30T06:38:05.461Z",
+   "alias": "435930"
+  },
+  "ドミニオン拡張陰謀": {
+   "label": "ドミニオン 拡張：陰謀",
+   "id": "40834",
+   "name": "Dominion: Intrigue",
+   "image": "https://cf.geekdo-images.com/OGOmpi0GgwOwH2y28QgkuA__original/img/VHMKsFZvoK2KKGZiLyoKZb_YhNQ=/0x0/filters:format(jpeg)/pic460011.jpg",
+   "thumb": "https://cf.geekdo-images.com/OGOmpi0GgwOwH2y28QgkuA__small/img/jnSHqOXWLN3PfdpCtnfjf44oTsA=/fit-in/200x150/filters:strip_icc()/pic460011.jpg",
+   "query": "id:40834",
+   "at": "2026-11-30T06:38:08.068Z",
+   "alias": "40834"
+  },
+  "ドミニオン拡張海辺": {
+   "label": "ドミニオン 拡張：海辺",
+   "id": "51811",
+   "name": "Dominion: Seaside",
+   "image": "https://cf.geekdo-images.com/n1_bOankhLYghTFscRAG8A__original/img/Ubjei_-JstZdPfaj542hkxeoHDk=/0x0/filters:format(jpeg)/pic543471.jpg",
+   "thumb": "https://cf.geekdo-images.com/n1_bOankhLYghTFscRAG8A__small/img/0MteLi-LAm8AwqbIzj_GD7gmRS4=/fit-in/200x150/filters:strip_icc()/pic543471.jpg",
+   "query": "id:51811",
+   "at": "2026-11-30T06:38:10.823Z",
+   "alias": "51811"
+  },
+  "ドミニオン拡張錬金術": {
+   "label": "ドミニオン 拡張：錬金術",
+   "id": "66098",
+   "name": "Dominion: Alchemy",
+   "image": "https://cf.geekdo-images.com/mwz6KkKz5F_NtmGtZKTwxQ__original/img/a_GfPrwPUN4Zm9CkcskwOyS_T48=/0x0/filters:format(jpeg)/pic698779.jpg",
+   "thumb": "https://cf.geekdo-images.com/mwz6KkKz5F_NtmGtZKTwxQ__small/img/UaQDZw9glX1m9dyOr27OkpMjWX8=/fit-in/200x150/filters:strip_icc()/pic698779.jpg",
+   "query": "id:66098",
+   "at": "2026-11-30T06:38:13.410Z",
+   "alias": "66098"
+  },
+  "ドミニオン拡張繁栄": {
+   "label": "ドミニオン 拡張：繁栄",
+   "id": "66690",
+   "name": "Dominion: Prosperity",
+   "image": "https://cf.geekdo-images.com/fEawLvevkxPv9AQ3mSiwVQ__original/img/NhQI64z4i8MpZZyHPKiHVvbcKaA=/0x0/filters:format(jpeg)/pic1747320.jpg",
+   "thumb": "https://cf.geekdo-images.com/fEawLvevkxPv9AQ3mSiwVQ__small/img/sjhU3XIXbxzrphkW5UGP2ZMuNMU=/fit-in/200x150/filters:strip_icc()/pic1747320.jpg",
+   "query": "id:66690",
+   "at": "2026-11-30T06:38:16.076Z",
+   "alias": "66690"
+  },
+  "ドミニオン拡張収穫祭": {
+   "label": "ドミニオン 拡張：収穫祭",
+   "id": "90850",
+   "name": "Dominion: Cornucopia",
+   "image": "https://cf.geekdo-images.com/RDizhr6N-fuEZiPLGMMCqA__original/img/WOyQvSKWc5g9vTYe0HjWuexpOKM=/0x0/filters:format(jpeg)/pic950200.jpg",
+   "thumb": "https://cf.geekdo-images.com/RDizhr6N-fuEZiPLGMMCqA__small/img/NRRQyHOnCrRSuV50xXxEhh15_R0=/fit-in/200x150/filters:strip_icc()/pic950200.jpg",
+   "query": "id:90850",
+   "at": "2026-11-30T06:38:18.833Z",
+   "alias": "90850"
+  },
+  "ドミニオン拡張異郷": {
+   "label": "ドミニオン 拡張：異郷",
+   "id": "104557",
+   "name": "Dominion: Hinterlands",
+   "image": "https://cf.geekdo-images.com/J6mcvuL1AbP3n5B-hqH3ng__original/img/_N6Lvbxqi6Oqkw_DfHezDOtwjDI=/0x0/filters:format(jpeg)/pic1077695.jpg",
+   "thumb": "https://cf.geekdo-images.com/J6mcvuL1AbP3n5B-hqH3ng__small/img/Ti_hqI1AdEMzsCHHW3xVVB3PEz0=/fit-in/200x150/filters:strip_icc()/pic1077695.jpg",
+   "query": "id:104557",
+   "at": "2026-11-30T06:38:21.433Z",
+   "alias": "104557"
+  },
+  "ドミニオン拡張暗黒時代": {
+   "label": "ドミニオン 拡張：暗黒時代",
+   "id": "125403",
+   "name": "Dominion: Dark Ages",
+   "image": "https://cf.geekdo-images.com/ewZazg5StWU8_kOWh0dqNg__original/img/Wpa9TgLvV1cd_7EcEsTXKRwmgbk=/0x0/filters:format(jpeg)/pic1321190.jpg",
+   "thumb": "https://cf.geekdo-images.com/ewZazg5StWU8_kOWh0dqNg__small/img/f1aeKCQ6FA8h2nT2nbbe9acMlO8=/fit-in/200x150/filters:strip_icc()/pic1321190.jpg",
+   "query": "id:125403",
+   "at": "2026-11-30T06:38:24.041Z",
+   "alias": "125403"
+  },
+  "ドミニオン拡張ギルド": {
+   "label": "ドミニオン 拡張：ギルド",
+   "id": "137166",
+   "name": "Dominion: Guilds",
+   "image": "https://cf.geekdo-images.com/kHg6k8Y72deaQjOW1y2U0A__original/img/lvkMYheh1lq4_2zO-15_jJSQyhU=/0x0/filters:format(jpeg)/pic1646917.jpg",
+   "thumb": "https://cf.geekdo-images.com/kHg6k8Y72deaQjOW1y2U0A__small/img/Ii0TCbqL6YYFiW4D1oZml1uORBg=/fit-in/200x150/filters:strip_icc()/pic1646917.jpg",
+   "query": "id:137166",
+   "at": "2026-11-30T06:38:26.635Z",
+   "alias": "137166"
+  },
+  "ドミニオン拡張冒険": {
+   "label": "ドミニオン 拡張：冒険",
+   "id": "171915",
+   "name": "Dominion: Adventures",
+   "image": "https://cf.geekdo-images.com/BZPtZPNjkHKA_wEGe5iTYQ__original/img/vSHlkBQIQZLaeZ7EKAqsEtZsIWY=/0x0/filters:format(jpeg)/pic2374911.jpg",
+   "thumb": "https://cf.geekdo-images.com/BZPtZPNjkHKA_wEGe5iTYQ__small/img/0VwWVsDU9S6NrFnbXNyiT_2U8yo=/fit-in/200x150/filters:strip_icc()/pic2374911.jpg",
+   "query": "id:171915",
+   "at": "2026-11-30T06:38:29.229Z",
+   "alias": "171915"
+  },
+  "ドミニオン拡張帝国": {
+   "label": "ドミニオン 拡張：帝国",
+   "id": "192951",
+   "name": "Dominion: Empires",
+   "image": "https://cf.geekdo-images.com/JPUvgHftSAmqocl9zq5stA__original/img/O7TxK5Euj-f2Zfbp6mUmGR9mgMo=/0x0/filters:format(jpeg)/pic2868179.jpg",
+   "thumb": "https://cf.geekdo-images.com/JPUvgHftSAmqocl9zq5stA__small/img/Hivv3FLtgMIXoA7T6rQD5cdamrM=/fit-in/200x150/filters:strip_icc()/pic2868179.jpg",
+   "query": "id:192951",
+   "at": "2026-11-30T06:38:31.953Z",
+   "alias": "192951"
+  },
+  "ドミニオン拡張夜想曲": {
+   "label": "ドミニオン 拡張：夜想曲",
+   "id": "232452",
+   "name": "Dominion: Nocturne",
+   "image": "https://cf.geekdo-images.com/V7tSsQGq_ADFByx5dvTb7w__original/img/dEy2iWdPpzCUu57XMWK4oxCgi2g=/0x0/filters:format(jpeg)/pic3677538.jpg",
+   "thumb": "https://cf.geekdo-images.com/V7tSsQGq_ADFByx5dvTb7w__small/img/x_S9T5ktKnDfH4sJG7FUlkz3o-M=/fit-in/200x150/filters:strip_icc()/pic3677538.jpg",
+   "query": "id:232452",
+   "at": "2026-11-30T06:38:34.746Z",
+   "alias": "232452"
+  },
+  "ドミニオン拡張ルネサンス": {
+   "label": "ドミニオン 拡張：ルネサンス",
+   "id": "257673",
+   "name": "Dominion: Renaissance",
+   "image": "https://cf.geekdo-images.com/A8eKS09rQjkuuKHtzPmVhA__original/img/kuDm8id1XPxAKTK_oWf-0j2kwQc=/0x0/filters:format(jpeg)/pic4250088.jpg",
+   "thumb": "https://cf.geekdo-images.com/A8eKS09rQjkuuKHtzPmVhA__small/img/b7mi_GATaLtDx3j53bBq6zH3c4k=/fit-in/200x150/filters:strip_icc()/pic4250088.jpg",
+   "query": "id:257673",
+   "at": "2026-11-30T06:38:37.475Z",
+   "alias": "257673"
+  },
+  "ドミニオン拡張移動動物園": {
+   "label": "ドミニオン 拡張：移動動物園",
+   "id": "298055",
+   "name": "Dominion: Menagerie",
+   "image": "https://cf.geekdo-images.com/H2DMvSKMNxUMi45QHmLn2A__original/img/E7tJzKLCZOwwJt2GirbKmqt5QFc=/0x0/filters:format(jpeg)/pic5153393.jpg",
+   "thumb": "https://cf.geekdo-images.com/H2DMvSKMNxUMi45QHmLn2A__small/img/lF9QNIzgtRDA0FKmcrXhQTJ2Kbo=/fit-in/200x150/filters:strip_icc()/pic5153393.jpg",
+   "query": "id:298055",
+   "at": "2026-11-30T06:38:40.076Z",
+   "alias": "298055"
+  },
+  "ドミニオン拡張同盟": {
+   "label": "ドミニオン 拡張：同盟",
+   "id": "347307",
+   "name": "Dominion: Allies",
+   "image": "https://cf.geekdo-images.com/ciPd3-T7ejgAY4gWzsxUqQ__original/img/OVz0g7KbVgvuPJtn9694Cn2vTuU=/0x0/filters:format(jpeg)/pic6399550.jpg",
+   "thumb": "https://cf.geekdo-images.com/ciPd3-T7ejgAY4gWzsxUqQ__small/img/3SB6I_ELSpVGar-3-bh1y2sTabw=/fit-in/200x150/filters:strip_icc()/pic6399550.jpg",
+   "query": "id:347307",
+   "at": "2026-11-30T06:38:42.775Z",
+   "alias": "347307"
+  },
+  "ドミニオン拡張略奪": {
+   "label": "ドミニオン 拡張：略奪",
+   "id": "369536",
+   "name": "Dominion: Plunder",
+   "image": "https://cf.geekdo-images.com/ttjcFg6m2ISBXDxJisf8TQ__original/img/DtwPWPIy2cd4AoZ6K6KbjuNI1Jk=/0x0/filters:format(jpeg)/pic7035290.jpg",
+   "thumb": "https://cf.geekdo-images.com/ttjcFg6m2ISBXDxJisf8TQ__small/img/gSJPPRFqf32aV4q9CLz-LmddW9U=/fit-in/200x150/filters:strip_icc()/pic7035290.jpg",
+   "query": "id:369536",
+   "at": "2026-11-30T06:38:45.404Z",
+   "alias": "369536"
+  },
+  "ドミニオン拡張旭日": {
+   "label": "ドミニオン 拡張：旭日",
+   "id": "420298",
+   "name": "Dominion: Rising Sun",
+   "image": "https://cf.geekdo-images.com/IQoL9PHuCjYfU4xZ9xVu_A__original/img/qHBKVFtZeIVCQhDp86ZEIAzo91E=/0x0/filters:format(jpeg)/pic8184091.jpg",
+   "thumb": "https://cf.geekdo-images.com/IQoL9PHuCjYfU4xZ9xVu_A__small/img/-bsfI3vGfFduu7k4d1vgQ5Dlm2k=/fit-in/200x150/filters:strip_icc()/pic8184091.jpg",
+   "query": "id:420298",
+   "at": "2026-11-30T06:38:47.986Z",
+   "alias": "420298"
   }
  },
- "updatedAt": "2026-11-30T06:36:33.744Z"
+ "updatedAt": "2026-11-30T06:38:47.987Z"
 }
