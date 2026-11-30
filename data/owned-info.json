@@ -44787,6 +44787,113 @@
    ],
    "at": "2026-11-27T13:09:02.036Z"
   },
+  "468799": {
+   "v": 4,
+   "id": "468799",
+   "type": "boardgame",
+   "best": "4",
+   "rec": "3〜5",
+   "minTime": 40,
+   "maxTime": 60,
+   "age": 8,
+   "rating": 7.29,
+   "weight": 1.8,
+   "rank": 9542,
+   "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Trick-taking"
+   ],
+   "categories": [
+    "Animals",
+    "Card Game",
+    "Nautical"
+   ],
+   "designers": [
+    "Friedemann Friese"
+   ],
+   "artists": [
+    "Maren Rache"
+   ],
+   "publishers": [
+    "2F-Spiele",
+    "Rio Grande Games",
+    "Matagot",
+    "SUNNY BIRD",
+    "TLAMA games"
+   ],
+   "families": [],
+   "desc": "\"This is like Fishing, but completely different.\" - Ordinary seaman Ronald after the first game\n\nAs in Fishing, your caught cards score points, then you use them to try to catch even more — but blowfish, two trump colors, and new buoys create a fresh game experience.\n\nIn Fishing 2, you try to catch as many tricks as possible in 8 rounds because each card you catch is worth 1 point. You use your caught cards as bait for the next round — but if you did not catch enough tricks to do so, you first fill your hand with fresh cards from the ocean stack.\n\nYou win Fishing 2 by scoring the most points. How many fresh cards will you need to succeed?\n\nFishing 2 is a standalone game, not an expansion for Fishing!\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [],
+   "en": "Fishing 2",
+   "ja": "フィッシェン 2",
+   "minp": 3,
+   "maxp": 5,
+   "time": 60,
+   "year": 2026,
+   "thumb": "https://cf.geekdo-images.com/jHmHDca5EQ0Mhqmj_fOUPw__small/img/LgVdRB3crghe0uRR7XeJ1IZ3o6s=/fit-in/200x150/filters:strip_icc()/pic9527782.png",
+   "image": "https://cf.geekdo-images.com/jHmHDca5EQ0Mhqmj_fOUPw__original/img/C_gCGRZxph0bhmrL2sFEUmDsQjQ=/0x0/filters:format(png)/pic9527782.png",
+   "box": [
+    12.1,
+    9.4,
+    2.8
+   ],
+   "versions": [
+    {
+     "id": "798297",
+     "name": "Japanese edition",
+     "year": 2026,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/gcX3cxm1Ma8QgVvBdrrOIA__small/img/bHB5YFMjrjlb-iXdLeThYTlEGP8=/fit-in/200x150/filters:strip_icc()/pic9527783.png",
+     "image": "https://cf.geekdo-images.com/gcX3cxm1Ma8QgVvBdrrOIA__original/img/giodfBRnvoQ3V5AvRLDQblj0LO4=/0x0/filters:format(png)/pic9527783.png",
+     "size": [
+      12.1,
+      9.4,
+      2.8
+     ]
+    },
+    {
+     "id": "798194",
+     "name": "English edition",
+     "year": 2026,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/jHmHDca5EQ0Mhqmj_fOUPw__small/img/LgVdRB3crghe0uRR7XeJ1IZ3o6s=/fit-in/200x150/filters:strip_icc()/pic9527782.png",
+     "image": "https://cf.geekdo-images.com/jHmHDca5EQ0Mhqmj_fOUPw__original/img/C_gCGRZxph0bhmrL2sFEUmDsQjQ=/0x0/filters:format(png)/pic9527782.png",
+     "size": [
+      12.1,
+      9.4,
+      2.8
+     ]
+    },
+    {
+     "id": "798291",
+     "name": "English/German edition",
+     "year": 2026,
+     "lang": "English・German",
+     "thumb": "https://cf.geekdo-images.com/FgEJQVJzScGEXCpj9pvMPg__small/img/1UdO8Ggv974huxKA-reBOFITDFs=/fit-in/200x150/filters:strip_icc()/pic9527778.png",
+     "image": "https://cf.geekdo-images.com/FgEJQVJzScGEXCpj9pvMPg__original/img/SsswiSgBe_eBaN8dZnt3bvArpsw=/0x0/filters:format(png)/pic9527778.png",
+     "size": [
+      12.1,
+      9.4,
+      2.8
+     ]
+    },
+    {
+     "id": "798293",
+     "name": "French edition",
+     "year": 2026,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/rOCaijffoOAPtl4QnZZzSg__small/img/lC6MMGINNsFrB20ypRcXxBPdFAs=/fit-in/200x150/filters:strip_icc()/pic9527781.png",
+     "image": "https://cf.geekdo-images.com/rOCaijffoOAPtl4QnZZzSg__original/img/DTI5o9DPRr-R9iR_C3t3NSokhjc=/0x0/filters:format(png)/pic9527781.png",
+     "size": [
+      12.1,
+      9.4,
+      2.8
+     ]
+    }
+   ],
+   "at": "2026-11-30T01:19:40.116Z"
+  },
   "469351": {
    "v": 4,
    "id": "469351",
@@ -44933,7 +45040,7 @@
    "at": "2026-11-27T13:09:29.707Z"
   }
  },
- "updatedAt": "2026-11-29T22:07:09.649Z",
+ "updatedAt": "2026-11-30T01:19:44.273Z",
  "exps": {
   "453": {
    "id": "453",
@@ -58949,6 +59056,32 @@
        "w": 44,
        "h": 67,
        "n": 25,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "468799": {
+   "at": "2026-11-30T01:19:42.771Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "Boat, Fisher, Playing, Round, Scoreboard, and This Is Trump cards",
+       "w": 56,
+       "h": 87,
+       "n": 114,
+       "note": ""
+      },
+      {
+       "name": "Reference sheets",
+       "w": 80,
+       "h": 110,
+       "n": 5,
        "note": ""
       }
      ]
