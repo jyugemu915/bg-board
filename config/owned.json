@@ -1719,7 +1719,8 @@
     "hiyoko"
    ],
    "parent": "ドミニオン",
-   "includes": "日本語版"
+   "includes": "日本語版",
+   "img": "https://cf.geekdo-images.com/BR7Xn6yXEK7-YYqkHxCBgg__original/img/3VOZgB9fAHuyDHEuF4H7-fhAQvU=/0x0/filters:format(png)/pic7119234.png"
   },
   {
    "name": "ドミニオン 拡張：陰謀 第二版",
@@ -1729,7 +1730,8 @@
     "hiyoko"
    ],
    "parent": "ドミニオン",
-   "includes": "日本語版"
+   "includes": "日本語版",
+   "img": "https://cf.geekdo-images.com/fvDzOuSy1LfakZcThqzrLw__original/img/aGXauXBLmwZl7Kg4x9J6uuM8kEU=/0x0/filters:format(jpeg)/pic7219668.jpg"
   },
   {
    "name": "ドミニオン 拡張：海辺 第二版",
@@ -1739,7 +1741,8 @@
     "hiyoko"
    ],
    "parent": "ドミニオン",
-   "includes": "日本語版"
+   "includes": "日本語版",
+   "img": "https://cf.geekdo-images.com/tmtKZWyG-i5k05rxdKwOKA__original/img/xn28vWLR_ejHBX2jiCqc_6syqa0=/0x0/filters:format(jpeg)/pic7078517.jpg"
   },
   {
    "name": "ドミニオン 拡張：繁栄 第二版",
@@ -1749,7 +1752,8 @@
     "hiyoko"
    ],
    "parent": "ドミニオン",
-   "includes": "日本語版"
+   "includes": "日本語版",
+   "img": "https://cf.geekdo-images.com/oeVNkt7cXJhb3Q9LK-YGiw__original/img/7vDU1wpEHBmk1plNXL0XkVIoXf0=/0x0/filters:format(jpeg)/pic7301160.jpg"
   },
   {
    "name": "ドミニオン 拡張：異郷 第二版",
@@ -1759,7 +1763,8 @@
     "hiyoko"
    ],
    "parent": "ドミニオン",
-   "includes": "日本語版"
+   "includes": "日本語版",
+   "img": "https://cf.geekdo-images.com/GJUMI44g7-wksSuDiV9YDw__original/img/c_B7elkNWw6jduwzhjNNnF8qot0=/0x0/filters:format(jpeg)/pic7096664.jpg"
   },
   {
    "name": "ドミニオン 拡張：収穫祭＆ギルド 第二版",
@@ -1768,8 +1773,7 @@
    "flags": [
     "hiyoko"
    ],
-   "parent": "ドミニオン",
-   "includes": "日本語版"
+   "parent": "ドミニオン"
   }
  ]
 }
