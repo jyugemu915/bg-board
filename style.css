@@ -358,3 +358,18 @@ form.sform select[name=sid]{flex:1;min-width:0;font:inherit;font-size:14px;paddi
 .omosaic .tflags{transform:none}
 .omosaic .pnarrow .tflags .tflag,.tgroup .gexp .tflags .tflag{width:15px;height:15px;font-size:9px}
 .tgroup .gexp .tflags{top:2px;left:2px}
+/* 整列（11/30）：大中小の見出し → メーカーのかたまり → 実際の大きさの比で下そろえ */
+.oalign{display:block}
+.asec{margin:4px 0 14px}
+.asec h3{font-size:13px;margin:0 0 6px;color:var(--dark);display:flex;gap:6px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:3px}
+.asec h3 span,.amkl span{color:var(--muted);font-weight:normal;font-size:11px}
+.amks{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:flex-end}
+.amk{background:#ebe5d8;border-radius:6px;padding:4px 6px 6px;max-width:100%}
+.amkl{font-size:10.5px;color:#6d6555;margin-bottom:4px;display:flex;gap:4px;align-items:baseline;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.abx{display:flex;flex-wrap:wrap;gap:4px;align-items:flex-end}
+.abox{position:relative;border:0;padding:0;background:#e2dccd;border-radius:2px;overflow:hidden;box-shadow:0 1px 2px #00000030;flex:none}
+.abox img{display:block;width:100%;height:100%;object-fit:fill}
+.abox .tname{display:flex;align-items:center;justify-content:center;width:100%;height:100%;font-size:8px;line-height:1.15;padding:2px;overflow:hidden;text-align:center}
+.abox.nodim{outline:1.5px dashed #a89878;outline-offset:-1.5px}
+.abox .tflags{top:2px;left:2px}
+.abox .tflags .tflag{width:14px;height:14px;font-size:8px}

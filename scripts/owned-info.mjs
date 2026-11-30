@@ -5,10 +5,10 @@ import { readFile, writeFile } from "node:fs/promises";
 
 const TOKEN = process.env.BGG_TOKEN;
 if (!TOKEN) { console.log("BGG_TOKEN が未設定のためスキップ"); process.exit(0); }
-const MAX = 70;              // 1回の実行で取得する件数
+const MAX = 300;             // 1回の実行で取得する件数（11/30：全件取り直しのため 70→300）
 const REFRESH_DAYS = 60;     // 取り直すまでの日数
 const MAX_VERSIONS = 24;     // 箱絵の候補として残す版の数
-const SCHEMA = 4;            // 取得項目を増やしたら上げる（全件取り直し）。4：箱の寸法（box・版ごとの size）
+const SCHEMA = 5;            // 取得項目を増やしたら上げる（全件取り直し）。4：箱の寸法（box・版ごとの size）。5：版ごとの出版社 pub・メーカー maker（11/30 整列表示用）
 const EXP_BATCHES = 15;      // 拡張の簡易情報：1回の実行で取る束の数（1束20件）
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const dec1 = (s = "") => s.replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
@@ -51,7 +51,11 @@ async function info(id) {
     id: vid, name: attr(v, "name", "primary"), year: +attr(v, "yearpublished") || null,
     lang: [...v.matchAll(/<link type="language"[^>]*value="([^"]*)"/g)].map((m) => dec(m[1])).join("・"),
     thumb: text(v, "thumbnail"), image: text(v, "image"), size: dims(v),
+    pub: [...v.matchAll(/<link type="boardgamepublisher"[^>]*value="([^"]*)"/g)].map((m) => dec(m[1])).filter((x) => !/^\((Unknown|Self-Published|Public Domain)\)$/.test(x)),
   }));
+  // メーカー（整列表示用）：日本語版の出版社 → いちばん古い版の出版社 → 本体の出版社の先頭
+  const jaPub = versions.find((v) => /Japanese/.test(v.lang) && v.pub.length)?.pub[0];
+  const oldPub = [...versions].filter((v) => v.pub.length).sort((a, b) => (a.year || 9999) - (b.year || 9999))[0]?.pub[0];
   // 箱の寸法：日本語版に寸法があればそれ、なければ寸法のある版の面積の中央値
   const sized = versions.filter((v) => v.size);
   const ja = sized.find((v) => /Japanese/.test(v.lang));
@@ -81,7 +85,8 @@ async function info(id) {
     en: attr(main, "name", "primary"), ja: alts.find((n) => /[぀-ヿ]/.test(n)) || "",
     minp: +attr(main, "minplayers") || null, maxp: +attr(main, "maxplayers") || null,
     time: +attr(main, "playingtime") || null, year: +attr(main, "yearpublished") || null,
-    thumb: text(main, "thumbnail"), image: text(main, "image"), box, versions: picked, at: new Date().toISOString(),
+    thumb: text(main, "thumbnail"), image: text(main, "image"), box, versions: picked,
+    maker: jaPub || oldPub || links("boardgamepublisher").map((m) => dec(m[2])).find((x) => !/^\(/.test(x)) || "", at: new Date().toISOString(),
   };
 }
 

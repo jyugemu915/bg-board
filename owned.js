@@ -52,6 +52,12 @@ function boxSize(g) {
   const auto = cm ? (L < 17 ? "S" : L < 29 ? "M" : "L") : "M";
   return { t: g.box || auto, auto, cm, manual: !!g.box };
 }
+// メーカー（整列表示用）：手動・config（g.maker）→ 編集で選んだ版の出版社 → 日本語版の出版社（owned-info の maker）
+function makerOf(g) {
+  if (g.maker) return g.maker;
+  const i = oinfo(g), v = g.img && (i?.versions || []).find((x) => x.thumb === g.img && x.pub?.length);
+  return v?.pub[0] || i?.maker || "";
+}
 const boxLabel = (t) => BOXES.find((x) => x[0] === t)?.[1] || "";
 const cmText = (cm) => cm ? `${cm[0]}×${cm[1]}${cm[2] ? `×${cm[2]}` : ""}cm` : "";
 
@@ -233,7 +239,7 @@ function buildOwnedPage(root) {
     </div>
     <div class="obar"><span id="oHits" class="muted"></span><button id="oClear" class="chip ghost" hidden>条件をクリア</button><span style="flex:1"></span>
       <select id="oSort">${SORTS.map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select>
-      <div class="seg sm" id="oView"><button data-v="mosaic" title="モザイク：列に分けず、すきまなく敷き詰める">▩</button><button data-v="pack" title="列ごとに詰めて表示">▦</button><button data-v="shelf" title="棚">棚</button><button data-v="list" title="リスト">☰</button></div></div>
+      <div class="seg sm" id="oView"><button data-v="mosaic" title="モザイク：列に分けず、すきまなく敷き詰める">▩</button><button data-v="pack" title="列ごとに詰めて表示">▦</button><button data-v="align" title="整列：箱の大きさごと・同じメーカーを近くに、実際の大きさの比で並べる（形がそろっているか確かめる）">整列</button><button data-v="shelf" title="棚">棚</button><button data-v="list" title="リスト">☰</button></div></div>
     <div class="obar2"><span class="ogrp" id="gNm"><span class="flbl">表記</span><div class="seg sm" id="oNm">${[["both", "両方"], ["ja", "日本語"], ["en", "English"]].map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></span>
       <span class="ogrp" id="gBox"><span class="flbl">箱</span><div class="seg sm" id="oBox"><button data-v="size" title="大箱・中箱・小箱で大きさを変える">大中小</button><button data-v="real" title="箱の実際の大きさ（長い辺）に比例">実寸</button><button data-v="same">そろえる</button></div></span>
       <span class="ogrp" id="gMeta"><span class="flbl">下</span><div class="seg sm" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></span>
@@ -348,7 +354,7 @@ function drawOwned() {
   const on = (id, v) => $(id).querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.v === String(v)));
   on("oPl", OS.players); on("oTime", OS.time); on("oWt", OS.weight); on("oFlag", OS.flag); on("oView", OS.view); on("oNm", nameMode); on("oBox", OS.boxes); on("oMeta", OS.meta); on("oExp", OS.exps);
   // モザイクは名前も人数・時間も出さないので、表記・下の切り替えは隠す。リストは箱の大きさを使わない
-  $("gNm").hidden = $("gMeta").hidden = OS.view === "mosaic"; $("gBox").hidden = OS.view === "list"; $("gExp").hidden = OS.view !== "mosaic";
+  $("gNm").hidden = $("gMeta").hidden = OS.view === "mosaic" || OS.view === "align"; $("gBox").hidden = OS.view === "list" || OS.view === "align"; $("gExp").hidden = OS.view !== "mosaic";
   $("oBest").checked = OS.best; $("oBest").disabled = !OS.players; $("oSort").value = OS.sort;
   // カテゴリー・メカニクスの候補（多い順）
   const count = (f) => { const m = new Map(); for (const g of bases) for (const x of f(oinfo(g)) || []) m.set(x, (m.get(x) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1]); };
@@ -366,11 +372,12 @@ function drawOwned() {
   $("oHits").textContent = active ? `${rows.length} 件` : "";
   $("oClear").hidden = !active;
   const list = $("oList");
-  list.className = ({ pack: "opack", shelf: "ogrid", mosaic: "omosaic" }[OS.view] || "olist") + (OS.meta === "off" && OS.view !== "list" ? " nometa" : "");
+  list.className = ({ pack: "opack", shelf: "ogrid", mosaic: "omosaic", align: "oalign" }[OS.view] || "olist") + (OS.meta === "off" && OS.view !== "list" ? " nometa" : "");
   list.style.gap = ""; list.style.gridTemplateColumns = ""; list.style.gridAutoRows = "";
   list.innerHTML = rows.length ? "" : `<div class="empty">${active ? "条件に合うゲームがありません。" : "まだ登録がありません。「＋ 追加」から登録するか、棚の写真をチャットで送ってください。"}</div>`;
   const shown = rows.slice(0, OS.n);
-  if (OS.view === "pack" && shown.length) packLayout(list, shown.map(tile));
+  if (OS.view === "align" && shown.length) alignLayout(list, shown);
+  else if (OS.view === "pack" && shown.length) packLayout(list, shown.map(tile));
   else if (OS.view === "mosaic" && shown.length) mosaicLayout(list, shown.map((r) => OS.exps !== "badge" && r.kids.length ? groupTile(r) : tile(r)));
   else for (const r of shown) list.appendChild(OS.view === "list" ? listRow(r) : tile(r));
   if (rows.length > OS.n) {
@@ -437,8 +444,48 @@ function packLayout(list, tiles) {
   list.querySelectorAll(".pcol").forEach((c) => c.remove());
   list.prepend(...cols);
 }
+// 整列：大箱・中箱・小箱の見出しごとに、同じメーカーをひとかたまりにして、箱を実際の大きさの比（cm）で下そろえに並べる。
+// 拡張も1つの箱として並べる。寸法がない箱は点線の枠（長い辺 24cm 扱い）。目的：同じシリーズ・メーカーの箱の形がそろっているか確かめる
+function alignLayout(list, rows) {
+  const { kids } = ownedGroups();
+  const items = [];
+  for (const r of rows) { items.push(r.g); for (const k of kids.get(r.g) || []) items.push(k); }
+  const w = list.clientWidth || 360;
+  const SEC = [["L", "大箱", w / 105], ["M", "中箱", w / 75], ["S", "小箱", w / 55]]; // 1cm あたりの px（大箱30cm≒画面の3割弱）
+  for (const [t, label, pxcm] of SEC) {
+    const gs = items.filter((g) => boxSize(g).t === t);
+    if (!gs.length) continue;
+    const byMk = new Map();
+    for (const g of gs) { const m = makerOf(g) || "メーカー不明"; if (!byMk.has(m)) byMk.set(m, []); byMk.get(m).push(g); }
+    const mks = [...byMk].sort((a, b) => (a[0] === "メーカー不明") - (b[0] === "メーカー不明") || b[1].length - a[1].length || a[0].localeCompare(b[0]));
+    const sec = document.createElement("section");
+    sec.className = "asec";
+    sec.innerHTML = `<h3>${label}<span>${gs.length}</span></h3><div class="amks"></div>`;
+    const wrap = sec.lastElementChild;
+    for (const [m, arr] of mks) {
+      const face = (g) => { const cm = boxSize(g).cm, r = aspectOf(ownedImg(g)); if (!cm) return { w: r > 1 ? 24 / r : 24, h: r > 1 ? 24 : 24 * r, none: true }; const L = Math.max(cm[0], cm[1]), S = Math.min(cm[0], cm[1]); return r > 1.04 ? { w: S, h: L } : r < 0.96 ? { w: L, h: S } : { w: L, h: S }; };
+      arr.sort((a, b) => { const A = face(a), B = face(b); return B.h - A.h || B.w - A.w || ownedTitle(a).main.localeCompare(ownedTitle(b).main); });
+      const c = document.createElement("div");
+      c.className = "amk";
+      c.innerHTML = `<div class="amkl">${esc(m)}<span>${arr.length}</span></div><div class="abx"></div>`;
+      const bx = c.lastElementChild;
+      for (const g of arr) {
+        const f = face(g), img = ownedImg(g), b = document.createElement("button");
+        b.className = "abox" + (f.none ? " nodim" : "");
+        b.style.width = (f.w * pxcm).toFixed(1) + "px"; b.style.height = (f.h * pxcm).toFixed(1) + "px";
+        b.title = ownedTitle(g).main + (boxSize(g).cm ? `（${cmText(boxSize(g).cm)}）` : "（寸法なし）");
+        b.innerHTML = img ? `<img src="${esc(img)}" alt="" loading="lazy" onload="noteAspect(this)">` : `<span class="tname">${esc(ownedTitle(g).main)}</span>`;
+        if (g.flags?.length) b.insertAdjacentHTML("beforeend", `<div class="tflags">${flagIcons(g)}</div>`);
+        b.onclick = () => openSheet(g);
+        bx.appendChild(b);
+      }
+      wrap.appendChild(c);
+    }
+    list.appendChild(sec);
+  }
+}
 let packTimer = 0;
-const repack = () => { clearTimeout(packTimer); packTimer = setTimeout(() => { const l = document.querySelector("#oList.opack"), m = document.querySelector("#oList.omosaic"); if (l) packLayout(l); if (m) mosaicLayout(m); }, 120); };
+const repack = () => { clearTimeout(packTimer); packTimer = setTimeout(() => { const l = document.querySelector("#oList.opack"), m = document.querySelector("#oList.omosaic"); if (l) packLayout(l); if (m) mosaicLayout(m); if (document.querySelector("#oList.oalign")) drawOwned(); }, 120); };
 // モザイク：細かいマス目（約12px）に、箱の大きさと縦横比に合わせて何マス分かを決め、上から空いている所へ詰める（並ぶ順は多少前後する）。
 // 箱絵は切り取らない（マス目に丸めた分だけ、最大1〜2割ほど縦横比を伸び縮みさせて全体を表示）。
 // 詰め方：①各箱は「元の大きさ・少し小さく・少し大きく」などの候補のうち、より上に入るものを選ぶ ②残った穴は、隣の箱を広げて埋める
@@ -782,6 +829,7 @@ function editPanel(g) {
     <label>メモ（名前の後ろに表示）<input name="includes" value="${esc(g.includes || "")}" placeholder="例：拡張入り・スリーブ済み"></label>
     <label>登録元<input name="from" value="${esc(g.from || "")}" placeholder="例：写真 11/26"></label>
     <label>BGGのURL<input name="bgg" value="${esc(g.bgg || "")}" inputmode="url" placeholder="https://boardgamegeek.com/boardgame/…"></label>
+    <label>メーカー（整列表示のまとまり。空なら自動：${esc(makerOf({ ...g, maker: "" }) || "不明")}）<input name="maker" value="${esc(g.maker || "")}" placeholder="例：Oink Games"></label>
     <label>ボードゲーマのURL（BGGにないとき）<input name="bodoge" value="${esc(g.bodoge || "")}" inputmode="url" placeholder="https://bodoge.hoobby.net/games/…"></label>
     <div class="lbl">箱絵${choices.length ? "（タップで選択）" : ""}</div>
     <div class="arts">${choices.map((c) => `<button type="button" class="art${pick === c.thumb || (!pick && c.label === "BGG標準") ? " on" : ""}" data-t="${esc(c.thumb)}" style="background-image:url('${esc(c.thumb)}')"><span>${esc(c.label)}</span></button>`).join("")}
@@ -807,9 +855,9 @@ function editPanel(g) {
       g.name = f.name.trim();
       for (const x of owned) if (x.parent && norm(x.parent) === norm(oldName)) x.parent = g.name;   // 拡張の紐づけも付け替え
     }
-    for (const k of ["nameEn", "players", "parent", "includes", "bgg", "bodoge", "from"]) {
+    for (const k of ["nameEn", "players", "parent", "includes", "bgg", "bodoge", "from", "maker"]) {
       const v = f[k].trim();
-      if (v !== (g[k] || "")) { if (v) g[k] = v; else delete g[k]; if (["parent", "includes", "bgg", "bodoge"].includes(k)) edited.add(k); }
+      if (v !== (g[k] || "")) { if (v) g[k] = v; else delete g[k]; if (["parent", "includes", "bgg", "bodoge", "maker"].includes(k)) edited.add(k); }
     }
     if (f.box !== (g.box || "")) { if (f.box) g.box = f.box; else delete g.box; }
     const flags = FLAGS.map(([k]) => k).filter((k) => f["flag_" + k]);
