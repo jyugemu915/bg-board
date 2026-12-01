@@ -802,7 +802,7 @@ function expBlock(g, base, i) {
     r.className = "xrow";
     r.innerHTML = `<div class="thumb" ${x.thumb ? `style="background-image:url('${esc(hq(x.thumb))}')"` : ""}>${x.thumb ? "" : "🧩"}</div>
       <a class="rt" href="https://boardgamegeek.com/boardgameexpansion/${e.id}" target="_blank" rel="noopener"><div class="t">${esc(e.name)}</div><div class="s">${x.year ? x.year + "年" : ""}</div></a>
-      ${have ? `<span class="tag">所持</span>` : `<button class="addx">＋所持</button>`}`;
+      ${have ? `<span class="tag">所持</span>` : `${isBigBox(base) ? `<button class="addx" data-in="1" title="この箱の中に入っている">＋中身</button>` : ""}<button class="addx">＋所持</button>`}`;
     p.appendChild(r);
     if (OS.link === e.id) {
       const c = document.createElement("div");
@@ -816,7 +816,7 @@ function expBlock(g, base, i) {
       c.querySelector("[data-new]").onclick = () => addExp(e, base);
       p.appendChild(c);
     }
-    r.querySelector(".addx")?.addEventListener("click", () => { if (kidsNoId.length) { OS.link = OS.link === e.id ? null : e.id; drawSheet(); } else addExp(e, base); });
+    r.querySelectorAll(".addx").forEach((b) => b.addEventListener("click", () => { if (b.dataset.in) return addExp(e, base, true); if (kidsNoId.length) { OS.link = OS.link === e.id ? null : e.id; drawSheet(); } else addExp(e, base); }));
   }
   if (exps.length > OS.expN) {
     const m = document.createElement("button");
@@ -826,8 +826,10 @@ function expBlock(g, base, i) {
   }
   return p;
 }
-function addExp(e, base) {
-  owned.unshift({ name: e.name, nameEn: e.name, key: norm(e.name), bgg: `https://boardgamegeek.com/boardgameexpansion/${e.id}`, parent: base.name, from: "拡張一覧から追加", added: new Date().toISOString() });
+// ビッグボックス・アニバーサリーボックスなど（中に基本や拡張がまとめて入っている箱）：BGGの拡張一覧に「＋中身」を出す
+const isBigBox = (g) => g.bigbox ?? /ビッグボックス|アニバーサリー|メガボックス|big ?box|mega ?box|anniversary/i.test(`${g.name} ${g.includes || ""}`);
+function addExp(e, base, inbox = false) {
+  owned.unshift({ name: e.name, nameEn: e.name, key: norm(e.name), bgg: `https://boardgamegeek.com/boardgameexpansion/${e.id}`, parent: base.name, ...(inbox ? { inbox: true } : {}), from: "拡張一覧から追加", added: new Date().toISOString() });
   ownedGone.delete(norm(e.name)); store.set("bgb.ownedgone.v1", [...ownedGone]); OS.link = null; saveOwned();
 }
 
@@ -851,6 +853,7 @@ function editPanel(g) {
     <label>箱の寸法 cm（BGGの寸法が実物と違うとき。例：11×6.5×3.5。空ならBGG）<input name="dims" value="${esc(g.dims ? g.dims.join("×") : "")}" placeholder="${esc((oinfo(g)?.box || []).join("×"))}" inputmode="decimal"></label>
     <label>箱の大きさ（大中小の表示用）<select name="box"><option value="">自動（${(({ auto, cm }) => boxLabel(auto) + (cm ? `・BGG ${cmText(cm)}` : "・寸法なし"))(boxSize({ ...g, box: "" }))}）</option>${BOXES.map(([k, l]) => `<option value="${k}"${g.box === k ? " selected" : ""}>${l}</option>`).join("")}</select></label>
     <div class="lbl">状態</div><div class="flagck">${FLAGS.map(([k, l, ic]) => `<label><input type="checkbox" name="flag_${k}"${(g.flags || []).includes(k) ? " checked" : ""}>${ic}${l}</label>`).join("")}</div>
+    ${g.parent ? `<label><input type="checkbox" name="inbox"${g.inbox ? " checked" : ""}>箱の中身（ビッグボックスなどの中に入っている。整列には出さない）</label>` : ""}
     ${g.parent ? `<label><input type="checkbox" name="standalone"${isStandalone(g) ? " checked" : ""}>独立拡張（単体でも遊べる。まとまりで本体と同じ大きさ）</label>` : ""}
     <label>メモ（名前の後ろに表示）<input name="includes" value="${esc(g.includes || "")}" placeholder="例：拡張入り・スリーブ済み"></label>
     <label>登録元<input name="from" value="${esc(g.from || "")}" placeholder="例：写真 11/26"></label>
@@ -886,6 +889,7 @@ function editPanel(g) {
       if (v !== (g[k] || "")) { if (v) g[k] = v; else delete g[k]; if (["parent", "includes", "bgg", "bodoge", "maker"].includes(k)) edited.add(k); }
     }
     if (f.box !== (g.box || "")) { if (f.box) g.box = f.box; else delete g.box; }
+    if (g.parent && !!f.inbox !== !!g.inbox) { if (f.inbox) g.inbox = true; else g.inbox = false; edited.add("inbox"); }
     if (g.parent && !!f.standalone !== isStandalone(g)) { g.standalone = !!f.standalone; edited.add("standalone"); }
     { const d = String(f.dims || "").split(/[×xX*＊,\s]+/).map((x) => parseFloat(x.replace(/[^\d.]/g, ""))).filter((x) => x > 0); if (d.length >= 2) { g.dims = d.slice(0, 3); edited.add("dims"); } else if (g.dims && !f.dims) { delete g.dims; edited.add("dims"); } }
     const flags = FLAGS.map(([k]) => k).filter((k) => f["flag_" + k]);
