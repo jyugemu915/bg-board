@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T14:09:14.582Z",
+ "updatedAt": "2026-12-01T22:57:59.043Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -1923,7 +1923,7 @@
    "url": "https://bluefinch.base.shop/items/165128806",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/aee5ecfc27291eddb263dd8a22499121.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "5,500円",
-   "status": "sale",
+   "status": "sold",
    "firstSeen": null,
    "saleAt": null,
    "date": null,
@@ -2740,8 +2740,8 @@
   },
   "https://bluefinch.base.shop/items/165128806": {
    "firstSeen": null,
-   "status": "sale",
-   "since": "2026-12-01T11:31:32.457Z",
+   "status": "sold",
+   "since": "2026-12-01T22:57:59.043Z",
    "saleAt": null
   },
   "https://bluefinch.base.shop/items/165130642": {
@@ -3412,8 +3412,8 @@
   },
   "https://boardgamegeekstore.com/products/forbidden-sky-ledge-extender": {
    "firstSeen": "2026-05-06T21:11:45.000Z",
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-12-01T22:57:59.043Z",
    "saleAt": null
   },
   "https://boardgamegeekstore.com/products/the-pursuit-of-happiness-perform-magic-promo-card": {
