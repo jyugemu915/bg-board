@@ -17,6 +17,6 @@ jobs:
           curl -sL -o en.png "https://cf.geekdo-images.com/W2tjP1jqFwDxLmkytqonMw__original/img/8a6MdZ0KsFNngQ7HZXii1hM6kYY=/0x0/filters:format(png)/pic8119090.png"
           ls -la
       - run: |
-          for f in out/*.png; do convert "$f" -resize 300x300 "${f%.png}.jpg"; done
+          true
           git config user.name bot; git config user.email bot@x
-          git checkout --orphan tmp-img; git rm -rq --cached .; git add out/*.jpg; git commit -qm img; git push -f origin tmp-img
+          git checkout --orphan tmp-img; git rm -rq --cached .; git add -f out/*.png; git commit -qm img; git push -f origin tmp-img
