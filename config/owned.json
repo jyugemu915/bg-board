@@ -2057,6 +2057,18 @@
    "bgg": "https://boardgamegeek.com/boardgame/273473",
    "parent": "テラフォーミングマーズ",
    "inbox": true
+  },
+  {
+   "name": "ビヨンド・ザ・サン",
+   "from": "チャット 12/1",
+   "bgg": "https://boardgamegeek.com/boardgame/317985"
+  },
+  {
+   "name": "ファラウェイ",
+   "from": "チャット 12/1",
+   "bgg": "https://boardgamegeek.com/boardgame/385761",
+   "includes": "限定 青の箱",
+   "img": "https://cf.geekdo-images.com/Z-JYHpkqCmTqhUILwXy4SQ__original/img/TM7ycBCOuMpJLFSTlyUVarUezGw=/0x0/filters:format(png)/pic7570099.png"
   }
  ],
  "remove": [
