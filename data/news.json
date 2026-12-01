@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T22:24:22.881Z",
+ "updatedAt": "2026-12-01T05:24:47.363Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -136,7 +136,7 @@
    "url": "https://boardgamegeekstore.com/products/carcassonne-4-seasons-the-winter",
    "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/CC_4J_Winter.png?v=1791502117",
    "price": "$8.00",
-   "status": "sale",
+   "status": "sold",
    "firstSeen": "2026-10-09T15:42:34.000Z",
    "saleAt": "2026-11-27T22:14:16.414Z",
    "restock": true,
@@ -2892,8 +2892,8 @@
   },
   "https://boardgamegeekstore.com/products/carcassonne-4-seasons-the-winter": {
    "firstSeen": "2026-10-09T15:42:34.000Z",
-   "status": "sale",
-   "since": "2026-11-27T22:14:16.414Z",
+   "status": "sold",
+   "since": "2026-12-01T05:24:47.363Z",
    "saleAt": "2026-11-27T22:14:16.414Z"
   },
   "https://boardgamegeekstore.com/products/top-shelf-gamer-deluxe-token-bundle-compatible-with-robinson-crusoe": {
@@ -10228,22 +10228,22 @@
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
   "https://tgiw.info/2026/11/greenwoodj.html": {
-   "failedAt": "2026-11-30T04:39:58.661Z"
+   "failedAt": "2026-12-01T05:24:47.363Z"
   },
   "https://tgiw.info/2026/11/tsukuba-bg-fair2026.html": {
-   "failedAt": "2026-11-30T04:39:58.661Z"
+   "failedAt": "2026-12-01T05:24:47.363Z"
   },
   "https://tgiw.info/2026/11/kakurega-festa-2nd.html": {
-   "failedAt": "2026-11-30T04:39:58.661Z"
+   "failedAt": "2026-12-01T05:24:47.363Z"
   },
   "https://tgiw.info/2026/11/ghosts-way-home.html": {
-   "failedAt": "2026-11-30T04:39:58.661Z"
+   "failedAt": "2026-12-01T05:24:47.363Z"
   },
   "https://tgiw.info/2026/11/qorkj.html": {
    "failedAt": "2026-11-30T13:42:52.399Z"
   },
   "https://tgiw.info/2026/11/usogirai.html": {
-   "failedAt": "2026-11-30T04:39:58.661Z"
+   "failedAt": "2026-12-01T05:24:47.363Z"
   },
   "https://tgiw.info/2026/11/miamsj.html": {
    "failedAt": "2026-11-30T13:42:52.399Z"
@@ -10252,10 +10252,10 @@
    "failedAt": "2026-11-30T10:41:56.591Z"
   },
   "https://tgiw.info/2026/11/the-travels-of-isabella-lucy-bird.html": {
-   "failedAt": "2026-11-30T04:39:58.661Z"
+   "failedAt": "2026-12-01T05:24:47.363Z"
   },
   "https://tgiw.info/2026/11/island-of-one-hundred-choices.html": {
-   "failedAt": "2026-11-30T01:19:05.224Z"
+   "failedAt": "2026-12-01T05:24:47.363Z"
   }
  }
 }
