@@ -1,9 +1,11 @@
 name: probe
 on: workflow_dispatch
+permissions: { contents: write }
 jobs:
   p:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - run: |
           mkdir out; cd out
           for p in 7570099 7570100 7570101 7570102 7797462 8119090; do :; done
@@ -14,5 +16,7 @@ jobs:
           curl -sL -o pan.png "https://cf.geekdo-images.com/AfI1FOG6228k62G-0IqNuw__original/img/1vAjciHJoxNpUF-VM0HOVqhGrxo=/0x0/filters:format(png)/pic7797462.png"
           curl -sL -o en.png "https://cf.geekdo-images.com/W2tjP1jqFwDxLmkytqonMw__original/img/8a6MdZ0KsFNngQ7HZXii1hM6kYY=/0x0/filters:format(png)/pic8119090.png"
           ls -la
-      - uses: actions/upload-artifact@v4
-        with: { name: imgs, path: out }
+      - run: |
+          for f in out/*.png; do convert "$f" -resize 300x300 "${f%.png}.jpg"; done
+          git config user.name bot; git config user.email bot@x
+          git checkout --orphan tmp-img; git rm -rq --cached .; git add out/*.jpg; git commit -qm img; git push -f origin tmp-img
