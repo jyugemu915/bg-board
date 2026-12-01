@@ -4087,7 +4087,27 @@
    "query": "id:167791",
    "at": "2026-12-01T06:35:30.620Z",
    "alias": "167791"
+  },
+  "ビヨンドザサン": {
+   "label": "ビヨンド・ザ・サン",
+   "id": "317985",
+   "name": "Beyond the Sun",
+   "image": "https://cf.geekdo-images.com/BfEHqHQAvZLbRX7y7e9TWg__original/img/h2NEwLqn5mNkcEfMdP_8oMWa9KE=/0x0/filters:format(jpeg)/pic5617866.jpg",
+   "thumb": "https://cf.geekdo-images.com/BfEHqHQAvZLbRX7y7e9TWg__small/img/6rZLxebQyTXasbAPddxpdE1LVls=/fit-in/200x150/filters:strip_icc()/pic5617866.jpg",
+   "query": "id:317985",
+   "at": "2026-12-01T14:09:49.865Z",
+   "alias": "317985"
+  },
+  "ファラウェイ": {
+   "label": "ファラウェイ",
+   "id": "385761",
+   "name": "Faraway",
+   "image": "https://cf.geekdo-images.com/u1cwi9BWSKsPxSkVO0BzbA__original/img/jTY6_PRF6FrUgInfMajzobVy0S8=/0x0/filters:format(png)/pic7570101.png",
+   "thumb": "https://cf.geekdo-images.com/u1cwi9BWSKsPxSkVO0BzbA__small/img/5G45GN8CE7pq38fJMMocmPtV4_U=/fit-in/200x150/filters:strip_icc()/pic7570101.png",
+   "query": "id:385761",
+   "at": "2026-12-01T14:09:52.476Z",
+   "alias": "385761"
   }
  },
- "updatedAt": "2026-12-01T14:05:10.233Z"
+ "updatedAt": "2026-12-01T14:09:52.477Z"
 }

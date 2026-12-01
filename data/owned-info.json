@@ -42143,6 +42143,209 @@
    ],
    "at": "2026-11-27T05:29:19.441Z"
   },
+  "317985": {
+   "v": 5,
+   "id": "317985",
+   "type": "boardgame",
+   "best": "3",
+   "rec": "2〜4",
+   "minTime": 60,
+   "maxTime": 120,
+   "age": 14,
+   "rating": 7.86,
+   "weight": 3.16,
+   "rank": 115,
+   "mechanics": [
+    "Area Majority / Influence",
+    "Contracts",
+    "End Game Bonuses",
+    "Events",
+    "Income",
+    "Point to Point Movement",
+    "Tech Trees / Tech Tracks",
+    "Worker Placement"
+   ],
+   "categories": [
+    "Civilization",
+    "Science Fiction",
+    "Space Exploration"
+   ],
+   "designers": [
+    "Dennis K. Chan"
+   ],
+   "artists": [
+    "Franz Vohwinkel"
+   ],
+   "publishers": [
+    "Rio Grande Games",
+    "CrowD Games",
+    "Ghenos Games",
+    "Hobby Japan",
+    "Maldito Games",
+    "Mandoo Games",
+    "Matagot",
+    "Rebel Sp. z o.o.",
+    "Strohmann Games"
+   ],
+   "families": [
+    "Components: Control Boards",
+    "Components: Dice with Icons",
+    "Mechanism: Tableau Building"
+   ],
+   "desc": "Beyond the Sun is a space civilization game in which players collectively decide the technological progress of humankind at the dawn of the Spacefaring Era, while competing against each other to be the leading faction in economic development, science, and galactic influence.\n\nThe game is played over a variable number of rounds until a number of game-end achievements are collectively claimed by the players. The winner is the faction with the most victory points, which are obtained by researching technologies, improving their economy, controlling and colonizing systems, and completing various achievements and events throughout the game.\n\nOn a turn, a player moves their action pawn to an empty action space, then takes that action. They then conduct their production phase, either producing ore, growing their population, or trading one of those resources for another. Finally, they can claim up to one achievement, if possible.\n\nAs players take actions, they research new technologies that come in four levels. Each technology is one of four types (scientific, economic, military, commercial), and higher-level technologies must match one of the types of tech that lead into it. Thus, players create their own technology tree in each game, using these actions to increase their military strength, to jump to different habitable exoplanetary systems, to colonize those systems, to boost their resource production, to develop android tech that allows growth without population, and more.",
+   "expansions": [
+    {
+     "id": "378291",
+     "name": "Beyond the Sun: Leaders of the New Dawn"
+    },
+    {
+     "id": "337306",
+     "name": "Beyond the Sun: Sagittarius A and Beta Colony Promo Cards"
+    }
+   ],
+   "bases": [],
+   "en": "Beyond the Sun",
+   "ja": "ビヨンド・ザ・サン",
+   "minp": 2,
+   "maxp": 4,
+   "time": 120,
+   "year": 2020,
+   "thumb": "https://cf.geekdo-images.com/BfEHqHQAvZLbRX7y7e9TWg__small/img/6rZLxebQyTXasbAPddxpdE1LVls=/fit-in/200x150/filters:strip_icc()/pic5617866.jpg",
+   "image": "https://cf.geekdo-images.com/BfEHqHQAvZLbRX7y7e9TWg__original/img/h2NEwLqn5mNkcEfMdP_8oMWa9KE=/0x0/filters:format(jpeg)/pic5617866.jpg",
+   "box": [
+    37,
+    27.5,
+    6
+   ],
+   "versions": [
+    {
+     "id": "612573",
+     "name": "Japanese edition",
+     "year": 2022,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/hFMSusydEyHwk63hpNp2yA__small/img/P7zcScip3_VT3-gaoenkeTFXJT8=/fit-in/200x150/filters:strip_icc()/pic7078554.jpg",
+     "image": "https://cf.geekdo-images.com/hFMSusydEyHwk63hpNp2yA__original/img/8WFAO72NhG2d25h4R7lgAXZqXY8=/0x0/filters:format(jpeg)/pic7078554.jpg",
+     "size": [
+      37,
+      27.5,
+      6
+     ],
+     "pub": [
+      "Hobby Japan",
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "680414",
+     "name": "Korean edition",
+     "year": 2023,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/RH7crDYZ7Xep-F9zLeGZDA__small/img/oEfGwbPcTItDlyyV6ekugdyQvos=/fit-in/200x150/filters:strip_icc()/pic7450916.png",
+     "image": "https://cf.geekdo-images.com/RH7crDYZ7Xep-F9zLeGZDA__original/img/uTGkMTu4rnDHWyinP5gAA1lligg=/0x0/filters:format(png)/pic7450916.png",
+     "size": null,
+     "pub": [
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "657838",
+     "name": "Polish edition",
+     "year": 2023,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/WKn_jNHcSoZ3kqstN2XFUg__small/img/hBw-RhoTecgKXbvgo4pnhIkT6c4=/fit-in/200x150/filters:strip_icc()/pic7723104.jpg",
+     "image": "https://cf.geekdo-images.com/WKn_jNHcSoZ3kqstN2XFUg__original/img/pr33x3Ppq9lxckoahlSbit2z8DA=/0x0/filters:format(jpeg)/pic7723104.jpg",
+     "size": null,
+     "pub": [
+      "Rebel Sp. z o.o.",
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "694573",
+     "name": "Simplified Chinese edition",
+     "year": 2023,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/2611jT3TirY_0se5XxOoAg__small/img/TwBJ3Aek2He4Mpdupz2MSiEJ9dA=/fit-in/200x150/filters:strip_icc()/pic8229662.png",
+     "image": "https://cf.geekdo-images.com/2611jT3TirY_0se5XxOoAg__original/img/TUS-Fx5qEXurKaw5Phf9BMq3BRQ=/0x0/filters:format(png)/pic8229662.png",
+     "size": null,
+     "pub": [
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "595783",
+     "name": "Italian edition",
+     "year": 2022,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/YHF0c2PnKpJ8z-v3BDRf5A__small/img/6fZrsPO7eHT7CNv4vPsbsximhoA=/fit-in/200x150/filters:strip_icc()/pic6625770.jpg",
+     "image": "https://cf.geekdo-images.com/YHF0c2PnKpJ8z-v3BDRf5A__original/img/QOfNbySk2RW1kJoraMSGvxWWJL8=/0x0/filters:format(jpeg)/pic6625770.jpg",
+     "size": null,
+     "pub": [
+      "Ghenos Games",
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "582351",
+     "name": "Russian edition",
+     "year": 2022,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/ACre0NQLl62bES_yWp83CQ__small/img/_woVkzINEdSWsHI_k5NrMAQFdDw=/fit-in/200x150/filters:strip_icc()/pic8639267.jpg",
+     "image": "https://cf.geekdo-images.com/ACre0NQLl62bES_yWp83CQ__original/img/3nCDzTqZ_mXBrEk7EwZL-PIlnOY=/0x0/filters:format(jpeg)/pic8639267.jpg",
+     "size": [
+      37,
+      27,
+      5.8
+     ],
+     "pub": [
+      "CrowD Games",
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "570404",
+     "name": "Spanish edition",
+     "year": 2022,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/RJq3FqLOBViK-BEeyp7-RA__small/img/HVUdgrkfMveeBlxhFh0Q_ZaBJAs=/fit-in/200x150/filters:strip_icc()/pic6607141.jpg",
+     "image": "https://cf.geekdo-images.com/RJq3FqLOBViK-BEeyp7-RA__original/img/1gOn1Lw2KRAtgLGErqLtUPBXIJs=/0x0/filters:format(jpeg)/pic6607141.jpg",
+     "size": null,
+     "pub": [
+      "Maldito Games"
+     ]
+    },
+    {
+     "id": "560781",
+     "name": "English edition, second printing",
+     "year": 2021,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/BfEHqHQAvZLbRX7y7e9TWg__small/img/6rZLxebQyTXasbAPddxpdE1LVls=/fit-in/200x150/filters:strip_icc()/pic5617866.jpg",
+     "image": "https://cf.geekdo-images.com/BfEHqHQAvZLbRX7y7e9TWg__original/img/h2NEwLqn5mNkcEfMdP_8oMWa9KE=/0x0/filters:format(jpeg)/pic5617866.jpg",
+     "size": [
+      37.1,
+      27.2,
+      5.6
+     ],
+     "pub": [
+      "Rio Grande Games"
+     ]
+    },
+    {
+     "id": "547398",
+     "name": "German edition",
+     "year": 2021,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/OHlGYv6tD8oax9yoOPcbUQ__small/img/HOUTc3mVH3XSZzMS1fPz-Tyge-w=/fit-in/200x150/filters:strip_icc()/pic6265887.jpg",
+     "image": "https://cf.geekdo-images.com/OHlGYv6tD8oax9yoOPcbUQ__original/img/sJAdkn7p7HWzg87g2-n_63onnc8=/0x0/filters:format(jpeg)/pic6265887.jpg",
+     "size": null,
+     "pub": [
+      "Strohmann Games"
+     ]
+    }
+   ],
+   "maker": "Hobby Japan",
+   "at": "2026-12-01T14:09:52.679Z"
+  },
   "318243": {
    "v": 5,
    "id": "318243",
@@ -51754,6 +51957,465 @@
    ],
    "maker": "Hobby Japan",
    "at": "2026-11-30T05:12:57.455Z"
+  },
+  "385761": {
+   "v": 5,
+   "id": "385761",
+   "type": "boardgame",
+   "best": "3",
+   "rec": "2〜5",
+   "minTime": 25,
+   "maxTime": 25,
+   "age": 10,
+   "rating": 7.53,
+   "weight": 1.95,
+   "rank": 253,
+   "mechanics": [
+    "Constrained Bidding",
+    "End Game Bonuses",
+    "Hand Management",
+    "Open Drafting",
+    "Selection Order Bid",
+    "Set Collection",
+    "Simultaneous Action Selection",
+    "Tags"
+   ],
+   "categories": [
+    "Card Game",
+    "Fantasy",
+    "Puzzle"
+   ],
+   "designers": [
+    "Johannes Goupy",
+    "Corentin Lebrat"
+   ],
+   "artists": [
+    "Maxime Morin"
+   ],
+   "publishers": [
+    "Catch Up Games",
+    "Across the Board",
+    "Blackrock Games",
+    "BoardGamePlanet",
+    "BoardM Factory",
+    "CMON Global Limited",
+    "Da Vinci Board Game",
+    "Engames",
+    "Evrikus",
+    "GateOnGames",
+    "Hachette Boardgames Benelux",
+    "Hachette Boardgames UK"
+   ],
+   "families": [
+    "Components: Scoring pad",
+    "Game: Faraway",
+    "Mechanism: Card Line"
+   ],
+   "desc": "Welcome to Alula, a mysterious continent with ever-changing geography, shaped after the rhythm of the seasons. Beyond the Sea of Mists lies the mysterious continent of Alula. Roam across the land in search of its secrets, meet its inhabitants, and list its wonders in order to gain more fame than your opponents.\n\nThroughout a game of Faraway, you will play a row of 8 cards in front of you, from left to right. These cards represent the regions you will come across while exploring the lands. Characters on these cards will grant you victory points if you later fulfill the conditions they demand. At the end of the game, you walk back the same way, scoring cards in the opposite order you played them. There lies the heart of the gameplay. Throughout the game, the cards you play will serve both to set new objectives, and to meet the ones you played previously.\n\nEach turn, you play a card from a hand of 3. Then you pick a new card from a face-up river. As play is simultaneous in Faraway, you must take into account a clever priority system in all of your choices – being last to pick a card leaves you with fewer options and often less profitable choices for the next turns.\n\n—description from the publisher\n\nRelated Microbadges",
+   "expansions": [
+    {
+     "id": "471430",
+     "name": "Faraway: Beyond the Veil"
+    },
+    {
+     "id": "425029",
+     "name": "Faraway: People From Below"
+    },
+    {
+     "id": "451708",
+     "name": "Faraway: Under Starry Skies"
+    }
+   ],
+   "bases": [],
+   "en": "Faraway",
+   "ja": "ファラウェイ",
+   "minp": 2,
+   "maxp": 6,
+   "time": 25,
+   "year": 2023,
+   "thumb": "https://cf.geekdo-images.com/u1cwi9BWSKsPxSkVO0BzbA__small/img/5G45GN8CE7pq38fJMMocmPtV4_U=/fit-in/200x150/filters:strip_icc()/pic7570101.png",
+   "image": "https://cf.geekdo-images.com/u1cwi9BWSKsPxSkVO0BzbA__original/img/jTY6_PRF6FrUgInfMajzobVy0S8=/0x0/filters:format(png)/pic7570101.png",
+   "box": [
+    18.5,
+    13.5,
+    5
+   ],
+   "versions": [
+    {
+     "id": "786942",
+     "name": "Turkish edition",
+     "year": 2026,
+     "lang": "Turkish",
+     "thumb": "https://cf.geekdo-images.com/M3qmYi-NrIqREQ6gWIVBiA__small/img/40AhHAOwFDHmG1ohLdebQ08Zcrw=/fit-in/200x150/filters:strip_icc()/pic9332515.png",
+     "image": "https://cf.geekdo-images.com/M3qmYi-NrIqREQ6gWIVBiA__original/img/hyRdoEc3VN9gxTfUIU5N5v6UZq4=/0x0/filters:format(png)/pic9332515.png",
+     "size": null,
+     "pub": [
+      "Catch Up Games"
+     ]
+    },
+    {
+     "id": "811778",
+     "name": "English UK edition 2025",
+     "year": 2025,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/u1cwi9BWSKsPxSkVO0BzbA__small/img/5G45GN8CE7pq38fJMMocmPtV4_U=/fit-in/200x150/filters:strip_icc()/pic7570101.png",
+     "image": "https://cf.geekdo-images.com/u1cwi9BWSKsPxSkVO0BzbA__original/img/jTY6_PRF6FrUgInfMajzobVy0S8=/0x0/filters:format(png)/pic7570101.png",
+     "size": [
+      18.4,
+      13.6,
+      4.7
+     ],
+     "pub": [
+      "Catch Up Games",
+      "Hachette Boardgames UK"
+     ]
+    },
+    {
+     "id": "744425",
+     "name": "Nordic edition with Mushroom Forest cover",
+     "year": 2025,
+     "lang": "Danish・Finnish・Norwegian・Swedish",
+     "thumb": "https://cf.geekdo-images.com/OoO5W5gZPxJzLgjDj3cBhA__small/img/h-XBcjdGn9nLSAtNJQCM0Xup7qs=/fit-in/200x150/filters:strip_icc()/pic8673643.png",
+     "image": "https://cf.geekdo-images.com/OoO5W5gZPxJzLgjDj3cBhA__original/img/GQhPbVma448j5mxAO8mCCAA-Q3k=/0x0/filters:format(png)/pic8673643.png",
+     "size": null,
+     "pub": [
+      "Catch Up Games"
+     ]
+    },
+    {
+     "id": "772711",
+     "name": "Nordic edition with Rocky Desert cover",
+     "year": 2025,
+     "lang": "Danish・Finnish・Norwegian・Swedish",
+     "thumb": "https://cf.geekdo-images.com/Z-JYHpkqCmTqhUILwXy4SQ__small/img/aK5o2U1rggaLmnM8OCYtUxqm7go=/fit-in/200x150/filters:strip_icc()/pic7570099.png",
+     "image": "https://cf.geekdo-images.com/Z-JYHpkqCmTqhUILwXy4SQ__original/img/TM7ycBCOuMpJLFSTlyUVarUezGw=/0x0/filters:format(png)/pic7570099.png",
+     "size": [
+      18,
+      13,
+      4
+     ],
+     "pub": [
+      "Catch Up Games"
+     ]
+    },
+    {
+     "id": "749843",
+     "name": "Salta Pal Lao Spanish edition",
+     "year": 2025,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/NpznPFkKuZP5Q7Bhl_mfuA__small/img/2NYo8G1E67VN-xHTt38Jj744-K0=/fit-in/200x150/filters:strip_icc()/pic8749058.png",
+     "image": "https://cf.geekdo-images.com/NpznPFkKuZP5Q7Bhl_mfuA__original/img/-NYyxDQSZ_8E4IrwJ8QaXv34Q5M=/0x0/filters:format(png)/pic8749058.png",
+     "size": null,
+     "pub": [
+      "Salta Pal Lao"
+     ]
+    },
+    {
+     "id": "762538",
+     "name": "Serbian edition",
+     "year": 2025,
+     "lang": "Serbian",
+     "thumb": "https://cf.geekdo-images.com/O_gkAUug3HhSMVFZJ8Jcow__small/img/ActZZtGHGWW088XJnlmD0Fsv1To=/fit-in/200x150/filters:strip_icc()/pic8945686.jpg",
+     "image": "https://cf.geekdo-images.com/O_gkAUug3HhSMVFZJ8Jcow__original/img/UkTY8d6WRtgF4IbdMW_uMA0_q_8=/0x0/filters:format(jpeg)/pic8945686.jpg",
+     "size": null,
+     "pub": [
+      "MIPL"
+     ]
+    },
+    {
+     "id": "739865",
+     "name": "Chinese edition with Cave City cover",
+     "year": 2024,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/gT3ri0FLBddCRv1I2MeHPA__small/img/c0WmrdnEMFPC0WykdvquCYaSgSg=/fit-in/200x150/filters:strip_icc()/pic9149428.jpg",
+     "image": "https://cf.geekdo-images.com/gT3ri0FLBddCRv1I2MeHPA__original/img/8Pr_ZPIwiN-xo7AmKjFUAR8IBhg=/0x0/filters:format(jpeg)/pic9149428.jpg",
+     "size": [
+      18,
+      13,
+      4
+     ],
+     "pub": [
+      "Catch Up Games",
+      "CMON Global Limited",
+      "狗吠火車"
+     ]
+    },
+    {
+     "id": "776294",
+     "name": "Chinese edition with Endless River cover",
+     "year": 2024,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/SH_mSWY9IiUiSqictLEx7w__small/img/CWWfMjG13Gsn7IefBXyGC_qQTgM=/fit-in/200x150/filters:strip_icc()/pic9149429.jpg",
+     "image": "https://cf.geekdo-images.com/SH_mSWY9IiUiSqictLEx7w__original/img/xKJgxnH0YwNi1CaMosiPC2HKMwg=/0x0/filters:format(jpeg)/pic9149429.jpg",
+     "size": [
+      18,
+      13,
+      4
+     ],
+     "pub": [
+      "Blackrock Games",
+      "BoardGamePlanet",
+      "Catch Up Games",
+      "CMON Global Limited",
+      "狗吠火車"
+     ]
+    },
+    {
+     "id": "776383",
+     "name": "Chinese edition with Mushroom Forest cover",
+     "year": 2024,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/DoHSzSfLEwr59x8U5qp5JA__small/img/2HHtqnMohxvzIyT10gv_tnAcyaI=/fit-in/200x150/filters:strip_icc()/pic9149427.jpg",
+     "image": "https://cf.geekdo-images.com/DoHSzSfLEwr59x8U5qp5JA__original/img/RZoKy_fgwnAFWM3gYfY7ItbRafU=/0x0/filters:format(jpeg)/pic9149427.jpg",
+     "size": [
+      18,
+      13,
+      4
+     ],
+     "pub": [
+      "Blackrock Games",
+      "BoardGamePlanet",
+      "Catch Up Games",
+      "CMON Global Limited",
+      "狗吠火車"
+     ]
+    },
+    {
+     "id": "776382",
+     "name": "Chinese edition with Rocky Desert cover",
+     "year": 2024,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/z8y-i9eMyyAumys7qZMdZw__small/img/M2CEgt_eLswbwZm-E1U4XLpn4rg=/fit-in/200x150/filters:strip_icc()/pic9149430.jpg",
+     "image": "https://cf.geekdo-images.com/z8y-i9eMyyAumys7qZMdZw__original/img/UK-kb4bbvUJEs7JeLsuVVpvALpg=/0x0/filters:format(jpeg)/pic9149430.jpg",
+     "size": [
+      18,
+      13,
+      4
+     ],
+     "pub": [
+      "Blackrock Games",
+      "BoardGamePlanet",
+      "Catch Up Games",
+      "CMON Global Limited",
+      "狗吠火車"
+     ]
+    },
+    {
+     "id": "703238",
+     "name": "Czech edition",
+     "year": 2024,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/UcrAAv4Ce3BJ9RcDLAomww__small/img/TyM4e5qwYze8bMig8G175CrlxUo=/fit-in/200x150/filters:strip_icc()/pic8737038.jpg",
+     "image": "https://cf.geekdo-images.com/UcrAAv4Ce3BJ9RcDLAomww__original/img/qPQcetaBxiqsvZ18k_0QHtXTGAw=/0x0/filters:format(jpeg)/pic8737038.jpg",
+     "size": [
+      18.5,
+      13.5,
+      4.7
+     ],
+     "pub": [
+      "Catch Up Games",
+      "MINDOK"
+     ]
+    },
+    {
+     "id": "692735",
+     "name": "Dutch edition with Mushroom Forest cover",
+     "year": 2024,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/RQMj1uoIDL6RmB1YliExvg__small/img/wJui3D69sIDh5bHydUQmJ0-24Fs=/fit-in/200x150/filters:strip_icc()/pic8017458.png",
+     "image": "https://cf.geekdo-images.com/RQMj1uoIDL6RmB1YliExvg__original/img/OUf8Ry4v-FQmgISH9LQvaCUO6hk=/0x0/filters:format(png)/pic8017458.png",
+     "size": [
+      18,
+      13,
+      4
+     ],
+     "pub": [
+      "White Goblin Games"
+     ]
+    },
+    {
+     "id": "801981",
+     "name": "Dutch edition with Rocky Desert cover",
+     "year": 2024,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/JB1dVxsWtlPe9PXtjL8nVA__small/img/EBEG0-121NCL0M1lSAYYutSV-EM=/fit-in/200x150/filters:strip_icc()/pic9590241.jpg",
+     "image": "https://cf.geekdo-images.com/JB1dVxsWtlPe9PXtjL8nVA__original/img/6Mjoxs7eu2KdyE7gqsTH6zlZi9I=/0x0/filters:format(jpeg)/pic9590241.jpg",
+     "size": [
+      18.5,
+      13.5,
+      4.5
+     ],
+     "pub": [
+      "White Goblin Games"
+     ]
+    },
+    {
+     "id": "680999",
+     "name": "English edition",
+     "year": 2024,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/AfI1FOG6228k62G-0IqNuw__small/img/SkbEDOcZpLAikRnBXzL7SoAOirw=/fit-in/200x150/filters:strip_icc()/pic7797462.png",
+     "image": "https://cf.geekdo-images.com/AfI1FOG6228k62G-0IqNuw__original/img/1vAjciHJoxNpUF-VM0HOVqhGrxo=/0x0/filters:format(png)/pic7797462.png",
+     "size": [
+      18,
+      13,
+      4
+     ],
+     "pub": [
+      "Pandasaurus Games"
+     ]
+    },
+    {
+     "id": "714768",
+     "name": "German edition",
+     "year": 2024,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/9R7YBxPHOtHGwWCJXBJRUw__small/img/lxTQRHz9M7M7uHtClA5QW1HRWJo=/fit-in/200x150/filters:strip_icc()/pic8313922.jpg",
+     "image": "https://cf.geekdo-images.com/9R7YBxPHOtHGwWCJXBJRUw__original/img/m7MpD3cVkk0XktN1GjRe2wLGBO4=/0x0/filters:format(jpeg)/pic8313922.jpg",
+     "size": [
+      18.3,
+      13.4,
+      4.7
+     ],
+     "pub": [
+      "KOSMOS"
+     ]
+    },
+    {
+     "id": "721373",
+     "name": "Greek edition",
+     "year": 2024,
+     "lang": "Greek",
+     "thumb": "https://cf.geekdo-images.com/GlomEFPmkDR2OPHeN61zXg__small/img/OIk8NzjJmYqT3Cen9wCelzreeUw=/fit-in/200x150/filters:strip_icc()/pic8320430.jpg",
+     "image": "https://cf.geekdo-images.com/GlomEFPmkDR2OPHeN61zXg__original/img/_fls2q_ozh6C2SUJ3aGrr-1tmxo=/0x0/filters:format(jpeg)/pic8320430.jpg",
+     "size": null,
+     "pub": [
+      "Kaissa Chess & Games"
+     ]
+    },
+    {
+     "id": "703850",
+     "name": "Hungarian edition",
+     "year": 2024,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/zP9NRfeRIISUzxvwcGOAZQ__small/img/vsijIlGao9RWwYdhKfhNA0I3mG4=/fit-in/200x150/filters:strip_icc()/pic8789146.jpg",
+     "image": "https://cf.geekdo-images.com/zP9NRfeRIISUzxvwcGOAZQ__original/img/ZXPTDsChSkw0khN9KNsypULSn34=/0x0/filters:format(jpeg)/pic8789146.jpg",
+     "size": null,
+     "pub": [
+      "Reflexshop"
+     ]
+    },
+    {
+     "id": "723049",
+     "name": "Italian edition (Cover Arancione)",
+     "year": 2024,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/zAJkZQ2_RbGQEReT-uT2QA__small/img/A1BiEY9RXQKGUF6JvrAtlP-j41c=/fit-in/200x150/filters:strip_icc()/pic8351389.png",
+     "image": "https://cf.geekdo-images.com/zAJkZQ2_RbGQEReT-uT2QA__original/img/U3tCvuVhfFBnMn7439URtejn6l0=/0x0/filters:format(png)/pic8351389.png",
+     "size": [
+      18.5,
+      13.7,
+      4.7
+     ],
+     "pub": [
+      "GateOnGames"
+     ]
+    },
+    {
+     "id": "723051",
+     "name": "Italian edition (Cover Blu)",
+     "year": 2024,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/epv_Kztl8jG8-pmcpJXyPA__small/img/IONlMuRMzsnRLKChWz-UWuH5aQQ=/fit-in/200x150/filters:strip_icc()/pic8351390.png",
+     "image": "https://cf.geekdo-images.com/epv_Kztl8jG8-pmcpJXyPA__original/img/RA0B1pWVuqMnzRW-H9gnEyCJRAo=/0x0/filters:format(png)/pic8351390.png",
+     "size": [
+      18.5,
+      13.7,
+      4.7
+     ],
+     "pub": [
+      "GateOnGames"
+     ]
+    },
+    {
+     "id": "723050",
+     "name": "Italian edition (Cover Verde)",
+     "year": 2024,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/rTGfB_Y2jJ_y_4RjzHXCNw__small/img/ZW6CLDTKe1XG6qMCH3KlhL8r1qs=/fit-in/200x150/filters:strip_icc()/pic8351391.png",
+     "image": "https://cf.geekdo-images.com/rTGfB_Y2jJ_y_4RjzHXCNw__original/img/z1gYgIi-6qzPiVhnGs2WPA-8jv0=/0x0/filters:format(png)/pic8351391.png",
+     "size": [
+      15.8,
+      13.7,
+      4.7
+     ],
+     "pub": [
+      "GateOnGames"
+     ]
+    },
+    {
+     "id": "721753",
+     "name": "Korean edition",
+     "year": 2024,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/R9fETqBXAg4iiJHrJ-CD3Q__small/img/e2UFJK2OxwBymw18sB1Hk7x5ZhI=/fit-in/200x150/filters:strip_icc()/pic8330574.jpg",
+     "image": "https://cf.geekdo-images.com/R9fETqBXAg4iiJHrJ-CD3Q__original/img/AB7D4hWAEXXUz-p_4y8nBdj_eqM=/0x0/filters:format(jpeg)/pic8330574.jpg",
+     "size": null,
+     "pub": [
+      "BoardM Factory",
+      "Catch Up Games"
+     ]
+    },
+    {
+     "id": "695109",
+     "name": "Maldito Games Spanish edition",
+     "year": 2024,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/j73u_qG5t-J1-hh1YpOYeQ__small/img/KWSafN0spsOdNQqqiG3gqFL0plU=/fit-in/200x150/filters:strip_icc()/pic7926879.jpg",
+     "image": "https://cf.geekdo-images.com/j73u_qG5t-J1-hh1YpOYeQ__original/img/KJOGf2cP3nMjoWPgMLD94xecujw=/0x0/filters:format(jpeg)/pic7926879.jpg",
+     "size": [
+      18.5,
+      13.5,
+      4.5
+     ],
+     "pub": [
+      "Catch Up Games",
+      "Maldito Games"
+     ]
+    },
+    {
+     "id": "702711",
+     "name": "Polish edition with Cave City cover",
+     "year": 2024,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/p1iN_Y4YmMrw_lpsWI4wRQ__small/img/RQSPis2s3EHWkV8GX3EKlQdV3Tg=/fit-in/200x150/filters:strip_icc()/pic8255201.png",
+     "image": "https://cf.geekdo-images.com/p1iN_Y4YmMrw_lpsWI4wRQ__original/img/lG34l9rL61qu32Puh2XQvWkhGVo=/0x0/filters:format(png)/pic8255201.png",
+     "size": [
+      18.3,
+      13.4,
+      4.5
+     ],
+     "pub": [
+      "Catch Up Games",
+      "Lucky Duck Games"
+     ]
+    },
+    {
+     "id": "702810",
+     "name": "Polish edition with Mushroom Forest cover",
+     "year": 2024,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/tgnPj_cBwceVHM7di1EnJg__small/img/0f3TzCYZRbR3_A5ElQs63W4pxtM=/fit-in/200x150/filters:strip_icc()/pic8255202.png",
+     "image": "https://cf.geekdo-images.com/tgnPj_cBwceVHM7di1EnJg__original/img/30Ul1pY9lGhpIrQOicAQITmaIVw=/0x0/filters:format(png)/pic8255202.png",
+     "size": null,
+     "pub": [
+      "Catch Up Games",
+      "Lucky Duck Games"
+     ]
+    }
+   ],
+   "maker": "Catch Up Games",
+   "at": "2026-12-01T14:09:55.281Z"
   },
   "386896": {
    "v": 5,
@@ -61815,7 +62477,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-12-01T14:05:10.287Z",
+ "updatedAt": "2026-12-01T14:10:03.647Z",
  "exps": {
   "453": {
    "id": "453",
@@ -67457,6 +68119,16 @@
    "time": 120,
    "at": "2026-11-26T14:06:15.261Z"
   },
+  "337306": {
+   "id": "337306",
+   "en": "Beyond the Sun: Sagittarius A and Beta Colony Promo Cards",
+   "thumb": "https://cf.geekdo-images.com/4uTbplNvLAxwwhzNeNVWCw__small/img/2a4Y0dwbe_YtCw4aQmfYFltn_ek=/fit-in/200x150/filters:strip_icc()/pic6135293.png",
+   "year": 2021,
+   "minp": 2,
+   "maxp": 4,
+   "time": 120,
+   "at": "2026-12-01T14:09:57.978Z"
+  },
   "337330": {
    "id": "337330",
    "en": "Canvas: Reflections – Deluxe Edition",
@@ -68747,6 +69419,16 @@
    "time": 90,
    "at": "2026-11-27T13:10:12.631Z"
   },
+  "378291": {
+   "id": "378291",
+   "en": "Beyond the Sun: Leaders of the New Dawn",
+   "thumb": "https://cf.geekdo-images.com/u_jw17ffD1Qr1OmVCsNCRw__small/img/-SuwClEndSOZqQ9lBIvREPMHZ0s=/fit-in/200x150/filters:strip_icc()/pic7362301.jpg",
+   "year": 2023,
+   "minp": 1,
+   "maxp": 4,
+   "time": 90,
+   "at": "2026-12-01T14:09:57.978Z"
+  },
   "379578": {
    "id": "379578",
    "en": "Tapestry: Fantasies & Futures",
@@ -69726,6 +70408,16 @@
    "maxp": 6,
    "time": null,
    "at": "2026-11-26T03:32:23.548Z"
+  },
+  "425029": {
+   "id": "425029",
+   "en": "Faraway: People From Below",
+   "thumb": "https://cf.geekdo-images.com/IAm2HJ23ikP6ixbm3Cbcbw__small/img/2y38Fpj1I2aKank6S-nTIhNQH-A=/fit-in/200x150/filters:strip_icc()/pic8557413.jpg",
+   "year": 2024,
+   "minp": 2,
+   "maxp": 7,
+   "time": 25,
+   "at": "2026-12-01T14:09:57.978Z"
   },
   "425774": {
    "id": "425774",
@@ -70767,6 +71459,16 @@
    "time": null,
    "at": "2026-11-26T03:31:54.948Z"
   },
+  "451708": {
+   "id": "451708",
+   "en": "Faraway: Under Starry Skies",
+   "thumb": "https://cf.geekdo-images.com/dCc29ngMNPfMSgWDS2OcEw__small/img/rWWw3665gUkEmhJXWVYtaJPDhiU=/fit-in/200x150/filters:strip_icc()/pic9344596.jpg",
+   "year": 2026,
+   "minp": 2,
+   "maxp": 6,
+   "time": 30,
+   "at": "2026-12-01T14:09:57.978Z"
+  },
   "451710": {
    "id": "451710",
    "en": "The Guild of Merchant Explorers: Party Pack",
@@ -71416,6 +72118,16 @@
    "maxp": 5,
    "time": 80,
    "at": "2026-11-26T14:06:18.326Z"
+  },
+  "471430": {
+   "id": "471430",
+   "en": "Faraway: Beyond the Veil",
+   "thumb": "https://cf.geekdo-images.com/7qt6c4mUWE4aHqE5mX4sRg__small/img/_EdfanpmuUHBfG3sQ_njge_grBg=/fit-in/200x150/filters:strip_icc()/pic9658082.jpg",
+   "year": 2026,
+   "minp": 2,
+   "maxp": 6,
+   "time": 30,
+   "at": "2026-12-01T14:09:57.978Z"
   },
   "472005": {
    "id": "472005",
@@ -74952,6 +75664,25 @@
    "at": "2026-11-27T05:48:40.714Z",
    "sets": []
   },
+  "317985": {
+   "at": "2026-12-01T14:10:00.591Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 56,
+       "h": 87,
+       "n": 100,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
   "318243": {
    "at": "2026-11-27T05:46:46.568Z",
    "sets": [
@@ -76049,6 +76780,32 @@
        "w": 43,
        "h": 66,
        "n": 36,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "385761": {
+   "at": "2026-12-01T14:10:02.146Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "Region cards",
+       "w": 70,
+       "h": 70,
+       "n": 68,
+       "note": ""
+      },
+      {
+       "name": "Sanctuary cards",
+       "w": 44,
+       "h": 68,
+       "n": 45,
        "note": ""
       }
      ]
