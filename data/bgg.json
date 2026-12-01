@@ -4028,7 +4028,16 @@
    "query": "id:449146",
    "at": "2026-11-30T13:44:36.695Z",
    "alias": "449146"
+  },
+  "ボムバスターズプロキット": {
+   "label": "ボムバスターズ：プロキット",
+   "id": "413246",
+   "name": "Bomb Busters",
+   "image": "https://cf.geekdo-images.com/HpGXIlt5i6T-0jbiQRReOg__original/img/2uApg8IOYjNVSzbUIwJUa-Z8eL8=/0x0/filters:format(png)/pic8303080.png",
+   "thumb": "https://cf.geekdo-images.com/HpGXIlt5i6T-0jbiQRReOg__small/img/8wfQelnNsbXCykJWMjD8UAjhleU=/fit-in/200x150/filters:strip_icc()/pic8303080.png",
+   "query": "ボムバスターズ",
+   "at": "2026-12-01T06:32:07.949Z"
   }
  },
- "updatedAt": "2026-12-01T05:25:21.761Z"
+ "updatedAt": "2026-12-01T06:32:07.952Z"
 }

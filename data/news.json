@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T05:24:47.363Z",
+ "updatedAt": "2026-12-01T06:31:29.059Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -60,6 +60,21 @@
   }
  ],
  "items": [
+  {
+   "title": "アクリル牌で遊びやすく『ボムバスターズ：プロキット』日本語版、12月18日発売",
+   "url": "https://tgiw.info/2026/12/bomb-busters-the-pro-kitj.html",
+   "date": "2026-12-01T05:49:29.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": {
+    "date": "2026-12-18",
+    "label": "12月18日",
+    "exact": true,
+    "kind": "発売"
+   }
+  },
   {
    "title": "タクタ【THE OP GAMES】",
    "url": "https://bluefinch.base.shop/items/160459754",
@@ -866,21 +881,6 @@
    "kind": "news",
    "label": "ショップ",
    "vendor": "Gamewright Games"
-  },
-  {
-   "title": "偽の楽園から生き物たちを救出『グリーンウッド』日本語版、12月5日発売",
-   "url": "https://tgiw.info/2026/11/greenwoodj.html",
-   "date": "2026-11-24T11:27:46.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
-   "label": "記事",
-   "release": {
-    "date": "2026-12-05",
-    "label": "12月5日",
-    "exact": true,
-    "kind": "発売"
-   }
   },
   {
    "title": "パンダロイヤル メイヘム拡張セット 日本語版",
@@ -2503,6 +2503,22 @@
      "source": "Table Games in the World",
      "url": "https://tgiw.info/2026/11/miamsj.html",
      "title": "フルーツ串を作るロール＆ライト『ミアムズ』日本語版、12月18日発売"
+    }
+   ]
+  },
+  {
+   "key": "a:ボムバスターズ：プロキット:2026-12-18",
+   "game": "ボムバスターズ：プロキット",
+   "date": "2026-12-18",
+   "label": "12月18日",
+   "exact": true,
+   "type": "発売",
+   "image": "",
+   "links": [
+    {
+     "source": "Table Games in the World",
+     "url": "https://tgiw.info/2026/12/bomb-busters-the-pro-kitj.html",
+     "title": "アクリル牌で遊びやすく『ボムバスターズ：プロキット』日本語版、12月18日発売"
     }
    ]
   },
@@ -10227,9 +10243,6 @@
   "https://boardgamegeekstore.com/blogs/news/march-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.png?v=1683935162",
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
-  "https://tgiw.info/2026/11/greenwoodj.html": {
-   "failedAt": "2026-12-01T05:24:47.363Z"
-  },
   "https://tgiw.info/2026/11/tsukuba-bg-fair2026.html": {
    "failedAt": "2026-12-01T05:24:47.363Z"
   },
@@ -10256,6 +10269,9 @@
   },
   "https://tgiw.info/2026/11/island-of-one-hundred-choices.html": {
    "failedAt": "2026-12-01T05:24:47.363Z"
+  },
+  "https://tgiw.info/2026/12/bomb-busters-the-pro-kitj.html": {
+   "failedAt": "2026-12-01T06:31:29.059Z"
   }
  }
 }
