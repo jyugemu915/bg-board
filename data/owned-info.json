@@ -31038,6 +31038,343 @@
    "maker": "Engames",
    "at": "2026-11-30T02:38:32.560Z"
   },
+  "218127": {
+   "v": 5,
+   "id": "218127",
+   "type": "boardgameexpansion",
+   "best": "3",
+   "rec": "1〜5",
+   "minTime": 90,
+   "maxTime": 120,
+   "age": 12,
+   "rating": 8.37,
+   "weight": 2.78,
+   "rank": null,
+   "mechanics": [
+    "Closed Drafting",
+    "Hand Management",
+    "Tile Placement",
+    "Variable Player Powers"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Economic",
+    "Environmental",
+    "Industry / Manufacturing",
+    "Science Fiction",
+    "Space Exploration",
+    "Territory Building"
+   ],
+   "designers": [
+    "Jacob Fryxelius"
+   ],
+   "artists": [
+    "Isaac Fryxelius",
+    "Jacob Fryxelius"
+   ],
+   "publishers": [
+    "FryxGames",
+    "Arclight Games",
+    "Ghenos Games",
+    "Intrafin Games",
+    "Kilogames",
+    "Korea Boardgames",
+    "Lautapelit.fi",
+    "Lavka Games",
+    "Maldito Games",
+    "MeepleBR",
+    "MINDOK",
+    "MIPL"
+   ],
+   "families": [
+    "Game: Terraforming Mars",
+    "Series: Terraforming Mars",
+    "Setting: Future Timeline (Fryxgames)",
+    "Space: Earth's Solar System",
+    "Space: Mars"
+   ],
+   "desc": "Terraforming Mars: Hellas & Elysium, the first expansion for Terraforming Mars, consists of a double-sided game board presenting two new areas of Mars:\n\n&bull; Elysium takes players almost to the opposite side of Mars' equator, with vast lowlands for oceans in the north and a dry, mineral-rich south. Place a tile on Olympus Mons, the highest peak in the solar system, to gain three free cards!\n\n&bull; Hellas, the southern wild, includes Mars' south pole and the enormous seven-hex Hellas crater that just begs to become a giant lake. Building around the pole gives you new placement bonuses in the form of heat and possibly even water.\n\nEach of these maps consists of new sets of milestones and awards with relevance for that particular map. Place three tiles around the south pole to be a Polar Explorer, for example, or race to have the most estates beside water on Elysium!",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "167791",
+     "name": "Terraforming Mars"
+    }
+   ],
+   "en": "Terraforming Mars: Hellas & Elysium",
+   "ja": "テラフォーミング・マーズ拡張 ヘラス＆エリシウム",
+   "minp": 1,
+   "maxp": 5,
+   "time": 120,
+   "year": 2017,
+   "thumb": "https://cf.geekdo-images.com/7yS40E2oW3JY5_1HpDkmBw__small/img/nUbQgZ-hG7C8S1xU01rU-0HmIC0=/fit-in/200x150/filters:strip_icc()/pic3343205.jpg",
+   "image": "https://cf.geekdo-images.com/7yS40E2oW3JY5_1HpDkmBw__original/img/zrWa0cefvMsa28k7lFuW87Rea8M=/0x0/filters:format(jpeg)/pic3343205.jpg",
+   "box": [
+    26,
+    22,
+    1
+   ],
+   "versions": [
+    {
+     "id": "357417",
+     "name": "Dutch edition",
+     "year": 2022,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/HfxYJXh86CmmWU81EoISrA__small/img/W0riaaOaxnffYP1LKOUpWXMk9-k=/fit-in/200x150/filters:strip_icc()/pic3581872.jpg",
+     "image": "https://cf.geekdo-images.com/HfxYJXh86CmmWU81EoISrA__original/img/wGsigm3DjbXOPjr2IbLvrl6hbCo=/0x0/filters:format(jpeg)/pic3581872.jpg",
+     "size": null,
+     "pub": [
+      "Intrafin Games"
+     ]
+    },
+    {
+     "id": "568761",
+     "name": "Chinese edition",
+     "year": 2021,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/S1tQG5sNQgqzOFazyUP22A__small/img/EBOsab_5W5G5pRG-oLGeX6aaFTM=/fit-in/200x150/filters:strip_icc()/pic6243437.jpg",
+     "image": "https://cf.geekdo-images.com/S1tQG5sNQgqzOFazyUP22A__original/img/IZfUIN7gKX0iVBKPfe1U9GMC3C4=/0x0/filters:format(jpeg)/pic6243437.jpg",
+     "size": null,
+     "pub": [
+      "FryxGames",
+      "Surfin' Meeple China"
+     ]
+    },
+    {
+     "id": "620070",
+     "name": "Serbian edition",
+     "year": 2021,
+     "lang": "Serbian",
+     "thumb": "https://cf.geekdo-images.com/riRTY_BrX8w5mfi0z4gKug__small/img/myp3m6PI3hQMjLnKWFvYSF6dSJs=/fit-in/200x150/filters:strip_icc()/pic6913913.jpg",
+     "image": "https://cf.geekdo-images.com/riRTY_BrX8w5mfi0z4gKug__original/img/BqW9KPQdgfuo0qShZxktV8IE_MI=/0x0/filters:format(jpeg)/pic6913913.jpg",
+     "size": null,
+     "pub": [
+      "MIPL"
+     ]
+    },
+    {
+     "id": "554930",
+     "name": "Ukrainian edition",
+     "year": 2021,
+     "lang": "Ukrainian",
+     "thumb": "https://cf.geekdo-images.com/p-x5xrHvJ7zQdFlI2HEHtw__small/img/IrDQUITUmVlQ1ZwA56ybT0E0df0=/fit-in/200x150/filters:strip_icc()/pic8900504.png",
+     "image": "https://cf.geekdo-images.com/p-x5xrHvJ7zQdFlI2HEHtw__original/img/MjghLjcZ_CqLSCX_H0g6ZxwZAOk=/0x0/filters:format(png)/pic8900504.png",
+     "size": [
+      26,
+      22,
+      1
+     ],
+     "pub": [
+      "FryxGames",
+      "Kilogames"
+     ]
+    },
+    {
+     "id": "542644",
+     "name": "Danish edition",
+     "year": 2020,
+     "lang": "Danish",
+     "thumb": "https://cf.geekdo-images.com/jh3zNNrd-YoOv-Tw8OJX3w__small/img/DL-hjaE5pIHYup_I2OSIgIypViQ=/fit-in/200x150/filters:strip_icc()/pic5853276.jpg",
+     "image": "https://cf.geekdo-images.com/jh3zNNrd-YoOv-Tw8OJX3w__original/img/iqbAror7v8O7HWyVNxfMlm5_hzI=/0x0/filters:format(jpeg)/pic5853276.jpg",
+     "size": [
+      26,
+      22,
+      1
+     ],
+     "pub": [
+      "FryxGames",
+      "Spilbræt.dk"
+     ]
+    },
+    {
+     "id": "507928",
+     "name": "Portuguese edition",
+     "year": 2020,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/zCiUlR74mYGq7kXc4uBLfA__small/img/DzF-ZWbPP8t16UkOoqPqIa7RBLI=/fit-in/200x150/filters:strip_icc()/pic8663225.png",
+     "image": "https://cf.geekdo-images.com/zCiUlR74mYGq7kXc4uBLfA__original/img/28Hwj2xVyzNfAbPPaMZbOdZLEAg=/0x0/filters:format(png)/pic8663225.png",
+     "size": null,
+     "pub": [
+      "MeepleBR"
+     ]
+    },
+    {
+     "id": "670709",
+     "name": "Swedish edition",
+     "year": 2020,
+     "lang": "Swedish",
+     "thumb": "https://cf.geekdo-images.com/NsGGwCEqLqY6s9PWzgubwA__small/img/XRSTTP317hyZACtOtPNrPtEqT8c=/fit-in/200x150/filters:strip_icc()/pic7620912.png",
+     "image": "https://cf.geekdo-images.com/NsGGwCEqLqY6s9PWzgubwA__original/img/aOxcdWH73364Vt3r42t6NTq0U3E=/0x0/filters:format(png)/pic7620912.png",
+     "size": null,
+     "pub": [
+      "Lautapelit.fi"
+     ]
+    },
+    {
+     "id": "461887",
+     "name": "Korean edition",
+     "year": 2019,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/kzMR9unVJwj9KhDFBK3XFQ__small/img/b_BfO2mSRj4bOVl1WOqTZbRLnFU=/fit-in/200x150/filters:strip_icc()/pic4808970.png",
+     "image": "https://cf.geekdo-images.com/kzMR9unVJwj9KhDFBK3XFQ__original/img/zysm-VO753g08K7LwAVUQbff4pY=/0x0/filters:format(png)/pic4808970.png",
+     "size": null,
+     "pub": [
+      "FryxGames",
+      "Korea Boardgames"
+     ]
+    },
+    {
+     "id": "492154",
+     "name": "Thai edition",
+     "year": 2018,
+     "lang": "Thai",
+     "thumb": "https://cf.geekdo-images.com/77SbcI4P-AqR1B_zjPjFMw__small/img/wXmq-btiQb3RodgqLvdNKy90LzI=/fit-in/200x150/filters:strip_icc()/pic5203280.jpg",
+     "image": "https://cf.geekdo-images.com/77SbcI4P-AqR1B_zjPjFMw__original/img/J6jrlIUwCU8y_p1-cS-oOGzBBGU=/0x0/filters:format(jpeg)/pic5203280.jpg",
+     "size": [
+      26,
+      22,
+      1
+     ],
+     "pub": [
+      "Siam Board Games"
+     ]
+    },
+    {
+     "id": "418278",
+     "name": "Czech edition",
+     "year": 2017,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/mVvj8TyiF1b8kSDWKHvLcw__small/img/SgACjwPgDOIYMet_lPGAz8BHRMs=/fit-in/200x150/filters:strip_icc()/pic6681527.jpg",
+     "image": "https://cf.geekdo-images.com/mVvj8TyiF1b8kSDWKHvLcw__original/img/puufedJOz9FSDGdQdXlQdTTbe9o=/0x0/filters:format(jpeg)/pic6681527.jpg",
+     "size": [
+      26,
+      22,
+      0.8
+     ],
+     "pub": [
+      "FryxGames",
+      "MINDOK"
+     ]
+    },
+    {
+     "id": "339685",
+     "name": "English edition",
+     "year": 2017,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/7yS40E2oW3JY5_1HpDkmBw__small/img/nUbQgZ-hG7C8S1xU01rU-0HmIC0=/fit-in/200x150/filters:strip_icc()/pic3343205.jpg",
+     "image": "https://cf.geekdo-images.com/7yS40E2oW3JY5_1HpDkmBw__original/img/zrWa0cefvMsa28k7lFuW87Rea8M=/0x0/filters:format(jpeg)/pic3343205.jpg",
+     "size": [
+      26,
+      22,
+      1
+     ],
+     "pub": [
+      "FryxGames",
+      "Stronghold Games"
+     ]
+    },
+    {
+     "id": "357418",
+     "name": "French edition",
+     "year": 2017,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/dLJiTmX7Cam6auFCSen5xw__small/img/PFDOXy8DTsHNb41X4fku5W_Z820=/fit-in/200x150/filters:strip_icc()/pic3585318.jpg",
+     "image": "https://cf.geekdo-images.com/dLJiTmX7Cam6auFCSen5xw__original/img/n7Pwo3Ae0gaTi6XtTG01IdtpxRQ=/0x0/filters:format(jpeg)/pic3585318.jpg",
+     "size": [
+      26,
+      22,
+      0.8
+     ],
+     "pub": [
+      "Intrafin Games"
+     ]
+    },
+    {
+     "id": "339720",
+     "name": "German edition",
+     "year": 2017,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/1F9Tw3lmg3Yi1CFAiPmYBw__small/img/I_9DaqeK-e-fDHp4Xyk-C6EkMV4=/fit-in/200x150/filters:strip_icc()/pic3344744.jpg",
+     "image": "https://cf.geekdo-images.com/1F9Tw3lmg3Yi1CFAiPmYBw__original/img/xpsW9vFZQntplyEyhuY97PXrz3Q=/0x0/filters:format(jpeg)/pic3344744.jpg",
+     "size": null,
+     "pub": [
+      "Schwerkraft-Verlag"
+     ]
+    },
+    {
+     "id": "366219",
+     "name": "Hungarian edition",
+     "year": 2017,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/0lU25c51d6uFTf2_j6CRCQ__small/img/ICKWawHCXl_RtsNj31VgbrsqlkE=/fit-in/200x150/filters:strip_icc()/pic3721388.jpg",
+     "image": "https://cf.geekdo-images.com/0lU25c51d6uFTf2_j6CRCQ__original/img/HAKg7WlCBNfKEJ6x86XssBORNDg=/0x0/filters:format(jpeg)/pic3721388.jpg",
+     "size": null,
+     "pub": [
+      "Reflexshop"
+     ]
+    },
+    {
+     "id": "367759",
+     "name": "Italian edition",
+     "year": 2017,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/iSa3BKLUD4I-B4KA6fjGQg__small/img/J7tlsHnt5A3zPB0Sb5_G6Mi7X9M=/fit-in/200x150/filters:strip_icc()/pic3720101.jpg",
+     "image": "https://cf.geekdo-images.com/iSa3BKLUD4I-B4KA6fjGQg__original/img/9up9znVl1Mg_LpD_AgKUfugnR18=/0x0/filters:format(jpeg)/pic3720101.jpg",
+     "size": [
+      26,
+      22,
+      1
+     ],
+     "pub": [
+      "Ghenos Games"
+     ]
+    },
+    {
+     "id": "366935",
+     "name": "Polish edition",
+     "year": 2017,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/Fafh2EYaE3YBjnCEh6c8EA__small/img/9qqLwgu9QDU7yF-755-idiDiAmk=/fit-in/200x150/filters:strip_icc()/pic7002968.jpg",
+     "image": "https://cf.geekdo-images.com/Fafh2EYaE3YBjnCEh6c8EA__original/img/ZMYxwXbM0YTMNzYJlod1bE3GOuQ=/0x0/filters:format(jpeg)/pic7002968.jpg",
+     "size": [
+      25.9,
+      21.9,
+      0.8
+     ],
+     "pub": [
+      "FryxGames",
+      "Rebel Sp. z o.o."
+     ]
+    },
+    {
+     "id": "365466",
+     "name": "Russian edition",
+     "year": 2017,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/W2plJYDX459HnBnTYzK80Q__small/img/kb3sRiTv5ugySUhTn12jOO8TwLY=/fit-in/200x150/filters:strip_icc()/pic3695020.png",
+     "image": "https://cf.geekdo-images.com/W2plJYDX459HnBnTYzK80Q__original/img/Sb7y9hwGKuSySxcR68L3GJeT6bg=/0x0/filters:format(png)/pic3695020.png",
+     "size": null,
+     "pub": [
+      "FryxGames",
+      "Lavka Games"
+     ]
+    },
+    {
+     "id": "367492",
+     "name": "Spanish edition",
+     "year": 2017,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/8c0nL6edoBmDMTVHj77m0g__small/img/4BPrV9cngcy6zOI-vUwRnoSbHME=/fit-in/200x150/filters:strip_icc()/pic3720186.jpg",
+     "image": "https://cf.geekdo-images.com/8c0nL6edoBmDMTVHj77m0g__original/img/X5ck3BJYyIogxW99Vy-8eUT0g6Q=/0x0/filters:format(jpeg)/pic3720186.jpg",
+     "size": null,
+     "pub": [
+      "Maldito Games"
+     ]
+    }
+   ],
+   "maker": "Arclight Games",
+   "at": "2026-12-01T06:35:30.830Z"
+  },
   "219122": {
    "v": 5,
    "id": "219122",
@@ -31293,6 +31630,374 @@
    ],
    "maker": "Oink Games",
    "at": "2026-11-30T02:44:57.566Z"
+  },
+  "231965": {
+   "v": 5,
+   "id": "231965",
+   "type": "boardgameexpansion",
+   "best": "3〜4",
+   "rec": "1〜5",
+   "minTime": 90,
+   "maxTime": 120,
+   "age": 12,
+   "rating": 7.58,
+   "weight": 2.87,
+   "rank": null,
+   "mechanics": [
+    "Hand Management",
+    "Open Drafting",
+    "Tile Placement"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Economic",
+    "Educational",
+    "Environmental",
+    "Industry / Manufacturing",
+    "Science Fiction"
+   ],
+   "designers": [
+    "Jacob Fryxelius"
+   ],
+   "artists": [
+    "William Bricker",
+    "Isaac Fryxelius"
+   ],
+   "publishers": [
+    "FryxGames",
+    "Arclight Games",
+    "Brädspel.se",
+    "Ghenos Games",
+    "Intrafin Games",
+    "Kilogames",
+    "Korea Boardgames",
+    "Lautapelit.fi",
+    "Lavka Games",
+    "Maldito Games",
+    "MeepleBR",
+    "MINDOK"
+   ],
+   "families": [
+    "Game: Terraforming Mars",
+    "Series: Terraforming Mars",
+    "Setting: Future Timeline (Fryxgames)",
+    "Space: Earth's Solar System",
+    "Space: Mars",
+    "Space: Venus"
+   ],
+   "desc": "Terraforming Mars: Venus Next, the second expansion for the Terraforming Mars base game, has players building flying cities and making the atmosphere more hospitable on the deadly planet Venus.\nIn Venus Next, the World Government chooses to also fund the terraforming of Venus. Around 50 project cards and 5 corporations are added, with a special focus on how to make Venus habitable. With the new floater resource, a new milestone, a new award, a new tag, and a new terraforming parameter, players are given more paths to victory and an even more varied play.",
+   "expansions": [
+    {
+     "id": "387809",
+     "name": "Terraforming Mars: Prelude 2"
+    },
+    {
+     "id": "279345",
+     "name": "Terraforming Mars: Turmoil Promos"
+    }
+   ],
+   "bases": [
+    {
+     "id": "167791",
+     "name": "Terraforming Mars"
+    }
+   ],
+   "en": "Terraforming Mars: Venus Next",
+   "ja": "テラフォーミング・マーズ拡張 ヴィーナス・ネクスト",
+   "minp": 1,
+   "maxp": 5,
+   "time": 120,
+   "year": 2017,
+   "thumb": "https://cf.geekdo-images.com/XuQN5HlG2bLbQu3AlQQgbQ__small/img/tf_tuTOtgXvRhibhHIa0uKh4l6Y=/fit-in/200x150/filters:strip_icc()/pic3767139.jpg",
+   "image": "https://cf.geekdo-images.com/XuQN5HlG2bLbQu3AlQQgbQ__original/img/fUz_sb0jBe0VtZctQpUrZ_nGX-Y=/0x0/filters:format(jpeg)/pic3767139.jpg",
+   "box": [
+    23.2,
+    18.2,
+    4.4
+   ],
+   "versions": [
+    {
+     "id": "465249",
+     "name": "Japanese edition",
+     "year": 2018,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/bamEv_3xA-dQEsZlYeHLDw__small/img/GyMPt7Gwat0Z7D1XJc0dzlmztsU=/fit-in/200x150/filters:strip_icc()/pic5800332.jpg",
+     "image": "https://cf.geekdo-images.com/bamEv_3xA-dQEsZlYeHLDw__original/img/1oj9VFFasY8JjRuav2inSo9KqG4=/0x0/filters:format(jpeg)/pic5800332.jpg",
+     "size": null,
+     "pub": [
+      "Arclight Games"
+     ]
+    },
+    {
+     "id": "788357",
+     "name": "German edition, second printing",
+     "year": 2023,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/AcFbQWRgJjIyqV_5G85BlA__small/img/5yxi-USEtwm2mFZtohJM8gV32Zc=/fit-in/200x150/filters:strip_icc()/pic4377447.jpg",
+     "image": "https://cf.geekdo-images.com/AcFbQWRgJjIyqV_5G85BlA__original/img/PGeulFo4XfQXVj8ZwqXLVh7KUGE=/0x0/filters:format(jpeg)/pic4377447.jpg",
+     "size": [
+      59.7,
+      47,
+      11.4
+     ],
+     "pub": [
+      "Schwerkraft-Verlag"
+     ]
+    },
+    {
+     "id": "568763",
+     "name": "Chinese edition",
+     "year": 2021,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/qLhSDMLgukjUGyYG74Wwbg__small/img/-cEHMcC0-gWN92ZFMXGrl-DC2YY=/fit-in/200x150/filters:strip_icc()/pic6243439.jpg",
+     "image": "https://cf.geekdo-images.com/qLhSDMLgukjUGyYG74Wwbg__original/img/MqMGcxF_0jE5HeBTt5WDhNnHkYA=/0x0/filters:format(jpeg)/pic6243439.jpg",
+     "size": null,
+     "pub": [
+      "FryxGames",
+      "Surfin' Meeple China"
+     ]
+    },
+    {
+     "id": "575839",
+     "name": "Danish edition",
+     "year": 2021,
+     "lang": "Danish",
+     "thumb": "https://cf.geekdo-images.com/PXXvIm9Q6Ct6X6MPXG1VHQ__small/img/jOpWpEmEbWYYH9XVNfGgMUxrINA=/fit-in/200x150/filters:strip_icc()/pic6348417.jpg",
+     "image": "https://cf.geekdo-images.com/PXXvIm9Q6Ct6X6MPXG1VHQ__original/img/FdWr8bZQpzXqPCg_Rz9mO8EaCLs=/0x0/filters:format(jpeg)/pic6348417.jpg",
+     "size": [
+      23,
+      18,
+      4
+     ],
+     "pub": [
+      "FryxGames",
+      "Lautapelit.fi"
+     ]
+    },
+    {
+     "id": "512384",
+     "name": "Ukrainian edition",
+     "year": 2020,
+     "lang": "Ukrainian",
+     "thumb": "https://cf.geekdo-images.com/gHHsECRfRXrPgWWZ932LIQ__small/img/ufa-XBLypIvRdOXr7LOYKO5wSCc=/fit-in/200x150/filters:strip_icc()/pic8899080.png",
+     "image": "https://cf.geekdo-images.com/gHHsECRfRXrPgWWZ932LIQ__original/img/aL5bB5bW0PDwWpSze8ZuPcEWW5k=/0x0/filters:format(png)/pic8899080.png",
+     "size": [
+      23.4,
+      18.4,
+      4.2
+     ],
+     "pub": [
+      "FryxGames",
+      "Kilogames"
+     ]
+    },
+    {
+     "id": "493507",
+     "name": "Korean edition",
+     "year": 2019,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/zM1NHdrExpW-0Fdqu5LV8A__small/img/tzh8sqFeG4gHguf5kuoSa4dcGf4=/fit-in/200x150/filters:strip_icc()/pic5277346.png",
+     "image": "https://cf.geekdo-images.com/zM1NHdrExpW-0Fdqu5LV8A__original/img/-q1JNZ7CrVmScAuX3CfDLLNxKyQ=/0x0/filters:format(png)/pic5277346.png",
+     "size": [
+      23.2,
+      18.2,
+      4.4
+     ],
+     "pub": [
+      "FryxGames",
+      "Korea Boardgames"
+     ]
+    },
+    {
+     "id": "398763",
+     "name": "Hungarian edition",
+     "year": 2018,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/ZR7bHOPmyYT26HTYiii8mA__small/img/O_pNFUZPZL2Cr-nKXVtkQU0AX6E=/fit-in/200x150/filters:strip_icc()/pic4034748.jpg",
+     "image": "https://cf.geekdo-images.com/ZR7bHOPmyYT26HTYiii8mA__original/img/m20WqvEp47dxjhcl2htWDn9yzO8=/0x0/filters:format(jpeg)/pic4034748.jpg",
+     "size": [
+      23,
+      18,
+      4
+     ],
+     "pub": [
+      "Reflexshop"
+     ]
+    },
+    {
+     "id": "670806",
+     "name": "Swedish edition",
+     "year": 2018,
+     "lang": "Swedish",
+     "thumb": "https://cf.geekdo-images.com/eJhyYhrnsywosS46VPljUA__small/img/WsfIX1IQG0usbC2_JzVGVWXQv8o=/fit-in/200x150/filters:strip_icc()/pic7621083.png",
+     "image": "https://cf.geekdo-images.com/eJhyYhrnsywosS46VPljUA__original/img/x_YXBP0Ql1Jlxe7Wthje1k1dKD4=/0x0/filters:format(png)/pic7621083.png",
+     "size": null,
+     "pub": [
+      "Brädspel.se",
+      "FryxGames"
+     ]
+    },
+    {
+     "id": "492152",
+     "name": "Thai edition",
+     "year": 2018,
+     "lang": "Thai",
+     "thumb": "https://cf.geekdo-images.com/8geE6jVmOqke9TKLEUvwqg__small/img/TyEsOko_2Zc8mFt0D4qQvLa3j8k=/fit-in/200x150/filters:strip_icc()/pic5203278.jpg",
+     "image": "https://cf.geekdo-images.com/8geE6jVmOqke9TKLEUvwqg__original/img/CkmtKKTANJwO0uWvUwY4GuIUjBo=/0x0/filters:format(jpeg)/pic5203278.jpg",
+     "size": [
+      23,
+      18,
+      4
+     ],
+     "pub": [
+      "Siam Board Games"
+     ]
+    },
+    {
+     "id": "388941",
+     "name": "Czech edition",
+     "year": 2017,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/W-EEnYmHo0IWP7C29B_ODA__small/img/F5EL4YBn66cAj1_YZea3cOwgLhk=/fit-in/200x150/filters:strip_icc()/pic6357303.jpg",
+     "image": "https://cf.geekdo-images.com/W-EEnYmHo0IWP7C29B_ODA__original/img/pUj-PoUl1wS9YzTMoiBT_keY6ps=/0x0/filters:format(jpeg)/pic6357303.jpg",
+     "size": [
+      23.3,
+      18.3,
+      4.3
+     ],
+     "pub": [
+      "FryxGames",
+      "MINDOK"
+     ]
+    },
+    {
+     "id": "379228",
+     "name": "Dutch edition",
+     "year": 2017,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/J9gNV4O5j3cPFfC3-hQeTA__small/img/RTXkZov_jKrvyYoZwbOuGFM67lQ=/fit-in/200x150/filters:strip_icc()/pic3875630.jpg",
+     "image": "https://cf.geekdo-images.com/J9gNV4O5j3cPFfC3-hQeTA__original/img/FuHNMe2hj9vm-XOgoS5YhJ1piIk=/0x0/filters:format(jpeg)/pic3875630.jpg",
+     "size": [
+      23,
+      18,
+      4
+     ],
+     "pub": [
+      "FryxGames",
+      "Intrafin Games"
+     ]
+    },
+    {
+     "id": "363136",
+     "name": "English edition",
+     "year": 2017,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/XuQN5HlG2bLbQu3AlQQgbQ__small/img/tf_tuTOtgXvRhibhHIa0uKh4l6Y=/fit-in/200x150/filters:strip_icc()/pic3767139.jpg",
+     "image": "https://cf.geekdo-images.com/XuQN5HlG2bLbQu3AlQQgbQ__original/img/fUz_sb0jBe0VtZctQpUrZ_nGX-Y=/0x0/filters:format(jpeg)/pic3767139.jpg",
+     "size": [
+      23.4,
+      18.4,
+      4.2
+     ],
+     "pub": [
+      "FryxGames",
+      "Stronghold Games"
+     ]
+    },
+    {
+     "id": "370044",
+     "name": "French edition",
+     "year": 2017,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/yb4WorE7o191Jdk5W8EOVQ__small/img/3ykoZeborcfxeehTVwHpxoI3TvM=/fit-in/200x150/filters:strip_icc()/pic3851662.png",
+     "image": "https://cf.geekdo-images.com/yb4WorE7o191Jdk5W8EOVQ__original/img/phosnMcoPh6Zl5xK3Mx8LV_8vMI=/0x0/filters:format(png)/pic3851662.png",
+     "size": [
+      23.2,
+      18.2,
+      4.2
+     ],
+     "pub": [
+      "Intrafin Games"
+     ]
+    },
+    {
+     "id": "375953",
+     "name": "Italian edition",
+     "year": 2017,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/I54_e_RMcUQTlBl2WE0_Uw__small/img/WkT4D4af83wrF4IcBiaQMu5wVVc=/fit-in/200x150/filters:strip_icc()/pic7058929.jpg",
+     "image": "https://cf.geekdo-images.com/I54_e_RMcUQTlBl2WE0_Uw__original/img/F53Tx4Q4ePG5qnLiQeJyMW6750w=/0x0/filters:format(jpeg)/pic7058929.jpg",
+     "size": [
+      23.4,
+      18,
+      4.2
+     ],
+     "pub": [
+      "FryxGames",
+      "Ghenos Games"
+     ]
+    },
+    {
+     "id": "367279",
+     "name": "Polish edition",
+     "year": 2017,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/9p3HphzyRJii0p7HiUTtXw__small/img/vZ9eAe18TiQE2J8hI39TBGGYgY0=/fit-in/200x150/filters:strip_icc()/pic6975604.jpg",
+     "image": "https://cf.geekdo-images.com/9p3HphzyRJii0p7HiUTtXw__original/img/kek84fk7P9EKHTUlMsZzCM-4y3k=/0x0/filters:format(jpeg)/pic6975604.jpg",
+     "size": [
+      23.4,
+      18.4,
+      4.2
+     ],
+     "pub": [
+      "FryxGames",
+      "Rebel Sp. z o.o."
+     ]
+    },
+    {
+     "id": "428854",
+     "name": "Portuguese edition",
+     "year": 2017,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/xxGSmAeSvWs3NTSwBRO3ng__small/img/cFvAXUVjsbPInXFzJ8h2dEpK3ZY=/fit-in/200x150/filters:strip_icc()/pic8663233.png",
+     "image": "https://cf.geekdo-images.com/xxGSmAeSvWs3NTSwBRO3ng__original/img/hyoQQzIACLrt94eGGInLiAtQI2M=/0x0/filters:format(png)/pic8663233.png",
+     "size": [
+      23.3,
+      18.4,
+      4.4
+     ],
+     "pub": [
+      "MeepleBR"
+     ]
+    },
+    {
+     "id": "365465",
+     "name": "Russian edition",
+     "year": 2017,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/Hq1KIF_wQ08mmxH0754-lw__small/img/q5VJTqu6PhZpqm-PwmPo9lgn0D8=/fit-in/200x150/filters:strip_icc()/pic4176935.jpg",
+     "image": "https://cf.geekdo-images.com/Hq1KIF_wQ08mmxH0754-lw__original/img/-M7QRYeDw3YV9wYSUzccBUzVSUI=/0x0/filters:format(jpeg)/pic4176935.jpg",
+     "size": null,
+     "pub": [
+      "FryxGames",
+      "Lavka Games"
+     ]
+    },
+    {
+     "id": "373275",
+     "name": "Spanish edition",
+     "year": 2017,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/fMArBLcPd-gmG4l6V8DMug__small/img/yLgeSkHcAk5PkLneq1do0GYp3qY=/fit-in/200x150/filters:strip_icc()/pic3789610.png",
+     "image": "https://cf.geekdo-images.com/fMArBLcPd-gmG4l6V8DMug__original/img/1fsGdL_Ujnf7lZM21GmHGNKEeSk=/0x0/filters:format(png)/pic3789610.png",
+     "size": null,
+     "pub": [
+      "Maldito Games"
+     ]
+    }
+   ],
+   "maker": "Arclight Games",
+   "at": "2026-12-01T06:35:33.484Z"
   },
   "232452": {
    "v": 5,
@@ -33906,6 +34611,426 @@
    "maker": "Hobby Japan",
    "at": "2026-11-30T02:47:11.141Z"
   },
+  "247030": {
+   "v": 5,
+   "id": "247030",
+   "type": "boardgameexpansion",
+   "best": "3",
+   "rec": "1〜5",
+   "minTime": 90,
+   "maxTime": 120,
+   "age": 12,
+   "rating": 8.85,
+   "weight": 2.56,
+   "rank": null,
+   "mechanics": [
+    "Hand Management",
+    "Open Drafting",
+    "Solo / Solitaire Game",
+    "Tile Placement"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Economic",
+    "Environmental",
+    "Industry / Manufacturing",
+    "Science Fiction"
+   ],
+   "designers": [
+    "Jacob Fryxelius"
+   ],
+   "artists": [
+    "William Bricker",
+    "Isaac Fryxelius"
+   ],
+   "publishers": [
+    "FryxGames",
+    "Stronghold Games",
+    "Arclight Games",
+    "Ghenos Games",
+    "Intrafin Games",
+    "Kilogames",
+    "Korea Boardgames",
+    "Lautapelit.fi",
+    "Lavka Games",
+    "Maldito Games",
+    "MeepleBR",
+    "MINDOK"
+   ],
+   "families": [
+    "Game: Terraforming Mars",
+    "Series: Terraforming Mars",
+    "Setting: Future Timeline (Fryxgames)",
+    "Space: Earth's Solar System",
+    "Space: Mars",
+    "Space: Venus"
+   ],
+   "desc": "As the mega corporations are getting ready to start the terraforming process, you now have the chance to make those early choices that will come to define your corporation and set the course for the future history of Mars - this is the prelude to your greatest endeavors!\n\nTerraforming Mars: Prelude introduces the new Prelude cards. At the start of the game, each player chooses from Prelude cards that jumpstart the terraforming process or boost their corporation's engine. This expansion also includes 5 new corporations and 7 new project cards that thematically fit the early stages of terraforming a new planet and can be added to the game even if you're not using the Prelude cards; and a new solo mode where your goal is to get to 63 TR before time runs out instead of completing the global parameters.\n\nPrelude is an expansion to Terraforming Mars, and can be combined with any other Terraforming Mars expansions or variants.",
+   "expansions": [
+    {
+     "id": "427367",
+     "name": "Terraforming Mars: Anti-Desertification Techniques Promo Card"
+    },
+    {
+     "id": "370074",
+     "name": "Terraforming Mars: Corporate Archives Promo Card"
+    },
+    {
+     "id": "375783",
+     "name": "Terraforming Mars: Double Down Promo Card"
+    },
+    {
+     "id": "427696",
+     "name": "Terraforming Mars: Established Methods Promo Card"
+    },
+    {
+     "id": "427697",
+     "name": "Terraforming Mars: Giant Solar Collector Promo Card"
+    },
+    {
+     "id": "377179",
+     "name": "Terraforming Mars: Head Start Promo Card"
+    },
+    {
+     "id": "364339",
+     "name": "Terraforming Mars: Merger Promo Card"
+    },
+    {
+     "id": "358525",
+     "name": "Terraforming Mars: New Partner Promo Card"
+    },
+    {
+     "id": "427693",
+     "name": "Terraforming Mars: Strategic Base Planning Promo Card"
+    }
+   ],
+   "bases": [
+    {
+     "id": "167791",
+     "name": "Terraforming Mars"
+    }
+   ],
+   "en": "Terraforming Mars: Prelude",
+   "ja": "テラフォーミング・マーズ：拡張 プレリュード",
+   "minp": 1,
+   "maxp": 5,
+   "time": 120,
+   "year": 2018,
+   "thumb": "https://cf.geekdo-images.com/2qrpbgsKEcvu5RLXpb6fgw__small/img/D5ierThzC9UcVe3mYB9n0-j5q5w=/fit-in/200x150/filters:strip_icc()/pic4137234.jpg",
+   "image": "https://cf.geekdo-images.com/2qrpbgsKEcvu5RLXpb6fgw__original/img/aJDspE-4X4Qyn9ViaBrXd-P7IJw=/0x0/filters:format(jpeg)/pic4137234.jpg",
+   "box": [
+    16,
+    12,
+    3.5
+   ],
+   "versions": [
+    {
+     "id": "731969",
+     "name": "Japanese edition",
+     "year": 2019,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/OuZ-dRfP7QES242jxLx9uQ__small/img/DmkIaSkCChCia8BW5rjhLR9xWHg=/fit-in/200x150/filters:strip_icc()/pic7248396.jpg",
+     "image": "https://cf.geekdo-images.com/OuZ-dRfP7QES242jxLx9uQ__original/img/RFWdk_1n3p_IJzBwo917BSF8rhw=/0x0/filters:format(jpeg)/pic7248396.jpg",
+     "size": [
+      16,
+      12,
+      3.5
+     ],
+     "pub": [
+      "Arclight Games",
+      "FryxGames"
+     ]
+    },
+    {
+     "id": "568764",
+     "name": "Chinese edition",
+     "year": 2021,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/C-WWT1_7d1kHy31oV5TB5A__small/img/6DL2JE3cPvjtaGgfKHmaKzGwz4w=/fit-in/200x150/filters:strip_icc()/pic6243457.jpg",
+     "image": "https://cf.geekdo-images.com/C-WWT1_7d1kHy31oV5TB5A__original/img/aTLVCd7-V5CJdNHX3IR0-OLq6To=/0x0/filters:format(jpeg)/pic6243457.jpg",
+     "size": null,
+     "pub": [
+      "FryxGames",
+      "Surfin' Meeple China"
+     ]
+    },
+    {
+     "id": "681562",
+     "name": "German edition, second printing",
+     "year": 2021,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/O_vkD36mjm8b472YtnIkQw__small/img/1Z9F_8WnH04f8yXyqi3JRZEbXks=/fit-in/200x150/filters:strip_icc()/pic4229928.jpg",
+     "image": "https://cf.geekdo-images.com/O_vkD36mjm8b472YtnIkQw__original/img/V1G9URR8Q9YdQmfp7r_0df6sUmA=/0x0/filters:format(jpeg)/pic4229928.jpg",
+     "size": [
+      16.4,
+      11.9,
+      3.4
+     ],
+     "pub": [
+      "Schwerkraft-Verlag"
+     ]
+    },
+    {
+     "id": "571923",
+     "name": "Serbian edition",
+     "year": 2021,
+     "lang": "Serbian",
+     "thumb": "https://cf.geekdo-images.com/syEjIvnQ5Ofgc7K-VNu11A__small/img/HIjyPxbAwam2AAvY9SpOLfwsFrk=/fit-in/200x150/filters:strip_icc()/pic6286992.jpg",
+     "image": "https://cf.geekdo-images.com/syEjIvnQ5Ofgc7K-VNu11A__original/img/uZuUMoiTdyOKI-_OqIP3SrFwukc=/0x0/filters:format(jpeg)/pic6286992.jpg",
+     "size": null,
+     "pub": [
+      "FryxGames",
+      "MIPL"
+     ]
+    },
+    {
+     "id": "554932",
+     "name": "Ukrainian edition",
+     "year": 2021,
+     "lang": "Ukrainian",
+     "thumb": "https://cf.geekdo-images.com/xfVAe7QCf6kck-z_Gr-buA__small/img/61_lAgcXp6njTQmMXfkRdnlO8U0=/fit-in/200x150/filters:strip_icc()/pic8900486.png",
+     "image": "https://cf.geekdo-images.com/xfVAe7QCf6kck-z_Gr-buA__original/img/wkyUIuCDlk7_kCAMot2_E1XxetM=/0x0/filters:format(png)/pic8900486.png",
+     "size": [
+      16.5,
+      12,
+      3.5
+     ],
+     "pub": [
+      "FryxGames",
+      "Kilogames"
+     ]
+    },
+    {
+     "id": "542643",
+     "name": "Danish edition",
+     "year": 2020,
+     "lang": "Danish",
+     "thumb": "https://cf.geekdo-images.com/X_MYAD3OHXhlByuT6-Odlw__small/img/h0WILAdgFxrV0EHV1VcCBuCtQPo=/fit-in/200x150/filters:strip_icc()/pic5853266.jpg",
+     "image": "https://cf.geekdo-images.com/X_MYAD3OHXhlByuT6-Odlw__original/img/i8aMv8OnMfs_31ghCIAOu63pNuA=/0x0/filters:format(jpeg)/pic5853266.jpg",
+     "size": [
+      16.5,
+      12,
+      3.5
+     ],
+     "pub": [
+      "FryxGames",
+      "Spilbræt.dk"
+     ]
+    },
+    {
+     "id": "531030",
+     "name": "Finnish edition",
+     "year": 2020,
+     "lang": "Finnish",
+     "thumb": "https://cf.geekdo-images.com/_ExAcwCaEPhMxDmlI5weTQ__small/img/eyTrASNoIFDGmmwYmtzVqIZXxm4=/fit-in/200x150/filters:strip_icc()/pic5784052.jpg",
+     "image": "https://cf.geekdo-images.com/_ExAcwCaEPhMxDmlI5weTQ__original/img/ahfu3o5qXGoZugAVdTVCkUbddwc=/0x0/filters:format(jpeg)/pic5784052.jpg",
+     "size": [
+      16.5,
+      12,
+      3.7
+     ],
+     "pub": [
+      "FryxGames",
+      "Lautapelit.fi"
+     ]
+    },
+    {
+     "id": "537073",
+     "name": "Swedish edition",
+     "year": 2020,
+     "lang": "Swedish",
+     "thumb": "https://cf.geekdo-images.com/pr9gQPdyzZLQATomMli-Sw__small/img/pGnv5eZjovnmFrbMkiMwMjkzZCA=/fit-in/200x150/filters:strip_icc()/pic5795945.jpg",
+     "image": "https://cf.geekdo-images.com/pr9gQPdyzZLQATomMli-Sw__original/img/0dyqo8nOoOkHjgJ-rbMgQC2dCHk=/0x0/filters:format(jpeg)/pic5795945.jpg",
+     "size": null,
+     "pub": [
+      "FryxGames",
+      "Lautapelit.fi"
+     ]
+    },
+    {
+     "id": "461886",
+     "name": "Korean edition",
+     "year": 2019,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/K10JyrDp8bHxyb3IIABBug__small/img/MVyVBFAfEWqJGvxKiTCv7nPOMW0=/fit-in/200x150/filters:strip_icc()/pic4808969.png",
+     "image": "https://cf.geekdo-images.com/K10JyrDp8bHxyb3IIABBug__original/img/-bGXAGs86qzBt2cjEU5wkb74lJU=/0x0/filters:format(png)/pic4808969.png",
+     "size": null,
+     "pub": [
+      "FryxGames",
+      "Korea Boardgames"
+     ]
+    },
+    {
+     "id": "418277",
+     "name": "Czech edition",
+     "year": 2018,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/O_im-i5T1JQjC0GiDexhcA__small/img/HbsMo61W-qsuIpvHou4n5OQSNPg=/fit-in/200x150/filters:strip_icc()/pic4100945.jpg",
+     "image": "https://cf.geekdo-images.com/O_im-i5T1JQjC0GiDexhcA__original/img/cfbbkzLTSqF6pBfc76JN8oAGQME=/0x0/filters:format(jpeg)/pic4100945.jpg",
+     "size": [
+      16.3,
+      11.8,
+      3.5
+     ],
+     "pub": [
+      "FryxGames",
+      "MINDOK"
+     ]
+    },
+    {
+     "id": "415311",
+     "name": "Dutch edition",
+     "year": 2018,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/Eg4v4U-OOxoBAIKqmBYXeg__small/img/54cMtdal_ok9L73A4gKnqnjMJZQ=/fit-in/200x150/filters:strip_icc()/pic4593007.jpg",
+     "image": "https://cf.geekdo-images.com/Eg4v4U-OOxoBAIKqmBYXeg__original/img/tM9V-g3onGgbFsiVdIWlaSzRrYw=/0x0/filters:format(jpeg)/pic4593007.jpg",
+     "size": [
+      16.3,
+      11.8,
+      3.4
+     ],
+     "pub": [
+      "Intrafin Games"
+     ]
+    },
+    {
+     "id": "395792",
+     "name": "English edition",
+     "year": 2018,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/2qrpbgsKEcvu5RLXpb6fgw__small/img/D5ierThzC9UcVe3mYB9n0-j5q5w=/fit-in/200x150/filters:strip_icc()/pic4137234.jpg",
+     "image": "https://cf.geekdo-images.com/2qrpbgsKEcvu5RLXpb6fgw__original/img/aJDspE-4X4Qyn9ViaBrXd-P7IJw=/0x0/filters:format(jpeg)/pic4137234.jpg",
+     "size": [
+      16.5,
+      12,
+      3.5
+     ],
+     "pub": [
+      "FryxGames",
+      "Stronghold Games"
+     ]
+    },
+    {
+     "id": "405485",
+     "name": "French edition",
+     "year": 2018,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/Ft8_ZpnMTUY7pUhts2F-uQ__small/img/gQeBmDHDmATbOkAbfRLQO0vtiqM=/fit-in/200x150/filters:strip_icc()/pic4116058.jpg",
+     "image": "https://cf.geekdo-images.com/Ft8_ZpnMTUY7pUhts2F-uQ__original/img/e5cQQ73neozivlqJX56Ng4rt8fk=/0x0/filters:format(jpeg)/pic4116058.jpg",
+     "size": [
+      16.2,
+      11.8,
+      3.5
+     ],
+     "pub": [
+      "Intrafin Games"
+     ]
+    },
+    {
+     "id": "413511",
+     "name": "Hungarian edition",
+     "year": 2018,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/qCkc_4S2x-mfCtZvIqO5-w__small/img/zy_aPZu_f5CV6rkNFv3TsXHQNOo=/fit-in/200x150/filters:strip_icc()/pic4220899.jpg",
+     "image": "https://cf.geekdo-images.com/qCkc_4S2x-mfCtZvIqO5-w__original/img/NnxcEhRdc8ZtQFVM_GEYOpfRIQc=/0x0/filters:format(jpeg)/pic4220899.jpg",
+     "size": [
+      16,
+      12,
+      3.5
+     ],
+     "pub": [
+      "Reflexshop"
+     ]
+    },
+    {
+     "id": "412593",
+     "name": "Italian edition",
+     "year": 2018,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/JBfMVyMnbMLezwgRLbEX8A__small/img/UAwc1azX96J5yPtNOPwobYuEHqk=/fit-in/200x150/filters:strip_icc()/pic5659000.png",
+     "image": "https://cf.geekdo-images.com/JBfMVyMnbMLezwgRLbEX8A__original/img/O7D-RgNGYbJJ4dkz3JeH0Jndnss=/0x0/filters:format(png)/pic5659000.png",
+     "size": null,
+     "pub": [
+      "Ghenos Games"
+     ]
+    },
+    {
+     "id": "402602",
+     "name": "Polish edition",
+     "year": 2018,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/9P9IxSJY5s9bbf2_d9D_Lw__small/img/XG97MBaP6ReCuXI6-wkzCLdYymo=/fit-in/200x150/filters:strip_icc()/pic6975600.jpg",
+     "image": "https://cf.geekdo-images.com/9P9IxSJY5s9bbf2_d9D_Lw__original/img/Xukzxcx9unY4zAZvhqFpaUZ6lz4=/0x0/filters:format(jpeg)/pic6975600.jpg",
+     "size": [
+      16.3,
+      11.8,
+      3.4
+     ],
+     "pub": [
+      "FryxGames",
+      "Rebel Sp. z o.o."
+     ]
+    },
+    {
+     "id": "438870",
+     "name": "Portuguese edition",
+     "year": 2018,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/1HihWXsULq-BinQvB7QDhw__small/img/hRP7ZrEp4yol0ZtG5F98UIGmAq0=/fit-in/200x150/filters:strip_icc()/pic4502786.jpg",
+     "image": "https://cf.geekdo-images.com/1HihWXsULq-BinQvB7QDhw__original/img/We102WXy_36lypdXekhmrPU86pY=/0x0/filters:format(jpeg)/pic4502786.jpg",
+     "size": [
+      16.5,
+      12,
+      3.5
+     ],
+     "pub": [
+      "MeepleBR"
+     ]
+    },
+    {
+     "id": "409870",
+     "name": "Russian edition",
+     "year": 2018,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/QaRz2zr5qsPchTjx13lKRw__small/img/X8fFihk5UZt1559hpv73Do0SCKo=/fit-in/200x150/filters:strip_icc()/pic4176933.jpg",
+     "image": "https://cf.geekdo-images.com/QaRz2zr5qsPchTjx13lKRw__original/img/MPyj6eDqhjb_0L5sVjEJVgNskDo=/0x0/filters:format(jpeg)/pic4176933.jpg",
+     "size": null,
+     "pub": [
+      "Lavka Games"
+     ]
+    },
+    {
+     "id": "396188",
+     "name": "Spanish edition",
+     "year": 2018,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/LeLM9gXoOHvVm-x1X2UWgg__small/img/NqFY_-wCPKubcCJqOVceg5aTSqM=/fit-in/200x150/filters:strip_icc()/pic4242781.png",
+     "image": "https://cf.geekdo-images.com/LeLM9gXoOHvVm-x1X2UWgg__original/img/tPAvXTm8ujwF_c4kG2H7LSDFxqM=/0x0/filters:format(png)/pic4242781.png",
+     "size": null,
+     "pub": [
+      "Maldito Games"
+     ]
+    },
+    {
+     "id": "492151",
+     "name": "Thai edition",
+     "year": 2018,
+     "lang": "Thai",
+     "thumb": "https://cf.geekdo-images.com/Y6ttLrQf7FS8SLOY2q6Elw__small/img/lGeLzerlS1frXSuT53LHRfL3Uq0=/fit-in/200x150/filters:strip_icc()/pic5203277.jpg",
+     "image": "https://cf.geekdo-images.com/Y6ttLrQf7FS8SLOY2q6Elw__original/img/ZUHzGh5bRMAJslRxzWY9Cx4ob4Q=/0x0/filters:format(jpeg)/pic5203277.jpg",
+     "size": [
+      16.3,
+      11.8,
+      3.4
+     ],
+     "pub": [
+      "Siam Board Games"
+     ]
+    }
+   ],
+   "maker": "Arclight Games",
+   "at": "2026-12-01T06:35:36.161Z"
+  },
   "249259": {
    "v": 5,
    "id": "249259",
@@ -34812,6 +35937,369 @@
    ],
    "maker": "Arclight Games",
    "at": "2026-11-30T02:41:29.904Z"
+  },
+  "255681": {
+   "v": 5,
+   "id": "255681",
+   "type": "boardgameexpansion",
+   "best": "3",
+   "rec": "1〜5",
+   "minTime": 120,
+   "maxTime": 120,
+   "age": 12,
+   "rating": 8.1,
+   "weight": 2.97,
+   "rank": null,
+   "mechanics": [
+    "Hand Management",
+    "Increase Value of Unchosen Resources",
+    "Open Drafting",
+    "Set Collection",
+    "Tile Placement",
+    "Variable Player Powers",
+    "Worker Placement"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Economic",
+    "Environmental",
+    "Industry / Manufacturing",
+    "Science Fiction",
+    "Territory Building"
+   ],
+   "designers": [
+    "Jacob Fryxelius",
+    "Jonathan Fryxelius"
+   ],
+   "artists": [
+    "William Bricker",
+    "Isaac Fryxelius"
+   ],
+   "publishers": [
+    "FryxGames",
+    "Stronghold Games",
+    "Arclight Games",
+    "Brädspel.se",
+    "Ghenos Games",
+    "Intrafin Games",
+    "Kilogames",
+    "Korea Boardgames",
+    "Lautapelit.fi",
+    "Lavka Games",
+    "Maldito Games",
+    "MeepleBR"
+   ],
+   "families": [
+    "Game: Terraforming Mars",
+    "Series: Terraforming Mars",
+    "Setting: Future Timeline (Fryxgames)",
+    "Space: Colonization / Extraterrestrial Colonisation",
+    "Space: Jupiter"
+   ],
+   "desc": "Our world has widened before us. Corporations expand their operations to all corners of the solar system in pursuit of minerals and resources. Most places are not suited for terraforming, but building colonies may greatly improve your income and your possibilities in achieving that higher goal — the terraforming of Mars. Send your trade fleet to distant moons! Colonize the clouds of Jupiter! And let your Earth assets propel you to success!\n\nTerraforming Mars: Colonies, an expansion for Terraforming Mars that can be played with only the base game or with any combination of expansions, lets you visit the outer solar system. It features colony tiles where you can build colonies and send your trade fleet. It also includes new cards and corporations.",
+   "expansions": [
+    {
+     "id": "387809",
+     "name": "Terraforming Mars: Prelude 2"
+    },
+    {
+     "id": "279345",
+     "name": "Terraforming Mars: Turmoil Promos"
+    }
+   ],
+   "bases": [
+    {
+     "id": "167791",
+     "name": "Terraforming Mars"
+    }
+   ],
+   "en": "Terraforming Mars: Colonies",
+   "ja": "テラフォーミング　マーズ拡張　コロニーズ",
+   "minp": 1,
+   "maxp": 5,
+   "time": 120,
+   "year": 2018,
+   "thumb": "https://cf.geekdo-images.com/OyCyHETRL-RzzYKlF8jshA__small/img/WpvEB_JcNNPngED5fDPb3qZOUEA=/fit-in/200x150/filters:strip_icc()/pic4193099.jpg",
+   "image": "https://cf.geekdo-images.com/OyCyHETRL-RzzYKlF8jshA__original/img/SbCa7xHGKW3v8tYf2CwPYH4t0tQ=/0x0/filters:format(jpeg)/pic4193099.jpg",
+   "box": [
+    23,
+    18,
+    4
+   ],
+   "versions": [
+    {
+     "id": "791997",
+     "name": "German edition, second printing",
+     "year": 2023,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/V-2wB88u8Vba5tRMx-m2oA__small/img/38jyYN7uwGH3iYRlJUOQHoTb_dc=/fit-in/200x150/filters:strip_icc()/pic4370505.jpg",
+     "image": "https://cf.geekdo-images.com/V-2wB88u8Vba5tRMx-m2oA__original/img/BRRmpakr0OV9YnbqzsfaOjYyatY=/0x0/filters:format(jpeg)/pic4370505.jpg",
+     "size": [
+      23.5,
+      18.5,
+      4.5
+     ],
+     "pub": [
+      "Schwerkraft-Verlag"
+     ]
+    },
+    {
+     "id": "605649",
+     "name": "Ukrainian edition",
+     "year": 2023,
+     "lang": "Ukrainian",
+     "thumb": "https://cf.geekdo-images.com/5vGw0FsZoQhmJFYOQz62ww__small/img/MNyU-o66XQXUcfCP8XSX37Q-UUE=/fit-in/200x150/filters:strip_icc()/pic8898972.png",
+     "image": "https://cf.geekdo-images.com/5vGw0FsZoQhmJFYOQz62ww__original/img/t0M-aWRzftj9TiT-ZEYImz75gZY=/0x0/filters:format(png)/pic8898972.png",
+     "size": null,
+     "pub": [
+      "FryxGames",
+      "Kilogames"
+     ]
+    },
+    {
+     "id": "568765",
+     "name": "Chinese edition",
+     "year": 2021,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/CDzFWd-NQjCHOi19BgcfhQ__small/img/8miEfoct_IliVhhs8C3p9a7b07o=/fit-in/200x150/filters:strip_icc()/pic6243470.jpg",
+     "image": "https://cf.geekdo-images.com/CDzFWd-NQjCHOi19BgcfhQ__original/img/A4060nF1zEXQbZ1NkSMAqn1RLx0=/0x0/filters:format(jpeg)/pic6243470.jpg",
+     "size": null,
+     "pub": [
+      "FryxGames",
+      "Surfin' Meeple China"
+     ]
+    },
+    {
+     "id": "575838",
+     "name": "Danish edition",
+     "year": 2021,
+     "lang": "Danish",
+     "thumb": "https://cf.geekdo-images.com/X7zTCZh3HoP-gObw8lT3qQ__small/img/8FC6IzU0kUkME_IJFbyn4sCJBmY=/fit-in/200x150/filters:strip_icc()/pic6348401.jpg",
+     "image": "https://cf.geekdo-images.com/X7zTCZh3HoP-gObw8lT3qQ__original/img/rOb4H1_iV5A-6LYSLuGJGfqBk28=/0x0/filters:format(jpeg)/pic6348401.jpg",
+     "size": [
+      23,
+      18,
+      4
+     ],
+     "pub": [
+      "FryxGames",
+      "Lautapelit.fi"
+     ]
+    },
+    {
+     "id": "461885",
+     "name": "Korean edition",
+     "year": 2019,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/3HX3S3T3vS9GSaZ0aieF-w__small/img/Hinl7JkpV87PeFFS3y61xhVd_rY=/fit-in/200x150/filters:strip_icc()/pic4808967.png",
+     "image": "https://cf.geekdo-images.com/3HX3S3T3vS9GSaZ0aieF-w__original/img/HXmsU7mOeCUqmH8vTNovPRhIzTU=/0x0/filters:format(png)/pic4808967.png",
+     "size": null,
+     "pub": [
+      "FryxGames",
+      "Korea Boardgames"
+     ]
+    },
+    {
+     "id": "448585",
+     "name": "Portuguese edition",
+     "year": 2019,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/cw-V4XYo_Yozgl75A4pCfw__small/img/E9eKLadIXD32zCBofSJN2rT2kAw=/fit-in/200x150/filters:strip_icc()/pic4617251.jpg",
+     "image": "https://cf.geekdo-images.com/cw-V4XYo_Yozgl75A4pCfw__original/img/e8XIFRkwS0VyKpPbVM_pFjfNdRQ=/0x0/filters:format(jpeg)/pic4617251.jpg",
+     "size": [
+      23,
+      18,
+      4
+     ],
+     "pub": [
+      "MeepleBR"
+     ]
+    },
+    {
+     "id": "427722",
+     "name": "Czech edition",
+     "year": 2018,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/TjV_lTx8t04UKxQ6lIVz_A__small/img/nta3tVa-TI1CMfTCUcncGA7N0Rc=/fit-in/200x150/filters:strip_icc()/pic5703780.jpg",
+     "image": "https://cf.geekdo-images.com/TjV_lTx8t04UKxQ6lIVz_A__original/img/gBhSdU5LglAfMoZUegCGXaC0XOs=/0x0/filters:format(jpeg)/pic5703780.jpg",
+     "size": [
+      23.3,
+      18.3,
+      4.3
+     ],
+     "pub": [
+      "FryxGames",
+      "MINDOK"
+     ]
+    },
+    {
+     "id": "430104",
+     "name": "Dutch edition",
+     "year": 2018,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/5Qy3sPz8tzBIKbD3XdZqSQ__small/img/TgJPV6Mm7sCho2-KdSQ9VAVC-SM=/fit-in/200x150/filters:strip_icc()/pic4406683.jpg",
+     "image": "https://cf.geekdo-images.com/5Qy3sPz8tzBIKbD3XdZqSQ__original/img/jFlJCAvfHPy2zHO9XsYFsGFcPkE=/0x0/filters:format(jpeg)/pic4406683.jpg",
+     "size": null,
+     "pub": [
+      "FryxGames",
+      "Intrafin Games"
+     ]
+    },
+    {
+     "id": "410799",
+     "name": "English edition",
+     "year": 2018,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/OyCyHETRL-RzzYKlF8jshA__small/img/WpvEB_JcNNPngED5fDPb3qZOUEA=/fit-in/200x150/filters:strip_icc()/pic4193099.jpg",
+     "image": "https://cf.geekdo-images.com/OyCyHETRL-RzzYKlF8jshA__original/img/SbCa7xHGKW3v8tYf2CwPYH4t0tQ=/0x0/filters:format(jpeg)/pic4193099.jpg",
+     "size": [
+      23.4,
+      18.3,
+      3.8
+     ],
+     "pub": [
+      "FryxGames",
+      "Stronghold Games"
+     ]
+    },
+    {
+     "id": "421720",
+     "name": "French edition",
+     "year": 2018,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/zuY4-jcHAkbm2OeUYuRMrA__small/img/615jqGj5v06M3sRsUb_N-JIca50=/fit-in/200x150/filters:strip_icc()/pic4303188.jpg",
+     "image": "https://cf.geekdo-images.com/zuY4-jcHAkbm2OeUYuRMrA__original/img/iadOqaREvk5CSonMC5_-Soh-oHY=/0x0/filters:format(jpeg)/pic4303188.jpg",
+     "size": [
+      23.2,
+      18.2,
+      4.2
+     ],
+     "pub": [
+      "Intrafin Games"
+     ]
+    },
+    {
+     "id": "413512",
+     "name": "Hungarian edition",
+     "year": 2018,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/EVzdnvs7lGlGJ8_oIz5EmQ__small/img/FsvgoAVUiA_bBAVxKqnyoW1D-zY=/fit-in/200x150/filters:strip_icc()/pic4220901.jpg",
+     "image": "https://cf.geekdo-images.com/EVzdnvs7lGlGJ8_oIz5EmQ__original/img/TrL4hfrI_6uLHuc4ACkCbYor_70=/0x0/filters:format(jpeg)/pic4220901.jpg",
+     "size": [
+      23,
+      18,
+      4
+     ],
+     "pub": [
+      "Reflexshop"
+     ]
+    },
+    {
+     "id": "430028",
+     "name": "Italian edition",
+     "year": 2018,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/9rrihugNGQE-0tzePa5sIQ__small/img/DYNapRSKw8fk84UcRZvmSyoUJ8A=/fit-in/200x150/filters:strip_icc()/pic6175333.png",
+     "image": "https://cf.geekdo-images.com/9rrihugNGQE-0tzePa5sIQ__original/img/e1bgshLDGgGHKIyW_mqwZfvMbro=/0x0/filters:format(png)/pic6175333.png",
+     "size": null,
+     "pub": [
+      "Ghenos Games"
+     ]
+    },
+    {
+     "id": "414296",
+     "name": "Polish edition",
+     "year": 2018,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/7gIOBZ_RDlyCatKO9W6Raw__small/img/IqRDbtd_dUaDTx_wJQfJJJxgXjA=/fit-in/200x150/filters:strip_icc()/pic6975602.jpg",
+     "image": "https://cf.geekdo-images.com/7gIOBZ_RDlyCatKO9W6Raw__original/img/OFdGhS_8ETrmftfwuRUsvmzASa0=/0x0/filters:format(jpeg)/pic6975602.jpg",
+     "size": [
+      23.4,
+      18.3,
+      3.8
+     ],
+     "pub": [
+      "FryxGames",
+      "Rebel Sp. z o.o."
+     ]
+    },
+    {
+     "id": "421627",
+     "name": "Russian edition",
+     "year": 2018,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/0NVlsbAIfN116f2JKwBdmA__small/img/4gkQWXm_tG9oR2EUgXzOxmvX0yk=/fit-in/200x150/filters:strip_icc()/pic4300519.jpg",
+     "image": "https://cf.geekdo-images.com/0NVlsbAIfN116f2JKwBdmA__original/img/rUgeLE2z-DA7GNv9D2ly9OhV1LA=/0x0/filters:format(jpeg)/pic4300519.jpg",
+     "size": null,
+     "pub": [
+      "Lavka Games"
+     ]
+    },
+    {
+     "id": "428992",
+     "name": "Spanish edition",
+     "year": 2018,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/4WDo4owOAMqMtCpAQZAJiA__small/img/Le3zr3RQCbbwBSLcI1ak6ScuFfI=/fit-in/200x150/filters:strip_icc()/pic4328279.jpg",
+     "image": "https://cf.geekdo-images.com/4WDo4owOAMqMtCpAQZAJiA__original/img/ajb3JFN37bAXw8z3zT1jG1rN4ZU=/0x0/filters:format(jpeg)/pic4328279.jpg",
+     "size": [
+      23.4,
+      18.3,
+      3.8
+     ],
+     "pub": [
+      "Maldito Games"
+     ]
+    },
+    {
+     "id": "492153",
+     "name": "Thai edition",
+     "year": 2018,
+     "lang": "Thai",
+     "thumb": "https://cf.geekdo-images.com/ft0gi8U548AbumgjR6MQEw__small/img/MhtA_ySArtaQjPuclrupmc-gv7M=/fit-in/200x150/filters:strip_icc()/pic5203279.jpg",
+     "image": "https://cf.geekdo-images.com/ft0gi8U548AbumgjR6MQEw__original/img/hch_toc-dplNWZky5qXLt_CbENY=/0x0/filters:format(jpeg)/pic5203279.jpg",
+     "size": [
+      23,
+      18,
+      4
+     ],
+     "pub": [
+      "Siam Board Games"
+     ]
+    },
+    {
+     "id": "656854",
+     "name": "Finnish edition",
+     "year": null,
+     "lang": "Finnish",
+     "thumb": "https://cf.geekdo-images.com/2qvJC_oOaapmr-YMCNY7Bw__small/img/I91bttCrTgW7nD9RQVGZs-5E_Vw=/fit-in/200x150/filters:strip_icc()/pic7459763.jpg",
+     "image": "https://cf.geekdo-images.com/2qvJC_oOaapmr-YMCNY7Bw__original/img/SI5OXT_O7itQq0WTpXXjG_I6k8s=/0x0/filters:format(jpeg)/pic7459763.jpg",
+     "size": [
+      23.4,
+      18.4,
+      4.3
+     ],
+     "pub": [
+      "FryxGames",
+      "Lautapelit.fi"
+     ]
+    },
+    {
+     "id": "670675",
+     "name": "Swedish edition",
+     "year": null,
+     "lang": "Swedish",
+     "thumb": "https://cf.geekdo-images.com/AJELIbXKLSd4h3zqKEyJqA__small/img/qlh9UdUq0j8ZOXEpnAynfRCxMaU=/fit-in/200x150/filters:strip_icc()/pic7620929.png",
+     "image": "https://cf.geekdo-images.com/AJELIbXKLSd4h3zqKEyJqA__original/img/q9NsGFdfOhupPsvTbDxJIT_c83E=/0x0/filters:format(png)/pic7620929.png",
+     "size": null,
+     "pub": [
+      "Brädspel.se",
+      "FryxGames"
+     ]
+    }
+   ],
+   "maker": "Arclight Games",
+   "at": "2026-12-01T06:35:38.822Z"
   },
   "255739": {
    "v": 5,
@@ -36571,6 +38059,368 @@
    ],
    "maker": "Arclight Games",
    "at": "2026-11-30T02:37:17.269Z"
+  },
+  "273473": {
+   "v": 5,
+   "id": "273473",
+   "type": "boardgameexpansion",
+   "best": "3",
+   "rec": "1〜5",
+   "minTime": 150,
+   "maxTime": 150,
+   "age": 12,
+   "rating": 7.47,
+   "weight": 3.67,
+   "rank": null,
+   "mechanics": [
+    "Area Majority / Influence",
+    "Events",
+    "Hand Management",
+    "Open Drafting",
+    "Set Collection",
+    "Take That",
+    "Tile Placement"
+   ],
+   "categories": [
+    "Economic",
+    "Environmental",
+    "Expansion for Base-game",
+    "Industry / Manufacturing",
+    "Science Fiction",
+    "Space Exploration",
+    "Territory Building"
+   ],
+   "designers": [
+    "Jacob Fryxelius"
+   ],
+   "artists": [
+    "William Bricker",
+    "Isaac Fryxelius"
+   ],
+   "publishers": [
+    "FryxGames",
+    "Stronghold Games",
+    "Brädspel.se",
+    "Ghenos Games",
+    "Intrafin Games",
+    "Kilogames",
+    "Korea Boardgames",
+    "Lautapelit.fi",
+    "Lavka Games",
+    "Maldito Games",
+    "MeepleBR",
+    "MINDOK"
+   ],
+   "families": [
+    "Game: Terraforming Mars",
+    "Mechanism: Tableau Building",
+    "Series: Terraforming Mars",
+    "Setting: Future Timeline (Fryxgames)",
+    "Space: Earth's Solar System",
+    "Space: Mars"
+   ],
+   "desc": "Turmoil, the fifth expansion to Terraforming Mars, takes players back to Mars, and the struggle for control and progress of human society on a big and dangerous planet.\n\nThe expansion includes new corporations, new projects, and a new type of cards — Global Events, from dust storms to riots to rising alloy demand — that give you something to plan for 3 generations in advance.\n\nAt the heart of this is the political arena of the Terraforming Committee. A new action allows players to add delegates to different parties, the first delegate each generation being free, and additional ones costing 5 MC. Neutral delegates are added by the global events, representing the wishes and trends of society.\nWhen a player (even the neutral player) has more delegates in a party than any other player, that player takes over the party leader seat for that party, and when a party has more delegates than any other party, it becomes dominant. The dominant party will become ruling during the next generation, imposing its one-time bonus, its ongoing policy, and granting chairmanship for its party leader, awarding that player 1 terraform rating.\n\nParty:       Bonus:                     Policy:\nKelvinist    1MC/heat production        10MC -> 1 heat production + 1 energy production\nScientist    1MC/science tag            10MC -> draw 3 cards (once per player)\nUnity        1MC/planet tag             Titanium is worth +1MC\nMars First   1MC/building tag           Placing a tile on Mars gives 1 steel\nGreens…",
+   "expansions": [
+    {
+     "id": "387809",
+     "name": "Terraforming Mars: Prelude 2"
+    },
+    {
+     "id": "279345",
+     "name": "Terraforming Mars: Turmoil Promos"
+    }
+   ],
+   "bases": [
+    {
+     "id": "167791",
+     "name": "Terraforming Mars"
+    }
+   ],
+   "en": "Terraforming Mars: Turmoil",
+   "ja": "",
+   "minp": 1,
+   "maxp": 5,
+   "time": 150,
+   "year": 2019,
+   "thumb": "https://cf.geekdo-images.com/KJHDZ_QwU6nAwrc53ixfJw__small/img/EgKltMLq_GTj_TP6HGBml4Y98gk=/fit-in/200x150/filters:strip_icc()/pic4599496.jpg",
+   "image": "https://cf.geekdo-images.com/KJHDZ_QwU6nAwrc53ixfJw__original/img/UPhbpsxHxAOdQT1zOpQoJgKWCs0=/0x0/filters:format(jpeg)/pic4599496.jpg",
+   "box": [
+    23.3,
+    18.3,
+    4.3
+   ],
+   "versions": [
+    {
+     "id": "698123",
+     "name": "Ukraine edition",
+     "year": 2025,
+     "lang": "Ukrainian",
+     "thumb": "https://cf.geekdo-images.com/8QEhO-JB9mw0ikP5kg8WBA__small/img/GQ019Q4yupIYMlE60nvwk4ByWsY=/fit-in/200x150/filters:strip_icc()/pic8907599.png",
+     "image": "https://cf.geekdo-images.com/8QEhO-JB9mw0ikP5kg8WBA__original/img/g3c0e9ZIslbs8jhLdRqbVxo8G7I=/0x0/filters:format(png)/pic8907599.png",
+     "size": [
+      23.3,
+      18.3,
+      4.3
+     ],
+     "pub": [
+      "FryxGames",
+      "Kilogames"
+     ]
+    },
+    {
+     "id": "788359",
+     "name": "German edition, second printing",
+     "year": 2023,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/wlJdSweAtW_Gl5IMABH6Rg__small/img/tRjZkx7doiZueD3wM-erBrOa0wU=/fit-in/200x150/filters:strip_icc()/pic5101196.jpg",
+     "image": "https://cf.geekdo-images.com/wlJdSweAtW_Gl5IMABH6Rg__original/img/tzVmkzfHcfYIRSEcTlJEh2D654g=/0x0/filters:format(jpeg)/pic5101196.jpg",
+     "size": [
+      59.7,
+      47,
+      11.4
+     ],
+     "pub": [
+      "Schwerkraft-Verlag"
+     ]
+    },
+    {
+     "id": "568766",
+     "name": "Chinese edition",
+     "year": 2021,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/5O5IP2XkK8m6BfZB60dWKg__small/img/Co0mDWtS_CJ-omQnb9GAXrpuSnU=/fit-in/200x150/filters:strip_icc()/pic6243475.jpg",
+     "image": "https://cf.geekdo-images.com/5O5IP2XkK8m6BfZB60dWKg__original/img/UqyZ1mBPBq6rZeVtuweoZNRUj6U=/0x0/filters:format(jpeg)/pic6243475.jpg",
+     "size": null,
+     "pub": [
+      "FryxGames",
+      "Surfin' Meeple China"
+     ]
+    },
+    {
+     "id": "575840",
+     "name": "Danish edition",
+     "year": 2021,
+     "lang": "Danish",
+     "thumb": "https://cf.geekdo-images.com/HP9CxCFvF8GCR2O04d1TKg__small/img/SoTSFmmcGrf7UEo3KXRTVAb6Jsw=/fit-in/200x150/filters:strip_icc()/pic6348419.jpg",
+     "image": "https://cf.geekdo-images.com/HP9CxCFvF8GCR2O04d1TKg__original/img/ulO0JsR7QVJ90ZlD2tySJsTWywY=/0x0/filters:format(jpeg)/pic6348419.jpg",
+     "size": [
+      23,
+      18,
+      4
+     ],
+     "pub": [
+      "FryxGames",
+      "Lautapelit.fi"
+     ]
+    },
+    {
+     "id": "507585",
+     "name": "Portuguese edition",
+     "year": 2020,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/mqjRLcnRCP6cbTWZyBc-KA__small/img/tVz-UGWS0lqEd7THZrNtYtsptqQ=/fit-in/200x150/filters:strip_icc()/pic5588823.jpg",
+     "image": "https://cf.geekdo-images.com/mqjRLcnRCP6cbTWZyBc-KA__original/img/UPMGa8M3xagXbo_tRnUZPyiSKYY=/0x0/filters:format(jpeg)/pic5588823.jpg",
+     "size": [
+      23,
+      18,
+      4
+     ],
+     "pub": [
+      "MeepleBR"
+     ]
+    },
+    {
+     "id": "492155",
+     "name": "Thai edition",
+     "year": 2020,
+     "lang": "Thai",
+     "thumb": "https://cf.geekdo-images.com/VJRL3gH0M0pHqL3OPNeaTA__small/img/Lu5YWUVFAQywWCBCbybF-AIoYNc=/fit-in/200x150/filters:strip_icc()/pic5203276.jpg",
+     "image": "https://cf.geekdo-images.com/VJRL3gH0M0pHqL3OPNeaTA__original/img/55GwU9HJlua0FAVw9DRC_oVhV4Q=/0x0/filters:format(jpeg)/pic5203276.jpg",
+     "size": [
+      23.3,
+      18.3,
+      4.3
+     ],
+     "pub": [
+      "Siam Board Games"
+     ]
+    },
+    {
+     "id": "481206",
+     "name": "Czech edition",
+     "year": 2019,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/Xxi_fyBIuMpolJj1MJIOLg__small/img/ReC0Izav1Osz2xZcyTiliQlxDP8=/fit-in/200x150/filters:strip_icc()/pic5054768.jpg",
+     "image": "https://cf.geekdo-images.com/Xxi_fyBIuMpolJj1MJIOLg__original/img/rDIqHf_F_Ogsysq4aaSEFS_9Hbw=/0x0/filters:format(jpeg)/pic5054768.jpg",
+     "size": [
+      23.3,
+      18.3,
+      4.3
+     ],
+     "pub": [
+      "FryxGames",
+      "MINDOK"
+     ]
+    },
+    {
+     "id": "473811",
+     "name": "Dutch edition",
+     "year": 2019,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/LgcSjTquLtZ7aOKBzemfsA__small/img/QLgRPSbXhQZ40tX3to5Gylzdx6k=/fit-in/200x150/filters:strip_icc()/pic5068437.jpg",
+     "image": "https://cf.geekdo-images.com/LgcSjTquLtZ7aOKBzemfsA__original/img/X7KPn351XbaRMnWtZBgMJPiLLfE=/0x0/filters:format(jpeg)/pic5068437.jpg",
+     "size": null,
+     "pub": [
+      "Intrafin Games"
+     ]
+    },
+    {
+     "id": "446427",
+     "name": "English edition",
+     "year": 2019,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/KJHDZ_QwU6nAwrc53ixfJw__small/img/EgKltMLq_GTj_TP6HGBml4Y98gk=/fit-in/200x150/filters:strip_icc()/pic4599496.jpg",
+     "image": "https://cf.geekdo-images.com/KJHDZ_QwU6nAwrc53ixfJw__original/img/UPhbpsxHxAOdQT1zOpQoJgKWCs0=/0x0/filters:format(jpeg)/pic4599496.jpg",
+     "size": [
+      23.3,
+      18.3,
+      4.3
+     ],
+     "pub": [
+      "FryxGames",
+      "Stronghold Games"
+     ]
+    },
+    {
+     "id": "721025",
+     "name": "Finnish edition",
+     "year": 2019,
+     "lang": "Finnish",
+     "thumb": "https://cf.geekdo-images.com/CT7VpssSL6Wc0heb4JVzlA__small/img/zhdOfGJSMP-1marSoYRBXlMo77Q=/fit-in/200x150/filters:strip_icc()/pic8335518.jpg",
+     "image": "https://cf.geekdo-images.com/CT7VpssSL6Wc0heb4JVzlA__original/img/u536Ea4rP8_1LSfu5NFwILCFGLI=/0x0/filters:format(jpeg)/pic8335518.jpg",
+     "size": [
+      23,
+      18,
+      4
+     ],
+     "pub": [
+      "FryxGames",
+      "Lautapelit.fi"
+     ]
+    },
+    {
+     "id": "458226",
+     "name": "French edition",
+     "year": 2019,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/4Rzy09NOhDSMNlDTpvID3g__small/img/cs1qwbal-YPvQ7_7RXvo5Dc0BGU=/fit-in/200x150/filters:strip_icc()/pic5080817.jpg",
+     "image": "https://cf.geekdo-images.com/4Rzy09NOhDSMNlDTpvID3g__original/img/ld5aO0_MbNUgtZnQg8oYmtRnuZw=/0x0/filters:format(jpeg)/pic5080817.jpg",
+     "size": null,
+     "pub": [
+      "Intrafin Games"
+     ]
+    },
+    {
+     "id": "453556",
+     "name": "Hungarian edition",
+     "year": 2019,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/OH3puxfPq8eyZdC74vmYRA__small/img/j9bgR-h5XjTBsuFwNnlepGq-vVo=/fit-in/200x150/filters:strip_icc()/pic5084000.jpg",
+     "image": "https://cf.geekdo-images.com/OH3puxfPq8eyZdC74vmYRA__original/img/FrPxPwRE5ga_beMVfd0P5zNqGUQ=/0x0/filters:format(jpeg)/pic5084000.jpg",
+     "size": [
+      23.4,
+      18.4,
+      4.3
+     ],
+     "pub": [
+      "Reflexshop"
+     ]
+    },
+    {
+     "id": "482305",
+     "name": "Italian edition",
+     "year": 2019,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/7QSiL18nAtUq9MOwEtBMSg__small/img/dS6l3ychcpAIla7rx4ZNH2yS3s4=/fit-in/200x150/filters:strip_icc()/pic5066109.jpg",
+     "image": "https://cf.geekdo-images.com/7QSiL18nAtUq9MOwEtBMSg__original/img/26ddxxfc60u_W5ipFTVrMsPK8xs=/0x0/filters:format(jpeg)/pic5066109.jpg",
+     "size": null,
+     "pub": [
+      "Ghenos Games"
+     ]
+    },
+    {
+     "id": "493508",
+     "name": "Korean edition",
+     "year": 2019,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/zuX6lkku2eX-M_VxujFJWg__small/img/a9kl5tavTai24Qe0F_cCtqZVjfw=/fit-in/200x150/filters:strip_icc()/pic5277344.png",
+     "image": "https://cf.geekdo-images.com/zuX6lkku2eX-M_VxujFJWg__original/img/XRmb09qT-ZtZScUhXXxAUzh0QMs=/0x0/filters:format(png)/pic5277344.png",
+     "size": [
+      23.2,
+      18.2,
+      4.4
+     ],
+     "pub": [
+      "FryxGames",
+      "Korea Boardgames"
+     ]
+    },
+    {
+     "id": "456764",
+     "name": "Polish edition",
+     "year": 2019,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/iUzO0hnukZtmnfKke5kvwg__small/img/CYfuVLv3rN0yD70g7s4q7SVGoJE=/fit-in/200x150/filters:strip_icc()/pic8645996.jpg",
+     "image": "https://cf.geekdo-images.com/iUzO0hnukZtmnfKke5kvwg__original/img/wp8-ATokA7CnL7JiSYgKeBc5Zb4=/0x0/filters:format(jpeg)/pic8645996.jpg",
+     "size": null,
+     "pub": [
+      "Rebel Sp. z o.o."
+     ]
+    },
+    {
+     "id": "453160",
+     "name": "Russian edition",
+     "year": 2019,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/-xnQqfXCqaZwvxkjIFuqwA__small/img/2d2_uKECMEI20hcWJPeaRgNoLOY=/fit-in/200x150/filters:strip_icc()/pic5019858.jpg",
+     "image": "https://cf.geekdo-images.com/-xnQqfXCqaZwvxkjIFuqwA__original/img/BrnSEdeKcnkH8nDGpzk6-gctF00=/0x0/filters:format(jpeg)/pic5019858.jpg",
+     "size": [
+      19.8,
+      19.8,
+      3.2
+     ],
+     "pub": [
+      "Lavka Games"
+     ]
+    },
+    {
+     "id": "459005",
+     "name": "Spanish edition",
+     "year": 2019,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/85xMN9f-w46UHkyXQycBAQ__small/img/PcqH5KqwWJNGkwn82MbQgUOM_9s=/fit-in/200x150/filters:strip_icc()/pic5518066.jpg",
+     "image": "https://cf.geekdo-images.com/85xMN9f-w46UHkyXQycBAQ__original/img/hWhbH0BbulgG43B0LyKDZiGvwF0=/0x0/filters:format(jpeg)/pic5518066.jpg",
+     "size": null,
+     "pub": [
+      "Maldito Games"
+     ]
+    },
+    {
+     "id": "670807",
+     "name": "Swedish edition",
+     "year": null,
+     "lang": "Swedish",
+     "thumb": "https://cf.geekdo-images.com/piOXw-iDG9s_ibazJf2hAw__small/img/2xVeFohYxeyPXjM0aOf7nrky3LM=/fit-in/200x150/filters:strip_icc()/pic7621169.png",
+     "image": "https://cf.geekdo-images.com/piOXw-iDG9s_ibazJf2hAw__original/img/ykEflpiyAQ6FoG2MQYEWyPJbgdM=/0x0/filters:format(png)/pic7621169.png",
+     "size": null,
+     "pub": [
+      "Brädspel.se",
+      "FryxGames"
+     ]
+    }
+   ],
+   "maker": "FryxGames",
+   "at": "2026-12-01T06:35:41.419Z"
   },
   "274635": {
    "v": 5,
@@ -59965,7 +61815,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-12-01T06:32:08.009Z",
+ "updatedAt": "2026-12-01T06:35:51.964Z",
  "exps": {
   "453": {
    "id": "453",
@@ -72159,6 +74009,10 @@
     }
    ]
   },
+  "218127": {
+   "at": "2026-12-01T06:35:44.134Z",
+   "sets": []
+  },
   "219122": {
    "at": "2026-11-27T05:43:11.134Z",
    "sets": []
@@ -72216,6 +74070,25 @@
        "w": 30,
        "h": 57,
        "n": 56,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "231965": {
+   "at": "2026-12-01T06:35:45.707Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 63.5,
+       "h": 88.8,
+       "n": 54,
        "note": ""
       }
      ]
@@ -72434,6 +74307,25 @@
    "at": "2026-11-27T13:11:29.072Z",
    "sets": []
   },
+  "247030": {
+   "at": "2026-12-01T06:35:47.316Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 63.5,
+       "h": 88.8,
+       "n": 48,
+       "note": "Including one card used only during solo play."
+      }
+     ]
+    }
+   ]
+  },
   "249259": {
    "at": "2026-11-27T05:43:30.251Z",
    "sets": [
@@ -72474,6 +74366,25 @@
        "w": 63,
        "h": 88,
        "n": 110,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "255681": {
+   "at": "2026-12-01T06:35:48.886Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 63.5,
+       "h": 88.8,
+       "n": 54,
        "note": ""
       }
      ]
@@ -72636,6 +74547,25 @@
        "h": 87,
        "n": 86,
        "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "273473": {
+   "at": "2026-12-01T06:35:50.463Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 63.5,
+       "h": 88.8,
+       "n": 54,
+       "note": "Including two reference cards."
       }
      ]
     }
