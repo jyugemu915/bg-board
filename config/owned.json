@@ -151,7 +151,8 @@
   {
    "name": "キャンバス ビッグボックス",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/290236"
+   "bgg": "https://boardgamegeek.com/boardgame/290236",
+   "img": "https://cf.geekdo-images.com/-GvlbTY227f52O0QMs2lCg__original/img/uoT2jDTmTH6b1P5skaxw5tOcMc8=/0x0/filters:format(jpeg)/pic8181283.jpg"
   },
   {
    "name": "コンパニア",
@@ -719,7 +720,8 @@
   {
    "name": "オルレアン アニバーサリーボックス",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/164928"
+   "bgg": "https://boardgamegeek.com/boardgame/164928",
+   "img": "https://cf.geekdo-images.com/_8FOSA_5r-mL5SJVO36nsg__original/img/x7wePL5ezRmiXfGVuOnenuDDQm4=/0x0/filters:format(jpeg)/pic9003909.jpg"
   },
   {
    "name": "アルナックの失われし遺跡",
@@ -1424,7 +1426,8 @@
    "name": "テラフォーミングマーズ",
    "includes": "ビッグボックス",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/167791"
+   "bgg": "https://boardgamegeek.com/boardgame/167791",
+   "img": "https://cf.geekdo-images.com/o70_PGXYqmaieODnS-I9xQ__original/img/aAoVnG2gMw8A3oRrUJt5TU_UjpQ=/0x0/filters:format(jpeg)/pic5470390.jpg"
   },
   {
    "name": "おばけキャッチ",
@@ -2018,6 +2021,41 @@
    "nameEn": "DECKO",
    "from": "チャット 11/30",
    "bgg": "https://boardgamegeek.com/boardgame/449146"
+  },
+  {
+   "name": "テラフォーミングマーズ 拡張：ヘラス＆エリシウム",
+   "from": "ビッグボックスの中身 12/1",
+   "bgg": "https://boardgamegeek.com/boardgame/218127",
+   "parent": "テラフォーミングマーズ",
+   "inbox": true
+  },
+  {
+   "name": "テラフォーミングマーズ 拡張：ヴィーナスネクスト",
+   "from": "ビッグボックスの中身 12/1",
+   "bgg": "https://boardgamegeek.com/boardgame/231965",
+   "parent": "テラフォーミングマーズ",
+   "inbox": true
+  },
+  {
+   "name": "テラフォーミングマーズ 拡張：プレリュード",
+   "from": "ビッグボックスの中身 12/1",
+   "bgg": "https://boardgamegeek.com/boardgame/247030",
+   "parent": "テラフォーミングマーズ",
+   "inbox": true
+  },
+  {
+   "name": "テラフォーミングマーズ 拡張：コロニー",
+   "from": "ビッグボックスの中身 12/1",
+   "bgg": "https://boardgamegeek.com/boardgame/255681",
+   "parent": "テラフォーミングマーズ",
+   "inbox": true
+  },
+  {
+   "name": "テラフォーミングマーズ 拡張：ターモイル",
+   "from": "ビッグボックスの中身 12/1",
+   "bgg": "https://boardgamegeek.com/boardgame/273473",
+   "parent": "テラフォーミングマーズ",
+   "inbox": true
   }
  ],
  "remove": [

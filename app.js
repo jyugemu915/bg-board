@@ -81,12 +81,12 @@ fetch("config/owned.json?" + Date.now()).then((r) => r.json()).then((d) => {
     const cur = have.get(norm(g?.name));
     if (!cur) continue;
     // 本体との紐づけ・同梱メモ・BGGリンクはファイルに合わせる（画面で変えたものは除く）
-    for (const f of ["parent", "includes", "bgg", "flags", "img", "bodoge", "maker", "dims", "standalone"]) if (g[f] != null && JSON.stringify(cur[f]) !== JSON.stringify(g[f]) && !(cur.edited || []).includes(f)) { cur[f] = g[f]; changed = true; }
+    for (const f of ["parent", "includes", "bgg", "flags", "img", "bodoge", "maker", "dims", "standalone", "inbox"]) if (g[f] != null && JSON.stringify(cur[f]) !== JSON.stringify(g[f]) && !(cur.edited || []).includes(f)) { cur[f] = g[f]; changed = true; }
   }
   // 画面の「＋所持」で先に登録した拡張（同じBGG ID）は、もう一度取り込まない
   const uiIds = new Set(owned.filter((g) => g.from === "拡張一覧から追加").map(bggId).filter(Boolean));
   const add = (d.games || []).filter((g) => g?.name && !have.has(norm(g.name)) && !ownedGone.has(norm(g.name)) && !uiIds.has(bggId(g)))
-    .map((g) => ({ name: g.name, key: norm(g.name), bgg: g.bgg || "", ...(g.parent ? { parent: g.parent } : {}), ...(g.includes ? { includes: g.includes } : {}), ...(g.flags ? { flags: g.flags } : {}), ...(g.img ? { img: g.img } : {}), ...(g.bodoge ? { bodoge: g.bodoge } : {}), ...(g.maker ? { maker: g.maker } : {}), ...(g.dims ? { dims: g.dims } : {}), ...(g.standalone != null ? { standalone: g.standalone } : {}),
+    .map((g) => ({ name: g.name, key: norm(g.name), bgg: g.bgg || "", ...(g.parent ? { parent: g.parent } : {}), ...(g.includes ? { includes: g.includes } : {}), ...(g.flags ? { flags: g.flags } : {}), ...(g.img ? { img: g.img } : {}), ...(g.bodoge ? { bodoge: g.bodoge } : {}), ...(g.maker ? { maker: g.maker } : {}), ...(g.dims ? { dims: g.dims } : {}), ...(g.standalone != null ? { standalone: g.standalone } : {}), ...(g.inbox ? { inbox: true } : {}),
       from: g.from || "写真から登録", added: new Date().toISOString() }));
   if (add.length) { owned = [...add, ...owned]; changed = true; }
   // config の remove：間違えて登録したものをスマホからも消す（11/30）
@@ -116,6 +116,13 @@ function art(name) {
   for (const k of [name, base, base.split(/[：:]/)[0]]) { const v = g[norm(k)]; if (v && !v.miss) return hq(v.thumb || v.image); }
   return "";
 }
+// BGGのページ（12/1）：自動取得で見つかったゲームはそのページ、なければ BGG の検索結果
+function bggUrl(name) {
+  const g = bgg?.games, base = String(name || "").replace(/【[^】]*】|\[[^\]]*\]|（[^）]*）|\([^)]*\)/g, "").trim();
+  for (const k of [name, base, base.split(/[：:]/)[0]]) { const v = g?.[norm(k)]; if (v?.id && !v.miss) return `https://boardgamegeek.com/boardgame/${v.id}`; }
+  return `https://boardgamegeek.com/geeksearch.php?action=search&objecttype=boardgame&q=${encodeURIComponent(base || name)}`;
+}
+const bggBtn = (name) => `<a class="bggl" href="${esc(bggUrl(name))}" target="_blank" rel="noopener" title="BGGで見る">BGG</a>`;
 const ui = {}; // ボックスごとの表示状態（絞り込み・件数）
 
 const esc = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -368,7 +375,7 @@ function calendarBox(b) {
       <a class="rt" href="${esc(l.url)}" target="_blank" rel="noopener"><div class="t">${esc(r.game)}${typ}</div><div class="s">${daysLeft(r) ? daysLeft(r) + " ・ " : ""}${esc(srcs)}${r.price ? " ・ " + esc(r.price) : ""}</div></a>
       <div class="acts">${st.tab === "非表示"
         ? `<button data-a="show" title="表示に戻す">↩︎</button>`
-        : `<button data-a="star" class="${starred ? "on" : ""}" title="気になる">${starred ? "★" : "☆"}</button><button data-a="hide" title="興味なし">✕</button>`}</div>`;
+        : `${bggBtn(r.game)}<button data-a="star" class="${starred ? "on" : ""}" title="気になる">${starred ? "★" : "☆"}</button><button data-a="hide" title="興味なし">✕</button>`}</div>`;
     row.querySelectorAll("[data-a]").forEach((btn) => btn.onclick = () => {
       const a = btn.dataset.a;
       if (a === "star") {
@@ -430,7 +437,7 @@ function shopBox(b) {
       <a class="rt" data-u="${esc(i.url)}" href="${esc(i.url)}" target="_blank" rel="noopener"><div class="t">${esc(i.title)}</div><div class="s wrap">${esc(i.source)}${i.price ? " ・ " + esc(i.price) : ""}<span class="tag st-${i.status}">${STATUS[i.status] || ""}</span>${i.restock ? `<span class="tag new">再入荷</span>` : ""}${when ? " ・ " + when : ""}</div></a>
       <div class="acts">${st.f === "非表示"
         ? `<button data-a="show" title="表示に戻す">↩︎</button>`
-        : `<button data-a="star" class="${starred ? "on" : ""}" title="気になる">${starred ? "★" : "☆"}</button><button data-a="hide" title="興味なし">✕</button>`}</div>`;
+        : `${bggBtn(gameName(i.title))}<button data-a="star" class="${starred ? "on" : ""}" title="気になる">${starred ? "★" : "☆"}</button><button data-a="hide" title="興味なし">✕</button>`}</div>`;
     row.querySelectorAll("[data-a]").forEach((btn) => btn.onclick = () => {
       const a = btn.dataset.a, name = gameName(i.title);
       if (a === "star") {
@@ -500,7 +507,7 @@ function watchBox(b) {
     const wimg = art(r.w.q) || [...r.items, ...r.rels].map((x) => x.image).find(Boolean);
     row.innerHTML = `<div class="row"><div class="thumb" ${wimg ? `style="background-image:url('${esc(wimg)}')"` : ""}>${wimg ? "" : "⭐"}</div>
       <div class="rt"><div class="t">${esc(r.w.q)}${notified(r.w.q) ? `<span class="bell" title="新しい情報をプッシュ通知">🔔</span>` : ""}${fresh ? `<span class="tag new">新着 ${fresh}</span>` : ""}</div><div class="s wrap">${bits.join(" ・ ")}</div></div>
-      <button class="x" title="削除">✕</button></div>`;
+      ${bggBtn(r.w.q)}<button class="x" title="削除">✕</button></div>`;
     row.querySelector(".rt").onclick = () => { st.open = st.open === r.w.q ? null : r.w.q; render(); };
     row.querySelector(".x").onclick = () => { if (confirm(`「${r.w.q}」を気になるリストから外しますか？`)) { watch.splice(r.idx, 1); store.set(LS_WATCH, watch); render(); } };
     if (st.open === r.w.q) {

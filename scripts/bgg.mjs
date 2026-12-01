@@ -76,12 +76,14 @@ const news = await read("../data/news.json", {});
 const extra = await read("../config/bgg-names.json", { names: [] });
 const ownedCfg = await read("../config/owned.json", { games: [] });
 const db = await read("../data/bgg.json", { games: {} });
+const notifyCfg = await read("../config/notify.json", { watch: [] });
 const ALIASES = Object.fromEntries(Object.entries(extra.aliases || {}).map(([k, v]) => [norm(k), v]));
 
 // 調べる名前：発売カレンダー → 手動リスト（所持・気になる）→ 写真から登録した所持ゲーム → ショップの商品名
 const names = [
   ...(news.releases || []).map((r) => r.game),
   ...(extra.names || []),
+  ...(notifyCfg.watch || []), // 通知の対象の気になるゲーム（画面の BGG リンク用、12/1）
   ...(ownedCfg.games || []).map((g) => g.name),
   ...(news.items || []).filter((i) => i.label === "ショップ").map((i) => i.title),
 ];

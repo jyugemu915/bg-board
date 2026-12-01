@@ -455,7 +455,7 @@ function alignLayout(list, rows) {
   alignBoxes = [];
   const { kids } = ownedGroups();
   const items = [];
-  for (const r of rows) { items.push(r.g); for (const k of kids.get(r.g) || []) items.push(k); }
+  for (const r of rows) { items.push(r.g); for (const k of kids.get(r.g) || []) if (!k.inbox) items.push(k); } // 箱の中身は別の箱ではないので並べない
   const w = list.clientWidth || 360;
   const SEC = [["L", "大箱", w / 105], ["M", "中箱", w / 75], ["S", "小箱", w / 55]]; // 1cm あたりの px（大箱30cm≒画面の3割弱）
   for (const [t, label, pxcm] of SEC) {
@@ -663,7 +663,7 @@ function groupTile({ g, kids: kids0, kidHit }) {
   const terms = OS.q.split(/[\s　]+/).map(norm).filter(Boolean);
   const hitK = (k) => kidHit && terms.every((x) => hay(k).includes(x));
   const art = (x, cls) => { const img = ownedImg(x), tt = ownedTitle(x); return `<button type="button" class="gpart ${cls}" title="${esc(tt.main)}">${img ? `<img src="${esc(img)}" alt="" loading="lazy" onload="noteAspect(this)">` : `<span class="tname">${esc(tt.main)}</span>`}</button>`; };
-  t.innerHTML = art(g, "gbase") + kids.map((k) => art(k, "gexp" + (hitK(k) ? " hit" : ""))).join("");
+  t.innerHTML = art(g, "gbase") + kids.map((k) => art(k, "gexp" + (k.inbox ? " inbox" : "") + (hitK(k) ? " hit" : ""))).join("");
   const base = t.firstElementChild;
   base.insertAdjacentHTML("beforeend", `${g.flags?.length ? `<div class="tflags">${flagIcons(g)}</div>` : ""}${g.fav ? `<span class="tfav" title="お気に入り">★</span>` : ""}`);
   // 拡張のアイコンは本体と違う状態だけ（同じ印がずらっと並ばないように）
@@ -739,9 +739,11 @@ function drawSheet() {
   body.appendChild(infoBlock(g, i));
   body.appendChild(sleeveBlock(g));
   // 所持している拡張
-  const mine = !base ? kids.get(g) || [] : [];
-  if (mine.length) {
-    body.insertAdjacentHTML("beforeend", `<div class="lbl">所持している拡張（${mine.length}）</div>`);
+  // 箱の中身（ビッグボックスなどに入っているもの。g.inbox）は「箱の中身」、別の箱は「所持している拡張」
+  const all0 = !base ? kids.get(g) || [] : [];
+  for (const [label, mine] of [["箱の中身", all0.filter((x) => x.inbox)], ["所持している拡張", all0.filter((x) => !x.inbox)]]) {
+    if (!mine.length) continue;
+    body.insertAdjacentHTML("beforeend", `<div class="lbl">${label}（${mine.length}）</div>`);
     for (const x of mine) {
       const r = document.createElement("div");
       r.className = "xrow"; r.style.cursor = "pointer";
