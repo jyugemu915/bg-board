@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T22:58:01.787Z",
+ "updatedAt": "2026-12-02T05:29:44.024Z",
  "status": [
   {
    "name": "ゲームマーケット公式",
@@ -14,7 +14,7 @@
   {
    "name": "ボドゲーマ（宮城県）",
    "ok": true,
-   "n": 6
+   "n": 7
   }
  ],
  "trips": [],
@@ -95,6 +95,19 @@
    "url": "https://bodoge.hoobby.net/events/34010",
    "kind": "local",
    "image": "https://image-bodoge.cdn-hoobby.net/small_light(dw=1200,dh=630,cw=1200,ch=630,da=s,ds=s,q=90,cc=FFFFFF)/event_image_99ede89c-8fb6-477d-b597-d5a127ba624f.jpeg"
+  },
+  {
+   "title": "途中参加・退場OK！ ボードゲーム会 12/20(日) 13:00~18:00",
+   "date": "2026-12-20",
+   "end": "2026-12-20",
+   "time": "13:00〜18:00",
+   "place": "仙台市青葉区国分町1-6-1　ルナパーク一番町ビル4F / 仙台市青葉区国分町１丁目６−１ ルナパーク1番町ビル",
+   "pref": "宮城県",
+   "price": "1800円",
+   "source": "ボドゲーマ",
+   "url": "https://bodoge.hoobby.net/events/34310",
+   "kind": "local",
+   "image": "https://image-bodoge.cdn-hoobby.net/small_light(dw=1200,dh=630,cw=1200,ch=630,da=s,ds=s,q=90,cc=FFFFFF)/event_image_d7080748-2321-4aa0-a6b8-ca2b7b6f781d.jpg"
   },
   {
    "title": "【12/20】ボードゲーム・テストプレイ会 第7回【ACB仙台】",
