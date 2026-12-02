@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T11:34:34.612Z",
+ "updatedAt": "2026-12-02T23:06:07.839Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -4381,8 +4381,8 @@
   },
   "https://boardgamegeekstore.com/products/ezra_and_nehemiah_ks_promo_scroll_tiles": {
    "firstSeen": "2026-01-14T22:44:21.000Z",
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-12-02T23:06:07.839Z",
    "saleAt": null
   },
   "https://boardgamegeekstore.com/products/cellulose-scenario-pack-1": {
@@ -4513,8 +4513,8 @@
   },
   "https://boardgamegeekstore.com/products/carcassonne-castles-in-germany": {
    "firstSeen": "2025-11-28T14:36:37.000Z",
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-12-02T23:06:07.839Z",
    "saleAt": null
   },
   "https://boardgamegeekstore.com/products/bgg-metal-bottle-cap-opener": {
@@ -10316,13 +10316,13 @@
    "failedAt": "2026-12-02T05:29:40.652Z"
   },
   "https://tgiw.info/2026/11/qorkj.html": {
-   "failedAt": "2026-12-01T14:03:20.472Z"
+   "failedAt": "2026-12-02T23:06:07.839Z"
   },
   "https://tgiw.info/2026/11/usogirai.html": {
    "failedAt": "2026-12-02T05:29:40.652Z"
   },
   "https://tgiw.info/2026/11/miamsj.html": {
-   "failedAt": "2026-12-01T14:03:20.472Z"
+   "failedAt": "2026-12-02T23:06:07.839Z"
   },
   "https://tgiw.info/2026/11/ein-tropfen-der-donau.html": {
    "failedAt": "2026-12-02T11:34:34.612Z"
