@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T05:29:44.024Z",
+ "updatedAt": "2026-12-02T11:34:40.760Z",
  "status": [
   {
    "name": "ゲームマーケット公式",
@@ -9,7 +9,7 @@
   {
    "name": "ニュース記事",
    "ok": true,
-   "n": 2
+   "n": 0
   },
   {
    "name": "ボドゲーマ（宮城県）",
@@ -22,30 +22,6 @@
   "宮城県"
  ],
  "events": [
-  {
-   "title": "つくばボードゲームフェア2026",
-   "date": "2026-11-28",
-   "end": "2026-11-28",
-   "place": "",
-   "pref": "茨城県",
-   "source": "Table Games in the World",
-   "url": "https://tgiw.info/2026/11/tsukuba-bg-fair2026.html",
-   "kind": "news",
-   "note": "茨城つくばで「つくばボードゲームフェア2026」11月28日開催",
-   "image": ""
-  },
-  {
-   "title": "第2回隠れ家フェスタ",
-   "date": "2026-11-28",
-   "end": "2026-11-28",
-   "place": "",
-   "pref": "兵庫県",
-   "source": "Table Games in the World",
-   "url": "https://tgiw.info/2026/11/kakurega-festa-2nd.html",
-   "kind": "news",
-   "note": "兵庫加古川で「第2回隠れ家フェスタ」11月28日開催",
-   "image": ""
-  },
   {
    "kind": "manual",
    "source": "ひよこの杜",

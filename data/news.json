@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T05:29:40.652Z",
+ "updatedAt": "2026-12-02T11:34:34.612Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -60,6 +60,65 @@
   }
  ],
  "items": [
+  {
+   "title": "クリッターキッチン 通常版【CARDBOARD ALCHEMY】",
+   "url": "https://bluefinch.base.shop/items/165742461",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/76bec8b76d79b9344914c6236bd1d045.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "9,900円",
+   "status": "soon",
+   "firstSeen": "2026-12-02T11:34:34.612Z",
+   "saleAt": null,
+   "date": "2026-12-02T11:34:34.612Z",
+   "source": "ブルーフィンチゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
+   "title": "ドーン・オブ・パンゲア デラックス版【TREECER】",
+   "url": "https://bluefinch.base.shop/items/165742406",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/3a840140c02aa38a2921948762974f8b.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "13,200円",
+   "status": "soon",
+   "firstSeen": "2026-12-02T11:34:34.612Z",
+   "saleAt": null,
+   "date": "2026-12-02T11:34:34.612Z",
+   "source": "ブルーフィンチゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
+   "title": "シーフズマーケット 通常版【PICKPOCKET GAMES】※和訳なし",
+   "url": "https://bluefinch.base.shop/items/166246092",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/ba8d70ead2129b918320ade3118a29c8.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "6,600円",
+   "status": "soon",
+   "firstSeen": "2026-12-02T11:34:34.612Z",
+   "saleAt": null,
+   "date": "2026-12-02T11:34:34.612Z",
+   "source": "ブルーフィンチゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
+   "title": "アスモデ社、カクテルゲームズを買収",
+   "url": "https://tgiw.info/2026/12/asmodee-acquired-cocktail-games.html",
+   "date": "2026-12-02T07:47:56.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "埼玉川越に「JELLY JELLY CAFE 川越店」12月1日オープン",
+   "url": "https://tgiw.info/2026/12/jelly-jelly-cafe-kawagoe.html",
+   "date": "2026-12-02T05:52:18.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": null
+  },
   {
    "title": "アクリル牌で遊びやすく『ボムバスターズ：プロキット』日本語版、12月18日発売",
    "url": "https://tgiw.info/2026/12/bomb-busters-the-pro-kitj.html",
@@ -794,52 +853,6 @@
     "exact": true,
     "kind": "発売"
    }
-  },
-  {
-   "title": "ハニーポット【FLATOUT GAMES / AEG】",
-   "url": "https://bluefinch.base.shop/items/160459325",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/a91f68bbc0b6bdf9f08ae21cc18a509a.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "5,940円",
-   "status": "sale",
-   "firstSeen": "2026-11-25T22:15:48.471Z",
-   "saleAt": "2026-11-25T22:15:48.471Z",
-   "date": "2026-11-25T22:15:48.471Z",
-   "source": "ブルーフィンチゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "フラワーフィールド【HORRIBLE GUILD】",
-   "url": "https://bluefinch.base.shop/items/160458935",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/7909d7f805e2c23054aa541af3597c74.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "6,600円",
-   "status": "sale",
-   "firstSeen": "2026-11-25T22:15:48.471Z",
-   "saleAt": "2026-11-25T22:15:48.471Z",
-   "date": "2026-11-25T22:15:48.471Z",
-   "source": "ブルーフィンチゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "茨城つくばで「つくばボードゲームフェア2026」11月28日開催",
-   "url": "https://tgiw.info/2026/11/tsukuba-bg-fair2026.html",
-   "date": "2026-11-24T23:30:23.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
-   "label": "記事",
-   "release": null
-  },
-  {
-   "title": "兵庫加古川で「第2回隠れ家フェスタ」11月28日開催",
-   "url": "https://tgiw.info/2026/11/kakurega-festa-2nd.html",
-   "date": "2026-11-24T22:54:56.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
-   "label": "記事",
-   "release": null
   },
   {
    "title": "Sushi Go Party!: Pickled Ginger Promo",
@@ -1919,19 +1932,6 @@
    "label": "ショップ"
   },
   {
-   "title": "ブラッドハント【Mandoo Games】",
-   "url": "https://bluefinch.base.shop/items/165128806",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/aee5ecfc27291eddb263dd8a22499121.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "5,500円",
-   "status": "sold",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ブルーフィンチゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
    "title": "ザ・クルーレス・クラブ【Mandoo Games】",
    "url": "https://bluefinch.base.shop/items/165130642",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/cf2320cdc99ba00a0a410ae264d2e955.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
@@ -2535,6 +2535,57 @@
      "source": "Table Games in the World",
      "url": "https://tgiw.info/2026/11/qorkj.html",
      "title": "ダイスを見て素早く引き抜く！『クォルク』日本語版、12月下旬発売"
+    }
+   ]
+  },
+  {
+   "key": "s:https://bluefinch.base.shop/items/165742461",
+   "game": "クリッターキッチン 通常版【CARDBOARD ALCHEMY】",
+   "date": null,
+   "label": "近日発売",
+   "exact": false,
+   "type": "近日",
+   "price": "9,900円",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/76bec8b76d79b9344914c6236bd1d045.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "links": [
+    {
+     "source": "ブルーフィンチゲームズ",
+     "url": "https://bluefinch.base.shop/items/165742461",
+     "title": "クリッターキッチン 通常版【CARDBOARD ALCHEMY】"
+    }
+   ]
+  },
+  {
+   "key": "s:https://bluefinch.base.shop/items/165742406",
+   "game": "ドーン・オブ・パンゲア デラックス版【TREECER】",
+   "date": null,
+   "label": "近日発売",
+   "exact": false,
+   "type": "近日",
+   "price": "13,200円",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/3a840140c02aa38a2921948762974f8b.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "links": [
+    {
+     "source": "ブルーフィンチゲームズ",
+     "url": "https://bluefinch.base.shop/items/165742406",
+     "title": "ドーン・オブ・パンゲア デラックス版【TREECER】"
+    }
+   ]
+  },
+  {
+   "key": "s:https://bluefinch.base.shop/items/166246092",
+   "game": "シーフズマーケット 通常版【PICKPOCKET GAMES】※和訳なし",
+   "date": null,
+   "label": "近日発売",
+   "exact": false,
+   "type": "近日",
+   "price": "6,600円",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/ba8d70ead2129b918320ade3118a29c8.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "links": [
+    {
+     "source": "ブルーフィンチゲームズ",
+     "url": "https://bluefinch.base.shop/items/166246092",
+     "title": "シーフズマーケット 通常版【PICKPOCKET GAMES】※和訳なし"
     }
    ]
   }
@@ -10207,6 +10258,24 @@
    "status": "sale",
    "since": "2026-11-30T10:41:56.591Z",
    "saleAt": "2026-11-30T10:41:56.591Z"
+  },
+  "https://bluefinch.base.shop/items/165742461": {
+   "firstSeen": "2026-12-02T11:34:34.612Z",
+   "status": "soon",
+   "since": "2026-12-02T11:34:34.612Z",
+   "saleAt": null
+  },
+  "https://bluefinch.base.shop/items/165742406": {
+   "firstSeen": "2026-12-02T11:34:34.612Z",
+   "status": "soon",
+   "since": "2026-12-02T11:34:34.612Z",
+   "saleAt": null
+  },
+  "https://bluefinch.base.shop/items/166246092": {
+   "firstSeen": "2026-12-02T11:34:34.612Z",
+   "status": "soon",
+   "since": "2026-12-02T11:34:34.612Z",
+   "saleAt": null
   }
  },
  "imgCache": {
@@ -10243,12 +10312,6 @@
   "https://boardgamegeekstore.com/blogs/news/march-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.png?v=1683935162",
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
-  "https://tgiw.info/2026/11/tsukuba-bg-fair2026.html": {
-   "failedAt": "2026-12-02T05:29:40.652Z"
-  },
-  "https://tgiw.info/2026/11/kakurega-festa-2nd.html": {
-   "failedAt": "2026-12-02T05:29:40.652Z"
-  },
   "https://tgiw.info/2026/11/ghosts-way-home.html": {
    "failedAt": "2026-12-02T05:29:40.652Z"
   },
@@ -10262,7 +10325,7 @@
    "failedAt": "2026-12-01T14:03:20.472Z"
   },
   "https://tgiw.info/2026/11/ein-tropfen-der-donau.html": {
-   "failedAt": "2026-12-01T11:31:32.457Z"
+   "failedAt": "2026-12-02T11:34:34.612Z"
   },
   "https://tgiw.info/2026/11/the-travels-of-isabella-lucy-bird.html": {
    "failedAt": "2026-12-02T05:29:40.652Z"
@@ -10271,7 +10334,13 @@
    "failedAt": "2026-12-02T05:29:40.652Z"
   },
   "https://tgiw.info/2026/12/bomb-busters-the-pro-kitj.html": {
-   "failedAt": "2026-12-01T06:31:29.059Z"
+   "failedAt": "2026-12-02T11:34:34.612Z"
+  },
+  "https://tgiw.info/2026/12/asmodee-acquired-cocktail-games.html": {
+   "failedAt": "2026-12-02T11:34:34.612Z"
+  },
+  "https://tgiw.info/2026/12/jelly-jelly-cafe-kawagoe.html": {
+   "failedAt": "2026-12-02T11:34:34.612Z"
   }
  }
 }
