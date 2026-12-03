@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T11:43:18.535Z",
+ "updatedAt": "2026-12-03T22:58:11.208Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -1949,7 +1949,7 @@
    "url": "https://bluefinch.base.shop/items/165129471",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/68ece901c11a8b86100b49b820ac2354.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "5,500円",
-   "status": "sale",
+   "status": "sold",
    "firstSeen": null,
    "saleAt": null,
    "date": null,
@@ -2825,8 +2825,8 @@
   },
   "https://bluefinch.base.shop/items/165129471": {
    "firstSeen": null,
-   "status": "sale",
-   "since": "2026-12-01T11:31:32.457Z",
+   "status": "sold",
+   "since": "2026-12-03T22:58:11.208Z",
    "saleAt": null
   },
   "https://bluefinch.base.shop/items/165129239": {
@@ -2921,8 +2921,8 @@
   },
   "https://boardgamegeekstore.com/products/stone-age-the-mammoth-herd": {
    "firstSeen": "2026-10-09T15:42:48.000Z",
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-12-03T22:58:11.208Z",
    "saleAt": null
   },
   "https://boardgamegeekstore.com/products/stone-age-wooden-anniversary-pieces": {
@@ -3143,8 +3143,8 @@
   },
   "https://boardgamegeekstore.com/products/lost-ruins-of-arnak-rat-promo-card": {
    "firstSeen": "2026-08-19T07:32:53.000Z",
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-12-03T22:58:11.208Z",
    "saleAt": null
   },
   "https://boardgamegeekstore.com/products/seti-search-for-extraterrestrial-intelligence-dlr-promo-card": {
@@ -4517,8 +4517,8 @@
   },
   "https://boardgamegeekstore.com/products/carcassonne-cathedrals-in-germany": {
    "firstSeen": "2025-11-28T14:36:39.000Z",
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-12-03T22:58:11.208Z",
    "saleAt": null
   },
   "https://boardgamegeekstore.com/products/carcassonne-monasteries-in-germany": {
@@ -5099,8 +5099,8 @@
   },
   "https://boardgamegeekstore.com/products/vallamkali": {
    "firstSeen": "2025-09-15T13:48:42.000Z",
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-12-03T22:58:11.208Z",
    "saleAt": null
   },
   "https://boardgamegeekstore.com/products/yudhbhoomi-an-indian-game-of-war": {
@@ -6065,8 +6065,8 @@
   },
   "https://boardgamegeekstore.com/products/bandida": {
    "firstSeen": "2024-12-09T22:25:21.000Z",
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-12-03T22:58:11.208Z",
    "saleAt": null
   },
   "https://boardgamegeekstore.com/products/bandido": {
@@ -7037,8 +7037,8 @@
   },
   "https://boardgamegeekstore.com/products/the-hunger-alternate-starting-deck-promo": {
    "firstSeen": "2024-02-08T18:14:43.000Z",
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-12-03T22:58:11.208Z",
    "saleAt": null
   },
   "https://boardgamegeekstore.com/products/living-forest-sanki-onibi-promo-cards": {

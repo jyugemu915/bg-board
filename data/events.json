@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T11:43:24.468Z",
+ "updatedAt": "2026-12-03T22:58:13.785Z",
  "status": [
   {
    "name": "ゲームマーケット公式",
@@ -14,7 +14,7 @@
   {
    "name": "ボドゲーマ（宮城県）",
    "ok": true,
-   "n": 7
+   "n": 8
   }
  ],
  "trips": [],
@@ -34,6 +34,19 @@
    "note": "5F特別会場",
    "place": "ひよこの杜",
    "url": "https://x.com/hiyoko__forest"
+  },
+  {
+   "title": "仙台でさくらボドゲ会",
+   "date": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "13:00〜21:00",
+   "place": "仙台市若林区中央市民センター別棟 / 仙台市若林区保春院前丁３−１",
+   "pref": "宮城県",
+   "price": "500円",
+   "source": "ボドゲーマ",
+   "url": "https://bodoge.hoobby.net/events/34331",
+   "kind": "local",
+   "image": "https://image-bodoge.cdn-hoobby.net/small_light(dw=1200,dh=630,cw=1200,ch=630,da=s,ds=s,q=90,cc=FFFFFF)/event_image_a264e521-81c1-4237-b82e-fbbf3227854c.jpg"
   },
   {
    "kind": "manual",
