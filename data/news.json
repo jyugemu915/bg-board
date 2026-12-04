@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T10:25:59.573Z",
+ "updatedAt": "2026-12-04T22:11:41.335Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -60,6 +60,36 @@
   }
  ],
  "items": [
+  {
+   "title": "ダイソーで『かなとり』『バブバブパニック』発売",
+   "url": "https://tgiw.info/2026/12/daiso5.html",
+   "date": "2026-12-04T10:57:48.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "同じ数字が4枚そろったらタップ！『タップ4』",
+   "url": "https://note.com/bluefinchgames/n/naf45a17cf577",
+   "date": "2026-12-04T08:31:20.000Z",
+   "image": "https://assets.st-note.com/img/1796381355-D2403mOPT5ynCclAoxpSEJHM.jpg",
+   "source": "ブルーフィンチゲームズ",
+   "kind": "maker",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "辛いチリを押しつけろ！『ジャスト・チリン』",
+   "url": "https://note.com/bluefinchgames/n/nfe22e18c23ad",
+   "date": "2026-12-04T05:06:52.000Z",
+   "image": "https://assets.st-note.com/img/1796379432-KTM2WlsaYNV4O67B9G1xHnC8.jpg",
+   "source": "ブルーフィンチゲームズ",
+   "kind": "maker",
+   "label": "記事",
+   "release": null
+  },
   {
    "title": "Horrified - Warlock",
    "url": "https://boardgamegeekstore.com/products/horrified-warlock",
@@ -764,7 +794,7 @@
    "url": "https://boardgamegeekstore.com/products/carcassonne-the-hansa",
    "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/CC_Die_Hanse.png?v=1795646518",
    "price": "$14.00",
-   "status": "sale",
+   "status": "sold",
    "firstSeen": "2026-11-27T14:48:22.000Z",
    "saleAt": null,
    "restock": false,
@@ -845,21 +875,6 @@
    "release": {
     "date": "2026-12-15",
     "label": "12月中旬",
-    "exact": false,
-    "kind": "発売"
-   }
-  },
-  {
-   "title": "ダイスを見て素早く引き抜く！『クォルク』日本語版、12月下旬発売",
-   "url": "https://tgiw.info/2026/11/qorkj.html",
-   "date": "2026-11-26T07:07:41.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
-   "label": "記事",
-   "release": {
-    "date": "2026-12-25",
-    "label": "12月下旬",
     "exact": false,
     "kind": "発売"
    }
@@ -1282,16 +1297,6 @@
    "release": null
   },
   {
-   "title": "絶滅危惧種を保護する公園を作ろう！『スペクタキュラー』",
-   "url": "https://note.com/bluefinchgames/n/n9a7624598399",
-   "date": "2026-08-05T08:58:33.000Z",
-   "image": "https://assets.st-note.com/img/1785916315-zSa0AL1ykRJMsVrO4WePYCph.jpg",
-   "source": "ブルーフィンチゲームズ",
-   "kind": "maker",
-   "label": "記事",
-   "release": null
-  },
-  {
    "title": "現在の実績と、チームメンバーの紹介",
    "url": "https://note.com/uchibacoya/n/nad6c0b4bc833",
    "date": "2026-08-05T06:18:44.000Z",
@@ -1307,16 +1312,6 @@
    "date": "2026-07-31T10:32:14.000Z",
    "image": "https://assets.st-note.com/production/uploads/images/299168967/rectangle_large_type_2_2c6384165c466e6014eb052bf7027689.png?fit=bounds&quality=85&width=1280",
    "source": "うちばこや",
-   "kind": "maker",
-   "label": "記事",
-   "release": null
-  },
-  {
-   "title": "繋げるほどに美しい。石畳を作るタイル配置ゲーム『カルサーダ』",
-   "url": "https://note.com/bluefinchgames/n/n6d3bdaf2d8a9",
-   "date": "2026-07-29T05:59:29.000Z",
-   "image": "https://assets.st-note.com/img/1784627112-ZrMGOAWQSpKTnYNw6vE9yf0C.jpg",
-   "source": "ブルーフィンチゲームズ",
    "kind": "maker",
    "label": "記事",
    "release": null
@@ -10241,8 +10236,8 @@
   },
   "https://boardgamegeekstore.com/products/carcassonne-the-hansa": {
    "firstSeen": "2026-11-27T14:48:22.000Z",
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-12-04T22:11:41.335Z",
    "saleAt": null
   },
   "https://boardgamegeekstore.com/products/carcassonne-the-dutch-churches": {
@@ -10328,9 +10323,6 @@
   "https://boardgamegeekstore.com/blogs/news/march-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.png?v=1683935162",
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
-  "https://tgiw.info/2026/11/qorkj.html": {
-   "failedAt": "2026-12-04T04:39:23.381Z"
-  },
   "https://tgiw.info/2026/11/usogirai.html": {
    "failedAt": "2026-12-04T10:25:59.573Z"
   },
@@ -10338,7 +10330,7 @@
    "failedAt": "2026-12-04T04:39:23.381Z"
   },
   "https://tgiw.info/2026/11/ein-tropfen-der-donau.html": {
-   "failedAt": "2026-12-03T11:43:18.535Z"
+   "failedAt": "2026-12-04T22:11:41.335Z"
   },
   "https://tgiw.info/2026/11/the-travels-of-isabella-lucy-bird.html": {
    "failedAt": "2026-12-04T10:25:59.573Z"
@@ -10347,16 +10339,19 @@
    "failedAt": "2026-12-04T10:25:59.573Z"
   },
   "https://tgiw.info/2026/12/bomb-busters-the-pro-kitj.html": {
-   "failedAt": "2026-12-03T11:43:18.535Z"
+   "failedAt": "2026-12-04T22:11:41.335Z"
   },
   "https://tgiw.info/2026/12/asmodee-acquired-cocktail-games.html": {
-   "failedAt": "2026-12-03T11:43:18.535Z"
+   "failedAt": "2026-12-04T22:11:41.335Z"
   },
   "https://tgiw.info/2026/12/jelly-jelly-cafe-kawagoe.html": {
-   "failedAt": "2026-12-03T11:43:18.535Z"
+   "failedAt": "2026-12-04T22:11:41.335Z"
   },
   "https://tgiw.info/2026/12/extremes-onlyj.html": {
-   "failedAt": "2026-12-03T11:43:18.535Z"
+   "failedAt": "2026-12-04T22:11:41.335Z"
+  },
+  "https://tgiw.info/2026/12/daiso5.html": {
+   "failedAt": "2026-12-04T22:11:41.335Z"
   }
  }
 }
