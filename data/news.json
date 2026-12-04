@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T22:58:11.208Z",
+ "updatedAt": "2026-12-04T04:39:23.381Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -60,6 +60,21 @@
   }
  ],
  "items": [
+  {
+   "title": "Horrified - Warlock",
+   "url": "https://boardgamegeekstore.com/products/horrified-warlock",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/2_310855_e.webp?v=1795747586",
+   "price": "$5.00",
+   "status": "sale",
+   "firstSeen": "2026-11-27T14:48:28.000Z",
+   "saleAt": "2026-12-04T04:39:23.381Z",
+   "restock": true,
+   "date": "2026-12-04T04:39:23.381Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "Ravensburger"
+  },
   {
    "title": "クリッターキッチン 通常版【CARDBOARD ALCHEMY】",
    "url": "https://bluefinch.base.shop/items/165742461",
@@ -668,21 +683,6 @@
    "kind": "news",
    "label": "ショップ",
    "vendor": "Game Boy Geek"
-  },
-  {
-   "title": "Horrified - Warlock",
-   "url": "https://boardgamegeekstore.com/products/horrified-warlock",
-   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/2_310855_e.webp?v=1795747586",
-   "price": "$5.00",
-   "status": "sold",
-   "firstSeen": "2026-11-27T14:48:28.000Z",
-   "saleAt": null,
-   "restock": false,
-   "date": "2026-11-27T14:48:28.000Z",
-   "source": "BGG Store",
-   "kind": "news",
-   "label": "ショップ",
-   "vendor": "Ravensburger"
   },
   {
    "title": "Horrified - Krampus",
@@ -3761,8 +3761,8 @@
   },
   "https://boardgamegeekstore.com/products/white-castle-the-promo-3": {
    "firstSeen": "2026-05-06T21:08:41.000Z",
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-12-04T04:39:23.381Z",
    "saleAt": null
   },
   "https://boardgamegeekstore.com/products/iss-vanguard-fearless-crew-mini-expansion": {
@@ -10205,9 +10205,9 @@
   },
   "https://boardgamegeekstore.com/products/horrified-warlock": {
    "firstSeen": "2026-11-27T14:48:28.000Z",
-   "status": "sold",
-   "since": null,
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-04T04:39:23.381Z",
+   "saleAt": "2026-12-04T04:39:23.381Z"
   },
   "https://boardgamegeekstore.com/products/horrified-krampus": {
    "firstSeen": "2026-11-27T14:48:27.000Z",
@@ -10329,13 +10329,13 @@
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
   "https://tgiw.info/2026/11/qorkj.html": {
-   "failedAt": "2026-12-02T23:06:07.839Z"
+   "failedAt": "2026-12-04T04:39:23.381Z"
   },
   "https://tgiw.info/2026/11/usogirai.html": {
    "failedAt": "2026-12-03T05:37:44.076Z"
   },
   "https://tgiw.info/2026/11/miamsj.html": {
-   "failedAt": "2026-12-02T23:06:07.839Z"
+   "failedAt": "2026-12-04T04:39:23.381Z"
   },
   "https://tgiw.info/2026/11/ein-tropfen-der-donau.html": {
    "failedAt": "2026-12-03T11:43:18.535Z"
