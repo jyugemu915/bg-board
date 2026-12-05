@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T22:11:41.335Z",
+ "updatedAt": "2026-12-05T04:25:07.478Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -60,6 +60,16 @@
   }
  ],
  "items": [
+  {
+   "title": "ボードゲームデータベース「play:game」リニューアル",
+   "url": "https://tgiw.info/2026/12/playgame-new.html",
+   "date": "2026-12-05T00:41:32.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": null
+  },
   {
    "title": "ダイソーで『かなとり』『バブバブパニック』発売",
    "url": "https://tgiw.info/2026/12/daiso5.html",
@@ -861,21 +871,6 @@
     "date": "2026-12-18",
     "label": "12月18日",
     "exact": true,
-    "kind": "発売"
-   }
-  },
-  {
-   "title": "ウソの答えを見抜け『ウソぎらい』12月中旬発売",
-   "url": "https://tgiw.info/2026/11/usogirai.html",
-   "date": "2026-11-27T02:10:09.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
-   "label": "記事",
-   "release": {
-    "date": "2026-12-15",
-    "label": "12月中旬",
-    "exact": false,
     "kind": "発売"
    }
   },
@@ -1788,7 +1783,7 @@
    "url": "https://honugames.thebase.in/items/138860409",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/16d0c86ca40272c2a15fc67cd49f6996.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "3,960円",
-   "status": "sale",
+   "status": "sold",
    "firstSeen": null,
    "saleAt": null,
    "date": null,
@@ -2658,8 +2653,8 @@
   },
   "https://honugames.thebase.in/items/138860409": {
    "firstSeen": null,
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-12-05T04:25:07.478Z",
    "saleAt": null
   },
   "https://honugames.thebase.in/items/75779058": {
@@ -10323,9 +10318,6 @@
   "https://boardgamegeekstore.com/blogs/news/march-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.png?v=1683935162",
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
-  "https://tgiw.info/2026/11/usogirai.html": {
-   "failedAt": "2026-12-04T10:25:59.573Z"
-  },
   "https://tgiw.info/2026/11/miamsj.html": {
    "failedAt": "2026-12-04T04:39:23.381Z"
   },
@@ -10352,6 +10344,9 @@
   },
   "https://tgiw.info/2026/12/daiso5.html": {
    "failedAt": "2026-12-04T22:11:41.335Z"
+  },
+  "https://tgiw.info/2026/12/playgame-new.html": {
+   "failedAt": "2026-12-05T04:25:07.478Z"
   }
  }
 }
