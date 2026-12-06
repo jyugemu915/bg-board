@@ -479,7 +479,7 @@ function shopBox(b) {
   const visible = allShop.filter((i) => !hiddenShop.has(i.url));
   let items = b.unreadOnly ? visible.filter((i) => !read.has(i.url)) : visible;
   const isNew = (i) => (i.saleAt && i.saleAt >= week) || (i.firstSeen && i.firstSeen >= week);
-  const filters = { "新入荷": isNew, "ほしいもの": (i) => isWatched(i.title) || isWatched(gameName(i.title)), "予約前・近日": (i) => i.status === "soon", "販売中": (i) => i.status === "sale", "売切": (i) => i.status === "sold", "すべて": () => true };
+  const filters = { "新入荷": isNew, "予約前・近日": (i) => i.status === "soon", "販売中": (i) => i.status === "sale", "売切": (i) => i.status === "sold", "すべて": () => true };
   const hidden = allShop.filter((i) => hiddenShop.has(i.url));
   const tabItems = (k) => k === "非表示" ? hidden : items.filter(filters[k]);
   const shown = tabItems(st.f).sort((a, c) => (c.date || "").localeCompare(a.date || ""));
@@ -577,7 +577,7 @@ function watchBox(b) {
     const wimg = (r.w.thumb && hq(r.w.thumb)) || art(r.w.q) || [...r.items, ...r.rels].map((x) => x.image).find(Boolean);
     row.innerHTML = `<div class="row"><div class="thumb" ${wimg ? `style="background-image:url('${esc(wimg)}')"` : ""}>${wimg ? "" : "⭐"}</div>
       <div class="rt"><div class="t">${esc(r.w.q)}${notified(r.w) ? `<span class="bell" title="新しい情報をプッシュ通知">🔔</span>` : ""}${fresh ? `<span class="tag new">新着 ${fresh}</span>` : ""}</div><div class="s wrap">${bits.join(" ・ ")}</div></div>
-      <div class="vb">${r.w.bgg ? `<a class="bggl" href="${esc(r.w.bgg)}" target="_blank" rel="noopener">BGG</a>` : bggBtn(r.w.q)}<button class="incbtn" data-buy title="買った（予約・クラファン支援した）：到着予定として所持ゲームへ移す">買った</button></div><button class="x xc" title="削除">✕</button></div>`;
+      <div class="vb">${r.w.bgg ? `<a class="bggl" href="${esc(r.w.bgg)}" target="_blank" rel="noopener">BGG</a>` : bggBtn(r.w.q)}<button class="incbtn" data-buy title="購入した（予約・クラファン支援も）：到着予定として所持ゲームへ移す">購入</button></div><button class="x xc" title="削除">✕</button></div>`;
     row.querySelector(".rt").onclick = () => { st.open = st.open === r.w.q ? null : r.w.q; render(); };
     row.querySelector(".x").onclick = () => { if (confirm(`「${r.w.q}」をほしいものから外しますか？`)) { wishRemove(r.idx); render(); } };
     row.querySelector("[data-buy]").onclick = () => {
