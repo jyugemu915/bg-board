@@ -19,14 +19,14 @@ const TYPES = {
 };
 const DEFAULT_LAYOUT = [
   { id: "b1", type: "calendar", col: 0 },
+  { id: "bx", type: "expnew", col: 0 },
   { id: "be", type: "events", col: 0 },
   { id: "b2", type: "maker", col: 0 },
   { id: "b3", type: "news", col: 0 },
   { id: "bf", type: "funding", col: 1 },
   { id: "bc", type: "crowd", col: 1 },
   { id: "b4", type: "shop", col: 1 },
-  { id: "bx", type: "expnew", col: 1 },
-  { id: "b6", type: "xlinks", col: 1 },
+    { id: "b6", type: "xlinks", col: 1 },
 ];
 
 const store = {
@@ -51,6 +51,12 @@ function wishAdd(w) {
   if (watch.some((x) => norm(x.q) === norm(w.q) || (w.bgg && x.bgg === w.bgg))) return false;
   watch.unshift({ ...w, added: new Date().toISOString() }); wishGone.delete(norm(w.q));
   store.set(LS_WATCH, watch); store.set("bgb.wishgone.v1", [...wishGone]); render(); return true;
+}
+// 名前に合うほしいものを外す（発売カレンダー・ショップの「ほしい✓」から）
+function wishDrop(names) {
+  const ns = names.map(wnorm).filter(Boolean);
+  for (let k = watch.length - 1; k >= 0; k--) if (wkeys(watch[k]).some((w) => ns.some((n) => n.includes(w) || w.includes(n)))) wishRemove(k);
+  render();
 }
 function wishRemove(idx) {
   const [w] = watch.splice(idx, 1);
@@ -82,6 +88,16 @@ if (!layout.some((b) => b.type === "expnew") && !store.get("bgb.added.expnew", f
   const i = layout.findIndex((b) => b.type === "owned");
   layout.splice(i < 0 ? layout.length : i + 1, 0, { id: "bx", type: "expnew", col: i < 0 ? 1 : layout[i].col });
   store.set("bgb.added.expnew", true);
+}
+// 所持ゲームの拡張・プロモが見当たらないとのこと（12/6）：発売カレンダーのすぐ下へ移し、開いた状態にする
+if (!store.get("bgb.added.expnew2", false)) {
+  const ex = layout.find((b) => b.type === "expnew");
+  if (ex) { layout = layout.filter((b) => b !== ex); ex.collapsed = false; } 
+  // スマホは左の列→右の列の順に縦に並ぶので、左の列の発売カレンダーのすぐ下へ
+  const i = layout.findIndex((b) => b.type === "calendar");
+  layout.splice(i < 0 ? 0 : i + 1, 0, ex || { id: "bx", type: "expnew", col: 0 });
+  layout.find((b) => b.type === "expnew").col = i < 0 ? 0 : layout[i].col;
+  store.set("bgb.added.expnew2", true);
 }
 for (const b of layout) if (b.unreadOnly === undefined) b.unreadOnly = b.type === "maker" || b.type === "news";
 let editing = false;
@@ -398,7 +414,7 @@ function calendarBox(b) {
   const upcoming = visible.filter((r) => !r.date || r.date >= t).sort((a, c) => (a.date || "9999").localeCompare(c.date || "9999"));
   const past = visible.filter((r) => r.date && r.date < t).sort((a, c) => c.date.localeCompare(a.date));
   const hidden = all.filter((r) => hiddenRel.has(r.key));
-  const tabs = { 予定: upcoming, 気になる: upcoming.filter((r) => isWatched(r.game)), 発売済み: past, 非表示: hidden };
+  const tabs = { 予定: upcoming, ほしい: upcoming.filter((r) => isWatched(r.game)), 発売済み: past, 非表示: hidden };
   const list = tabs[st.tab] || [];
   const el = boxShell(b, TYPES.calendar.title, upcoming.length);
   const chips = document.createElement("div");
@@ -407,12 +423,12 @@ function calendarBox(b) {
     if (k === "非表示" && !hidden.length) continue;
     const c = document.createElement("button");
     c.className = "chip" + (st.tab === k ? " on" : "") + (k === "非表示" ? " ghost" : "");
-    c.textContent = `${k === "予定" ? "発売予定" : k === "気になる" ? "⭐気になる" : k} ${tabs[k].length}`;
+    c.textContent = `${k === "予定" ? "発売予定" : k === "ほしい" ? "ほしいもの" : k} ${tabs[k].length}`;
     c.onclick = () => { st.tab = k; st.n = 5; render(); };
     chips.appendChild(c);
   }
   el.appendChild(chips);
-  const msg = { 予定: "記事やショップから発売日が見つかると、ここに並びます。", 気になる: "⭐を押したゲームや、気になるゲームに登録した名前に合うものがここに出ます。",
+  const msg = { 予定: "記事やショップから発売日が見つかると、ここに並びます。", ほしい: "「＋ほしい」を押したゲームや、ほしいものに登録した名前に合うものがここに出ます。",
     発売済み: "まだ記録がありません。発売日を過ぎたものがここに残ります。", 非表示: "" };
   if (!list.length) el.insertAdjacentHTML("beforeend", `<div class="empty">${msg[st.tab]}</div>`);
   for (const r of list.slice(0, st.n)) {
@@ -427,13 +443,12 @@ function calendarBox(b) {
       <a class="rt" href="${esc(l.url)}" target="_blank" rel="noopener"><div class="t">${esc(r.game)}${typ}</div><div class="s">${daysLeft(r) ? daysLeft(r) + " ・ " : ""}${esc(srcs)}${r.price ? " ・ " + esc(r.price) : ""}</div></a>
       <div class="acts">${st.tab === "非表示"
         ? `<button data-a="show" title="表示に戻す">↩︎</button>`
-        : `${bggBtn(r.game)}<button data-a="star" class="${starred ? "on" : ""}" title="気になる">${starred ? "★" : "☆"}</button><button data-a="hide" title="興味なし">✕</button>`}</div>`;
+        : `${bggBtn(r.game)}<button data-a="star" class="wishb${starred ? " on" : ""}" title="${starred ? "ほしいものから外す" : "ほしいもの（購入検討）に入れて、新しい情報をプッシュ通知"}">${starred ? "ほしい✓" : "＋ほしい"}</button><button data-a="hide" title="興味なし">✕</button>`}</div>`;
     row.querySelectorAll("[data-a]").forEach((btn) => btn.onclick = () => {
       const a = btn.dataset.a;
       if (a === "star") {
-        if (starred) watch = watch.filter((w) => !(norm(r.game).includes(norm(w.q)) || norm(w.q).includes(norm(r.game))));
-        else watch.unshift({ q: r.game, added: new Date().toISOString() });
-        store.set(LS_WATCH, watch);
+        if (starred) wishDrop([r.game]);
+        else wishAdd({ q: r.game, from: "発売カレンダーから" });
       } else if (a === "hide") { hiddenRel.add(r.key); saveHidden(); }
       else if (a === "show") { hiddenRel.delete(r.key); saveHidden(); }
       render();
@@ -462,7 +477,7 @@ function shopBox(b) {
   const visible = allShop.filter((i) => !hiddenShop.has(i.url));
   let items = b.unreadOnly ? visible.filter((i) => !read.has(i.url)) : visible;
   const isNew = (i) => (i.saleAt && i.saleAt >= week) || (i.firstSeen && i.firstSeen >= week);
-  const filters = { "新入荷": isNew, "⭐気になる": (i) => isWatched(i.title) || isWatched(gameName(i.title)), "予約前・近日": (i) => i.status === "soon", "販売中": (i) => i.status === "sale", "売切": (i) => i.status === "sold", "すべて": () => true };
+  const filters = { "新入荷": isNew, "ほしいもの": (i) => isWatched(i.title) || isWatched(gameName(i.title)), "予約前・近日": (i) => i.status === "soon", "販売中": (i) => i.status === "sale", "売切": (i) => i.status === "sold", "すべて": () => true };
   const hidden = allShop.filter((i) => hiddenShop.has(i.url));
   const tabItems = (k) => k === "非表示" ? hidden : items.filter(filters[k]);
   const shown = tabItems(st.f).sort((a, c) => (c.date || "").localeCompare(a.date || ""));
@@ -478,7 +493,7 @@ function shopBox(b) {
   }
   readControls(b, visible, chips);
   el.appendChild(chips);
-  const msg = { "新入荷": "この7日間の新入荷はありません。新しく並んだ商品や、販売が始まった商品がここに出ます。", "⭐気になる": "☆を押した商品や、気になるゲームに登録した名前に合う商品がここに出ます。" };
+  const msg = { "新入荷": "この7日間の新入荷はありません。新しく並んだ商品や、販売が始まった商品がここに出ます。", "ほしいもの": "「＋ほしい」を押した商品や、ほしいものに登録した名前に合う商品がここに出ます。" };
   if (!shown.length) el.insertAdjacentHTML("beforeend", `<div class="empty">${msg[st.f] || "該当する商品がありません。"}</div>`);
   for (const i of shown.slice(0, st.n)) {
     const when = i.saleAt ? `${md(i.saleAt)} ${i.restock ? "再入荷" : "販売開始"}` : i.firstSeen ? `${md(i.firstSeen)} 掲載` : "";
@@ -489,13 +504,12 @@ function shopBox(b) {
       <a class="rt" data-u="${esc(i.url)}" href="${esc(i.url)}" target="_blank" rel="noopener"><div class="t">${esc(i.title)}</div><div class="s wrap">${esc(i.source)}${i.price ? " ・ " + esc(i.price) : ""}<span class="tag st-${i.status}">${STATUS[i.status] || ""}</span>${i.restock ? `<span class="tag new">再入荷</span>` : ""}${when ? " ・ " + when : ""}</div></a>
       <div class="acts">${st.f === "非表示"
         ? `<button data-a="show" title="表示に戻す">↩︎</button>`
-        : `${bggBtn(gameName(i.title))}<button data-a="star" class="${starred ? "on" : ""}" title="気になる">${starred ? "★" : "☆"}</button><button data-a="hide" title="興味なし">✕</button>`}</div>`;
+        : `${bggBtn(gameName(i.title))}<button data-a="star" class="wishb${starred ? " on" : ""}" title="${starred ? "ほしいものから外す" : "ほしいもの（購入検討）に入れて、新しい情報をプッシュ通知"}">${starred ? "ほしい✓" : "＋ほしい"}</button><button data-a="hide" title="興味なし">✕</button>`}</div>`;
     row.querySelectorAll("[data-a]").forEach((btn) => btn.onclick = () => {
       const a = btn.dataset.a, name = gameName(i.title);
       if (a === "star") {
-        if (starred) watch = watch.filter((w) => ![i.title, name].some((t) => norm(t).includes(norm(w.q)) || norm(w.q).includes(norm(t))));
-        else watch.unshift({ q: name, added: new Date().toISOString() });
-        store.set(LS_WATCH, watch);
+        if (starred) wishDrop([i.title, name]);
+        else wishAdd({ q: name, from: "ショップ入荷から" });
       } else if (a === "hide") hiddenShop.add(i.url);
       else if (a === "show") hiddenShop.delete(i.url);
       if (a !== "star") store.set("bgb.hiddenshop.v1", [...hiddenShop]);

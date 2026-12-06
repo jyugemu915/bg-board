@@ -415,3 +415,5 @@ form.sform select[name=sid]{flex:1;min-width:0;font:inherit;font-size:14px;paddi
 .wrow .bggl,.wrow .incbtn{flex:none;margin-left:4px}
 .wishbtn{border-color:#e0c48a;background:#fbf4e4;color:#7a5a1c}
 .wishtag{background:#fbf4e4;color:#7a5a1c;text-decoration:none}
+.acts button.wishb{width:auto;padding:0 8px;font-size:11px;white-space:nowrap;border-color:#e0c48a;background:#fbf4e4;color:#7a5a1c}
+.acts button.wishb.on{background:#7a5a1c;color:#fff;border-color:#7a5a1c}
