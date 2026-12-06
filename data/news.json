@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T04:47:02.215Z",
+ "updatedAt": "2026-12-06T10:12:58.117Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -105,7 +105,7 @@
    "url": "https://boardgamegeekstore.com/products/horrified-warlock",
    "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/2_310855_e.webp?v=1795747586",
    "price": "$5.00",
-   "status": "sale",
+   "status": "sold",
    "firstSeen": "2026-11-27T14:48:28.000Z",
    "saleAt": "2026-12-04T04:39:23.381Z",
    "restock": true,
@@ -10195,8 +10195,8 @@
   },
   "https://boardgamegeekstore.com/products/horrified-warlock": {
    "firstSeen": "2026-11-27T14:48:28.000Z",
-   "status": "sale",
-   "since": "2026-12-04T04:39:23.381Z",
+   "status": "sold",
+   "since": "2026-12-06T10:12:58.117Z",
    "saleAt": "2026-12-04T04:39:23.381Z"
   },
   "https://boardgamegeekstore.com/products/horrified-krampus": {
