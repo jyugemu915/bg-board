@@ -1292,13 +1292,8 @@ function expNewBox(b) {
         <div class="rt"><div class="t">${isNew ? `<span class="tag newtag">新</span>` : ""}${esc(x.name)}</div>
         <div class="s">${esc(ownedTitle(base).main)} の${x.promo ? "プロモ" : "拡張"}<span class="tag rel">${esc(when)}</span>${x.seen ? ` ・ ${md(x.seen)} 登録` : ""}</div></div>
         <div class="xacts"><a class="bggl" href="https://boardgamegeek.com/boardgameexpansion/${esc(x.id)}" target="_blank" rel="noopener">BGG</a>
-        <button class="incbtn wishbtn" data-wish title="ほしいもの（購入検討）へ移して、新しい情報をプッシュ通知">＋ほしい</button><button class="incbtn" data-inc title="到着予定として所持ゲームに入れる">＋到着予定</button>${hideBtn(x.id)}</div>`;
+        <button class="incbtn wishbtn" data-wish title="ほしいもの（購入検討）へ移して、新しい情報をプッシュ通知">＋ほしい</button>${hideBtn(x.id)}</div>`;
       r.querySelector("[data-wish]").onclick = () => wishAdd({ q: x.name, en: x.name, bgg: `https://boardgamegeek.com/boardgameexpansion/${x.id}`, base: base.name, ...(x.thumb ? { thumb: x.thumb } : {}), from: "拡張の新着から" });
-      r.querySelector("[data-inc]").onclick = () => {
-        const name = x.name;
-        if (!owned.some((g) => norm(g.name) === norm(name))) owned.unshift({ name, key: norm(name), bgg: `https://boardgamegeek.com/boardgameexpansion/${x.id}`, parent: base.name, flags: ["incoming"], from: "拡張の新着から", added: new Date().toISOString() });
-        saveOwned();
-      };
       el.appendChild(r);
     }
     if (list.length > st.n) { const m = document.createElement("button"); m.className = "more"; m.textContent = `もっと見る（あと${list.length - st.n}件）`; m.onclick = () => { st.n += 20; render(); }; el.appendChild(m); }

@@ -417,3 +417,10 @@ form.sform select[name=sid]{flex:1;min-width:0;font:inherit;font-size:14px;paddi
 .wishtag{background:#fbf4e4;color:#7a5a1c;text-decoration:none}
 .acts button.wishb{width:auto;padding:0 8px;font-size:11px;white-space:nowrap;border-color:#e0c48a;background:#fbf4e4;color:#7a5a1c}
 .acts button.wishb.on{background:#7a5a1c;color:#fff;border-color:#7a5a1c}
+/* 拡張の新着：右のボタンを縦にまとめて名前の幅を確保（12/6） */
+.exprow .xacts{flex-direction:column;align-items:flex-end;gap:3px;margin-left:4px}
+.exprow .xacts .bggl,.exprow .xacts .incbtn{font-size:10px;padding:2px 6px}
+.exprow .xacts>:last-child{position:absolute;top:2px;right:2px}
+.exprow{position:relative}
+.exprow .rt{min-width:0}
+.exprow .rt .t,.exprow .rt .s{overflow-wrap:anywhere}
