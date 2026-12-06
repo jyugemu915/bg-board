@@ -390,3 +390,11 @@ form.sform select[name=sid]{flex:1;min-width:0;font:inherit;font-size:14px;paddi
 .etarow{display:flex;align-items:center;gap:6px;font-size:13px;color:#5d594f;margin:4px 0}
 .etarow .fi{width:16px;height:16px;color:#8a7356}
 .etarow button{margin-left:auto;white-space:nowrap;flex:none;font-size:12px;padding:3px 10px;border-radius:999px;border:1px solid #c9bb9f;background:#fbf8f1;color:#5d594f}
+/* 詳細シートの状態をその場で切り替え（12/6） */
+.sflags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.sflag{display:inline-flex;align-items:center;gap:3px;font-size:11.5px;padding:3px 8px 3px 5px;border-radius:999px;border:1px dashed #d3c8b2;background:transparent;color:#a89f8e;cursor:pointer}
+.sflag .fi{width:15px;height:15px;opacity:.55}
+.sflag.on{border:1px solid #c9b48f;background:#f3ead8;color:#5d4a2c;font-weight:600}
+.sflag.on .fi{opacity:1;color:#8a7356}
+.sflag.on.f-hiyoko{background:#fff3c4;border-color:#e3c95a}
+.sflag.on.f-incoming{background:#e3eef6;border-color:#a9c3d6}

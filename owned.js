@@ -737,7 +737,8 @@ function drawSheet() {
       <div class="sttl"><h2><button class="favbtn${g.fav ? " on" : ""}" data-a="fav" aria-label="お気に入り" title="お気に入り">${g.fav ? "★" : "☆"}</button>${esc(t.main)}</h2>${t.sub ? `<div class="en">${esc(t.sub)}</div>` : ""}
         ${base ? `<button class="plink" data-a="base">本体：${esc(ownedTitle(base).main)} ›</button>` : ""}
         ${isIncoming(g) ? `<div class="etarow">${FLAGS.find((x) => x[0] === "incoming")[2]} 到着予定${g.eta ? `：${esc(g.eta)}` : ""}<button data-a="arrived">届いた</button></div>` : ""}
-        <div class="stags">${flagTags(g)}${OS.memo ? "" : `<button class="memobtn" data-a="memo">${g.includes ? `<span class="tag">${esc(g.includes)}</span> ✎` : "＋メモ"}</button>`}</div>
+        <div class="sflags">${FLAGS.map(([k, l, ic]) => `<button class="sflag f-${k}${(g.flags || []).includes(k) ? " on" : ""}" data-flag="${k}" aria-pressed="${(g.flags || []).includes(k)}">${ic}${l}</button>`).join("")}</div>
+        <div class="stags">${OS.memo ? "" : `<button class="memobtn" data-a="memo">${g.includes ? `<span class="tag">${esc(g.includes)}</span> ✎` : "＋メモ"}</button>`}</div>
         ${OS.memo ? `<form class="memoform"><input name="m" value="${esc(g.includes || "")}" placeholder="例：拡張入り・スリーブ済み"><button>保存</button><button type="button" data-a="memox">やめる</button></form>` : ""}
         <div class="sacts"><button data-a="edit" class="${OS.edit ? "on" : ""}">✎ 編集</button>${g.bgg ? `<a href="${esc(g.bgg)}" target="_blank" rel="noopener">BGG ↗</a>` : ""}${bodogeSlug(g) ? `<a href="https://bodoge.hoobby.net/games/${esc(bodogeSlug(g))}" target="_blank" rel="noopener">ボードゲーマ ↗</a>` : ""}</div></div></div>
     <div class="sbody"></div></div>`;
@@ -753,6 +754,15 @@ function drawSheet() {
     if (v !== (g.includes || "")) { if (v) g.includes = v; else delete g.includes; g.edited = [...new Set([...(g.edited || []), "includes"])]; }
     OS.memo = false; saveOwned();
   };
+  // 状態はその場でタップして切り替える（12/6。編集を開かなくてよい）
+  w.querySelectorAll("[data-flag]").forEach((btn) => btn.onclick = () => {
+    const k = btn.dataset.flag, cur = new Set(g.flags || []);
+    if (cur.has(k)) cur.delete(k); else cur.add(k);
+    const flags = FLAGS.map(([x]) => x).filter((x) => cur.has(x));
+    if (flags.length) g.flags = flags; else delete g.flags;
+    if (k === "incoming" && !cur.has(k)) delete g.eta;
+    g.edited = [...new Set([...(g.edited || []), "flags"])]; saveOwned();
+  });
   // 届いた：到着予定を外して未開封にする
   w.querySelector("[data-a=arrived]")?.addEventListener("click", () => {
     g.flags = [...new Set([...(g.flags || []).filter((f) => f !== "incoming"), "unopened"])];
