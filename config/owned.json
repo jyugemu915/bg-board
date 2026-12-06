@@ -31,7 +31,8 @@
   {
    "name": "ラッツ・オブ・ウィスター",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/387780"
+   "bgg": "https://boardgamegeek.com/boardgame/387780",
+   "box": "L"
   },
   {
    "name": "ニュートン",
@@ -58,7 +59,8 @@
    "name": "キャメルアップ",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/153938",
-   "includes": "旧版（2014）"
+   "includes": "旧版（2014）",
+   "img": "https://cf.geekdo-images.com/ldL6ijcSxR97cl0TT-bW_A__original/img/FDRLy1z37Xli11xqYdCYKqot5W4=/0x0/filters:format(jpeg)/pic2195808.jpg"
   },
   {
    "name": "ラトルボーンズ",
@@ -68,7 +70,9 @@
   {
    "name": "グロウスカイ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/428682"
+   "bgg": "https://boardgamegeek.com/boardgame/428682",
+   "img": "https://cf.geekdo-images.com/Lx_RjxQ59tbopQAEKo99lg__original/img/-Vvmsc-6LLYbx2-25tJBIonXHD4=/0x0/filters:format(jpeg)/pic8418552.jpg",
+   "box": "L"
   },
   {
    "name": "チャレンジャーズ！",
@@ -100,7 +104,10 @@
   {
    "name": "スノープランナー ビッグボックス",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/394094"
+   "bgg": "https://boardgamegeek.com/boardgame/394094",
+   "flags": [
+    "unplayed"
+   ]
   },
   {
    "name": "マーキュリアル：アルケミア",
@@ -132,7 +139,8 @@
   {
    "name": "ブラフ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/45"
+   "bgg": "https://boardgamegeek.com/boardgame/45",
+   "img": "https://cf.geekdo-images.com/RLtQk-iC4a63zhifTMonRg__original/img/rb5NPxMyiuN1g51G3QCJRd2AFeo=/0x0/filters:format(jpeg)/pic4321155.jpg"
   },
   {
    "name": "バンドゥ",
@@ -147,7 +155,11 @@
   {
    "name": "ホリデーヒルズ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/421217"
+   "bgg": "https://boardgamegeek.com/boardgame/421217",
+   "flags": [
+    "untranslated",
+    "unplayed"
+   ]
   },
   {
    "name": "キャンバス ビッグボックス",
@@ -163,13 +175,13 @@
   {
    "name": "タペストリー",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/286096",
-   "includes": "拡張3つ入り"
+   "bgg": "https://boardgamegeek.com/boardgame/286096"
   },
   {
    "name": "レキシオ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/19184"
+   "bgg": "https://boardgamegeek.com/boardgame/19184",
+   "img": "https://cf.geekdo-images.com/BEo32k77ScLz5VFXPf1VzQ__original/img/AO23E9wMadBXDpQqpoL5alTF0tI=/0x0/filters:format(jpeg)/pic322308.jpg"
   },
   {
    "name": "シヴィライゼーション（シドマイヤーズ・2010年版）",
@@ -237,7 +249,11 @@
   {
    "name": "ブリュー",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/332386"
+   "bgg": "https://boardgamegeek.com/boardgame/332386",
+   "flags": [
+    "untranslated",
+    "unplayed"
+   ]
   },
   {
    "name": "ジングルベルロール",
@@ -252,12 +268,18 @@
   {
    "name": "ファクトリーファンナー",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/183284"
+   "bgg": "https://boardgamegeek.com/boardgame/183284",
+   "box": "M"
   },
   {
    "name": "セイル",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/377470"
+   "bgg": "https://boardgamegeek.com/boardgame/377470",
+   "flags": [
+    "unopened",
+    "unplayed"
+   ],
+   "box": "M"
   },
   {
    "name": "ログ",
@@ -275,7 +297,12 @@
    "name": "ビーコンパトロール 拡張：シップス＆ショアーズ",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/417618",
-   "parent": "ビーコンパトロール"
+   "parent": "ビーコンパトロール",
+   "flags": [
+    "unopened",
+    "untranslated",
+    "unplayed"
+   ]
   },
   {
    "name": "スランボー！",
@@ -285,7 +312,8 @@
   {
    "name": "タルギ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/118048"
+   "bgg": "https://boardgamegeek.com/boardgame/118048",
+   "img": "https://cf.geekdo-images.com/BvAa5nFnKeBr9lZjPBy2hg__original/img/16q55Ww6nYGftWTXEpcfmeRZx3o=/0x0/filters:format(jpeg)/pic1647563.jpg"
   },
   {
    "name": "ローゼンケーニッヒ",
@@ -297,7 +325,9 @@
     3.2
    ],
    "maker": "KOSMOS",
-   "includes": "コスモス版"
+   "includes": "コスモス版",
+   "img": "https://cf.geekdo-images.com/Phu5Sav0gDIwMl7P4iWpJg__original/img/tUW--grga6M6piH4Fj8TuyYIxoE=/0x0/filters:format(jpeg)/pic7679262.jpg",
+   "box": "S"
   },
   {
    "name": "アグリコラ 牧場の動物たち",
@@ -307,7 +337,8 @@
   {
    "name": "パッチワーク ウィンターエディション",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/163412"
+   "bgg": "https://boardgamegeek.com/boardgame/163412",
+   "img": "https://cf.geekdo-images.com/XI8dFBHtWI_fmWWJboisDw__original/img/2RYfxUOsmQwVXnbj3RHg1Mbntuk=/0x0/filters:format(jpeg)/pic5817756.jpg"
   },
   {
    "name": "スプレンダー・デュエル",
@@ -322,7 +353,8 @@
   {
    "name": "プロジェクトL",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/260180"
+   "bgg": "https://boardgamegeek.com/boardgame/260180",
+   "img": "https://cf.geekdo-images.com/WgvYQlEgbuEoOFxg4GGbMA__original/img/6WdXSys4nYb3AwMD7Nlwnp3ar9c=/0x0/filters:format(jpeg)/pic5630012.jpg"
   },
   {
    "name": "スタック・オー・キャッツ",
@@ -381,12 +413,17 @@
   {
    "name": "テイク・イット・イージー",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/128"
+   "bgg": "https://boardgamegeek.com/boardgame/128",
+   "img": "https://cf.geekdo-images.com/JCdMJ2P5zW-nQ4_VqGCp6Q__original/img/u9HhQv98GKGr-vFsqOA2Ub-l75o=/0x0/filters:format(jpeg)/pic3137307.jpg"
   },
   {
    "name": "ハッピーフォックス",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/392809"
+   "bgg": "https://boardgamegeek.com/boardgame/392809",
+   "flags": [
+    "untranslated",
+    "unplayed"
+   ]
   },
   {
    "name": "ひらがじゃん",
@@ -394,11 +431,6 @@
    "bgg": "",
    "img": "https://image.yodobashi.com/product/100/000/001/009/173/335/100000001009173335_10205.jpg",
    "includes": "牌ばーじょん"
-  },
-  {
-   "name": "モノポリー",
-   "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/1406"
   },
   {
    "name": "カリマラ デラックスエディション",
@@ -418,7 +450,8 @@
   {
    "name": "クラッシュ・オブ・デッキ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/334307"
+   "bgg": "https://boardgamegeek.com/boardgame/334307",
+   "img": "https://cf.geekdo-images.com/UVTPVAE3v_Czlo0zx0zHDA__original/img/mf6u6s7yapakSAlvhKTBAbjJ9bA=/0x0/filters:format(jpeg)/pic6549741.jpg"
   },
   {
    "name": "ウォーチェスト",
@@ -454,7 +487,8 @@
   {
    "name": "ルート",
    "from": "写真 11/26（本体はユーザー確認）",
-   "bgg": "https://boardgamegeek.com/boardgame/237182"
+   "bgg": "https://boardgamegeek.com/boardgame/237182",
+   "box": "L"
   },
   {
    "name": "ルート 拡張：クロックワーク",
@@ -585,10 +619,7 @@
   {
    "name": "オスティア",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/347767",
-   "flags": [
-    "unopened"
-   ]
+   "bgg": "https://boardgamegeek.com/boardgame/347767"
   },
   {
    "name": "オスティア 拡張：パイレーツ",
@@ -641,7 +672,8 @@
    "bgg": "https://boardgamegeek.com/boardgame/359871",
    "flags": [
     "unopened"
-   ]
+   ],
+   "box": "L"
   },
   {
    "name": "アークス 拡張：ブライテッドリーチ",
@@ -655,17 +687,20 @@
   {
    "name": "ライノヒーロー",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/91514"
+   "bgg": "https://boardgamegeek.com/boardgame/91514",
+   "img": "https://cf.geekdo-images.com/nDnZqZ5-o_wBoZ3YdsvlDw__original/img/3XogquSymdrmhs_FE11H_6Bsgi8=/0x0/filters:format(jpeg)/pic6628221.jpg"
   },
   {
    "name": "ライノヒーロー XXL",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/91514"
+   "bgg": "https://boardgamegeek.com/boardgame/91514",
+   "img": "https://cf.geekdo-images.com/wTYGeNJBGAdyAQxH5r6Pmg__original/img/RnjF2NsW4Fx34t_Q8eIegsl7z00=/0x0/filters:format(jpeg)/pic4431377.jpg"
   },
   {
    "name": "モンツァ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/4209"
+   "bgg": "https://boardgamegeek.com/boardgame/4209",
+   "img": "https://cf.geekdo-images.com/CxqszkhB9YfPXL3-MIsikw__original/img/qzUFS5lSaghWT8jFQb5_vmn4w1o=/0x0/filters:format(jpeg)/pic393664.jpg"
   },
   {
    "name": "はじめてのゲーム 果樹園",
@@ -675,7 +710,8 @@
   {
    "name": "ジャストワン",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/254640"
+   "bgg": "https://boardgamegeek.com/boardgame/254640",
+   "img": "https://cf.geekdo-images.com/LipUOu4mD_8Yei6C5ibaig__original/img/bXzgnq7QvNnBplZMG8BiZ4fn1uY=/0x0/filters:format(jpeg)/pic7421641.jpg"
   },
   {
    "name": "キューボサウルス",
@@ -685,12 +721,14 @@
   {
    "name": "ナナ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/352515"
+   "bgg": "https://boardgamegeek.com/boardgame/352515",
+   "img": "https://cf.geekdo-images.com/eNfcbqLIKxjs7p2omWCc6Q__original/img/8xRsRw-faVfmriZTHXjH1Ch2X_c=/0x0/filters:format(jpeg)/pic8969719.jpg"
   },
   {
    "name": "ペアーズ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/152237"
+   "bgg": "https://boardgamegeek.com/boardgame/152237",
+   "img": "https://cf.geekdo-images.com/h47DTwttDLk54wmsD2kLEQ__original/img/MCUNO_m9ud_FgVBLFbblPnLpkQ4=/0x0/filters:format(jpeg)/pic4213809.jpg"
   },
   {
    "name": "スシゴー",
@@ -716,17 +754,21 @@
   {
    "name": "ラブレター",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/129622"
+   "bgg": "https://boardgamegeek.com/boardgame/129622",
+   "img": "https://cf.geekdo-images.com/WO9MlPGjtJaEL1oOJ8iEyg__original/img/vmYzQNeI_wkPrzoKv1OD02eCF2Y=/0x0/filters:format(jpeg)/pic1966544.jpg"
   },
   {
    "name": "ドブル ワンピース",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/63268"
+   "bgg": "https://boardgamegeek.com/boardgame/63268",
+   "img": "https://cf.geekdo-images.com/T7A-VjMWPdxW2TNDQsav0w__original/img/9Xp0OtO-i0wJl_757hkeYxLN0kA=/0x0/filters:format(jpeg)/pic8180015.jpg"
   },
   {
    "name": "ウミガメの島",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/3383"
+   "bgg": "https://boardgamegeek.com/boardgame/3383",
+   "img": "https://cf.geekdo-images.com/fx3pkidlYiTETo75jQXG0Q__original/img/IORwz0Lh9UvvO55_wvLx4_j7Peg=/0x0/filters:format(jpeg)/pic8306506.jpg",
+   "box": "S"
   },
   {
    "name": "オルレアン アニバーサリーボックス",
@@ -776,7 +818,8 @@
   {
    "name": "お邪魔者",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/9220"
+   "bgg": "https://boardgamegeek.com/boardgame/9220",
+   "img": "https://cf.geekdo-images.com/kvlyaU39-8I5gXhMYU9r2w__original/img/DmGP6NjVqFX7xeFlkqjWkfyzsmw=/0x0/filters:format(jpeg)/pic2438999.jpg"
   },
   {
    "name": "お邪魔者2",
@@ -793,7 +836,8 @@
   {
    "name": "ザ・ゲーム",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/173090"
+   "bgg": "https://boardgamegeek.com/boardgame/173090",
+   "img": "https://cf.geekdo-images.com/tz6LfwV5VHF2I_OBKDKR5w__original/img/AHc0D7bGko-s0HRHQizxDZD_uVA=/0x0/filters:format(jpeg)/pic2405167.jpg"
   },
   {
    "name": "チーティングモス",
@@ -804,22 +848,26 @@
    "name": "ペッパー",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/206",
-   "includes": "テンデイズゲームズ版"
+   "includes": "テンデイズゲームズ版",
+   "img": "https://cf.geekdo-images.com/wcpltH4wIslqaBLsrTB-0g__original/img/HGJrAwipsw1aY2uPkUmQSdysfsY=/0x0/filters:format(jpeg)/pic2509320.jpg"
   },
   {
    "name": "コーギーパイルアップ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/436935"
+   "bgg": "https://boardgamegeek.com/boardgame/436935",
+   "box": "M"
   },
   {
    "name": "シングス・イン・リングス",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/408547"
+   "bgg": "https://boardgamegeek.com/boardgame/408547",
+   "box": "M"
   },
   {
    "name": "ルアー",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/415780"
+   "bgg": "https://boardgamegeek.com/boardgame/415780",
+   "box": "M"
   },
   {
    "name": "フリップ7",
@@ -834,12 +882,14 @@
   {
    "name": "パスト・ニヒト！",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/393888"
+   "bgg": "https://boardgamegeek.com/boardgame/393888",
+   "img": "https://cf.geekdo-images.com/4TTw6NRhOpk-W6U4_DH7ow__original/img/OqthHKROpfdHwpl8Kq49BQ-k_dU=/0x0/filters:format(jpeg)/pic7600800.jpg"
   },
   {
    "name": "オーディン",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/406854"
+   "bgg": "https://boardgamegeek.com/boardgame/406854",
+   "box": "S"
   },
   {
    "name": "人狼バトルロイヤル",
@@ -872,7 +922,8 @@
     10.2,
     4
    ],
-   "maker": "Playte"
+   "maker": "Playte",
+   "box": "S"
   },
   {
    "name": "ゴットファイブ！",
@@ -913,12 +964,15 @@
     15.2,
     10.2,
     4
-   ]
+   ],
+   "img": "https://cf.geekdo-images.com/asA8kd9kLpkA4Q_TF8TjUA__original/img/6nC83nGPPCP0xC9hZ_GWjTG6MHo=/0x0/filters:format(png)/pic8249159.png",
+   "box": "S"
   },
   {
    "name": "バッファローチェス",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/32"
+   "bgg": "https://boardgamegeek.com/boardgame/32",
+   "box": "S"
   },
   {
    "name": "マヘ",
@@ -933,17 +987,21 @@
   {
    "name": "バレルダイス",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/148531"
+   "bgg": "https://boardgamegeek.com/boardgame/148531",
+   "img": "https://cf.geekdo-images.com/CcRO6F2uY1I8aurRmBFEkQ__original/img/jNilMw0EDrYU-8i5MZo3RDw2gkE=/0x0/filters:format(jpeg)/pic7594788.jpg",
+   "box": "S"
   },
   {
    "name": "キャントストップ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/41"
+   "bgg": "https://boardgamegeek.com/boardgame/41",
+   "img": "https://cf.geekdo-images.com/vtYk_IJmGwhBhbIrLTB4aQ__original/img/6eup3ENce1c1sdpXxQfu9Dy5WZM=/0x0/filters:format(jpeg)/pic9906376.jpg"
   },
   {
    "name": "ドメモ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/14940"
+   "bgg": "https://boardgamegeek.com/boardgame/14940",
+   "img": "https://cf.geekdo-images.com/TYpNq1vIppzzg7cOko3qMg__original/img/gKZjZaHSmqd7wqQ1hXyiVLsjNrE=/0x0/filters:format(jpeg)/pic9197576.jpg"
   },
   {
    "name": "サーカス・フローカティ",
@@ -953,17 +1011,21 @@
   {
    "name": "ハイソサエティ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/220"
+   "bgg": "https://boardgamegeek.com/boardgame/220",
+   "img": "https://cf.geekdo-images.com/3r9pR57ZhdCwz2086cMawg__original/img/3w-AWLTjT6jxeOFAuG9zlD-ODbg=/0x0/filters:format(jpeg)/pic5730007.jpg",
+   "box": "S"
   },
   {
    "name": "ペンギンパーティ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/56933"
+   "bgg": "https://boardgamegeek.com/boardgame/56933",
+   "img": "https://cf.geekdo-images.com/1gcdZOiRHvC4I-gXd5DMNw__original/img/5cCZ6gusMt3pCdXmfZ5eLPd04jo=/0x0/filters:format(png)/pic6547211.png"
   },
   {
    "name": "ポテトマン",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/137155"
+   "bgg": "https://boardgamegeek.com/boardgame/137155",
+   "img": "https://cf.geekdo-images.com/7xzR4AtRYFdTzBDCXPKaeA__original/img/hO7Lb-xrD0JguDvjQ8w6zERn8Ew=/0x0/filters:format(jpeg)/pic7594804.jpg"
   },
   {
    "name": "フール！",
@@ -974,7 +1036,8 @@
     10.2,
     4
    ],
-   "maker": "Playte"
+   "maker": "Playte",
+   "box": "S"
   },
   {
    "name": "ラスベガス",
@@ -1107,7 +1170,8 @@
     11,
     6.5,
     3.2
-   ]
+   ],
+   "img": "https://cf.geekdo-images.com/EMS6piMyADzQT5NFvaAp3w__original/img/JLs8qL8dSIfFIHtv3_6gt0qWc2Y=/0x0/filters:format(jpeg)/pic8370611.jpg"
   },
   {
    "name": "ドコジャン",
@@ -1168,7 +1232,8 @@
     11,
     6.5,
     3.5
-   ]
+   ],
+   "box": "S"
   },
   {
    "name": "ファフニル",
@@ -1213,7 +1278,8 @@
   {
    "name": "トリックと怪人",
    "from": "オインク一覧 11/27（記憶でチェック）",
-   "bgg": "https://boardgamegeek.com/boardgame/242325"
+   "bgg": "https://boardgamegeek.com/boardgame/242325",
+   "box": "S"
   },
   {
    "name": "ボイド",
@@ -1283,7 +1349,8 @@
     11,
     6.5,
     3.5
-   ]
+   ],
+   "box": "S"
   },
   {
    "name": "マスクメン",
@@ -1381,7 +1448,8 @@
    "name": "ル・アーヴル",
    "includes": "拡張セット込み（コンプリートパック）",
    "from": "写真 11/26（11/27 ユーザー確認）",
-   "bgg": "https://boardgamegeek.com/boardgame/35677"
+   "bgg": "https://boardgamegeek.com/boardgame/35677",
+   "img": "https://cf.geekdo-images.com/dfS1BiabB8507NZDHRGl9A__original/img/g-OUBg-eHvDgmsbXcJA8Y7OUtb8=/0x0/filters:format(jpeg)/pic7222414.jpg"
   },
   {
    "name": "アークス 拡張：ブライテッドリーチ（英語版）",
@@ -1413,7 +1481,8 @@
   {
    "name": "あいうえバトル",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/386896"
+   "bgg": "https://boardgamegeek.com/boardgame/386896",
+   "box": "M"
   },
   {
    "name": "エクスカリバー",
@@ -1438,7 +1507,6 @@
   },
   {
    "name": "テラフォーミングマーズ",
-   "includes": "ビッグボックス",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/167791",
    "img": "https://cf.geekdo-images.com/o70_PGXYqmaieODnS-I9xQ__original/img/aAoVnG2gMw8A3oRrUJt5TU_UjpQ=/0x0/filters:format(jpeg)/pic5470390.jpg"
@@ -1451,7 +1519,8 @@
   {
    "name": "おばけキャッチ2.0",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/118705"
+   "bgg": "https://boardgamegeek.com/boardgame/118705",
+   "img": "https://cf.geekdo-images.com/yfk9T_BPasMjy7MoHTYrew__original/img/OboinosLccPa8mLjB9kaFQ_OboE=/0x0/filters:format(jpeg)/pic1230142.jpg"
   },
   {
    "name": "ことば落とし",
@@ -1488,7 +1557,8 @@
   {
    "name": "アルゴ",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/8946"
+   "bgg": "https://boardgamegeek.com/boardgame/8946",
+   "img": "https://cf.geekdo-images.com/NoALnYMJiNIKVYebAzyCfQ__original/img/Vuz4_2KQ_bTydiu0C_mphfmBWdE=/0x0/filters:format(jpeg)/pic1861193.jpg"
   },
   {
    "name": "クク21",
@@ -1513,7 +1583,8 @@
   {
    "name": "コヨーテ",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/8172"
+   "bgg": "https://boardgamegeek.com/boardgame/8172",
+   "img": "https://cf.geekdo-images.com/iLZ6OpuQX5_ZlcJJhlIUzA__original/img/M2Zyle75Ztyjy_orDCJm7M2nL8o=/0x0/filters:format(jpeg)/pic2504810.jpg"
   },
   {
    "name": "イリュージョン",
@@ -1524,7 +1595,11 @@
    "name": "宝石の煌き：デュエル 拡張：偽造者",
    "parent": "スプレンダー・デュエル",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgameexpansion/462460"
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/462460",
+   "flags": [
+    "unopened",
+    "unplayed"
+   ]
   },
   {
    "name": "いちごりら",
@@ -1559,26 +1634,30 @@
     10.2,
     4
    ],
-   "maker": "Playte"
+   "maker": "Playte",
+   "box": "S"
   },
   {
    "name": "チェスレース",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/4431"
+   "bgg": "https://boardgamegeek.com/boardgame/4431",
+   "box": "M"
   },
   {
    "name": "スカルキング",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/191071",
-   "includes": "ダイスゲーム"
+   "includes": "ダイスゲーム",
+   "img": "https://cf.geekdo-images.com/jiBSBR9OtiadYYzx2tijHQ__original/img/DGbftbi897Vn5t94DtfX-YHl6II=/0x0/filters:format(jpeg)/pic2824776.jpg"
   },
   {
    "name": "宝石の煌き",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/148228"
+   "bgg": "https://boardgamegeek.com/boardgame/148228",
+   "img": "https://cf.geekdo-images.com/rwOMxx4q5yuElIvo-1-OFw__original/img/Y2tUGY2nPTGd_epJYKQXPkQD8AM=/0x0/filters:format(jpeg)/pic1904079.jpg"
   },
   {
-   "name": "フィッシェン1+2 デュアルコレクション",
+   "name": "フィッシェン",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/419195"
   },
@@ -1586,7 +1665,7 @@
    "name": "フィッシェン2",
    "from": "チャット 11/30",
    "bgg": "https://boardgamegeek.com/boardgame/468799",
-   "parent": "フィッシェン1+2 デュアルコレクション",
+   "parent": "フィッシェン",
    "related": true
   },
   {
@@ -1612,7 +1691,8 @@
   {
    "name": "スーパーメガラッキーボックス",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/341530"
+   "bgg": "https://boardgamegeek.com/boardgame/341530",
+   "img": "https://cf.geekdo-images.com/AkMrdZm6BdEQbQdxKna6SQ__original/img/D2Bt0lWPVf2pwPq3HNtKi-XIc5s=/0x0/filters:format(jpeg)/pic6993233.jpg"
   },
   {
    "name": "お前、もしかしてロケット団？",
@@ -1650,7 +1730,8 @@
   {
    "name": "モルック ミニチュア",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/186279"
+   "bgg": "https://boardgamegeek.com/boardgame/186279",
+   "img": "https://cf.geekdo-images.com/HgEO9l0D-J6NyzfCY8LDIg__original/img/uPylt5zag0dvwbnZt8ZchHvLIX8=/0x0/filters:format(jpeg)/pic9115301.jpg"
   },
   {
    "name": "バイキングシーソー",
@@ -1671,7 +1752,8 @@
    "name": "ドラダ",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/5155",
-   "includes": "日本語版（新版）"
+   "includes": "日本語版（新版）",
+   "img": "https://cf.geekdo-images.com/rQuNGt64jeM7ehePv0NOhg__original/img/IHuXHjyYATYljlFothyMG7u-kLM=/0x0/filters:format(jpeg)/pic8694697.jpg"
   },
   {
    "name": "ガチャポントリック",
@@ -1682,12 +1764,14 @@
     10.2,
     1.9
    ],
-   "maker": "Playte"
+   "maker": "Playte",
+   "img": "https://cf.geekdo-images.com/aa9SVLg5fGy8dLrdYs-zLA__original/img/mvuL5xEfZudUcj4UC8nA27Y561A=/0x0/filters:format(png)/pic8482944.png"
   },
   {
    "name": "ボーナンザ",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/11"
+   "bgg": "https://boardgamegeek.com/boardgame/11",
+   "img": "https://cf.geekdo-images.com/1sTxeLGVSgPdsmZz65bbKA__original/img/UlqqAgDDoIjzuoynVKzK1ohGCg8=/0x0/filters:format(jpeg)/pic6941740.jpg"
   },
   {
    "name": "おさかなこいし",
@@ -1703,7 +1787,8 @@
   {
    "name": "ザ・クルー 深海に眠る遺跡",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/324856"
+   "bgg": "https://boardgamegeek.com/boardgame/324856",
+   "box": "S"
   },
   {
    "name": "フォーリング",
@@ -1780,7 +1865,8 @@
    "bgg": "https://boardgamegeek.com/boardgame/8394",
    "flags": [
     "hiyoko"
-   ]
+   ],
+   "img": "https://cf.geekdo-images.com/-KDr0MumaSKbqn5NzqIasQ__original/img/XZbVHZWLRMjOJPvljm4MZF34-9g=/0x0/filters:format(png)/pic8484026.png"
   },
   {
    "name": "ドミニオン",
@@ -2038,7 +2124,8 @@
    "name": "デッコ",
    "nameEn": "DECKO",
    "from": "チャット 11/30",
-   "bgg": "https://boardgamegeek.com/boardgame/449146"
+   "bgg": "https://boardgamegeek.com/boardgame/449146",
+   "box": "M"
   },
   {
    "name": "テラフォーミングマーズ 拡張：ヘラス＆エリシウム",
@@ -2187,10 +2274,382 @@
     "incoming"
    ],
    "from": "クラファン 12/6"
+  },
+  {
+   "name": "Parks & Potions: Potion Perils",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/436644",
+   "parent": "パークス＆ポーションズ",
+   "flags": [
+    "untranslated",
+    "unplayed"
+   ],
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Lure: Deep Waters",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/419579",
+   "parent": "ルアー",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "The Game Makers: F Game Deck",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/481123",
+   "parent": "ザ・ゲームメーカーズ",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "The Game Makers: E Game Deck",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/481124",
+   "parent": "ザ・ゲームメーカーズ",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "The Game Makers: D Game Deck",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/481125",
+   "parent": "ザ・ゲームメーカーズ",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "War Chest: Nobility",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/284444",
+   "parent": "ウォーチェスト",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "War Chest: Siege",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/324656",
+   "parent": "ウォーチェスト",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "War Chest: Tournament Kit",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/393789",
+   "parent": "ウォーチェスト",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "War Chest: Nightfall",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/388565",
+   "parent": "ウォーチェスト",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "War Chest: Shock Tactics",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/452783",
+   "parent": "ウォーチェスト",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Terraforming Mars: Milestones & Awards",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/401114",
+   "parent": "テラフォーミングマーズ",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Terraforming Mars: Automa",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/395612",
+   "parent": "テラフォーミングマーズ",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Terraforming Mars: Prelude 2",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/387809",
+   "parent": "テラフォーミングマーズ",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Terraforming Mars: Amazonis & Vastitas",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/406001",
+   "parent": "テラフォーミングマーズ",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Beyond the Sun: Leaders of the New Dawn",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/378291",
+   "parent": "ビヨンド・ザ・サン",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Faraway: People From Below",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/425029",
+   "parent": "ファラウェイ",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Faraway: Under Starry Skies",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/451708",
+   "parent": "ファラウェイ",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Snow Planner: New Season",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/426490",
+   "parent": "スノープランナー ビッグボックス",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Snow Planner: New Challenge",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/443108",
+   "parent": "スノープランナー ビッグボックス",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Captain Flip: In the Jaws of the Kraken",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/413556",
+   "parent": "キャプテンフリップ",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Captain Flip: Dolphin",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/442638",
+   "parent": "キャプテンフリップ",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Captain Flip: Isla Bomba – Message in a Bottle",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/466703",
+   "parent": "キャプテンフリップ",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Captain Flip: Isla Bomba",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/458424",
+   "parent": "キャプテンフリップ",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Challengers!: Cruise Ship Promo Cards",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/432654",
+   "parent": "チャレンジャーズ！",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Challengers!: Winter Park Playmat + Blue Token",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/377199",
+   "parent": "チャレンジャーズ！",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Challengers!: Bonus Cards Pack #1",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/396443",
+   "parent": "チャレンジャーズ！",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Crusaders: Thy Will Be Done – Divine Influence",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/289240",
+   "parent": "クルセイダーズ",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Istanbul: Mocha & Baksheesh",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/172505",
+   "parent": "イスタンブール",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Istanbul: Letters & Seals",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/192779",
+   "parent": "イスタンブール",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Istanbul: Pegasus Depot & Kebab Shop Mini Expansions",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/395699",
+   "parent": "イスタンブール",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Newton: New Horizon",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/363526",
+   "parent": "ニュートン",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Cartographers: Map Pack 5 – Kethra's Steppe: Redtooth & Goldbelly",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/353864",
+   "parent": "カートグラファー",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Cartographers: Map Pack 4 – Frozen Expanse: Realm of Frost Giants",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/353862",
+   "parent": "カートグラファー",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Cartographers: Map Pack 1 – Nebblis: Plane of Flame",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/319272",
+   "parent": "カートグラファー",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Canvas: Trilogy Booster Pack",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/420425",
+   "parent": "キャンバス ビッグボックス",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Canvas: Reflections – Deluxe Upgrade Pack",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/379804",
+   "parent": "キャンバス ビッグボックス",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Canvas: Finishing Touches",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/371924",
+   "parent": "キャンバス ビッグボックス",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Canvas: Embellishments",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/480070",
+   "parent": "キャンバス ビッグボックス",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Build War: Invasion of Doretnote",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/401149",
+   "parent": "ビルドウォー",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Panda Royale: Expansion Set",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/423525",
+   "parent": "パンダロイヤル",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Panda Royale: Mayhem Expansion Set",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/466031",
+   "parent": "パンダロイヤル",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Sail: Seafarers Expansion",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/393101",
+   "parent": "セイル",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Keep the Heroes Out!: The Great Dreamer Expansion",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/351549",
+   "parent": "キープ・ザ・ヒーローズ・アウト",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Keep the Heroes Out!: The Sparkling Guardian Expansion",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/404357",
+   "parent": "キープ・ザ・ヒーローズ・アウト",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Keep the Heroes Out!: Playing with Fire",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/433316",
+   "parent": "キープ・ザ・ヒーローズ・アウト",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Whirling Witchcraft: Fantastic Familiars",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/449901",
+   "parent": "ワーリング・ウィッチクラフト",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Sid Meier's Civilization: The Board Game – Fame and Fortune",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/108415",
+   "parent": "シヴィライゼーション（シドマイヤーズ・2010年版）",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Sid Meier's Civilization: The Board Game – Wisdom and Warfare",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/142708",
+   "parent": "シヴィライゼーション（シドマイヤーズ・2010年版）",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Root: Homeland Hirelings Pack",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/431220",
+   "parent": "ルート",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Root: The Squires and Disciples Deck",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/431218",
+   "parent": "ルート",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Root: Landmarks Pack",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/334486",
+   "parent": "ルート",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Root: The Homeland Expansion",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/428335",
+   "parent": "ルート",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Root: The Clockwork Expansion 2",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/334483",
+   "parent": "ルート",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Root: Marauder Hirelings Pack & Hireling Box",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/336276",
+   "parent": "ルート",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Cubitos: Fowl Play",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/388568",
+   "parent": "キュビトス",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Paper Tales: Beyond the Gates",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/245473",
+   "parent": "ペーパーテイルズ",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Paper Tales: Ce qui forge les légendes",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/365468",
+   "parent": "ペーパーテイルズ",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Tapestry: Plans and Ploys",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/315708",
+   "parent": "タペストリー",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Tapestry: Arts & Architecture",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/349998",
+   "parent": "タペストリー",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Tapestry: Fantasies & Futures",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/379578",
+   "parent": "タペストリー",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Tapestry: Revised, Adjusted, Rebalanced Civilization Pack",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/410207",
+   "parent": "タペストリー",
+   "from": "拡張一覧から追加"
   }
  ],
  "remove": [
   "ドミニオン 拡張：収穫祭＆ギルド 第二版",
-  "エクスプローラーズ・オブ・ナヴォリア 拡張：ワールズエッジ"
+  "エクスプローラーズ・オブ・ナヴォリア 拡張：ワールズエッジ",
+  "モノポリー",
+  "アークス ミニチュアパック"
  ]
 }
