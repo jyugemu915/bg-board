@@ -715,13 +715,13 @@
   },
   "キャメルアップ": {
    "label": "キャメルアップ",
-   "id": "260605",
-   "name": "Camel Up (Second Edition)",
-   "image": "https://cf.geekdo-images.com/qnR2V3YsW963_JaVznBjsw__original/img/8F0hZUlnJ6X924xYr8u5wtamtng=/0x0/filters:format(jpeg)/pic8584959.jpg",
-   "thumb": "https://cf.geekdo-images.com/qnR2V3YsW963_JaVznBjsw__small/img/qNHZxa7oJCTdnYdyBsqHs__Owsk=/fit-in/200x150/filters:strip_icc()/pic8584959.jpg",
-   "query": "id:260605",
-   "at": "2026-11-26T01:46:33.547Z",
-   "alias": "260605"
+   "id": "153938",
+   "name": "Camel Up",
+   "image": "https://cf.geekdo-images.com/jVr1bGBQpshqVPcwvZ7CPg__original/img/GlPdJsTvSho-vqwOOYfC4zyvOa0=/0x0/filters:format(jpeg)/pic1918028.jpg",
+   "thumb": "https://cf.geekdo-images.com/jVr1bGBQpshqVPcwvZ7CPg__small/img/oJPoB_Juxf6xLjORYBHvlc3xma8=/fit-in/200x150/filters:strip_icc()/pic1918028.jpg",
+   "query": "id:153938",
+   "at": "2026-12-06T04:43:47.999Z",
+   "alias": "153938"
   },
   "ラトルボーンズ": {
    "label": "ラトルボーンズ",
@@ -4127,7 +4127,17 @@
    "label": "エクストリームス・オンリー",
    "miss": true,
    "at": "2026-12-03T11:43:57.985Z"
+  },
+  "チャレンジャーズビーチカップ": {
+   "label": "チャレンジャーズ！ ビーチカップ",
+   "id": "390340",
+   "name": "Challengers! Beach Cup",
+   "image": "https://cf.geekdo-images.com/QZWrLoOoruqb0YRDQT-jng__original/img/q7YTy8sOZVf65mbLwnMYvjm1Iv0=/0x0/filters:format(png)/pic7683878.png",
+   "thumb": "https://cf.geekdo-images.com/QZWrLoOoruqb0YRDQT-jng__small/img/jq8k_OtehrDmlr05OPXymlPM27Q=/fit-in/200x150/filters:strip_icc()/pic7683878.png",
+   "query": "id:390340",
+   "at": "2026-12-06T04:43:50.577Z",
+   "alias": "390340"
   }
  },
- "updatedAt": "2026-12-06T04:42:34.818Z"
+ "updatedAt": "2026-12-06T04:43:50.578Z"
 }

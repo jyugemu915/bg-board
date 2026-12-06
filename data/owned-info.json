@@ -24041,6 +24041,475 @@
    "maker": "テンデイズゲームズ (TendaysGames)",
    "at": "2026-11-30T02:41:38.080Z"
   },
+  "153938": {
+   "v": 5,
+   "id": "153938",
+   "type": "boardgame",
+   "best": "4〜5",
+   "rec": "3〜7",
+   "minTime": 20,
+   "maxTime": 30,
+   "age": 8,
+   "rating": 7.03,
+   "weight": 1.5,
+   "rank": 656,
+   "mechanics": [
+    "Betting and Bluffing",
+    "End Game Bonuses",
+    "Roll / Spin and Move",
+    "Track Movement",
+    "Variable Set-up"
+   ],
+   "categories": [
+    "Animals",
+    "Arabian",
+    "Dice",
+    "Racing"
+   ],
+   "designers": [
+    "Steffen Bogen"
+   ],
+   "artists": [
+    "Dennis Lohausen"
+   ],
+   "publishers": [
+    "eggertspiele",
+    "999 Games",
+    "Albi",
+    "Brädspel.se",
+    "Ediciones MasQueOca",
+    "Fantasmagoria",
+    "Filosofia Éditions",
+    "Hobby Japan",
+    "Hobby World",
+    "Ideal Board Games",
+    "KADABRA",
+    "Kaissa Chess & Games"
+   ],
+   "families": [
+    "Animals: Camels",
+    "Components: 3-Dimensional (3D)",
+    "Components: Drop Tower",
+    "Components: Meeples (Animal) / Animeeples",
+    "Country: Egypt",
+    "Game: Camel Up",
+    "Theme: Deserts"
+   ],
+   "desc": "In Camel Up, up to eight players bet on five racing camels, trying to suss out which will place first and second in a quick race around a pyramid. The earlier you place your bet, the more you can win — should you guess correctly, of course. Camels don't run neatly, however, sometimes landing on top of another one and being carried toward the finish line. Who's going to run when? That all depends on how the dice come out of the pyramid dice shaker, which releases one die at a time when players pause from their bets long enough to see who's actually moving!\n\nPlayers roll all 5 dice to setup the start positions of the camels.  On each leg, players pick one betting card for each color camel, showing how many coins they will win/lose, depending on the camel's position after the leg.  The dice are then rolled in the pyramid dice roller, which allows one die to come out at a time and moves the matching color camel.  Players can also place oasis cards to earn extra coins.  After all 5 camels are moved, bets are resolved and a new leg start.  Play continues until a camel passes the finish line.\n\nOnce a camel crossess the finish line, all end of race bets are resolved and the player with the most coins wins.",
+   "expansions": [
+    {
+     "id": "211966",
+     "name": "Camel Up: Grand Prix of the Sahara"
+    },
+    {
+     "id": "172380",
+     "name": "Camel Up: Supercup"
+    },
+    {
+     "id": "186370",
+     "name": "Camel Up: The Referee Camel"
+    },
+    {
+     "id": "234191",
+     "name": "Camel Up: The Referee Camel & Istanbul – Caravan Leader Mini Expansion"
+    },
+    {
+     "id": "293240",
+     "name": "Super Power"
+    }
+   ],
+   "bases": [],
+   "en": "Camel Up",
+   "ja": "キャメルアップ",
+   "minp": 2,
+   "maxp": 8,
+   "time": 30,
+   "year": 2014,
+   "thumb": "https://cf.geekdo-images.com/jVr1bGBQpshqVPcwvZ7CPg__small/img/oJPoB_Juxf6xLjORYBHvlc3xma8=/fit-in/200x150/filters:strip_icc()/pic1918028.jpg",
+   "image": "https://cf.geekdo-images.com/jVr1bGBQpshqVPcwvZ7CPg__original/img/GlPdJsTvSho-vqwOOYfC4zyvOa0=/0x0/filters:format(jpeg)/pic1918028.jpg",
+   "box": [
+    29.7,
+    29.7,
+    7.1
+   ],
+   "versions": [
+    {
+     "id": "248023",
+     "name": "Japanese edition",
+     "year": 2014,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/ldL6ijcSxR97cl0TT-bW_A__small/img/3bIHuGY8CKjswFQf-Jn2NRxulfA=/fit-in/200x150/filters:strip_icc()/pic2195808.jpg",
+     "image": "https://cf.geekdo-images.com/ldL6ijcSxR97cl0TT-bW_A__original/img/FDRLy1z37Xli11xqYdCYKqot5W4=/0x0/filters:format(jpeg)/pic2195808.jpg",
+     "size": null,
+     "pub": [
+      "eggertspiele",
+      "Hobby Japan"
+     ]
+    },
+    {
+     "id": "411735",
+     "name": "eggertspiele English edition",
+     "year": 2017,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/xeDm74r-bkC2-8KcJhB32A__small/img/RikeRcu84BkTPfytLtzxWl94ibw=/fit-in/200x150/filters:strip_icc()/pic4206337.jpg",
+     "image": "https://cf.geekdo-images.com/xeDm74r-bkC2-8KcJhB32A__original/img/vnnFDmEcGhjCvMPCXclnhRoqgO0=/0x0/filters:format(jpeg)/pic4206337.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7
+     ],
+     "pub": [
+      "eggertspiele"
+     ]
+    },
+    {
+     "id": "580013",
+     "name": "German edition",
+     "year": 2017,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/fNcFjvUMTVbVjgZKEyxeRQ__small/img/c1b0DiNmrm-2107tqXfl-c_H4Gw=/fit-in/200x150/filters:strip_icc()/pic6394102.jpg",
+     "image": "https://cf.geekdo-images.com/fNcFjvUMTVbVjgZKEyxeRQ__original/img/qWsWrqpuWclrf2xjDQLH5RKIsVw=/0x0/filters:format(jpeg)/pic6394102.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Pegasus Spiele"
+     ]
+    },
+    {
+     "id": "318198",
+     "name": "Bulgarian edition",
+     "year": 2016,
+     "lang": "Bulgarian",
+     "thumb": "https://cf.geekdo-images.com/OyAigvtzC__12eGx2OELfg__small/img/Eo1Z8J6iSoxp8N_-yz2JyZAguKc=/fit-in/200x150/filters:strip_icc()/pic3098411.jpg",
+     "image": "https://cf.geekdo-images.com/OyAigvtzC__12eGx2OELfg__original/img/UG3zkNbNWJ6dRdzkT_M75cEf41g=/0x0/filters:format(jpeg)/pic3098411.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Fantasmagoria"
+     ]
+    },
+    {
+     "id": "338501",
+     "name": "Polish fourth edition",
+     "year": 2016,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/tg1ea1WV23H0a6EFzoGeBA__small/img/J4b-_VQqjdw_QjstdSiLj-LaUK4=/fit-in/200x150/filters:strip_icc()/pic3326323.jpg",
+     "image": "https://cf.geekdo-images.com/tg1ea1WV23H0a6EFzoGeBA__original/img/QFqc_0sWyztYXjnrrKO-l6BaK4Y=/0x0/filters:format(jpeg)/pic3326323.jpg",
+     "size": [
+      30,
+      30,
+      7.5
+     ],
+     "pub": [
+      "Lucrum Games"
+     ]
+    },
+    {
+     "id": "268712",
+     "name": "Baltic first edition",
+     "year": 2015,
+     "lang": "Estonian・Latvian・Lithuanian",
+     "thumb": "https://cf.geekdo-images.com/yzCXeGfVIKtkadehSzCm8g__small/img/U0uCyx4ZX0dylxR6E02PTEEdtEE=/fit-in/200x150/filters:strip_icc()/pic3493536.jpg",
+     "image": "https://cf.geekdo-images.com/yzCXeGfVIKtkadehSzCm8g__original/img/N0X0__oDNkQH-d9fPabKehL62eM=/0x0/filters:format(jpeg)/pic3493536.jpg",
+     "size": null,
+     "pub": [
+      "KADABRA"
+     ]
+    },
+    {
+     "id": "274835",
+     "name": "Czech/Slovak first edition",
+     "year": 2015,
+     "lang": "Czech・Slovak",
+     "thumb": "https://cf.geekdo-images.com/JI5dnCLHE_4JgrogZRJ4nQ__small/img/QtQWCNDyhWpkjSrxxW5t6dv5ZsY=/fit-in/200x150/filters:strip_icc()/pic2776671.jpg",
+     "image": "https://cf.geekdo-images.com/JI5dnCLHE_4JgrogZRJ4nQ__original/img/6-VJConTBFRsetFcBDicMl6F_yM=/0x0/filters:format(jpeg)/pic2776671.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Albi"
+     ]
+    },
+    {
+     "id": "279523",
+     "name": "Greek edition",
+     "year": 2015,
+     "lang": "Greek",
+     "thumb": "https://cf.geekdo-images.com/HEHKW__ZwtfMTlpM5aCIaw__small/img/DNavZOKtZG9kmxgVfNErRFpHJdk=/fit-in/200x150/filters:strip_icc()/pic2591236.jpg",
+     "image": "https://cf.geekdo-images.com/HEHKW__ZwtfMTlpM5aCIaw__original/img/8Uub0IfQr4TRROYHrOaCetMrnX4=/0x0/filters:format(jpeg)/pic2591236.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Kaissa Chess & Games"
+     ]
+    },
+    {
+     "id": "385696",
+     "name": "Korean edition",
+     "year": 2015,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/QDvRhOdrmpLFTyxzNNX7EA__small/img/HmnaSXBDKCp8V3Dehiglyl5kCxQ=/fit-in/200x150/filters:strip_icc()/pic5275338.jpg",
+     "image": "https://cf.geekdo-images.com/QDvRhOdrmpLFTyxzNNX7EA__original/img/AE1yVfxur2rBdNtvBASWfGBKigk=/0x0/filters:format(jpeg)/pic5275338.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Korea Boardgames"
+     ]
+    },
+    {
+     "id": "285043",
+     "name": "Russian edition",
+     "year": 2015,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/h4JXzuFlicmy_QwuWkHa2g__small/img/5St3iczEfOlzLS-2x6c5hACAp1Y=/fit-in/200x150/filters:strip_icc()/pic2643266.jpg",
+     "image": "https://cf.geekdo-images.com/h4JXzuFlicmy_QwuWkHa2g__original/img/Yyt_GvVWreOMofKF4W76ybo_GZw=/0x0/filters:format(jpeg)/pic2643266.jpg",
+     "size": [
+      29.6,
+      29.6,
+      6.7
+     ],
+     "pub": [
+      "Hobby World"
+     ]
+    },
+    {
+     "id": "281633",
+     "name": "Thai/English edition",
+     "year": 2015,
+     "lang": "English・Thai",
+     "thumb": "https://cf.geekdo-images.com/U1X29kjNMArzb-hiI3Howw__small/img/A-rKaZho5HrOIrbtlzRb9A6gaA8=/fit-in/200x150/filters:strip_icc()/pic2625319.jpg",
+     "image": "https://cf.geekdo-images.com/U1X29kjNMArzb-hiI3Howw__original/img/D9-FN63JWznDYqlPUhFCAhXhC3A=/0x0/filters:format(jpeg)/pic2625319.jpg",
+     "size": null,
+     "pub": [
+      "Ninive Games"
+     ]
+    },
+    {
+     "id": "264392",
+     "name": "Chinese edition",
+     "year": 2014,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/YxyVptIrtMcGibRoorxRUw__small/img/CUoGi8NCH9ITvYR1o8lvnHewxU8=/fit-in/200x150/filters:strip_icc()/pic2379489.png",
+     "image": "https://cf.geekdo-images.com/YxyVptIrtMcGibRoorxRUw__original/img/SU5stafunXtrrV_SUlygQCiyLEU=/0x0/filters:format(png)/pic2379489.png",
+     "size": [
+      29.5,
+      29.5,
+      7
+     ],
+     "pub": [
+      "Swan Panasia Co., Ltd."
+     ]
+    },
+    {
+     "id": "233169",
+     "name": "Dutch first edition",
+     "year": 2014,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/M11Otq_SG7bn3uEd-pskQA__small/img/q-M41WPsukFh4Lev_U7OJfo5xn4=/fit-in/200x150/filters:strip_icc()/pic1958887.png",
+     "image": "https://cf.geekdo-images.com/M11Otq_SG7bn3uEd-pskQA__original/img/nc4s8cjnFOmkB80eWCI7kXknZuc=/0x0/filters:format(png)/pic1958887.png",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "999 Games"
+     ]
+    },
+    {
+     "id": "406150",
+     "name": "Dutch second edition",
+     "year": 2014,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/v3sSJni6SYTmzwTAl8Eb6w__small/img/oCCb0wyqYbwugbENbxj-UPIHuP8=/fit-in/200x150/filters:strip_icc()/pic4124534.jpg",
+     "image": "https://cf.geekdo-images.com/v3sSJni6SYTmzwTAl8Eb6w__original/img/BicJJSazqEyXB-N7O6M7Boswek0=/0x0/filters:format(jpeg)/pic4124534.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "999 Games"
+     ]
+    },
+    {
+     "id": "230609",
+     "name": "English/German first edition",
+     "year": 2014,
+     "lang": "English・German",
+     "thumb": "https://cf.geekdo-images.com/jVr1bGBQpshqVPcwvZ7CPg__small/img/oJPoB_Juxf6xLjORYBHvlc3xma8=/fit-in/200x150/filters:strip_icc()/pic1918028.jpg",
+     "image": "https://cf.geekdo-images.com/jVr1bGBQpshqVPcwvZ7CPg__original/img/GlPdJsTvSho-vqwOOYfC4zyvOa0=/0x0/filters:format(jpeg)/pic1918028.jpg",
+     "size": [
+      29.5,
+      29.5,
+      7
+     ],
+     "pub": [
+      "Pegasus Spiele"
+     ]
+    },
+    {
+     "id": "248535",
+     "name": "French edition",
+     "year": 2014,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/ByCaGFuhsvHoDHj63OhBbw__small/img/-dC11Lxe97SpmPz3TOThN1sZgJQ=/fit-in/200x150/filters:strip_icc()/pic2199990.png",
+     "image": "https://cf.geekdo-images.com/ByCaGFuhsvHoDHj63OhBbw__original/img/MB0jY_fZ2UOQoYJOq66fBT7H4Y0=/0x0/filters:format(png)/pic2199990.png",
+     "size": null,
+     "pub": [
+      "Filosofia Éditions"
+     ]
+    },
+    {
+     "id": "316215",
+     "name": "Hungarian edition",
+     "year": 2014,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/X5MJfYbIwCWKf07RMZ9Wsw__small/img/f_Hxqk8i04EQp3dINBJaydylg-I=/fit-in/200x150/filters:strip_icc()/pic3078484.jpg",
+     "image": "https://cf.geekdo-images.com/X5MJfYbIwCWKf07RMZ9Wsw__original/img/efWO6MqFaOCoM-jdJdGg6s8no5I=/0x0/filters:format(jpeg)/pic3078484.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Piatnik Distribution"
+     ]
+    },
+    {
+     "id": "274691",
+     "name": "Italian edition",
+     "year": 2014,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/jMqbUkN_QAMnM4CQYh_eBg__small/img/zy_JhignG4-wS1t_kFYawASerOs=/fit-in/200x150/filters:strip_icc()/pic2532915.png",
+     "image": "https://cf.geekdo-images.com/jMqbUkN_QAMnM4CQYh_eBg__original/img/SSXsowxTpON6iARW9s2yBko3zoI=/0x0/filters:format(png)/pic2532915.png",
+     "size": [
+      29,
+      29,
+      7.5
+     ],
+     "pub": [
+      "uplay.it edizioni",
+      "eggertspiele"
+     ]
+    },
+    {
+     "id": "235345",
+     "name": "Nordic first edition",
+     "year": 2014,
+     "lang": "Danish・Finnish・Norwegian・Swedish",
+     "thumb": "https://cf.geekdo-images.com/wcr2T1MbczOvMi1KX7Ks7w__small/img/IYYGJFkmfpi-2-3_sMnBpHCUYOQ=/fit-in/200x150/filters:strip_icc()/pic1958696.jpg",
+     "image": "https://cf.geekdo-images.com/wcr2T1MbczOvMi1KX7Ks7w__original/img/uuOjnffu_S67-6sCiRT91dx84PI=/0x0/filters:format(jpeg)/pic1958696.jpg",
+     "size": [
+      30,
+      30,
+      6.5
+     ],
+     "pub": [
+      "Lautapelit.fi"
+     ]
+    },
+    {
+     "id": "457740",
+     "name": "Nordic second edition",
+     "year": 2014,
+     "lang": "Danish・Finnish・Norwegian・Swedish",
+     "thumb": "https://cf.geekdo-images.com/DL62JfiNeY6SwIdyY6CQCA__small/img/qAjHIsqGzgHWT-fYKY2kbsfIN38=/fit-in/200x150/filters:strip_icc()/pic8422548.jpg",
+     "image": "https://cf.geekdo-images.com/DL62JfiNeY6SwIdyY6CQCA__original/img/cykSAvcBx-kPSLeU48SfyYK7voQ=/0x0/filters:format(jpeg)/pic8422548.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "eggertspiele",
+      "Lautapelit.fi",
+      "Vennerød Forlag AS"
+     ]
+    },
+    {
+     "id": "256753",
+     "name": "Pegasus DE/EN Spiel des Jahres edition",
+     "year": 2014,
+     "lang": "English・German",
+     "thumb": "https://cf.geekdo-images.com/cCtlgEIyyoB528PQuT6wtQ__small/img/t0hPlFhfqmpiDwwhekhH3aHBwIA=/fit-in/200x150/filters:strip_icc()/pic2082847.jpg",
+     "image": "https://cf.geekdo-images.com/cCtlgEIyyoB528PQuT6wtQ__original/img/M5lsrwB8LNMmjdy2MuO4opVLcLo=/0x0/filters:format(jpeg)/pic2082847.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Pegasus Spiele"
+     ]
+    },
+    {
+     "id": "247992",
+     "name": "Pegasus DE/EN Spiel des Jahres nominee edition",
+     "year": 2014,
+     "lang": "English・German",
+     "thumb": "https://cf.geekdo-images.com/8I1mYwA4G2HGJ5bWgPx6cQ__small/img/3WsyS2G5O3ZFemdrGzt-ut5j-AA=/fit-in/200x150/filters:strip_icc()/pic2038408.jpg",
+     "image": "https://cf.geekdo-images.com/8I1mYwA4G2HGJ5bWgPx6cQ__original/img/z8k_Wppt651JyWACiCTid9RFO9Y=/0x0/filters:format(jpeg)/pic2038408.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "eggertspiele",
+      "Pegasus Spiele"
+     ]
+    },
+    {
+     "id": "242695",
+     "name": "Polish first edition",
+     "year": 2014,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/ywMzegPxrN2gt-dP3wxJoA__small/img/wCgzWQt2yDaOYat9bd462iaI53E=/fit-in/200x150/filters:strip_icc()/pic2041008.jpg",
+     "image": "https://cf.geekdo-images.com/ywMzegPxrN2gt-dP3wxJoA__original/img/FLFC0QYHJDK3kIy-tMl8IjtbT3s=/0x0/filters:format(jpeg)/pic2041008.jpg",
+     "size": [
+      30,
+      30,
+      7.5
+     ],
+     "pub": [
+      "Lucrum Games"
+     ]
+    },
+    {
+     "id": "338499",
+     "name": "Polish second edition",
+     "year": 2014,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/2g0FfsCWevB7jJCmyxN0GQ__small/img/gktvSKCMDM1QqbCqlcYPDJVfpb4=/fit-in/200x150/filters:strip_icc()/pic3326322.jpg",
+     "image": "https://cf.geekdo-images.com/2g0FfsCWevB7jJCmyxN0GQ__original/img/yU7veW-fyTjl0pB-hWVxE1bmOPg=/0x0/filters:format(jpeg)/pic3326322.jpg",
+     "size": [
+      30,
+      30,
+      7.5
+     ],
+     "pub": [
+      "Lucrum Games"
+     ]
+    }
+   ],
+   "maker": "eggertspiele",
+   "at": "2026-12-06T04:43:50.823Z"
+  },
   "158991": {
    "v": 5,
    "id": "158991",
@@ -52940,6 +53409,226 @@
    "maker": "Hyperlixir",
    "at": "2026-11-30T02:37:22.424Z"
   },
+  "390340": {
+   "v": 5,
+   "id": "390340",
+   "type": "boardgame",
+   "best": "4, 6, 8",
+   "rec": "2, 4〜8",
+   "minTime": 45,
+   "maxTime": 45,
+   "age": 8,
+   "rating": 7.62,
+   "weight": 2.1,
+   "rank": 1434,
+   "mechanics": [
+    "Algorithmic Resolution",
+    "Deck Construction",
+    "Deck, Bag, and Pool Building",
+    "Finale Ending",
+    "Hand Management",
+    "Open Drafting"
+   ],
+   "categories": [
+    "Animals",
+    "Card Game",
+    "Sports"
+   ],
+   "designers": [
+    "Johannes Krenner",
+    "Markus Slawitscheck"
+   ],
+   "artists": [
+    "Olivier Fagnère"
+   ],
+   "publishers": [
+    "1 More Time Games",
+    "Pretzel Games",
+    "asmodee",
+    "Choo Choo Games",
+    "Gémklub",
+    "Hobby Japan",
+    "Korea Boardgames"
+   ],
+   "families": [],
+   "desc": "Challengers! Beach Cup is an interactive deck-management game for 1-8 players that plays in about 45 minutes independent of player count. With the tournament gameplay style, you meet another opponent every round.\n\nIn the Deck Phase, you choose new members and add them to your deck, which might consist of a wizard, alien, cat, gangster and kraken. Dozens of distinct characters with more than forty effects create a unique experience every game. Choose from seven different sets and discover new strategies and synergies every game.\n\nIn the Match Phase, stay in possession of the flag to win the trophy of that round. Try to get the most fans and trophies over the course of seven rounds to be able to qualify for the final. If you can best your opponent in the final, you win!\n\nChallengers! Beach Cup contains a 16-card \"Trainers\" expansion that gives each player a unique power. Some give you bonuses when defending, some when you're on the offensive, and others can extend your bench or even let you rearrange your deck.\n\nChallengers! Beach Cup is a standalone game that can also be mixed with Challengers! to create new set combinations and new experiences.",
+   "expansions": [
+    {
+     "id": "403909",
+     "name": "Challengers! Lucky Coins! Bonus Tokens"
+    },
+    {
+     "id": "432654",
+     "name": "Challengers!: Cruise Ship Promo Cards"
+    }
+   ],
+   "bases": [],
+   "en": "Challengers! Beach Cup",
+   "ja": "チャレンジャーズ！：ビーチカップ",
+   "minp": 1,
+   "maxp": 8,
+   "time": 45,
+   "year": 2023,
+   "thumb": "https://cf.geekdo-images.com/QZWrLoOoruqb0YRDQT-jng__small/img/jq8k_OtehrDmlr05OPXymlPM27Q=/fit-in/200x150/filters:strip_icc()/pic7683878.png",
+   "image": "https://cf.geekdo-images.com/QZWrLoOoruqb0YRDQT-jng__original/img/q7YTy8sOZVf65mbLwnMYvjm1Iv0=/0x0/filters:format(png)/pic7683878.png",
+   "box": [
+    29.7,
+    29.7,
+    7.1
+   ],
+   "versions": [
+    {
+     "id": "682550",
+     "name": "Japanese edition",
+     "year": 2023,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/EpNF5SJAbi49B4uFDIZkTA__small/img/dXrJWFwQLB9wlMcLhGKkrX1eslU=/fit-in/200x150/filters:strip_icc()/pic7758831.jpg",
+     "image": "https://cf.geekdo-images.com/EpNF5SJAbi49B4uFDIZkTA__original/img/e1gHVxpFo20yci2aGLfV7KU_5N0=/0x0/filters:format(jpeg)/pic7758831.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Hobby Japan"
+     ]
+    },
+    {
+     "id": "725192",
+     "name": "Russian edition",
+     "year": 2025,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/Zs3et0y_gnrZzXGddBTnAA__small/img/0jldd8kaAawrB6QeNql0AgJO-Do=/fit-in/200x150/filters:strip_icc()/pic9049575.jpg",
+     "image": "https://cf.geekdo-images.com/Zs3et0y_gnrZzXGddBTnAA__original/img/iOfFp3H8W8ptOTdIr2aQdE6S_fk=/0x0/filters:format(jpeg)/pic9049575.jpg",
+     "size": [
+      30,
+      30,
+      7
+     ],
+     "pub": [
+      "1 More Time Games",
+      "Choo Choo Games",
+      "Pretzel Games"
+     ]
+    },
+    {
+     "id": "729121",
+     "name": "Korean edition",
+     "year": 2024,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/aJQWtKMwcic8SJO2DyW1Xw__small/img/miErQWVKEuGk0fEJWy43h6OpzXk=/fit-in/200x150/filters:strip_icc()/pic8442564.png",
+     "image": "https://cf.geekdo-images.com/aJQWtKMwcic8SJO2DyW1Xw__original/img/CBV-DxqEkfL7i6U0gYil887K4xw=/0x0/filters:format(png)/pic8442564.png",
+     "size": [
+      29.5,
+      29.5,
+      7.4
+     ],
+     "pub": [
+      "Korea Boardgames"
+     ]
+    },
+    {
+     "id": "727849",
+     "name": "Spanish edition",
+     "year": 2024,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/eQ-wKZW5LmBPx556IsSTeg__small/img/lPkiOqw0i7MPy9ilmVw1hGCT24A=/fit-in/200x150/filters:strip_icc()/pic8417908.png",
+     "image": "https://cf.geekdo-images.com/eQ-wKZW5LmBPx556IsSTeg__original/img/InWiL2_6YMg_vy8kvmA-hpfHjHw=/0x0/filters:format(png)/pic8417908.png",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "asmodee",
+      "Pretzel Games"
+     ]
+    },
+    {
+     "id": "664318",
+     "name": "English edition",
+     "year": 2023,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/QZWrLoOoruqb0YRDQT-jng__small/img/jq8k_OtehrDmlr05OPXymlPM27Q=/fit-in/200x150/filters:strip_icc()/pic7683878.png",
+     "image": "https://cf.geekdo-images.com/QZWrLoOoruqb0YRDQT-jng__original/img/q7YTy8sOZVf65mbLwnMYvjm1Iv0=/0x0/filters:format(png)/pic7683878.png",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "1 More Time Games",
+      "Pretzel Games"
+     ]
+    },
+    {
+     "id": "677647",
+     "name": "French edition",
+     "year": 2023,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/d4-bExYS5_RkzLuXit4MYw__small/img/cy-yv_y9VoPQF6pA3RdXxTqD-iY=/fit-in/200x150/filters:strip_icc()/pic7686168.jpg",
+     "image": "https://cf.geekdo-images.com/d4-bExYS5_RkzLuXit4MYw__original/img/sOpmJ-LlBG2qCWqubSudkm7bJNs=/0x0/filters:format(jpeg)/pic7686168.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "1 More Time Games",
+      "Pretzel Games"
+     ]
+    },
+    {
+     "id": "677668",
+     "name": "German edition",
+     "year": 2023,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/fY4RtnnGpbpOrrc_eu-FgA__small/img/Abq8E4FyzhziXApgulztHVhwX_g=/fit-in/200x150/filters:strip_icc()/pic7686174.jpg",
+     "image": "https://cf.geekdo-images.com/fY4RtnnGpbpOrrc_eu-FgA__original/img/po1FxMrU1QnQhxj6p25cMyGg6IY=/0x0/filters:format(jpeg)/pic7686174.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "1 More Time Games",
+      "Pretzel Games"
+     ]
+    },
+    {
+     "id": "673500",
+     "name": "Hungarian edition",
+     "year": 2023,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/d0BgpbEcA7bmCYD7Bzn4FQ__small/img/mENnXdWlCTcKdk_6zjkFJStvebY=/fit-in/200x150/filters:strip_icc()/pic7803221.png",
+     "image": "https://cf.geekdo-images.com/d0BgpbEcA7bmCYD7Bzn4FQ__original/img/4v_QTwOBMBwwxRPBz1NmYDXQJgE=/0x0/filters:format(png)/pic7803221.png",
+     "size": null,
+     "pub": [
+      "Gémklub"
+     ]
+    },
+    {
+     "id": "700809",
+     "name": "Italian edition",
+     "year": 2023,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/VyQWhXfufJutNcXDmhzJhw__small/img/Ul6CDDTjkKsBPmvBVK7_0JP8T9M=/fit-in/200x150/filters:strip_icc()/pic7803229.png",
+     "image": "https://cf.geekdo-images.com/VyQWhXfufJutNcXDmhzJhw__original/img/DruUuK6uiuDESXJTgJm5W9ifq1w=/0x0/filters:format(png)/pic7803229.png",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "1 More Time Games",
+      "asmodee",
+      "Pretzel Games"
+     ]
+    }
+   ],
+   "maker": "Hobby Japan",
+   "at": "2026-12-06T04:43:53.411Z"
+  },
   "392809": {
    "v": 5,
    "id": "392809",
@@ -62477,7 +63166,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-12-06T04:42:34.889Z",
+ "updatedAt": "2026-12-06T04:44:01.772Z",
  "exps": {
   "453": {
    "id": "453",
@@ -64669,6 +65358,16 @@
    "time": 30,
    "at": "2026-11-30T05:13:16.412Z"
   },
+  "172380": {
+   "id": "172380",
+   "en": "Camel Up: Supercup",
+   "thumb": "https://cf.geekdo-images.com/T6liiE3hJfrqh0mx6zRwAg__small/img/ftaEPmWc3vvTYF_W_VFe-u7e7c0=/fit-in/200x150/filters:strip_icc()/pic2540684.jpg",
+   "year": 2015,
+   "minp": 2,
+   "maxp": 10,
+   "time": 45,
+   "at": "2026-12-06T04:43:56.109Z"
+  },
   "172505": {
    "id": "172505",
    "en": "Istanbul: Mocha & Baksheesh",
@@ -64988,6 +65687,16 @@
    "maxp": 1,
    "time": null,
    "at": "2026-11-26T14:06:09.602Z"
+  },
+  "186370": {
+   "id": "186370",
+   "en": "Camel Up: The Referee Camel",
+   "thumb": "https://cf.geekdo-images.com/79D1E49AbpF8jQZLrBfZ5g__small/img/BbkV1Y3dw3nmV1Q5-BDkUUrdUBY=/fit-in/200x150/filters:strip_icc()/pic2714025.jpg",
+   "year": 2015,
+   "minp": 2,
+   "maxp": 8,
+   "time": 30,
+   "at": "2026-12-06T04:43:56.109Z"
   },
   "186861": {
    "id": "186861",
@@ -65438,6 +66147,16 @@
    "maxp": 6,
    "time": 60,
    "at": "2026-11-26T03:32:20.448Z"
+  },
+  "211966": {
+   "id": "211966",
+   "en": "Camel Up: Grand Prix of the Sahara",
+   "thumb": "https://cf.geekdo-images.com/Hw0suYZDASMjKAVCpaGCMA__small/img/LWlSb0_-mjmSlszJhTnhYC4bPmc=/fit-in/200x150/filters:strip_icc()/pic5423616.png",
+   "year": 2016,
+   "minp": 2,
+   "maxp": 8,
+   "time": null,
+   "at": "2026-12-06T04:43:56.109Z"
   },
   "213217": {
    "id": "213217",
@@ -74245,6 +74964,25 @@
     }
    ]
   },
+  "153938": {
+   "at": "2026-12-06T04:43:58.716Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 44,
+       "h": 68,
+       "n": 60,
+       "note": "It is also possible to sleeve the tiles. If you want to do so, there are 41 of them including the expansion, and they'll fit in the same Mini-Euro sleeves."
+      }
+     ]
+    }
+   ]
+  },
   "158991": {
    "at": "2026-11-27T13:11:00.505Z",
    "sets": []
@@ -76882,6 +77620,25 @@
        "h": 64,
        "n": 20,
        "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "390340": {
+   "at": "2026-12-06T04:44:00.270Z",
+   "sets": [
+    {
+     "name": "1 More Time Games/Pretzel Games German edition (2023)",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 63.5,
+       "h": 88,
+       "n": 353,
+       "note": "Sleeves are included for 16 of these cards, and there are also 17 replacement cards for Challengers!"
       }
      ]
     }
