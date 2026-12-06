@@ -88,7 +88,8 @@ fetch("config/sleeves.json?" + Date.now()).then((r) => r.json()).then((d) => {
     // 取り込み済みの候補には、あとから増えた画像・商品ページだけ足す（画面で変えた項目は触らない）
     if (have) { for (const k of ["img", "url"]) if (it[k] && !have[k]) { have[k] = it[k]; add++; } continue; }
     if (rm.has(it.id)) continue;
-    sleeveCat.push({ id: it.id, brand: p.brand, name: [p.brand, p.line, it.label].filter(Boolean).join(" "), w: it.w, h: it.h, pack: p.pack, note: p.note, img: it.img, url: it.url, preset: 1, sz: 2 }); add++;
+    const saved = (ownedCfg?.sleeveCat || []).find((x) => x.id === it.id) || {};   // 申し送りで残した在庫・★
+    sleeveCat.push({ id: it.id, brand: p.brand, name: [p.brand, p.line, it.label].filter(Boolean).join(" "), w: it.w, h: it.h, pack: p.pack, note: p.note, img: it.img, url: it.url, preset: 1, sz: 2, ...(saved.stock != null ? { stock: saved.stock } : {}), ...(saved.fav ? { fav: saved.fav } : {}) }); add++;
   }
   if (add) { saveCat(); drawSleeveSum(); }
 }).catch(() => {});
@@ -326,8 +327,10 @@ function buildOwnedPage(root) {
 // ===== Claude への申し送り（12/6） =====
 // 画面で追加・変更・削除した内容（config/owned.json との違い）を、チャットに貼る文章にする。Claude が config に反映すると、違いは消える
 const FLAG_JA = (fs) => (fs || []).map((f) => FLAGS.find(([k]) => k === f)?.[1] || f).join("・") || "なし";
-const SYNC_LABEL = { parent: "本体", includes: "メモ", bgg: "BGG", flags: "状態", img: "箱絵", bodoge: "ボードゲーマ", maker: "メーカー", dims: "寸法cm", standalone: "独立拡張", inbox: "箱の中身", related: "関連作品", eta: "届く予定" };
-const syncShow = (f, v) => f === "flags" ? FLAG_JA(v) : f === "dims" ? (v || []).join("×") || "なし" : typeof v === "boolean" ? (v ? "はい" : "いいえ") : v || "なし";
+const SYNC_LABEL = { sleeves: "スリーブ", fav: "お気に入り", box: "箱の大きさ", parent: "本体", includes: "メモ", bgg: "BGG", flags: "状態", img: "箱絵", bodoge: "ボードゲーマ", maker: "メーカー", dims: "寸法cm", standalone: "独立拡張", inbox: "箱の中身", related: "関連作品", eta: "届く予定" };
+const ALL_SYNC = () => [...SYNC_FIELDS, ...PERSONAL_FIELDS];
+const slvJson = (v) => JSON.stringify((v || []).map(({ name, w, h, n, sid, kind, done }) => ({ name, w, h, n, ...(sid ? { sid } : {}), ...(kind ? { kind } : {}), ...(done ? { done: true } : {}) })));
+const syncShow = (f, v) => f === "sleeves" ? (v?.length ? slvJson(v) : "なし") : f === "box" ? ({ L: "大", M: "中", S: "小" }[v] || "自動") : f === "flags" ? FLAG_JA(v) : f === "dims" ? (v || []).join("×") || "なし" : typeof v === "boolean" ? (v ? "はい" : "いいえ") : v || "なし";
 function syncRows() {
   if (!ownedCfg) return null;
   const cfg = new Map((ownedCfg.games || []).map((c) => [norm(c.name), c]));
@@ -336,13 +339,19 @@ function syncRows() {
   for (const g of owned) {
     const c = cfg.get(okey(g)) || cfg.get(norm(g.name));
     if (!c) {
-      rows.push(["追加", [g.name, g.nameEn, g.bgg || "BGG未設定", ...SYNC_FIELDS.filter((f) => f !== "bgg" && cfgVal(g[f])).map((f) => `${SYNC_LABEL[f]}:${syncShow(f, g[f])}`), g.from && `登録元:${g.from}`].filter(Boolean).join(" / ")]);
+      rows.push(["追加", [g.name, g.nameEn, g.bgg || "BGG未設定", ...ALL_SYNC().filter((f) => f !== "bgg" && cfgVal(g[f])).map((f) => `${SYNC_LABEL[f]}:${syncShow(f, g[f])}`), g.from && `登録元:${g.from}`].filter(Boolean).join(" / ")]);
       continue;
     }
-    const diff = SYNC_FIELDS.filter((f) => cfgVal(g[f]) !== cfgVal(c[f])).map((f) => `${SYNC_LABEL[f]}:${syncShow(f, g[f])}${f === "img" && g[f] ? "（高画質に）" : ""}`);
+    const diff = ALL_SYNC().filter((f) => f === "sleeves" ? (g.sleeves?.length ? slvJson(g.sleeves) : "") !== (c.sleeves?.length ? slvJson(c.sleeves) : "") : cfgVal(g[f]) !== cfgVal(c[f])).map((f) => `${SYNC_LABEL[f]}:${syncShow(f, g[f])}${f === "img" && g[f] ? "（高画質に）" : ""}`);
     if (g.name !== c.name) diff.unshift(`名前:${g.name}`);
     if (diff.length) rows.push(["変更", `${c.name}${bggId(g) ? `（BGG ${bggId(g)}）` : ""} → ${diff.join(" / ")}`]);
   }
+  // 手持ちのスリーブ：自分で足したもの・在庫やメモ・★を付けたものを config の sleeveCat と比べる
+  // 候補（preset）は在庫・★だけ、自分で足したものは全部
+  const catPick = (x) => JSON.stringify(Object.fromEntries((x.preset ? ["id", "preset", "stock", "fav"] : ["id", "brand", "name", "w", "h", "pack", "stock", "note", "fav", "sz"]).filter((k) => x[k] != null && x[k] !== "").map((k) => [k, x[k]])));
+  const mineCat = sleeveCat.filter((x) => !x.preset || x.stock != null || x.fav);
+  const cfgCat = new Map((ownedCfg.sleeveCat || []).map((x) => [x.id, catPick(x)]));
+  for (const x of mineCat) if (cfgCat.get(x.id) !== catPick(x)) rows.push(["手持ち", catPick(x)]);
   const present = new Set(owned.flatMap((g) => [okey(g), norm(g.name)]));
   for (const c of ownedCfg.games || []) { const k = norm(c.name); if (ownedGone.has(k) && !present.has(k) && !rm.has(k)) rows.push(["削除", c.name]); }
   return rows;
@@ -352,7 +361,7 @@ function syncText() {
   if (!rows?.length) return "";
   const by = (k) => rows.filter((r) => r[0] === k).map((r) => "・" + r[1]);
   return [`bg-board 申し送り（${rows.length}件）`, "画面で変えた内容を config/owned.json に反映してください（箱絵は持っている版のまま高画質に、BGGの詳細も取得）。",
-    ...[["追加", "■ 画面で追加"], ["変更", "■ 画面で変更"], ["削除", "■ 画面で削除"]].flatMap(([k, h]) => by(k).length ? [h, ...by(k)] : [])].join("\n");
+    ...[["追加", "■ 画面で追加"], ["変更", "■ 画面で変更"], ["削除", "■ 画面で削除"], ["手持ち", "■ 手持ちのスリーブ（sleeveCat に入れる）"]].flatMap(([k, h]) => by(k).length ? [h, ...by(k)] : [])].join("\n");
 }
 async function copySync(btn) {
   const txt = syncText();

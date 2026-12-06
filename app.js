@@ -82,6 +82,8 @@ let ownedInfo = {}, expInfo = {}, sleeveInfo = {}, bodogeInfo = {};
 fetch("data/owned-info.json?" + Date.now()).then((r) => r.json()).then((d) => { ownedInfo = d.games || {}; expInfo = d.exps || {}; sleeveInfo = d.sleeves || {}; bodogeInfo = d.bodoge || {}; render(); }).catch(() => {});
 let ownedCfg = null;   // config/owned.json（申し送りで画面との違いを出すのに使う）
 const SYNC_FIELDS = ["parent", "includes", "bgg", "flags", "img", "bodoge", "maker", "dims", "standalone", "inbox", "related", "eta"];
+// スリーブ・お気に入り・箱の大きさの手動設定（12/6）：config はスマホ側が空のときだけ写す（機種変更・別の端末用。スマホ側の変更は上書きしない）
+const PERSONAL_FIELDS = ["sleeves", "fav", "box"];
 const cfgVal = (v) => (v == null || v === "" || v === false || (Array.isArray(v) && !v.length) ? null : JSON.stringify(v));
 fetch("config/owned.json?" + Date.now()).then((r) => r.json()).then((d) => {
   ownedCfg = d;
@@ -92,6 +94,8 @@ fetch("config/owned.json?" + Date.now()).then((r) => r.json()).then((d) => {
     const cur = have.get(norm(g?.name));
     if (!cur) continue;
     // 本体との紐づけ・同梱メモ・BGGリンクはファイルに合わせる（画面で変えたものは除く）
+    // 1つの項目につき一度だけ（あとでスマホで消したものを戻さないよう、pseen に印）
+    for (const f of PERSONAL_FIELDS) if (cfgVal(g[f]) && !(cur.pseen || []).includes(f)) { if (!cfgVal(cur[f])) cur[f] = g[f]; cur.pseen = [...(cur.pseen || []), f]; changed = true; }
     for (const f of SYNC_FIELDS) if (g[f] != null && JSON.stringify(cur[f]) !== JSON.stringify(g[f]) && !(cur.edited || []).includes(f)) { cur[f] = g[f]; changed = true; }
     // 申し送りが config に反映されたら、画面で変えた印（edited）を外す（以後は config の変更がまた届く）
     if (cur.edited?.length) { const left = cur.edited.filter((f) => !SYNC_FIELDS.includes(f) || cfgVal(cur[f]) !== cfgVal(g[f])); if (left.length !== cur.edited.length) { cur.edited = left; changed = true; } }
@@ -99,12 +103,19 @@ fetch("config/owned.json?" + Date.now()).then((r) => r.json()).then((d) => {
   // 画面の「＋所持」で先に登録した拡張（同じBGG ID）は、もう一度取り込まない
   const uiIds = new Set(owned.filter((g) => g.from === "拡張一覧から追加").map(bggId).filter(Boolean));
   const add = (d.games || []).filter((g) => g?.name && !have.has(norm(g.name)) && !ownedGone.has(norm(g.name)) && !uiIds.has(bggId(g)))
-    .map((g) => ({ name: g.name, key: norm(g.name), bgg: g.bgg || "", ...(g.parent ? { parent: g.parent } : {}), ...(g.includes ? { includes: g.includes } : {}), ...(g.flags ? { flags: g.flags } : {}), ...(g.img ? { img: g.img } : {}), ...(g.bodoge ? { bodoge: g.bodoge } : {}), ...(g.maker ? { maker: g.maker } : {}), ...(g.dims ? { dims: g.dims } : {}), ...(g.standalone != null ? { standalone: g.standalone } : {}), ...(g.inbox ? { inbox: true } : {}), ...(g.related ? { related: true } : {}), ...(g.eta ? { eta: g.eta } : {}),
+    .map((g) => ({ name: g.name, key: norm(g.name), bgg: g.bgg || "", ...(g.parent ? { parent: g.parent } : {}), ...(g.includes ? { includes: g.includes } : {}), ...(g.flags ? { flags: g.flags } : {}), ...(g.img ? { img: g.img } : {}), ...(g.bodoge ? { bodoge: g.bodoge } : {}), ...(g.maker ? { maker: g.maker } : {}), ...(g.dims ? { dims: g.dims } : {}), ...(g.standalone != null ? { standalone: g.standalone } : {}), ...(g.inbox ? { inbox: true } : {}), ...(g.related ? { related: true } : {}), ...(g.eta ? { eta: g.eta } : {}), ...(g.sleeves ? { sleeves: g.sleeves } : {}), ...(g.fav ? { fav: true } : {}), ...(g.box ? { box: g.box } : {}),
       from: g.from || "写真から登録", added: new Date().toISOString() }));
   if (add.length) { owned = [...add, ...owned]; changed = true; }
   // config の remove：間違えて登録したものをスマホからも消す（11/30）
   const rm = new Set((d.remove || []).map(norm));
   if (rm.size && owned.some((g) => rm.has(okey(g)))) { owned = owned.filter((g) => !rm.has(okey(g))); changed = true; }
+  // 手持ちのスリーブ（config の sleeveCat）：スマホにないものを足し、在庫・メモ・★が空なら写す
+  for (const x of d.sleeveCat || []) {
+    const have = typeof catById === "function" && catById(x.id);
+    if (!have) { if (!x.preset) { sleeveCat.push(x); changed = true; } continue; }   // 候補（preset）は config/sleeves.json の取り込み側で在庫・★を写す
+    for (const k of ["stock", "note", "fav", "pack"]) if (x[k] != null && have[k] == null) { have[k] = x[k]; changed = true; }
+  }
+  if (d.sleeveCat?.length) saveCat();
   if (changed) { store.set(LS_OWNED, owned); render(); }
 }).catch(() => {});
 let expWatch = null;
