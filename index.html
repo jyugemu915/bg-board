@@ -9,7 +9,7 @@
 <script>
 // 新しい版が公開されていたら読み直す（ホーム画面アプリの古いページ対策）。版を上げたら version.json と下の V を同じ値に
 (() => {
-  const V = "20261206c";
+  const V = "20261206d";
   const check = () => fetch("version.json?" + Date.now(), { cache: "no-store" }).then((r) => r.json()).then((d) => {
     if (d.v && d.v !== V && sessionStorage.getItem("bgb.reload") !== d.v) {
       sessionStorage.setItem("bgb.reload", d.v);
@@ -22,7 +22,7 @@
 </script>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
-<link rel="stylesheet" href="style.css?v=20261206c">
+<link rel="stylesheet" href="style.css?v=20261206d">
 </head>
 <body>
 <header class="top">
@@ -43,6 +43,7 @@
     <button data-add="maker">メーカー記事</button>
     <button data-add="news">ニュース</button>
     <button data-add="owned">所持ゲーム</button>
+    <button data-add="expnew">所持ゲームの拡張・プロモ</button>
     <button data-add="events">イベント</button>
     <button data-add="funding">クラファン</button>
     <button data-add="crowd">注目クラファン</button>
@@ -54,7 +55,7 @@
   <div id="sleevePage" class="opage"></div>
   <p class="credit"><a href="https://boardgamegeek.com" target="_blank" rel="noopener">Powered by BGG</a></p>
 </main>
-<script src="app.js?v=20261206c"></script>
-<script src="owned.js?v=20261206c"></script>
+<script src="app.js?v=20261206d"></script>
+<script src="owned.js?v=20261206d"></script>
 </body>
 </html>

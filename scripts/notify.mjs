@@ -37,9 +37,32 @@ for (const r of cur.releases || []) {
   out.push({ title: r.game, url: l.url || "", source: l.source || "発売カレンダー", kind: pr[r.key] ? "発売日の変更" : "発売日", date: r.label || r.date, w: true });
 }
 
+// 所持ゲームの拡張・プロモ（12/6）：exp-watch.mjs が新しく見つけたもの＋記事・商品のタイトルに所持ゲームの名前と「拡張・プロモ」があるもの
+const ownedCfg = JSON.parse(await readFile("config/owned.json", "utf8").catch(() => "{}"));
+const oinfo = JSON.parse(await readFile("data/owned-info.json", "utf8").catch(() => "{}")).games || {};
+const idOf = (url) => String(url || "").match(/boardgame(?:expansion|accessory)?\/(\d+)/)?.[1];
+const baseName = {};
+for (const g of ownedCfg.games || []) if (!g.parent && idOf(g.bgg)) baseName[idOf(g.bgg)] = g.name;
+let prevEW = { items: [] };
+try { prevEW = JSON.parse(execSync(`git show ${process.env.PREV || "HEAD"}:data/exp-watch.json`).toString()); } catch {}
+const curEW = JSON.parse(await readFile("data/exp-watch.json", "utf8").catch(() => '{"items":[]}'));
+const seenBefore = new Set((prevEW.items || []).map((x) => x.id));
+for (const x of curEW.items || []) {
+  if (!x.seen || x.fan || seenBefore.has(x.id)) continue;
+  out.push({ title: `${x.name}（${baseName[x.base] || "所持ゲーム"}の${x.promo ? "プロモ" : "拡張"}）`, url: `https://boardgamegeek.com/boardgameexpansion/${x.id}`, source: "BGG", kind: "拡張", date: x.year ? String(x.year) : "", w: true });
+}
+const EXP_WORD = /拡張|エクスパンション|プロモ|追加セット|expansion|promo/i;
+const ownedNames = [...new Set((ownedCfg.games || []).filter((g) => !g.parent).flatMap((g) => [g.name, oinfo[idOf(g.bgg)]?.en]).filter(Boolean).map(norm).filter((n) => n.length >= 3))];
+const prevUrls = new Set((prev.items || []).map((i) => i.url));
+for (const i of cur.items || []) {
+  if (prevUrls.has(i.url) || !EXP_WORD.test(i.title) || out.some((o) => o.url === i.url)) continue;
+  const t = norm(i.title), nm = ownedNames.find((n) => t.includes(n));
+  if (nm) out.push({ ...i, kind: i.label === "ショップ" ? "拡張の商品" : "拡張の記事", w: true });
+}
+
 if (process.env.TEST) out.push({ title: "テスト通知（届いていれば設定OK）", url: "https://jyugemu915.github.io/bg-board/", source: "bg-board", kind: "販売開始", w: true });
 if (!out.length) { console.log("通知なし"); process.exit(0); }
-const order = { 再入荷: 0, 販売開始: 1, 新商品: 2, 発売日: 3, "発売日の変更": 4 };
+const order = { 拡張: 0, 拡張の商品: 1, 拡張の記事: 2, 再入荷: 3, 販売開始: 4, 新商品: 5, 発売日: 6, "発売日の変更": 7 };
 out.sort((a, b) => (b.w ? 1 : 0) - (a.w ? 1 : 0) || order[a.kind] - order[b.kind]);
 const counts = Object.entries(out.reduce((m, x) => ((m[x.kind] = (m[x.kind] || 0) + 1), m), {})).map(([k, n]) => `${k}${n}`).join("・");
 const jst = new Date(Date.now() + 9 * 3600e3);

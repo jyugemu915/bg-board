@@ -14,6 +14,7 @@ const TYPES = {
   maker:    { title: "メーカー記事", filter: (i) => i.kind === "maker" && i.label === "記事" },
   news:     { title: "ニュース", filter: (i) => i.kind === "news" },
   owned:    { title: "所持ゲーム" },
+  expnew:   { title: "所持ゲームの拡張・プロモ" },
   xlinks:   { title: "Xアカウント" },
 };
 const DEFAULT_LAYOUT = [
@@ -26,6 +27,7 @@ const DEFAULT_LAYOUT = [
   { id: "bc", type: "crowd", col: 1 },
   { id: "b4", type: "shop", col: 1 },
   { id: "b5", type: "owned", col: 1 },
+  { id: "bx", type: "expnew", col: 1 },
   { id: "b6", type: "xlinks", col: 1 },
 ];
 
@@ -63,6 +65,11 @@ if (!layout.some((b) => b.type === "events") && !store.get("bgb.added.events", f
   layout.splice(i + 1, 0, { id: "be", type: "events", col: 0 });
   store.set("bgb.added.events", true);
 }
+if (!layout.some((b) => b.type === "expnew") && !store.get("bgb.added.expnew", false)) {
+  const i = layout.findIndex((b) => b.type === "owned");
+  layout.splice(i < 0 ? layout.length : i + 1, 0, { id: "bx", type: "expnew", col: i < 0 ? 1 : layout[i].col });
+  store.set("bgb.added.expnew", true);
+}
 for (const b of layout) if (b.unreadOnly === undefined) b.unreadOnly = b.type === "maker" || b.type === "news";
 let editing = false;
 let news = null, sources = null, events = null, bgg = null, crowd = null;
@@ -94,6 +101,8 @@ fetch("config/owned.json?" + Date.now()).then((r) => r.json()).then((d) => {
   if (rm.size && owned.some((g) => rm.has(okey(g)))) { owned = owned.filter((g) => !rm.has(okey(g))); changed = true; }
   if (changed) { store.set(LS_OWNED, owned); render(); }
 }).catch(() => {});
+let expWatch = null;
+fetch("data/exp-watch.json?" + Date.now()).then((r) => r.json()).then((d) => { expWatch = d; render(); }).catch(() => {});
 fetch("data/bgg.json?" + Date.now()).then((r) => r.json()).then((d) => { bgg = d; render(); }).catch(() => {});
 // 箱絵の高画質版（scripts/img.mjs が作る data/img/<picID>.webp）。あればBGGの小さいサムネイルの代わりに使う
 let hiImg = new Set();
@@ -198,6 +207,7 @@ function readControls(b, items, chips) {
 
 function renderInner(b) {
   if (b.type === "owned") return ownedBox(b);
+  if (b.type === "expnew") return expNewBox(b);
   if (b.type === "xlinks") return xBox(b);
   if (b.type === "calendar") return calendarBox(b);
   if (b.type === "watch") return watchBox(b);

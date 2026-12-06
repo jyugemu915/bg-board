@@ -21,6 +21,11 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node scripts/fetch.mjs
+      - name: 所持ゲームの拡張・プロモの新着（1日1回）
+        continue-on-error: true
+        run: node scripts/exp-watch.mjs
+        env:
+          BGG_TOKEN: ${{ secrets.BGG_TOKEN }}
       - name: 再入荷・販売開始をプッシュ通知（Issue）
         continue-on-error: true
         run: node scripts/notify.mjs

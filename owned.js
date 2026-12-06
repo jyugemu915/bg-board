@@ -1179,3 +1179,75 @@ function sleeveTotals(body) {
     : `<div class="s">${OS.slvUnopened || !OS.slvBgg ? "条件に合う登録がありません。" : "まだ登録がありません。"}各ゲームの詳細の「スリーブ」から登録できます。</div>`}`;
   body.querySelectorAll("[data-o]").forEach((c) => c.onchange = () => { OS[c.dataset.o] = c.checked; drawSleeveSum(); });
 }
+
+// ===== 所持ゲームの拡張・プロモ（ホームのボックス、12/6） =====
+// BGG新着：scripts/exp-watch.mjs が所持ゲーム（本体）の BGG の拡張一覧を毎日見て、新しく出た拡張・プロモを data/exp-watch.json に入れる
+// 記事・商品：ニュース・メーカー記事・ショップのタイトルに、所持ゲームの名前と「拡張・プロモ」などの言葉があるもの
+const EXP_WORD = /拡張|エクスパンション|プロモ|追加セット|expansion|promo/i;
+const FAN_RE = /fan[ -]?(expansion|erweiterung|made)|\(fan|fan-/i;   // ファン拡張は出さない
+let expHide = new Set(store.get("bgb.exphide.v1", []));
+function ownedNameList() {
+  const out = [];
+  for (const g of owned) {
+    if (g.parent) continue;
+    for (const n of [g.name, oinfo(g)?.en, oinfo(g)?.ja]) { const k = norm(n); if (k && k.length >= 3) out.push([k, g]); }
+  }
+  return out.sort((a, b) => b[0].length - a[0].length);
+}
+function expNewBox(b) {
+  const st = (ui[b.id] ||= { tab: "bgg", n: 8 });
+  const mine = new Set(owned.map(bggId).filter(Boolean));
+  const baseById = new Map(owned.filter((g) => !g.parent && bggId(g)).map((g) => [bggId(g), g]));
+  const now = Date.now(), y = new Date().getFullYear();
+  const list = (expWatch?.items || []).filter((x) => !x.fan && !FAN_RE.test(x.name) && !mine.has(x.id) && !expHide.has(x.id) && baseById.has(x.base))
+    .sort((a, c) => String(c.seen || "").localeCompare(String(a.seen || "")) || (c.year || 9999) - (a.year || 9999));
+  const names = ownedNameList();
+  const arts = (news?.items || []).filter((i) => EXP_WORD.test(i.title) && !expHide.has(i.url) && (!i.date || now - Date.parse(i.date) < 90 * 864e5))
+    .map((i) => { const t = norm(i.title), h = names.find(([k]) => t.includes(k)); return h ? { ...i, base: h[1] } : null; }).filter(Boolean)
+    .sort((a, c) => String(c.date || "").localeCompare(String(a.date || "")));
+  const fresh = list.filter((x) => x.seen && now - Date.parse(x.seen) < 14 * 864e5).length;
+  const el = boxShell(b, TYPES.expnew.title, list.length + arts.length, fresh + arts.filter((i) => !read.has(i.url)).length, "新着");
+  const chips = document.createElement("div");
+  chips.className = "chips";
+  for (const [k, l] of [["bgg", `BGG新着・発売前 ${list.length}`], ["art", `記事・商品 ${arts.length}`]]) {
+    const c = document.createElement("button");
+    c.className = "chip" + (st.tab === k ? " on" : ""); c.textContent = l;
+    c.onclick = () => { st.tab = k; st.n = 8; render(); };
+    chips.appendChild(c);
+  }
+  el.appendChild(chips);
+  const hideBtn = (key) => `<button class="xbtn" data-hide="${esc(key)}" title="表示しない">✕</button>`;
+  if (st.tab === "bgg") {
+    if (!expWatch) el.insertAdjacentHTML("beforeend", `<div class="empty">次の自動取得のあとに表示されます（BGGの拡張一覧を1日1回確認します）。</div>`);
+    else if (!list.length) el.insertAdjacentHTML("beforeend", `<div class="empty">新しい拡張・プロモはまだありません。</div>`);
+    for (const x of list.slice(0, st.n)) {
+      const base = baseById.get(x.base), isNew = x.seen && now - Date.parse(x.seen) < 14 * 864e5;
+      const when = !x.year ? "発売前" : x.year > y ? `${x.year}年予定` : `${x.year}年`;
+      const r = document.createElement("div");
+      r.className = "row exprow";
+      r.innerHTML = `<div class="thumb" ${x.thumb ? `style="background-image:url('${esc(hq(x.thumb))}')"` : ""}>${x.thumb ? "" : "🧩"}</div>
+        <div class="rt"><div class="t">${isNew ? `<span class="tag newtag">新</span>` : ""}${esc(x.name)}</div>
+        <div class="s">${esc(ownedTitle(base).main)} の${x.promo ? "プロモ" : "拡張"}<span class="tag rel">${esc(when)}</span>${x.seen ? ` ・ ${md(x.seen)} 登録` : ""}</div></div>
+        <div class="xacts"><a class="bggl" href="https://boardgamegeek.com/boardgameexpansion/${esc(x.id)}" target="_blank" rel="noopener">BGG</a>
+        <button class="incbtn" data-inc title="到着予定として所持ゲームに入れる">＋到着予定</button>${hideBtn(x.id)}</div>`;
+      r.querySelector("[data-inc]").onclick = () => {
+        const name = x.name;
+        if (!owned.some((g) => norm(g.name) === norm(name))) owned.unshift({ name, key: norm(name), bgg: `https://boardgamegeek.com/boardgameexpansion/${x.id}`, parent: base.name, flags: ["incoming"], from: "拡張の新着から", added: new Date().toISOString() });
+        saveOwned();
+      };
+      el.appendChild(r);
+    }
+    if (list.length > st.n) { const m = document.createElement("button"); m.className = "more"; m.textContent = `もっと見る（あと${list.length - st.n}件）`; m.onclick = () => { st.n += 20; render(); }; el.appendChild(m); }
+  } else {
+    if (!arts.length) el.insertAdjacentHTML("beforeend", `<div class="empty">所持ゲームの拡張・プロモの記事や商品は、ここ90日ありません。</div>`);
+    for (const i of arts.slice(0, st.n)) {
+      el.insertAdjacentHTML("beforeend", `<div class="row exprow${read.has(i.url) ? " read" : ""}"><a class="rowlink" data-u="${esc(i.url)}" href="${esc(i.url)}" target="_blank" rel="noopener">
+        <div class="thumb" ${i.image ? `style="background-image:url('${esc(i.image)}')"` : ""}>${i.image ? "" : "📰"}</div>
+        <div class="rt"><div class="t">${esc(i.title)}</div><div class="s">${esc(ownedTitle(i.base).main)} ・ ${esc(i.source)}${i.price ? " ・ " + esc(i.price) : ""}</div></div></a>
+        <div class="xacts"><span class="rd">${md(i.date)}</span>${hideBtn(i.url)}</div></div>`);
+    }
+    if (arts.length > st.n) { const m = document.createElement("button"); m.className = "more"; m.textContent = `もっと見る（あと${arts.length - st.n}件）`; m.onclick = () => { st.n += 20; render(); }; el.appendChild(m); }
+  }
+  el.querySelectorAll("[data-hide]").forEach((btn) => btn.onclick = () => { expHide.add(btn.dataset.hide); store.set("bgb.exphide.v1", [...expHide]); render(); });
+  return el;
+}

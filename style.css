@@ -398,3 +398,11 @@ form.sform select[name=sid]{flex:1;min-width:0;font:inherit;font-size:14px;paddi
 .sflag.on .fi{opacity:1;color:#8a7356}
 .sflag.on.f-hiyoko{background:#fff3c4;border-color:#e3c95a}
 .sflag.on.f-incoming{background:#e3eef6;border-color:#a9c3d6}
+/* 所持ゲームの拡張・プロモ（12/6） */
+.xacts{display:flex;align-items:center;gap:4px;flex:none;margin-left:6px}
+.xacts .xbtn{border:0;background:none;color:#b3a993;font-size:13px;padding:4px;cursor:pointer}
+.incbtn{font-size:11px;padding:3px 7px;border-radius:999px;border:1px solid #a9c3d6;background:#eef5fa;color:#3f6177;white-space:nowrap;cursor:pointer}
+.tag.newtag{background:#d9534f;color:#fff;margin:0 4px 0 0}
+.row .rowlink{display:flex;align-items:center;gap:10px;flex:1;min-width:0;color:inherit;text-decoration:none}
+.exprow .t,.exprow .s{white-space:normal;overflow:visible;text-overflow:clip}
+.exprow .s .tag{margin-left:4px}
