@@ -57,7 +57,8 @@
   {
    "name": "キャメルアップ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/260605"
+   "bgg": "https://boardgamegeek.com/boardgame/153938",
+   "includes": "旧版（2014）"
   },
   {
    "name": "ラトルボーンズ",
@@ -2078,6 +2079,12 @@
    "bgg": "https://boardgamegeek.com/boardgame/385761",
    "includes": "限定 青の箱",
    "img": "https://cf.geekdo-images.com/Z-JYHpkqCmTqhUILwXy4SQ__original/img/TM7ycBCOuMpJLFSTlyUVarUezGw=/0x0/filters:format(png)/pic7570099.png"
+  },
+  {
+   "name": "チャレンジャーズ！ ビーチカップ",
+   "from": "チャット 12/6",
+   "bgg": "https://boardgamegeek.com/boardgame/390340",
+   "parent": "チャレンジャーズ！"
   }
  ],
  "remove": [
