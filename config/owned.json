@@ -346,7 +346,16 @@
   {
    "name": "ナショナルエコノミー",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/219122"
+   "bgg": "https://boardgamegeek.com/boardgame/219122",
+   "bodoge": "national-economy-complete-version",
+   "img": "https://image-bodoge.cdn-hoobby.net/small_light(dw=500,dh=500,da=l,ds=s)/picture_aa543870-011d-47c5-afce-a651ef62226f.jpeg",
+   "includes": "新版（コロコロ堂・3部作収録）",
+   "maker": "コロコロ堂",
+   "dims": [
+    20,
+    20,
+    5.5
+   ]
   },
   {
    "name": "パークス＆ポーションズ",
