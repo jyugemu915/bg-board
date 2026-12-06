@@ -11,7 +11,9 @@ try { prev = JSON.parse(execSync(`git show ${process.env.PREV || "HEAD"}:data/ne
 catch { console.log("前回の news.json がないので通知しない"); process.exit(0); }
 
 const norm = (s = "") => s.normalize("NFKC").toLowerCase().replace(/[\s・:：'’!！?？\-–—]/g, "");
-const watch = (cfg.watch || []).map(norm).filter(Boolean);
+// 通知の対象：watch（キーワード）＋ wish（ほしいもの。名前・英語名・words。12/6）
+const wish = cfg.wish || [];
+const watch = [...new Set([...(cfg.watch || []), ...wish.flatMap((w) => [w.q, w.en, ...(w.words || [])])].map(norm).filter((k) => k.length >= 3))];
 const hit = (t) => watch.find((w) => norm(t).includes(w));
 const allNewFrom = new Set(cfg.allNewFrom || []);   // 新商品を全部知らせるショップ（メーカー）
 const quiet = new Set(cfg.quietRestockFrom || []);  // 再入荷は気になるゲームだけ知らせるショップ
@@ -47,6 +49,13 @@ let prevEW = { items: [] };
 try { prevEW = JSON.parse(execSync(`git show ${process.env.PREV || "HEAD"}:data/exp-watch.json`).toString()); } catch {}
 const curEW = JSON.parse(await readFile("data/exp-watch.json", "utf8").catch(() => '{"items":[]}'));
 const seenBefore = new Set((prevEW.items || []).map((x) => x.id));
+// ほしいもの（wish）の BGG の情報が変わった（発売年が付いた・変わった）
+const wishIds = new Set(wish.map((w) => idOf(w.bgg)).filter(Boolean));
+const pEW = Object.fromEntries((prevEW.items || []).map((x) => [x.id, x]));
+for (const x of curEW.items || []) {
+  if (!wishIds.has(String(x.id)) || !pEW[x.id] || pEW[x.id].year === x.year || !x.year) continue;
+  out.push({ title: `${x.name}（ほしいもの）：発売年 ${x.year}`, url: `https://boardgamegeek.com/boardgameexpansion/${x.id}`, source: "BGG", kind: "発売日の変更", date: String(x.year), w: true });
+}
 for (const x of curEW.items || []) {
   if (!x.seen || x.fan || seenBefore.has(x.id)) continue;
   out.push({ title: `${x.name}（${baseName[x.base] || "所持ゲーム"}の${x.promo ? "プロモ" : "拡張"}）`, url: `https://boardgamegeek.com/boardgameexpansion/${x.id}`, source: "BGG", kind: "拡張", date: x.year ? String(x.year) : "", w: true });

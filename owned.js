@@ -273,7 +273,7 @@ function buildOwnedPage(root) {
       <span class="ogrp" id="gMeta"><span class="flbl">下</span><div class="seg sm" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></span>
       <span class="ogrp" id="gExp"><span class="flbl">拡張</span><div class="seg sm" id="oExp"><button data-v="show" title="拡張の箱も本体の横・下に並べる">並べる</button><button data-v="badge" title="本体の箱だけ（右上に＋拡張n）">本体だけ</button></div></span></div>
     <div id="oList"></div>
-    <div class="foot"><a href="#sleeves" class="btnlink">スリーブ管理へ</a><button type="button" data-a="sync" class="syncbtn" title="画面で追加・変更・削除した内容を、Claude に反映を頼む文章にしてコピー（箱絵の高画質化・BGGの詳細取得・機種変更でも消えないように）">Claudeに申し送り</button><button type="button" data-a="req" title="BGGの詳細が取れていないゲームを、チャットで登録を頼むための文章にしてコピー">未登録をコピー</button><button type="button" data-a="exp">書き出し</button><label>読み込み<input type="file" accept=".json" hidden></label></div>
+    <div class="foot"><button type="button" data-a="sync" class="syncbtn" title="画面で追加・変更・削除した内容を、Claude に反映を頼む文章にしてコピー（箱絵の高画質化・BGGの詳細取得・機種変更でも消えないように）">Claudeに申し送り</button><button type="button" data-a="req" title="BGGの詳細が取れていないゲームを、チャットで登録を頼むための文章にしてコピー">未登録をコピー</button><button type="button" data-a="exp">書き出し</button><label>読み込み<input type="file" accept=".json" hidden></label></div>
 `;
   const $ = (id) => root.querySelector("#" + id);
   const segs = [["oPl", "players", (v) => +v], ["oTime", "time"], ["oWt", "weight"], ["oFlag", "flag"], ["oView", "view"], ["oNm", null], ["oBox", "boxes"], ["oMeta", "meta"], ["oExp", "exps"]];
@@ -352,6 +352,13 @@ function syncRows() {
   const mineCat = sleeveCat.filter((x) => !x.preset || x.stock != null || x.fav);
   const cfgCat = new Map((ownedCfg.sleeveCat || []).map((x) => [x.id, catPick(x)]));
   for (const x of mineCat) if (cfgCat.get(x.id) !== catPick(x)) rows.push(["手持ち", catPick(x)]);
+  // ほしいもの：config/notify.json の wish と比べる（通知の対象に入れる・外す）
+  if (wishCfg) {
+    const cw = new Set(wishCfg.flatMap((c) => [norm(c.q), c.bgg && bggId(c)]).filter(Boolean));
+    for (const w of watch) if (!cw.has(norm(w.q)) && !(w.bgg && cw.has(bggId(w)))) rows.push(["ほしい", [w.q, w.en && w.en !== w.q && `英語名:${w.en}`, w.bgg || "BGG未設定", w.base && `本体:${w.base}`, w.thumb && `箱絵:${w.thumb}`, w.from && `登録元:${w.from}`].filter(Boolean).join(" / ")]);
+    const mine = new Set(watch.flatMap((w) => [norm(w.q), w.bgg && bggId(w)]).filter(Boolean));
+    for (const c of wishCfg) if (!mine.has(norm(c.q)) && !(c.bgg && mine.has(bggId(c))) && wishGone.has(norm(c.q))) rows.push(["ほしい削除", c.q]);
+  }
   const present = new Set(owned.flatMap((g) => [okey(g), norm(g.name)]));
   for (const c of ownedCfg.games || []) { const k = norm(c.name); if (ownedGone.has(k) && !present.has(k) && !rm.has(k)) rows.push(["削除", c.name]); }
   return rows;
@@ -360,8 +367,8 @@ function syncText() {
   const rows = syncRows();
   if (!rows?.length) return "";
   const by = (k) => rows.filter((r) => r[0] === k).map((r) => "・" + r[1]);
-  return [`bg-board 申し送り（${rows.length}件）`, "画面で変えた内容を config/owned.json に反映してください（箱絵は持っている版のまま高画質に、BGGの詳細も取得）。",
-    ...[["追加", "■ 画面で追加"], ["変更", "■ 画面で変更"], ["削除", "■ 画面で削除"], ["手持ち", "■ 手持ちのスリーブ（sleeveCat に入れる）"]].flatMap(([k, h]) => by(k).length ? [h, ...by(k)] : [])].join("\n");
+  return [`bg-board 申し送り（${rows.length}件）`, "画面で変えた内容を config に反映してください（所持ゲームは config/owned.json、箱絵は持っている版のまま高画質に・BGGの詳細も取得。ほしいものは config/notify.json の wish に入れて通知の対象に）。",
+    ...[["追加", "■ 画面で追加"], ["変更", "■ 画面で変更"], ["削除", "■ 画面で削除"], ["手持ち", "■ 手持ちのスリーブ（sleeveCat に入れる）"], ["ほしい", "■ ほしいもの（wish に追加・通知の対象に）"], ["ほしい削除", "■ ほしいものから削除（wish から外す）"]].flatMap(([k, h]) => by(k).length ? [h, ...by(k)] : [])].join("\n");
 }
 async function copySync(btn) {
   const txt = syncText();
@@ -895,7 +902,7 @@ function expBlock(g, base, i) {
     r.className = "xrow";
     r.innerHTML = `<div class="thumb" ${x.thumb ? `style="background-image:url('${esc(hq(x.thumb))}')"` : ""}>${x.thumb ? "" : "🧩"}</div>
       <a class="rt" href="https://boardgamegeek.com/boardgameexpansion/${e.id}" target="_blank" rel="noopener"><div class="t">${esc(e.name)}</div><div class="s">${x.year ? x.year + "年" : ""}</div></a>
-      ${have ? `<span class="tag">所持</span>` : `${isBigBox(base) ? `<button class="addx" data-in="1" title="この箱の中に入っている">＋中身</button>` : ""}<button class="addx">＋所持</button>`}`;
+      ${have ? `<span class="tag">所持</span>` : `${inWish(e.id) ? `<a class="tag wishtag" href="#wish">ほしい</a>` : `<button class="addx" data-w="1" title="ほしいもの（購入検討）へ。新しい情報をプッシュ通知">＋ほしい</button>`}${isBigBox(base) ? `<button class="addx" data-in="1" title="この箱の中に入っている">＋中身</button>` : ""}<button class="addx">＋所持</button>`}`;
     p.appendChild(r);
     if (OS.link === e.id) {
       const c = document.createElement("div");
@@ -909,7 +916,7 @@ function expBlock(g, base, i) {
       c.querySelector("[data-new]").onclick = () => addExp(e, base);
       p.appendChild(c);
     }
-    r.querySelectorAll(".addx").forEach((b) => b.addEventListener("click", () => { if (b.dataset.in) return addExp(e, base, true); if (kidsNoId.length) { OS.link = OS.link === e.id ? null : e.id; drawSheet(); } else addExp(e, base); }));
+    r.querySelectorAll(".addx").forEach((b) => b.addEventListener("click", () => { if (b.dataset.w) { wishAdd({ q: e.name, en: e.name, bgg: `https://boardgamegeek.com/boardgameexpansion/${e.id}`, base: base.name, ...(x.thumb ? { thumb: x.thumb } : {}), from: "拡張一覧から" }); return drawSheet(); } if (b.dataset.in) return addExp(e, base, true); if (kidsNoId.length) { OS.link = OS.link === e.id ? null : e.id; drawSheet(); } else addExp(e, base); }));
   }
   if (exps.length > OS.expN) {
     const m = document.createElement("button");
@@ -1255,7 +1262,7 @@ function expNewBox(b) {
   const mine = new Set(owned.map(bggId).filter(Boolean));
   const baseById = new Map(owned.filter((g) => !g.parent && bggId(g)).map((g) => [bggId(g), g]));
   const now = Date.now(), y = new Date().getFullYear();
-  const list = (expWatch?.items || []).filter((x) => !x.fan && !FAN_RE.test(x.name) && !mine.has(x.id) && !expHide.has(x.id) && baseById.has(x.base))
+  const list = (expWatch?.items || []).filter((x) => !x.fan && !FAN_RE.test(x.name) && !mine.has(x.id) && !expHide.has(x.id) && !inWish(x.id) && baseById.has(x.base))
     .sort((a, c) => String(c.seen || "").localeCompare(String(a.seen || "")) || (c.year || 9999) - (a.year || 9999));
   const names = ownedNameList();
   const arts = (news?.items || []).filter((i) => EXP_WORD.test(i.title) && !expHide.has(i.url) && (!i.date || now - Date.parse(i.date) < 90 * 864e5))
@@ -1285,7 +1292,8 @@ function expNewBox(b) {
         <div class="rt"><div class="t">${isNew ? `<span class="tag newtag">新</span>` : ""}${esc(x.name)}</div>
         <div class="s">${esc(ownedTitle(base).main)} の${x.promo ? "プロモ" : "拡張"}<span class="tag rel">${esc(when)}</span>${x.seen ? ` ・ ${md(x.seen)} 登録` : ""}</div></div>
         <div class="xacts"><a class="bggl" href="https://boardgamegeek.com/boardgameexpansion/${esc(x.id)}" target="_blank" rel="noopener">BGG</a>
-        <button class="incbtn" data-inc title="到着予定として所持ゲームに入れる">＋到着予定</button>${hideBtn(x.id)}</div>`;
+        <button class="incbtn wishbtn" data-wish title="ほしいもの（購入検討）へ移して、新しい情報をプッシュ通知">＋ほしい</button><button class="incbtn" data-inc title="到着予定として所持ゲームに入れる">＋到着予定</button>${hideBtn(x.id)}</div>`;
+      r.querySelector("[data-wish]").onclick = () => wishAdd({ q: x.name, en: x.name, bgg: `https://boardgamegeek.com/boardgameexpansion/${x.id}`, base: base.name, ...(x.thumb ? { thumb: x.thumb } : {}), from: "拡張の新着から" });
       r.querySelector("[data-inc]").onclick = () => {
         const name = x.name;
         if (!owned.some((g) => norm(g.name) === norm(name))) owned.unshift({ name, key: norm(name), bgg: `https://boardgamegeek.com/boardgameexpansion/${x.id}`, parent: base.name, flags: ["incoming"], from: "拡張の新着から", added: new Date().toISOString() });

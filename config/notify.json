@@ -6,8 +6,19 @@
     "うちばこや"
   ],
   "quietRestockFrom": [],
-  "watch": [
-    "Navoria",
-    "ナヴォリア"
+  "watch": [],
+  "_wish": "ほしいもの（画面の #wish）。q=名前、en=英語名、bgg、base=所持ゲームの本体名、words=通知に使う追加のキーワード。q・en・words がニュース・ショップ・発売日のタイトルに出たらプッシュ通知",
+  "wish": [
+    {
+      "q": "エクスプローラーズ・オブ・ナヴォリア 拡張：ワールズエッジ",
+      "en": "Explorers of Navoria: World's Edge",
+      "bgg": "https://boardgamegeek.com/boardgameexpansion/471406",
+      "base": "エクスプローラーズ・オブ・ナヴォリア",
+      "words": [
+        "Navoria",
+        "ナヴォリア"
+      ],
+      "from": "クラファン開始前（12/6）"
+    }
   ]
 }

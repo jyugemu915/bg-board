@@ -5,7 +5,7 @@ const LS_READ = "bgb.read.v1";
 const LS_WATCH = "bgb.watch.v1";
 
 const TYPES = {
-  watch:    { title: "気になるゲーム" },
+  watch:    { title: "ほしいもの" },
   calendar: { title: "発売カレンダー" },
   events:   { title: "イベント" },
   funding:  { title: "クラファン" },
@@ -18,7 +18,6 @@ const TYPES = {
   xlinks:   { title: "Xアカウント" },
 };
 const DEFAULT_LAYOUT = [
-  { id: "bw", type: "watch", col: 1 },
   { id: "b1", type: "calendar", col: 0 },
   { id: "be", type: "events", col: 0 },
   { id: "b2", type: "maker", col: 0 },
@@ -43,13 +42,26 @@ let watch = store.get(LS_WATCH, []);
 let myEvents = store.get("bgb.myevents.v1", []);
 let hiddenRel = new Set(store.get("bgb.hiddenrel.v1", []));
 const saveHidden = () => store.set("bgb.hiddenrel.v1", [...hiddenRel]);
-const isWatched = (name) => watch.some((w) => norm(name).includes(norm(w.q)) || norm(w.q).includes(norm(name)));
+// ほしいもの（旧：気になるゲーム）：{ q, added, bgg?, base?（所持ゲームの本体名）, en?, thumb?, from? }
+let wishGone = new Set(store.get("bgb.wishgone.v1", []));
+const wnorm = (s) => norm(s).replace(/['’`]/g, "");
+const wkeys = (w) => [w.q, w.en, ...(w.words || [])].map(wnorm).filter((k) => k.length >= 3);
+const isWatched = (name) => { const n = wnorm(name); return !!n && watch.some((w) => wkeys(w).some((k) => n.includes(k) || k.includes(n))); };
+const inWish = (id) => !!id && watch.some((w) => w.bgg && bggId(w) === String(id));
+function wishAdd(w) {
+  if (watch.some((x) => norm(x.q) === norm(w.q) || (w.bgg && x.bgg === w.bgg))) return false;
+  watch.unshift({ ...w, added: new Date().toISOString() }); wishGone.delete(norm(w.q));
+  store.set(LS_WATCH, watch); store.set("bgb.wishgone.v1", [...wishGone]); render(); return true;
+}
+function wishRemove(idx) {
+  const [w] = watch.splice(idx, 1);
+  if (w) { wishGone.add(norm(w.q)); store.set("bgb.wishgone.v1", [...wishGone]); }
+  store.set(LS_WATCH, watch);
+}
 function markRead(urls) { urls.forEach((u) => read.add(u)); store.set(LS_READ, [...read].slice(-4000)); }
 // 既存の配置に新しいボックスを一度だけ足す
-if (!layout.some((b) => b.type === "watch") && !store.get("bgb.added.watch", false)) {
-  layout.unshift({ id: "bw", type: "watch", col: 1 });
-  store.set("bgb.added.watch", true);
-}
+// 気になるゲームは「ほしいもの」のページへ移した（12/6）。ホームのボックスは一度だけ外す
+if (!store.get("bgb.moved.watch", false)) { layout = layout.filter((b) => b.type !== "watch"); store.set("bgb.moved.watch", true); }
 if (!layout.some((b) => b.type === "funding") && !store.get("bgb.added.funding", false)) {
   const i = layout.findIndex((b) => b.type === "shop");
   layout.splice(i < 0 ? layout.length : i, 0, { id: "bf", type: "funding", col: 1 });
@@ -124,8 +136,19 @@ fetch("data/bgg.json?" + Date.now()).then((r) => r.json()).then((d) => { bgg = d
 // 箱絵の高画質版（scripts/img.mjs が作る data/img/<picID>.webp）。あればBGGの小さいサムネイルの代わりに使う
 let hiImg = new Set();
 // 通知（scripts/notify.mjs）の対象にしている気になるゲーム
-let notifyWatch = null;
-fetch("config/notify.json?" + Date.now()).then((r) => r.json()).then((d) => { notifyWatch = (d.watch || []).map(norm); render(); }).catch(() => {});
+let notifyWatch = null, wishCfg = null;
+fetch("config/notify.json?" + Date.now()).then((r) => r.json()).then((d) => {
+  wishCfg = d.wish || [];
+  notifyWatch = [...(d.watch || []), ...wishCfg.flatMap((w) => [w.q, w.en, ...(w.words || [])])].map(wnorm).filter((k) => k.length >= 3);
+  // config の wish（ほしいもの）を取り込む。スマホで外したもの（wishGone）は戻さない
+  let ch = false;
+  for (const w of wishCfg) {
+    if (!w?.q || wishGone.has(norm(w.q)) || watch.some((x) => norm(x.q) === norm(w.q) || (w.bgg && x.bgg === w.bgg))) continue;
+    watch.push({ ...w, added: w.added || new Date().toISOString() }); ch = true;
+  }
+  if (ch) store.set(LS_WATCH, watch);
+  render();
+}).catch(() => {});
 let imgMeta = {};
 fetch("data/img.json?" + Date.now()).then((r) => r.json()).then((d) => { hiImg = new Set(d.ok || []); imgMeta = d.meta || {}; render(); }).catch(() => {});
 // キー：BGGは picID、それ以外（ボードゲーマ・ショップの画像など）は "u"＋URLのハッシュ（scripts/img.mjs と同じ計算）
@@ -170,12 +193,13 @@ async function loadData() {
 
 function saveLayout() { store.set(LS_LAYOUT, layout); }
 
-// ページ：ホーム（ボード）／所持ゲーム（#owned）／スリーブ（#sleeves）
-const page = () => (location.hash === "#owned" ? "owned" : location.hash === "#sleeves" ? "sleeves" : "home");
+// ページ：ホーム（ボード）／ほしいもの（#wish）／所持ゲーム（#owned）／スリーブ（#sleeves）
+const page = () => ({ "#wish": "wish", "#owned": "owned", "#sleeves": "sleeves" })[location.hash] || "home";
 function render() {
   const pg = page();
   document.body.dataset.page = pg;
   document.querySelectorAll(".tabs a").forEach((a) => a.classList.toggle("on", a.dataset.pg === pg));
+  if (pg === "wish") return renderWishPage();
   if (pg === "owned") return renderOwnedPage();
   if (pg === "sleeves") return renderSleevePage();
   drawSheet?.();
@@ -491,30 +515,31 @@ function shopBox(b) {
 
 // ---- 気になるゲーム ----
 const norm = (s) => (s || "").normalize("NFKC").toLowerCase().replace(/[\s・:：\-－〜~!！?？「」『』【】()（）\[\]、。,.]/g, "");
-function watchMatches(q) {
-  const k = norm(q);
-  if (!k) return { items: [], rels: [] };
-  const items = (news?.items || []).filter((i) => norm(i.title).includes(k));
-  const rels = (news?.releases || []).filter((r) => norm(r.game).includes(k) || r.links.some((l) => norm(l.title).includes(k)));
+function watchMatches(w) {
+  const ks = typeof w === "string" ? [wnorm(w)].filter(Boolean) : wkeys(w);
+  if (!ks.length) return { items: [], rels: [] };
+  const has = (t) => { const n = wnorm(t); return ks.some((k) => n.includes(k)); };
+  const items = (news?.items || []).filter((i) => has(i.title));
+  const rels = (news?.releases || []).filter((r) => has(r.game) || r.links.some((l) => has(l.title)));
   return { items, rels };
 }
 function watchBox(b) {
   const st = (ui[b.id] ||= { open: null });
   const t = todayStr();
-  const rows = watch.map((w, idx) => ({ w, idx, ...watchMatches(w.q) }));
+  const rows = watch.map((w, idx) => ({ w, idx, ...watchMatches(w) }));
   const newN = rows.filter((r) => r.items.some((i) => !read.has(i.url))).length;
   const el = boxShell(b, TYPES.watch.title, watch.length, newN);
   const form = document.createElement("form");
   form.className = "add";
-  form.innerHTML = `<div class="r"><input name="q" placeholder="ゲーム名・キーワードを追加" required><button>追加</button></div>`;
+  form.innerHTML = `<div class="r"><input name="q" placeholder="ほしいゲーム・拡張の名前を追加" required><button>追加</button></div>`;
   form.onsubmit = (e) => {
     e.preventDefault();
     const q = new FormData(form).get("q").trim();
-    if (q && !watch.some((w) => w.q === q)) { watch.unshift({ q, added: new Date().toISOString() }); store.set(LS_WATCH, watch); }
+    if (q) wishAdd({ q, from: "手入力" });
     render();
   };
   el.appendChild(form);
-  if (!watch.length) el.insertAdjacentHTML("beforeend", `<div class="empty">気になるゲームの名前を入れておくと、記事・ショップ・発売日から関係する情報を集めます。名前の一部（例：コーヒーラッシュ）でも大丈夫です。</div>`);
+  if (!watch.length) el.insertAdjacentHTML("beforeend", `<div class="empty">ほしいゲームの名前を入れておくと、記事・ショップ・発売日から関係する情報を集めます。名前の一部（例：コーヒーラッシュ）でも大丈夫です。所持ゲームの拡張・プロモは、ホームの「所持ゲームの拡張・プロモ」や所持ゲームの詳細の「＋ほしい」からも入れられます。</div>`);
   // 新しい情報があるものを上に
   rows.sort((a, c) => (c.items.some((i) => !read.has(i.url)) - a.items.some((i) => !read.has(i.url))));
   for (const r of rows) {
@@ -529,14 +554,22 @@ function watchBox(b) {
     for (const sh of shop.slice(0, 2)) bits.push(`${esc(sh.source)} <span class="tag st-${sh.status}">${STATUS[sh.status]}</span>${sh.price ? " " + esc(sh.price) : ""}`);
     if (arts.length) bits.push(`記事 ${arts.length}件`);
     if (!bits.length) bits.push("まだ情報なし");
+    if (r.w.base) bits.unshift(`${esc(r.w.base)} の拡張`);
     const row = document.createElement("div");
     row.className = "wrow";
-    const wimg = art(r.w.q) || [...r.items, ...r.rels].map((x) => x.image).find(Boolean);
+    const wimg = (r.w.thumb && hq(r.w.thumb)) || art(r.w.q) || [...r.items, ...r.rels].map((x) => x.image).find(Boolean);
     row.innerHTML = `<div class="row"><div class="thumb" ${wimg ? `style="background-image:url('${esc(wimg)}')"` : ""}>${wimg ? "" : "⭐"}</div>
-      <div class="rt"><div class="t">${esc(r.w.q)}${notified(r.w.q) ? `<span class="bell" title="新しい情報をプッシュ通知">🔔</span>` : ""}${fresh ? `<span class="tag new">新着 ${fresh}</span>` : ""}</div><div class="s wrap">${bits.join(" ・ ")}</div></div>
-      ${bggBtn(r.w.q)}<button class="x" title="削除">✕</button></div>`;
+      <div class="rt"><div class="t">${esc(r.w.q)}${notified(r.w) ? `<span class="bell" title="新しい情報をプッシュ通知">🔔</span>` : ""}${fresh ? `<span class="tag new">新着 ${fresh}</span>` : ""}</div><div class="s wrap">${bits.join(" ・ ")}</div></div>
+      ${r.w.bgg ? `<a class="bggl" href="${esc(r.w.bgg)}" target="_blank" rel="noopener">BGG</a>` : bggBtn(r.w.q)}<button class="incbtn" data-buy title="買った（予約・クラファン支援した）：到着予定として所持ゲームへ移す">買った</button><button class="x" title="削除">✕</button></div>`;
     row.querySelector(".rt").onclick = () => { st.open = st.open === r.w.q ? null : r.w.q; render(); };
-    row.querySelector(".x").onclick = () => { if (confirm(`「${r.w.q}」を気になるリストから外しますか？`)) { watch.splice(r.idx, 1); store.set(LS_WATCH, watch); render(); } };
+    row.querySelector(".x").onclick = () => { if (confirm(`「${r.w.q}」をほしいものから外しますか？`)) { wishRemove(r.idx); render(); } };
+    row.querySelector("[data-buy]").onclick = () => {
+      if (!confirm(`「${r.w.q}」を到着予定として所持ゲームに移しますか？`)) return;
+      const w = r.w;
+      if (!owned.some((g) => norm(g.name) === norm(w.q))) owned.unshift({ name: w.q, key: norm(w.q), bgg: w.bgg || "", ...(w.en ? { nameEn: w.en } : {}), ...(w.base ? { parent: w.base } : {}), flags: ["incoming"], from: "ほしいものから", added: new Date().toISOString() });
+      ownedGone.delete(norm(w.q)); store.set("bgb.ownedgone.v1", [...ownedGone]);
+      wishRemove(r.idx); saveOwned();
+    };
     if (st.open === r.w.q) {
       const det = document.createElement("div");
       det.className = "wdet";
@@ -548,23 +581,33 @@ function watchBox(b) {
     }
     el.appendChild(row);
   }
-  // 通知の対象に入っていない気になるゲームを、チャットで登録を頼む文章にしてコピー
-  const todo = watch.filter((w) => !notified(w.q));
+  // 通知の対象（config/notify.json の wish）に入っていないものは、申し送りでチャットに貼ると通知の対象になる
   if (watch.length && notifyWatch) {
+    const todo = watch.filter((w) => !notified(w));
     const f = document.createElement("div");
     f.className = "foot";
-    f.innerHTML = todo.length ? `<button type="button" title="チャットに貼ると、再入荷・販売開始・発売日をプッシュ通知する対象に入れます">🔔 通知の登録をコピー（${todo.length}件）</button>` : `<span class="s">🔔 全部プッシュ通知の対象です</span>`;
-    f.querySelector("button")?.addEventListener("click", async (e) => {
-      const btn = e.currentTarget, txt = `気になるゲームの通知登録依頼（${todo.length}件）\n` + todo.map((w) => "・" + w.q).join("\n");
-      try { await navigator.clipboard.writeText(txt); }
-      catch { const ta = Object.assign(document.createElement("textarea"), { value: txt }); document.body.append(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
-      btn.textContent = "コピーしました";
-    });
+    f.innerHTML = todo.length ? `<span class="s">🔔 通知の対象外 ${todo.length}件</span><button type="button" class="syncbtn" title="チャットに貼ると、新着・販売開始・発売日をプッシュ通知する対象に入れます">Claudeに申し送り</button>` : `<span class="s">🔔 全部プッシュ通知の対象です</span>`;
+    f.querySelector("button")?.addEventListener("click", (e) => copySync(e.currentTarget));
     el.appendChild(f);
   }
   return el;
 }
-function notified(q) { return !!notifyWatch?.some((k) => k && norm(q).includes(k)); }
+function notified(w) {
+  if (!notifyWatch) return false;
+  if (typeof w === "object" && wishCfg?.some((c) => norm(c.q) === norm(w.q) || (w.bgg && c.bgg === w.bgg))) return true;
+  const q = wnorm(typeof w === "object" ? w.q : w);
+  return notifyWatch.some((k) => k && q.includes(k));
+}
+// ほしいもののページ（#wish）
+function renderWishPage() {
+  const root = document.getElementById("wishPage");
+  root.innerHTML = `<div class="ohead"><h1>ほしいもの</h1><span class="muted">${watch.length}件</span></div>
+    <p class="muted wishnote">購入を検討しているゲーム・拡張・プロモ。新しい情報（記事・ショップ・発売日・BGGの新着）が出たらプッシュ通知します（🔔）。</p>`;
+  const el = watchBox({ id: "wishpage", type: "watch" });
+  const h = el.querySelector(".bh h2"); if (h) h.innerHTML = "リスト";
+  el.addEventListener("click", (e) => { const a = e.target.closest("a[data-u]"); if (a) { markRead([a.dataset.u]); (a.closest(".row") || a).classList.add("read"); } });
+  root.appendChild(el);
+}
 
 // ---- イベント ----
 function evBadge(e) {
