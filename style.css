@@ -406,3 +406,5 @@ form.sform select[name=sid]{flex:1;min-width:0;font:inherit;font-size:14px;paddi
 .row .rowlink{display:flex;align-items:center;gap:10px;flex:1;min-width:0;color:inherit;text-decoration:none}
 .exprow .t,.exprow .s{white-space:normal;overflow:visible;text-overflow:clip}
 .exprow .s .tag{margin-left:4px}
+/* Claudeに申し送り（12/6） */
+.syncbtn{border-color:#c9b48f !important;background:#f6eedd !important;color:#6b5330 !important;font-weight:600}

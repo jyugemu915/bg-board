@@ -228,6 +228,14 @@ function ownedBox(b) {
     el.appendChild(r);
   }
   if (!owned.length) el.insertAdjacentHTML("beforeend", `<div class="empty">まだ登録がありません。一覧ページから追加するか、棚の写真をチャットで送ってもらえればまとめて登録します。</div>`);
+  const nSync = syncRows()?.length || 0;
+  if (nSync) {
+    const sb = document.createElement("button");
+    sb.className = "more syncbtn"; sb.textContent = `Claudeに申し送り（${nSync}件）をコピー`;
+    sb.title = "画面で追加・変更・削除した内容を、Claude に反映を頼む文章にしてコピー";
+    sb.onclick = () => copySync(sb);
+    el.appendChild(sb);
+  }
   const go = document.createElement("a");
   go.className = "more"; go.href = "#owned"; go.textContent = "一覧を開く（箱絵・検索・絞り込み）→";
   el.appendChild(go);
@@ -264,7 +272,7 @@ function buildOwnedPage(root) {
       <span class="ogrp" id="gMeta"><span class="flbl">下</span><div class="seg sm" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></span>
       <span class="ogrp" id="gExp"><span class="flbl">拡張</span><div class="seg sm" id="oExp"><button data-v="show" title="拡張の箱も本体の横・下に並べる">並べる</button><button data-v="badge" title="本体の箱だけ（右上に＋拡張n）">本体だけ</button></div></span></div>
     <div id="oList"></div>
-    <div class="foot"><a href="#sleeves" class="btnlink">スリーブ管理へ</a><button type="button" data-a="req" title="BGGの詳細が取れていないゲームを、チャットで登録を頼むための文章にしてコピー">未登録をコピー</button><button type="button" data-a="exp">書き出し</button><label>読み込み<input type="file" accept=".json" hidden></label></div>
+    <div class="foot"><a href="#sleeves" class="btnlink">スリーブ管理へ</a><button type="button" data-a="sync" class="syncbtn" title="画面で追加・変更・削除した内容を、Claude に反映を頼む文章にしてコピー（箱絵の高画質化・BGGの詳細取得・機種変更でも消えないように）">Claudeに申し送り</button><button type="button" data-a="req" title="BGGの詳細が取れていないゲームを、チャットで登録を頼むための文章にしてコピー">未登録をコピー</button><button type="button" data-a="exp">書き出し</button><label>読み込み<input type="file" accept=".json" hidden></label></div>
 `;
   const $ = (id) => root.querySelector("#" + id);
   const segs = [["oPl", "players", (v) => +v], ["oTime", "time"], ["oWt", "weight"], ["oFlag", "flag"], ["oView", "view"], ["oNm", null], ["oBox", "boxes"], ["oMeta", "meta"], ["oExp", "exps"]];
@@ -282,6 +290,7 @@ function buildOwnedPage(root) {
   $("oSort").onchange = (e) => { OS.sort = e.target.value; saveView(); drawOwned(); };
   $("oClear").onclick = () => { Object.assign(OS, { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", n: Infinity }); drawOwned(); };
   $("oAddBtn").onclick = () => { OS.adding = !OS.adding; drawAdd(); };
+  root.querySelector("[data-a=sync]").onclick = (e) => copySync(e.currentTarget);
   root.querySelector("[data-a=req]").onclick = async (e) => {
     const btn = e.currentTarget, txt = unregisteredText();
     if (!txt) { flash(btn, "未登録はありません"); return; }
@@ -313,6 +322,44 @@ function buildOwnedPage(root) {
   // 戻る操作で詳細シートを閉じる
   window.addEventListener("popstate", () => { if (OS.sheet && sheetPage()) { OS.sheet = null; OS.edit = false; drawSheet(); } });
   drawAdd();
+}
+// ===== Claude への申し送り（12/6） =====
+// 画面で追加・変更・削除した内容（config/owned.json との違い）を、チャットに貼る文章にする。Claude が config に反映すると、違いは消える
+const FLAG_JA = (fs) => (fs || []).map((f) => FLAGS.find(([k]) => k === f)?.[1] || f).join("・") || "なし";
+const SYNC_LABEL = { parent: "本体", includes: "メモ", bgg: "BGG", flags: "状態", img: "箱絵", bodoge: "ボードゲーマ", maker: "メーカー", dims: "寸法cm", standalone: "独立拡張", inbox: "箱の中身", related: "関連作品", eta: "届く予定" };
+const syncShow = (f, v) => f === "flags" ? FLAG_JA(v) : f === "dims" ? (v || []).join("×") || "なし" : typeof v === "boolean" ? (v ? "はい" : "いいえ") : v || "なし";
+function syncRows() {
+  if (!ownedCfg) return null;
+  const cfg = new Map((ownedCfg.games || []).map((c) => [norm(c.name), c]));
+  const rm = new Set((ownedCfg.remove || []).map(norm));
+  const rows = [];
+  for (const g of owned) {
+    const c = cfg.get(okey(g)) || cfg.get(norm(g.name));
+    if (!c) {
+      rows.push(["追加", [g.name, g.nameEn, g.bgg || "BGG未設定", ...SYNC_FIELDS.filter((f) => f !== "bgg" && cfgVal(g[f])).map((f) => `${SYNC_LABEL[f]}:${syncShow(f, g[f])}`), g.from && `登録元:${g.from}`].filter(Boolean).join(" / ")]);
+      continue;
+    }
+    const diff = SYNC_FIELDS.filter((f) => cfgVal(g[f]) !== cfgVal(c[f])).map((f) => `${SYNC_LABEL[f]}:${syncShow(f, g[f])}${f === "img" && g[f] ? "（高画質に）" : ""}`);
+    if (g.name !== c.name) diff.unshift(`名前:${g.name}`);
+    if (diff.length) rows.push(["変更", `${c.name}${bggId(g) ? `（BGG ${bggId(g)}）` : ""} → ${diff.join(" / ")}`]);
+  }
+  const present = new Set(owned.flatMap((g) => [okey(g), norm(g.name)]));
+  for (const c of ownedCfg.games || []) { const k = norm(c.name); if (ownedGone.has(k) && !present.has(k) && !rm.has(k)) rows.push(["削除", c.name]); }
+  return rows;
+}
+function syncText() {
+  const rows = syncRows();
+  if (!rows?.length) return "";
+  const by = (k) => rows.filter((r) => r[0] === k).map((r) => "・" + r[1]);
+  return [`bg-board 申し送り（${rows.length}件）`, "画面で変えた内容を config/owned.json に反映してください（箱絵は持っている版のまま高画質に、BGGの詳細も取得）。",
+    ...[["追加", "■ 画面で追加"], ["変更", "■ 画面で変更"], ["削除", "■ 画面で削除"]].flatMap(([k, h]) => by(k).length ? [h, ...by(k)] : [])].join("\n");
+}
+async function copySync(btn) {
+  const txt = syncText();
+  if (!txt) { flash(btn, ownedCfg ? "申し送りはありません" : "読み込み中です"); return; }
+  try { await navigator.clipboard.writeText(txt); }
+  catch { const ta = Object.assign(document.createElement("textarea"), { value: txt }); document.body.append(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
+  flash(btn, `${txt.split("\n").filter((l) => l.startsWith("・")).length}件コピーしました。チャットに貼ってください`);
 }
 // BGGの詳細（owned-info）が取れていないゲームを、チャットに貼る登録依頼の文章にする
 function unregisteredText() {

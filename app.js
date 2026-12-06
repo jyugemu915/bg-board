@@ -80,7 +80,11 @@ let ownedGone = new Set(store.get("bgb.ownedgone.v1", []));
 const okey = (g) => g.key || norm(g.name);
 let ownedInfo = {}, expInfo = {}, sleeveInfo = {}, bodogeInfo = {};
 fetch("data/owned-info.json?" + Date.now()).then((r) => r.json()).then((d) => { ownedInfo = d.games || {}; expInfo = d.exps || {}; sleeveInfo = d.sleeves || {}; bodogeInfo = d.bodoge || {}; render(); }).catch(() => {});
+let ownedCfg = null;   // config/owned.json（申し送りで画面との違いを出すのに使う）
+const SYNC_FIELDS = ["parent", "includes", "bgg", "flags", "img", "bodoge", "maker", "dims", "standalone", "inbox", "related", "eta"];
+const cfgVal = (v) => (v == null || v === "" || v === false || (Array.isArray(v) && !v.length) ? null : JSON.stringify(v));
 fetch("config/owned.json?" + Date.now()).then((r) => r.json()).then((d) => {
+  ownedCfg = d;
   const have = new Map();
   for (const g of owned) { have.set(okey(g), g); have.set(norm(g.name), g); }
   let changed = false;
@@ -88,7 +92,9 @@ fetch("config/owned.json?" + Date.now()).then((r) => r.json()).then((d) => {
     const cur = have.get(norm(g?.name));
     if (!cur) continue;
     // 本体との紐づけ・同梱メモ・BGGリンクはファイルに合わせる（画面で変えたものは除く）
-    for (const f of ["parent", "includes", "bgg", "flags", "img", "bodoge", "maker", "dims", "standalone", "inbox", "related", "eta"]) if (g[f] != null && JSON.stringify(cur[f]) !== JSON.stringify(g[f]) && !(cur.edited || []).includes(f)) { cur[f] = g[f]; changed = true; }
+    for (const f of SYNC_FIELDS) if (g[f] != null && JSON.stringify(cur[f]) !== JSON.stringify(g[f]) && !(cur.edited || []).includes(f)) { cur[f] = g[f]; changed = true; }
+    // 申し送りが config に反映されたら、画面で変えた印（edited）を外す（以後は config の変更がまた届く）
+    if (cur.edited?.length) { const left = cur.edited.filter((f) => !SYNC_FIELDS.includes(f) || cfgVal(cur[f]) !== cfgVal(g[f])); if (left.length !== cur.edited.length) { cur.edited = left; changed = true; } }
   }
   // 画面の「＋所持」で先に登録した拡張（同じBGG ID）は、もう一度取り込まない
   const uiIds = new Set(owned.filter((g) => g.from === "拡張一覧から追加").map(bggId).filter(Boolean));
