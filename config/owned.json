@@ -2110,16 +2110,6 @@
    "from": "クラファン 12/6"
   },
   {
-   "name": "エクスプローラーズ・オブ・ナヴォリア 拡張：ワールズエッジ",
-   "bgg": "https://boardgamegeek.com/boardgameexpansion/471406",
-   "parent": "エクスプローラーズ・オブ・ナヴォリア",
-   "eta": "Kickstarter・2027年",
-   "flags": [
-    "incoming"
-   ],
-   "from": "クラファン 12/6"
-  },
-  {
    "name": "アイル・オブ・ペンギン",
    "bgg": "https://boardgamegeek.com/boardgame/471578",
    "eta": "Kickstarter・2027年",
@@ -2198,6 +2188,7 @@
   }
  ],
  "remove": [
-  "ドミニオン 拡張：収穫祭＆ギルド 第二版"
+  "ドミニオン 拡張：収穫祭＆ギルド 第二版",
+  "エクスプローラーズ・オブ・ナヴォリア 拡張：ワールズエッジ"
  ]
 }
