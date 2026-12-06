@@ -25,7 +25,6 @@ const DEFAULT_LAYOUT = [
   { id: "bf", type: "funding", col: 1 },
   { id: "bc", type: "crowd", col: 1 },
   { id: "b4", type: "shop", col: 1 },
-  { id: "b5", type: "owned", col: 1 },
   { id: "bx", type: "expnew", col: 1 },
   { id: "b6", type: "xlinks", col: 1 },
 ];
@@ -61,6 +60,8 @@ function wishRemove(idx) {
 function markRead(urls) { urls.forEach((u) => read.add(u)); store.set(LS_READ, [...read].slice(-4000)); }
 // 既存の配置に新しいボックスを一度だけ足す
 // 気になるゲームは「ほしいもの」のページへ移した（12/6）。ホームのボックスは一度だけ外す
+// 所持ゲームのボックスはホームから外す（12/6。タブから開く。追加ボタンで戻せる）
+if (!store.get("bgb.moved.owned", false)) { layout = layout.filter((b) => b.type !== "owned"); store.set("bgb.moved.owned", true); }
 if (!store.get("bgb.moved.watch", false)) { layout = layout.filter((b) => b.type !== "watch"); store.set("bgb.moved.watch", true); }
 if (!layout.some((b) => b.type === "funding") && !store.get("bgb.added.funding", false)) {
   const i = layout.findIndex((b) => b.type === "shop");
