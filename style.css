@@ -424,3 +424,16 @@ form.sform select[name=sid]{flex:1;min-width:0;font:inherit;font-size:14px;paddi
 .exprow{position:relative}
 .exprow .rt{min-width:0}
 .exprow .rt .t,.exprow .rt .s{overflow-wrap:anywhere}
+/* BGG・＋ほしいボタンの見た目を揃える／発売カレンダー・ショップ入荷は縦に並べて✕は右上（12/7） */
+.bggl,.acts button.wishb,.incbtn.wishbtn,.wrow .incbtn{box-sizing:border-box;display:inline-grid;place-items:center;width:52px;height:21px;padding:0;margin:0;font-size:10px;font-weight:700;letter-spacing:.02em;line-height:1;color:#8a7356;border:1px solid #d8ccb4;background:#fbf8f1;border-radius:6px;white-space:nowrap;text-decoration:none;cursor:pointer}
+.acts button.wishb.on{background:#8a7356;color:#fff;border-color:#8a7356}
+.exprow .xacts .bggl,.exprow .xacts .incbtn{font-size:10px;padding:0}
+.vb{display:flex;flex-direction:column;gap:3px;align-items:flex-end;justify-content:center}
+.acts:has(.vb){position:static;align-self:center}
+.row:has(.acts .vb){position:relative}
+.acts button.xc{position:absolute;top:2px;right:2px;width:auto;height:auto;border:0;background:none;color:#b3a993;font-size:13px;padding:2px 4px}
+.wrow .bggl,.wrow .incbtn{margin-left:4px}
+.wrow>.row{position:relative}
+.wrow .vb .bggl,.wrow .vb .incbtn{margin-left:0}
+.wrow .row .xc{position:absolute;top:2px;right:2px;border:0;background:none;color:#b3a993;font-size:13px;padding:2px 4px}
+.wrow .rt{min-width:0}

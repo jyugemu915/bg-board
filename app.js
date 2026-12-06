@@ -416,7 +416,7 @@ function calendarBox(b) {
   const upcoming = visible.filter((r) => !r.date || r.date >= t).sort((a, c) => (a.date || "9999").localeCompare(c.date || "9999"));
   const past = visible.filter((r) => r.date && r.date < t).sort((a, c) => c.date.localeCompare(a.date));
   const hidden = all.filter((r) => hiddenRel.has(r.key));
-  const tabs = { 予定: upcoming, ほしい: upcoming.filter((r) => isWatched(r.game)), 発売済み: past, 非表示: hidden };
+  const tabs = { 予定: upcoming, 発売済み: past, 非表示: hidden };
   const list = tabs[st.tab] || [];
   const el = boxShell(b, TYPES.calendar.title, upcoming.length);
   const chips = document.createElement("div");
@@ -445,7 +445,7 @@ function calendarBox(b) {
       <a class="rt" href="${esc(l.url)}" target="_blank" rel="noopener"><div class="t">${esc(r.game)}${typ}</div><div class="s">${daysLeft(r) ? daysLeft(r) + " ・ " : ""}${esc(srcs)}${r.price ? " ・ " + esc(r.price) : ""}</div></a>
       <div class="acts">${st.tab === "非表示"
         ? `<button data-a="show" title="表示に戻す">↩︎</button>`
-        : `${bggBtn(r.game)}<button data-a="star" class="wishb${starred ? " on" : ""}" title="${starred ? "ほしいものから外す" : "ほしいもの（購入検討）に入れて、新しい情報をプッシュ通知"}">${starred ? "ほしい✓" : "＋ほしい"}</button><button data-a="hide" title="興味なし">✕</button>`}</div>`;
+        : `<div class="vb">${bggBtn(r.game)}<button data-a="star" class="wishb${starred ? " on" : ""}" title="${starred ? "ほしいものから外す" : "ほしいもの（購入検討）に入れて、新しい情報をプッシュ通知"}">${starred ? "ほしい✓" : "＋ほしい"}</button></div><button data-a="hide" class="xc" title="興味なし">✕</button>`}</div>`;
     row.querySelectorAll("[data-a]").forEach((btn) => btn.onclick = () => {
       const a = btn.dataset.a;
       if (a === "star") {
@@ -506,7 +506,7 @@ function shopBox(b) {
       <a class="rt" data-u="${esc(i.url)}" href="${esc(i.url)}" target="_blank" rel="noopener"><div class="t">${esc(i.title)}</div><div class="s wrap">${esc(i.source)}${i.price ? " ・ " + esc(i.price) : ""}<span class="tag st-${i.status}">${STATUS[i.status] || ""}</span>${i.restock ? `<span class="tag new">再入荷</span>` : ""}${when ? " ・ " + when : ""}</div></a>
       <div class="acts">${st.f === "非表示"
         ? `<button data-a="show" title="表示に戻す">↩︎</button>`
-        : `${bggBtn(gameName(i.title))}<button data-a="star" class="wishb${starred ? " on" : ""}" title="${starred ? "ほしいものから外す" : "ほしいもの（購入検討）に入れて、新しい情報をプッシュ通知"}">${starred ? "ほしい✓" : "＋ほしい"}</button><button data-a="hide" title="興味なし">✕</button>`}</div>`;
+        : `<div class="vb">${bggBtn(gameName(i.title))}<button data-a="star" class="wishb${starred ? " on" : ""}" title="${starred ? "ほしいものから外す" : "ほしいもの（購入検討）に入れて、新しい情報をプッシュ通知"}">${starred ? "ほしい✓" : "＋ほしい"}</button></div><button data-a="hide" class="xc" title="興味なし">✕</button>`}</div>`;
     row.querySelectorAll("[data-a]").forEach((btn) => btn.onclick = () => {
       const a = btn.dataset.a, name = gameName(i.title);
       if (a === "star") {
@@ -577,7 +577,7 @@ function watchBox(b) {
     const wimg = (r.w.thumb && hq(r.w.thumb)) || art(r.w.q) || [...r.items, ...r.rels].map((x) => x.image).find(Boolean);
     row.innerHTML = `<div class="row"><div class="thumb" ${wimg ? `style="background-image:url('${esc(wimg)}')"` : ""}>${wimg ? "" : "⭐"}</div>
       <div class="rt"><div class="t">${esc(r.w.q)}${notified(r.w) ? `<span class="bell" title="新しい情報をプッシュ通知">🔔</span>` : ""}${fresh ? `<span class="tag new">新着 ${fresh}</span>` : ""}</div><div class="s wrap">${bits.join(" ・ ")}</div></div>
-      ${r.w.bgg ? `<a class="bggl" href="${esc(r.w.bgg)}" target="_blank" rel="noopener">BGG</a>` : bggBtn(r.w.q)}<button class="incbtn" data-buy title="買った（予約・クラファン支援した）：到着予定として所持ゲームへ移す">買った</button><button class="x" title="削除">✕</button></div>`;
+      <div class="vb">${r.w.bgg ? `<a class="bggl" href="${esc(r.w.bgg)}" target="_blank" rel="noopener">BGG</a>` : bggBtn(r.w.q)}<button class="incbtn" data-buy title="買った（予約・クラファン支援した）：到着予定として所持ゲームへ移す">買った</button></div><button class="x xc" title="削除">✕</button></div>`;
     row.querySelector(".rt").onclick = () => { st.open = st.open === r.w.q ? null : r.w.q; render(); };
     row.querySelector(".x").onclick = () => { if (confirm(`「${r.w.q}」をほしいものから外しますか？`)) { wishRemove(r.idx); render(); } };
     row.querySelector("[data-buy]").onclick = () => {
