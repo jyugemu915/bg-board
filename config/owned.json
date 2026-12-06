@@ -2090,6 +2090,111 @@
    "from": "チャット 12/6",
    "bgg": "https://boardgamegeek.com/boardgame/390340",
    "parent": "チャレンジャーズ！"
+  },
+  {
+   "name": "リバーバレー・ジュエルクラフト",
+   "bgg": "https://boardgamegeek.com/boardgame/468108",
+   "eta": "Kickstarter・2026〜27年",
+   "flags": [
+    "incoming"
+   ],
+   "from": "クラファン 12/6"
+  },
+  {
+   "name": "ルクソール プレミアムビッグボックス",
+   "bgg": "https://boardgamegeek.com/boardgame/439907",
+   "eta": "Kickstarter（Queen Games）",
+   "flags": [
+    "incoming"
+   ],
+   "from": "クラファン 12/6"
+  },
+  {
+   "name": "エクスプローラーズ・オブ・ナヴォリア 拡張：ワールズエッジ",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/471406",
+   "parent": "エクスプローラーズ・オブ・ナヴォリア",
+   "eta": "Kickstarter・2027年",
+   "flags": [
+    "incoming"
+   ],
+   "from": "クラファン 12/6"
+  },
+  {
+   "name": "アイル・オブ・ペンギン",
+   "bgg": "https://boardgamegeek.com/boardgame/471578",
+   "eta": "Kickstarter・2027年",
+   "flags": [
+    "incoming"
+   ],
+   "from": "クラファン 12/6"
+  },
+  {
+   "name": "アークス 拡張：ビヨンド・ザ・リーチ",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/468035",
+   "parent": "アークス",
+   "eta": "Kickstarter・2027年",
+   "flags": [
+    "incoming"
+   ],
+   "from": "クラファン 12/6"
+  },
+  {
+   "name": "ロザリー",
+   "bgg": "https://boardgamegeek.com/boardgame/465670",
+   "maker": "uchibacoya",
+   "eta": "Kickstarter・2027年",
+   "flags": [
+    "incoming"
+   ],
+   "from": "クラファン 12/6"
+  },
+  {
+   "name": "フレイム＆フォージ",
+   "bgg": "https://boardgamegeek.com/boardgame/457742",
+   "eta": "Kickstarter・2026〜27年",
+   "flags": [
+    "incoming"
+   ],
+   "from": "クラファン 12/6"
+  },
+  {
+   "name": "蒸気の時代 デラックス版 拡張マップセット vol.V",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/444517",
+   "parent": "蒸気の時代 デラックス版",
+   "eta": "Kickstarter",
+   "flags": [
+    "incoming"
+   ],
+   "from": "クラファン 12/6"
+  },
+  {
+   "name": "蒸気の時代 デラックス版 拡張マップセット vol.VI",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/445086",
+   "parent": "蒸気の時代 デラックス版",
+   "eta": "Kickstarter",
+   "flags": [
+    "incoming"
+   ],
+   "from": "クラファン 12/6"
+  },
+  {
+   "name": "デッコ 拡張：ピスタチオ",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/478323",
+   "parent": "デッコ",
+   "eta": "Gamefound・2027年（支払い済み）",
+   "flags": [
+    "incoming"
+   ],
+   "from": "クラファン 12/6"
+  },
+  {
+   "name": "ブラス：ピッツバーグ",
+   "bgg": "https://boardgamegeek.com/boardgame/452264",
+   "eta": "Gamefound・2027年",
+   "flags": [
+    "incoming"
+   ],
+   "from": "クラファン 12/6"
   }
  ],
  "remove": [
