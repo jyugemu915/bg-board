@@ -1582,7 +1582,9 @@
   {
    "name": "フィッシェン2",
    "from": "チャット 11/30",
-   "bgg": "https://boardgamegeek.com/boardgame/468799"
+   "bgg": "https://boardgamegeek.com/boardgame/468799",
+   "parent": "フィッシェン1+2 デュアルコレクション",
+   "related": true
   },
   {
    "name": "ディープダイブ",

@@ -657,7 +657,8 @@ function groupGeom(r0, rs, ss = []) {
   return { W: G.W + 2 * p, H: G.H + 2 * p, parts: G.parts.map((q) => ({ ...q, x: q.x + p, y: q.y + p })) };
 }
 function groupTile({ g, kids: kids0, kidHit }) {
-  const kids = [...kids0.filter(isStandalone), ...kids0.filter((k) => !isStandalone(k))], nS = kids0.filter(isStandalone).length;
+  const top = (k) => k.related || isStandalone(k); // 関連作品・独立拡張は本体と同じ大きさで横に
+  const kids = [...kids0.filter(top), ...kids0.filter((k) => !top(k))], nS = kids0.filter(top).length;
   const t = document.createElement("div");
   t.className = "tile tgroup";
   const terms = OS.q.split(/[\s　]+/).map(norm).filter(Boolean);
@@ -741,7 +742,7 @@ function drawSheet() {
   // 所持している拡張
   // 箱の中身（ビッグボックスなどに入っているもの。g.inbox）は「箱の中身」、別の箱は「所持している拡張」
   const all0 = !base ? kids.get(g) || [] : [];
-  for (const [label, mine] of [["箱の中身", all0.filter((x) => x.inbox)], ["所持している拡張", all0.filter((x) => !x.inbox)]]) {
+  for (const [label, mine] of [["関連作品", all0.filter((x) => x.related)], ["箱の中身", all0.filter((x) => x.inbox && !x.related)], ["所持している拡張", all0.filter((x) => !x.inbox && !x.related)]]) {
     if (!mine.length) continue;
     body.insertAdjacentHTML("beforeend", `<div class="lbl">${label}（${mine.length}）</div>`);
     for (const x of mine) {
@@ -853,6 +854,7 @@ function editPanel(g) {
     <label>箱の寸法 cm（BGGの寸法が実物と違うとき。例：11×6.5×3.5。空ならBGG）<input name="dims" value="${esc(g.dims ? g.dims.join("×") : "")}" placeholder="${esc((oinfo(g)?.box || []).join("×"))}" inputmode="decimal"></label>
     <label>箱の大きさ（大中小の表示用）<select name="box"><option value="">自動（${(({ auto, cm }) => boxLabel(auto) + (cm ? `・BGG ${cmText(cm)}` : "・寸法なし"))(boxSize({ ...g, box: "" }))}）</option>${BOXES.map(([k, l]) => `<option value="${k}"${g.box === k ? " selected" : ""}>${l}</option>`).join("")}</select></label>
     <div class="lbl">状態</div><div class="flagck">${FLAGS.map(([k, l, ic]) => `<label><input type="checkbox" name="flag_${k}"${(g.flags || []).includes(k) ? " checked" : ""}>${ic}${l}</label>`).join("")}</div>
+    ${g.parent ? `<label><input type="checkbox" name="related"${g.related ? " checked" : ""}>関連作品（同じシリーズの別のゲーム。混ぜては遊ばない。本体と同じ大きさで並べる）</label>` : ""}
     ${g.parent ? `<label><input type="checkbox" name="inbox"${g.inbox ? " checked" : ""}>箱の中身（ビッグボックスなどの中に入っている。整列には出さない）</label>` : ""}
     ${g.parent ? `<label><input type="checkbox" name="standalone"${isStandalone(g) ? " checked" : ""}>独立拡張（単体でも遊べる。まとまりで本体と同じ大きさ）</label>` : ""}
     <label>メモ（名前の後ろに表示）<input name="includes" value="${esc(g.includes || "")}" placeholder="例：拡張入り・スリーブ済み"></label>
@@ -889,6 +891,7 @@ function editPanel(g) {
       if (v !== (g[k] || "")) { if (v) g[k] = v; else delete g[k]; if (["parent", "includes", "bgg", "bodoge", "maker"].includes(k)) edited.add(k); }
     }
     if (f.box !== (g.box || "")) { if (f.box) g.box = f.box; else delete g.box; }
+    if (g.parent && !!f.related !== !!g.related) { g.related = !!f.related; edited.add("related"); }
     if (g.parent && !!f.inbox !== !!g.inbox) { if (f.inbox) g.inbox = true; else g.inbox = false; edited.add("inbox"); }
     if (g.parent && !!f.standalone !== isStandalone(g)) { g.standalone = !!f.standalone; edited.add("standalone"); }
     { const d = String(f.dims || "").split(/[×xX*＊,\s]+/).map((x) => parseFloat(x.replace(/[^\d.]/g, ""))).filter((x) => x > 0); if (d.length >= 2) { g.dims = d.slice(0, 3); edited.add("dims"); } else if (g.dims && !f.dims) { delete g.dims; edited.add("dims"); } }
