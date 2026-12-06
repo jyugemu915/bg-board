@@ -60509,6 +60509,88 @@
    "maker": "GameHead",
    "at": "2026-11-30T02:42:27.186Z"
   },
+  "439907": {
+   "v": 5,
+   "id": "439907",
+   "type": "boardgame",
+   "best": "",
+   "rec": "",
+   "minTime": 45,
+   "maxTime": 45,
+   "age": 8,
+   "rating": 8.75,
+   "weight": null,
+   "rank": null,
+   "mechanics": [
+    "Dice Rolling",
+    "Hand Management",
+    "Modular Board",
+    "Race",
+    "Roll / Spin and Move",
+    "Set Collection",
+    "Track Movement"
+   ],
+   "categories": [
+    "Adventure",
+    "Ancient",
+    "Exploration"
+   ],
+   "designers": [
+    "Rüdiger Dorn"
+   ],
+   "artists": [
+    "Dennis Lohausen"
+   ],
+   "publishers": [
+    "Queen Games"
+   ],
+   "families": [
+    "Ancient: Egypt",
+    "Cities: Luxor (Egypt)",
+    "Components: Wooden pieces & boards",
+    "Country: Egypt",
+    "Game: Luxor",
+    "Occupation: Adventurer / Explorer",
+    "Theme: Archaeology / Paleontology",
+    "Theme: Temple"
+   ],
+   "desc": "On the hunt for fame and priceless treasures, groups of adventurers explore the legendary temple at Luxor. Their ultimate goal is the tomb of the pharaoh, but many treasures can be found as they search?\n\nAs the parties explore, the challenge unfolds: The player who manages to quickly get their team of adventurers to the tomb, while salvaging as many treasures as possible, will be the winner.\n\nLuxor offers variable game play – the path that leads to the tomb is different for every game, and can even change during play!\n\nA fast-paced family game with an innovative movement mechanism and an ever-changing game board.\n\nIncludes:\nLuxor\nLuxor: The Mummy's Curse\nLuxor: Queenie 1 – Swarm of Scarabs\nLuxor: Queenie 2 – The Snake God's Boon\nLuxor: Queenie 3 – Secret Missions\nLuxor: Queenie 4 – The Treasure Chamber\nLuxor: Exclusive Queenie (Queenie 5)\nLuxor: The Gift of Luxor (Queenie 6)\nNew Surprise Queenie\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [],
+   "en": "Luxor: Premium Big Box",
+   "ja": "",
+   "minp": 2,
+   "maxp": 5,
+   "time": 45,
+   "year": 2026,
+   "thumb": "https://cf.geekdo-images.com/kJ4c6stBbQE9KEdMGjtflg__small/img/TixoxaAXHLP0Ray3NiNTFO6SGAE=/fit-in/200x150/filters:strip_icc()/pic9418828.jpg",
+   "image": "https://cf.geekdo-images.com/kJ4c6stBbQE9KEdMGjtflg__original/img/opIue1GUFXexFUB9IL0ZHfxYsms=/0x0/filters:format(jpeg)/pic9418828.jpg",
+   "box": [
+    30,
+    30,
+    10
+   ],
+   "versions": [
+    {
+     "id": "747699",
+     "name": "Multilingual edition",
+     "year": 2026,
+     "lang": "English・French・German",
+     "thumb": "https://cf.geekdo-images.com/kJ4c6stBbQE9KEdMGjtflg__small/img/TixoxaAXHLP0Ray3NiNTFO6SGAE=/fit-in/200x150/filters:strip_icc()/pic9418828.jpg",
+     "image": "https://cf.geekdo-images.com/kJ4c6stBbQE9KEdMGjtflg__original/img/opIue1GUFXexFUB9IL0ZHfxYsms=/0x0/filters:format(jpeg)/pic9418828.jpg",
+     "size": [
+      30,
+      30,
+      10
+     ],
+     "pub": [
+      "Queen Games"
+     ]
+    }
+   ],
+   "maker": "Queen Games",
+   "at": "2026-12-06T13:50:52.224Z"
+  },
   "443601": {
    "v": 5,
    "id": "443601",
@@ -60888,6 +60970,191 @@
    ],
    "maker": "Oink Games",
    "at": "2026-11-30T02:43:42.248Z"
+  },
+  "444517": {
+   "v": 5,
+   "id": "444517",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": null,
+   "maxTime": 120,
+   "age": 14,
+   "rating": 6.88,
+   "weight": null,
+   "rank": null,
+   "mechanics": [
+    "Auction / Bidding",
+    "Catch the Leader",
+    "Connections",
+    "Dice Rolling",
+    "Hexagon Grid",
+    "Loans",
+    "Network and Route Building",
+    "Pick-up and Deliver",
+    "Player Elimination",
+    "Selection Order Bid",
+    "Solo / Solitaire Game",
+    "Tile Placement",
+    "Turn Order: Auction",
+    "Victory Points as a Resource"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Economic",
+    "Trains",
+    "Transportation"
+   ],
+   "designers": [
+    "John Bohrer",
+    "Vital Lacerda",
+    "Pierre Paquet",
+    "Dylan D. Phillips",
+    "Martin Sasseville",
+    "Alban Viard",
+    "Michael Webb"
+   ],
+   "artists": [
+    "Ian O'Toole"
+   ],
+   "publishers": [
+    "Eagle-Gryphon Games"
+   ],
+   "families": [
+    "Cities: Atlantic City (New Jersey, USA)",
+    "Cities: Montréal (Quebec, Canada)",
+    "Cities: Washington (D.C., USA)",
+    "Country: Austria",
+    "Country: Greece",
+    "Country: Portugal",
+    "Country: Spain",
+    "Game: Age of Steam",
+    "Space: Earth's Moon"
+   ],
+   "desc": "Seven additional expansion maps for Age of Steam Deluxe.\n\nExpansion Volume V includes:\n\n     Portugal: Madeira & Açores\n     Spain & Portugal\n     Moon with Satellite\n     Greece\n     Montréal Métro\n     Austria\n     D.C. Metro\n\nThe Expansion Volume include updated versions of classic Age of Steam maps adapted to the new Deluxe art style. These maps cover a wide range of play counts and styles - each with its own unique twists and gameplay. The Expansion Volumes also includes a storage box to store the maps.\n\n--information from publisher",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "4098",
+     "name": "Age of Steam"
+    }
+   ],
+   "en": "Age of Steam Deluxe: Expansion Volume V",
+   "ja": "",
+   "minp": 1,
+   "maxp": 6,
+   "time": 120,
+   "year": 2026,
+   "thumb": "https://cf.geekdo-images.com/9grR3Le1F3dJeZqSQX5C0Q__small/img/ZFR3mtFe_vtI0FJuaT7gvYmjWQU=/fit-in/200x150/filters:strip_icc()/pic8835953.jpg",
+   "image": "https://cf.geekdo-images.com/9grR3Le1F3dJeZqSQX5C0Q__original/img/bZ5gNV-JXMJtKUdSiCVALko9c6g=/0x0/filters:format(jpeg)/pic8835953.jpg",
+   "box": null,
+   "versions": [
+    {
+     "id": "755799",
+     "name": "English edition",
+     "year": 2026,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/9grR3Le1F3dJeZqSQX5C0Q__small/img/ZFR3mtFe_vtI0FJuaT7gvYmjWQU=/fit-in/200x150/filters:strip_icc()/pic8835953.jpg",
+     "image": "https://cf.geekdo-images.com/9grR3Le1F3dJeZqSQX5C0Q__original/img/bZ5gNV-JXMJtKUdSiCVALko9c6g=/0x0/filters:format(jpeg)/pic8835953.jpg",
+     "size": null,
+     "pub": [
+      "Eagle-Gryphon Games"
+     ]
+    }
+   ],
+   "maker": "Eagle-Gryphon Games",
+   "at": "2026-12-06T13:51:08.290Z"
+  },
+  "445086": {
+   "v": 5,
+   "id": "445086",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": null,
+   "maxTime": 120,
+   "age": 14,
+   "rating": 7.6,
+   "weight": null,
+   "rank": null,
+   "mechanics": [
+    "Auction / Bidding",
+    "Catch the Leader",
+    "Connections",
+    "Dice Rolling",
+    "Hexagon Grid",
+    "Loans",
+    "Network and Route Building",
+    "Pick-up and Deliver",
+    "Player Elimination",
+    "Selection Order Bid",
+    "Solo / Solitaire Game",
+    "Tile Placement",
+    "Turn Order: Auction",
+    "Victory Points as a Resource"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Economic",
+    "Trains",
+    "Transportation"
+   ],
+   "designers": [
+    "Ted Alspach",
+    "Tim Alvarez",
+    "John Bohrer",
+    "Clef Haworth",
+    "Randal Lloyd",
+    "Hiromi Oikawa"
+   ],
+   "artists": [
+    "Ian O'Toole"
+   ],
+   "publishers": [
+    "Eagle-Gryphon Games"
+   ],
+   "families": [
+    "Cities: Atlantic City (New Jersey, USA)",
+    "Cities: Warsaw (Poland)",
+    "Country: Belgium",
+    "Country: Ireland",
+    "Game: Age of Steam",
+    "Islands: Sicily (Italy)",
+    "States: Pennsylvania"
+   ],
+   "desc": "Seven additional expansion maps for Age of Steam Deluxe.\n\nExpansion Volume VI includes:\n\n     Ireland\n     Sicily\n     Belgium\n     Warsaw\n     Roundhouse - a rethemed version of Steampunk\n     1830's Pennsylvania\n     Atlantic City\n\nThe Expansion Volume includes updated versions of classic Age of Steam maps adapted to the new Deluxe art style. These maps cover a wide range of play counts and styles - each with its own unique twists and gameplay. The Expansion Volumes also includes a storage box to store the maps.\n\n--information from publisher",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "4098",
+     "name": "Age of Steam"
+    }
+   ],
+   "en": "Age of Steam Deluxe: Expansion Volume VI",
+   "ja": "",
+   "minp": 1,
+   "maxp": 6,
+   "time": 120,
+   "year": 2026,
+   "thumb": "https://cf.geekdo-images.com/X21Ti2O8g__2AZFlWeI7Sw__small/img/BX58MEBoGtPc1IYDqGxkFQ2RLsY=/fit-in/200x150/filters:strip_icc()/pic8851118.jpg",
+   "image": "https://cf.geekdo-images.com/X21Ti2O8g__2AZFlWeI7Sw__original/img/LUgED0tVLyVGD13bqYQdCDxP1Tg=/0x0/filters:format(jpeg)/pic8851118.jpg",
+   "box": null,
+   "versions": [
+    {
+     "id": "756797",
+     "name": "English edition",
+     "year": 2026,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/X21Ti2O8g__2AZFlWeI7Sw__small/img/BX58MEBoGtPc1IYDqGxkFQ2RLsY=/fit-in/200x150/filters:strip_icc()/pic8851118.jpg",
+     "image": "https://cf.geekdo-images.com/X21Ti2O8g__2AZFlWeI7Sw__original/img/LUgED0tVLyVGD13bqYQdCDxP1Tg=/0x0/filters:format(jpeg)/pic8851118.jpg",
+     "size": null,
+     "pub": [
+      "Eagle-Gryphon Games"
+     ]
+    }
+   ],
+   "maker": "Eagle-Gryphon Games",
+   "at": "2026-12-06T13:51:11.074Z"
   },
   "446476": {
    "v": 5,
@@ -61549,6 +61816,157 @@
    ],
    "maker": "Alley Cat Games",
    "at": "2026-11-30T02:39:37.321Z"
+  },
+  "452264": {
+   "v": 5,
+   "id": "452264",
+   "type": "boardgame",
+   "best": "4",
+   "rec": "1〜4",
+   "minTime": 120,
+   "maxTime": 120,
+   "age": 14,
+   "rating": 7.55,
+   "weight": 3.75,
+   "rank": 4929,
+   "mechanics": [
+    "Chaining",
+    "Hand Management",
+    "Income",
+    "Loans",
+    "Market",
+    "Multi-Use Cards",
+    "Network and Route Building",
+    "Ownership",
+    "Tech Trees / Tech Tracks",
+    "Tile Placement",
+    "Turn Order: Stat-Based",
+    "Variable Set-up"
+   ],
+   "categories": [
+    "Economic",
+    "Industry / Manufacturing",
+    "Trains"
+   ],
+   "designers": [
+    "Gavan Brown",
+    "Martin Wallace"
+   ],
+   "artists": [
+    "Lina Cossette",
+    "David Forest",
+    "Damien Mammoliti",
+    "Mr. Cuddington",
+    "James Van Niekerk"
+   ],
+   "publishers": [
+    "Roxley",
+    "CrowD Games",
+    "Gémklub",
+    "Ghenos Games",
+    "White Goblin Games"
+   ],
+   "families": [
+    "Cities: Pittsburgh (Pennsylvania, USA)",
+    "Components: PVC Cards",
+    "Game: Brass"
+   ],
+   "desc": "From Roxley and Gavan Brown, co-designer of Brass: Birmingham, comes Brass: Pittsburgh, which allows you to re-experience the explosive late 19th-century industrial boom of America's Gilded Age in its northeastern \"Steel Belt\" region (1865-1913). Players take on the role of a ruthless industrial titan in the age of Cornelius Vanderbilt, Andrew Carnegie, John D. Rockefeller, and Henry Frick as they build sprawling networks of railways, pipelines, steel mills, oil refineries, and more.\n Built on Martin Wallace's acclaimed Brass system, this standalone game introduces innovative new mechanisms and content, while maintaining the overall structure and strategic depth for which Brass has become known.",
+   "expansions": [],
+   "bases": [],
+   "en": "Brass: Pittsburgh",
+   "ja": "",
+   "minp": 1,
+   "maxp": 4,
+   "time": 120,
+   "year": 2027,
+   "thumb": "https://cf.geekdo-images.com/cIlF4DxfLAtLUr6ZE-AYKA__small/img/B0r1VVhClhpwxoK_jtSL8u7nlhY=/fit-in/200x150/filters:strip_icc()/pic9503415.png",
+   "image": "https://cf.geekdo-images.com/cIlF4DxfLAtLUr6ZE-AYKA__original/img/i_j6c1ZAh1zb2cGs4Y2vbR7hviw=/0x0/filters:format(png)/pic9503415.png",
+   "box": [
+    29.8,
+    29.8,
+    7
+   ],
+   "versions": [
+    {
+     "id": "801860",
+     "name": "Dutch edition",
+     "year": 2027,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/VBrxRvZ2P2JKfa996LYc0A__small/img/-zi9hmfzd9EpVMQ1TrpsEH_sXGQ=/fit-in/200x150/filters:strip_icc()/pic9044742.jpg",
+     "image": "https://cf.geekdo-images.com/VBrxRvZ2P2JKfa996LYc0A__original/img/KXiJMU15h950L1-IaG34QOwrmmE=/0x0/filters:format(jpeg)/pic9044742.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "White Goblin Games"
+     ]
+    },
+    {
+     "id": "797126",
+     "name": "English Collector's \"Oil Man\" edition",
+     "year": 2027,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/WEchEY0k07nJ36jZpdgHww__small/img/rdq9F6fSCHHVn4Yh9IKfm3JO0DA=/fit-in/200x150/filters:strip_icc()/pic9490233.jpg",
+     "image": "https://cf.geekdo-images.com/WEchEY0k07nJ36jZpdgHww__original/img/qofgtWMJ4-kz4koBejK47j031Tg=/0x0/filters:format(jpeg)/pic9490233.jpg",
+     "size": [
+      29.8,
+      29.8,
+      7
+     ],
+     "pub": [
+      "Roxley"
+     ]
+    },
+    {
+     "id": "797125",
+     "name": "English Collector's \"Train\" edition",
+     "year": 2027,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/Gc5G1qIalFAOjuT6OAT9bg__small/img/WZUXDHCps_dbc9jOVUNIb03PDTM=/fit-in/200x150/filters:strip_icc()/pic9490234.jpg",
+     "image": "https://cf.geekdo-images.com/Gc5G1qIalFAOjuT6OAT9bg__original/img/E8FdRDBzOxD3QuYRgotoD8b9tN8=/0x0/filters:format(jpeg)/pic9490234.jpg",
+     "size": [
+      29.8,
+      29.8,
+      7
+     ],
+     "pub": [
+      "Roxley"
+     ]
+    },
+    {
+     "id": "769502",
+     "name": "English Essentials edition",
+     "year": 2027,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/cIlF4DxfLAtLUr6ZE-AYKA__small/img/B0r1VVhClhpwxoK_jtSL8u7nlhY=/fit-in/200x150/filters:strip_icc()/pic9503415.png",
+     "image": "https://cf.geekdo-images.com/cIlF4DxfLAtLUr6ZE-AYKA__original/img/i_j6c1ZAh1zb2cGs4Y2vbR7hviw=/0x0/filters:format(png)/pic9503415.png",
+     "size": [
+      29.8,
+      29.8,
+      5.1
+     ],
+     "pub": [
+      "Roxley"
+     ]
+    },
+    {
+     "id": "795512",
+     "name": "Hungarian edition",
+     "year": 2027,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/RD-nQZ7YqjDPv6zCPG_ZjA__small/img/z0p0MpeOYjD6Jtwd2VdLJwgvcXM=/fit-in/200x150/filters:strip_icc()/pic9044744.png",
+     "image": "https://cf.geekdo-images.com/RD-nQZ7YqjDPv6zCPG_ZjA__original/img/sKgjQxsbbSgE1WaGZ87nrcMvSzs=/0x0/filters:format(png)/pic9044744.png",
+     "size": null,
+     "pub": [
+      "Gémklub"
+     ]
+    }
+   ],
+   "maker": "White Goblin Games",
+   "at": "2026-12-06T13:51:16.313Z"
   },
   "453526": {
    "v": 5,
@@ -62369,6 +62787,92 @@
    "maker": "Marmot Card Games",
    "at": "2026-11-30T02:47:34.520Z"
   },
+  "457742": {
+   "v": 5,
+   "id": "457742",
+   "type": "boardgame",
+   "best": "2",
+   "rec": "1〜2",
+   "minTime": 45,
+   "maxTime": 60,
+   "age": 14,
+   "rating": 8.24,
+   "weight": 2.4,
+   "rank": 14114,
+   "mechanics": [
+    "Cooperative Game",
+    "Deck, Bag, and Pool Building",
+    "Push Your Luck",
+    "Scenario / Mission / Campaign Game",
+    "Solo / Solitaire Game",
+    "Tech Trees / Tech Tracks",
+    "Variable Player Powers",
+    "Variable Set-up",
+    "Worker Placement",
+    "Worker Placement, Different Worker Types"
+   ],
+   "categories": [
+    "Fantasy",
+    "Medieval"
+   ],
+   "designers": [
+    "Luís Brueh"
+   ],
+   "artists": [
+    "Luís Brueh"
+   ],
+   "publishers": [
+    "Brueh Games Inc.",
+    "Vesuvius Media"
+   ],
+   "families": [
+    "Creatures: Dragons",
+    "Creatures: Dwarves & Gnomes",
+    "Series: Dwar7s"
+   ],
+   "desc": "Flame & Forge is a new and completely standalone game from 1 to 4 players. It's a Worker placement, deck-building, push-your-luck full of interesting choices and really fun meeples! This time we will be dwarfs exploring the ruins of their city to collectresources, forge powerful weapons and challenge monsters — and maybe convince them to join your side of the fight against the mighty dragon!\n\nThe game is scenario driven and each of the scenarios will bring you different challenges and unlock new ways to interact with this world.\n\nHow it is played:\n\nIn your turn pick one of your dwarf meeples from your campfire and place them on the outskirt city tiles in the first spot to the left of the chosen tile and take ALL visible actions in this tile AND take damage to remove fire tokens, if another player places their dwarf in the same tile they may perform less actions than you. In your next turn, your options will be reduced: the next tile must be up by one line closer to the dragon's castle and adjacent to the tile your previously placed your dwarf. Once all of your dwarfs are out you retrieve them all and start from the bottom again.\n\nPossible actions a tile can have (usually around 2-3 actions):\n\n     Get a Gem\n     Spend Gems to forge a weapon card\n     Spend Gems to advance in the knowledge track\n     Perform a ranged attack\n     Fight a monsters on the same tile\n     Grant a success hit on a attack\n     Retire a card from your deck\n     Heal 1 damage\n\nIn the knowledge track…",
+   "expansions": [
+    {
+     "id": "463522",
+     "name": "Flame & Forge: Unlikely Allies"
+    }
+   ],
+   "bases": [],
+   "en": "Flame & Forge",
+   "ja": "",
+   "minp": 1,
+   "maxp": 4,
+   "time": 60,
+   "year": 2026,
+   "thumb": "https://cf.geekdo-images.com/0Hz2ToY7DQtBWrd1Hznhqw__small/img/2e2sdaOvc5a99fmYDgoh_FOXcm0=/fit-in/200x150/filters:strip_icc()/pic9219125.png",
+   "image": "https://cf.geekdo-images.com/0Hz2ToY7DQtBWrd1Hznhqw__original/img/omFR7kaDkvDYXyGtX6w0TlKeVno=/0x0/filters:format(png)/pic9219125.png",
+   "box": [
+    28,
+    28,
+    10
+   ],
+   "versions": [
+    {
+     "id": "779400",
+     "name": "English edition",
+     "year": 2026,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/0Hz2ToY7DQtBWrd1Hznhqw__small/img/2e2sdaOvc5a99fmYDgoh_FOXcm0=/fit-in/200x150/filters:strip_icc()/pic9219125.png",
+     "image": "https://cf.geekdo-images.com/0Hz2ToY7DQtBWrd1Hznhqw__original/img/omFR7kaDkvDYXyGtX6w0TlKeVno=/0x0/filters:format(png)/pic9219125.png",
+     "size": [
+      28,
+      28,
+      10
+     ],
+     "pub": [
+      "Brueh Games Inc.",
+      "Vesuvius Media"
+     ]
+    }
+   ],
+   "maker": "Brueh Games Inc.",
+   "at": "2026-12-06T13:51:05.658Z"
+  },
   "459138": {
    "v": 5,
    "id": "459138",
@@ -62893,6 +63397,229 @@
    "maker": "Hobby Japan",
    "at": "2026-11-30T02:46:21.527Z"
   },
+  "465670": {
+   "v": 5,
+   "id": "465670",
+   "type": "boardgame",
+   "best": "2",
+   "rec": "2〜3",
+   "minTime": 120,
+   "maxTime": 180,
+   "age": 14,
+   "rating": 8.12,
+   "weight": 3,
+   "rank": 18509,
+   "mechanics": [
+    "Action Drafting",
+    "Automatic Resource Growth",
+    "Contracts",
+    "End Game Bonuses",
+    "Income",
+    "Loans",
+    "Market",
+    "Pattern Building",
+    "Set Collection",
+    "Simultaneous Action Selection",
+    "Variable Player Powers",
+    "Worker Placement"
+   ],
+   "categories": [
+    "Economic",
+    "Farming",
+    "Industry / Manufacturing",
+    "Science Fiction"
+   ],
+   "designers": [
+    "Totsuca Chuo",
+    "Higabito (ヒガビト)"
+   ],
+   "artists": [
+    "Brownie120"
+   ],
+   "publishers": [
+    "uchibacoya",
+    "Yellowstar Games"
+   ],
+   "families": [
+    "Theme: Flowers",
+    "Theme: Gardening",
+    "Theme: Robots"
+   ],
+   "desc": "In Rosalie, players are aspiring rose breeders competing to build the most magnificent rose garden and earn renown as the finest nursery grower in town.\n\nEach player begins with a small plot of land and a dream. Over the course of the game, players plant roses, crossbreed new varieties, cultivate their soil, and adorn their gardens with fountains and windmills. New and exotic roses are temperamental — neglect their care, and they will wither. To help tend the garden, players can recruit caretaker robots, powering them with electricity to keep their precious roses alive and thriving.\n\nWorkers are at the heart of the operation. When their hands are free, players direct them to carry out essential tasks: planting, breeding, tilling, and decorating. Every decision shapes the garden, gradually transforming a modest patch of earth into a source of pride.\n\nMoney is always available — the town is generous with its loans, and players can borrow freely whenever funds run short. But beware: at the end of each year, interest quietly accumulates. Debt begets debt, and what once felt like a lifeline can become a chain that strangles your ambitions. Managing finances wisely is just as important as cultivating beautiful roses.\n\nBalance your budget, breed striking new varieties, and build the most captivating rose garden to claim victory.\n\n—description from the publisher",
+   "expansions": [
+    {
+     "id": "475384",
+     "name": "Rosalie: New Bloom Expansion"
+    }
+   ],
+   "bases": [],
+   "en": "Rosalie",
+   "ja": "",
+   "minp": 1,
+   "maxp": 4,
+   "time": 180,
+   "year": 2027,
+   "thumb": "https://cf.geekdo-images.com/fniGG1iJgOdtIg0f_7sXSw__small/img/b7VsxDFt_WSKhle-ZJE0wvJEf00=/fit-in/200x150/filters:strip_icc()/pic9438455.png",
+   "image": "https://cf.geekdo-images.com/fniGG1iJgOdtIg0f_7sXSw__original/img/OlwaPl6PfU2VvY4BVoEjRIuLzTE=/0x0/filters:format(png)/pic9438455.png",
+   "box": [
+    40,
+    28,
+    8
+   ],
+   "versions": [
+    {
+     "id": "792623",
+     "name": "English/Japanese edition",
+     "year": 2027,
+     "lang": "English・Japanese",
+     "thumb": "https://cf.geekdo-images.com/fniGG1iJgOdtIg0f_7sXSw__small/img/b7VsxDFt_WSKhle-ZJE0wvJEf00=/fit-in/200x150/filters:strip_icc()/pic9438455.png",
+     "image": "https://cf.geekdo-images.com/fniGG1iJgOdtIg0f_7sXSw__original/img/OlwaPl6PfU2VvY4BVoEjRIuLzTE=/0x0/filters:format(png)/pic9438455.png",
+     "size": [
+      40,
+      28,
+      8
+     ],
+     "pub": [
+      "uchibacoya"
+     ]
+    }
+   ],
+   "maker": "uchibacoya",
+   "at": "2026-12-06T13:51:03.067Z"
+  },
+  "468035": {
+   "v": 5,
+   "id": "468035",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": null,
+   "maxTime": null,
+   "age": null,
+   "rating": 9.3,
+   "weight": null,
+   "rank": null,
+   "mechanics": [],
+   "categories": [
+    "Expansion for Base-game"
+   ],
+   "designers": [],
+   "artists": [],
+   "publishers": [
+    "Buried Giant Studios"
+   ],
+   "families": [
+    "Game: Arcs"
+   ],
+   "desc": "Beyond the Reach introduces strangers from beyond normal space and time. Gather your forces for a full-scale invasion with the Invader, or slip into broken worlds to search for lost artifacts as the Scavenger. Some Fates will also use a new mechanism: the secret agenda. These agendas will determine how their Fate develops. Is the stranger from another world the true Successor, as they claim, or are they just a Pretender looking to take advantage of chaos in the Reach?\n\nYou must own the Blighted Reach Expansion to use this.\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "359871",
+     "name": "Arcs"
+    },
+    {
+     "id": "363757",
+     "name": "Arcs: The Blighted Reach Expansion"
+    }
+   ],
+   "en": "Arcs: Beyond the Reach Campaign Expansion",
+   "ja": "",
+   "minp": 2,
+   "maxp": 4,
+   "time": null,
+   "year": 2027,
+   "thumb": "https://cf.geekdo-images.com/5xtswVJ-UW1r00hsYYZHLw__small/img/AU-Kb0NoCZGWhmmskaSNR_kXzTc=/fit-in/200x150/filters:strip_icc()/pic9542602.png",
+   "image": "https://cf.geekdo-images.com/5xtswVJ-UW1r00hsYYZHLw__original/img/Rm1hWarQfl0lE5M7xCLZmqVz_2Y=/0x0/filters:format(png)/pic9542602.png",
+   "box": null,
+   "versions": [],
+   "maker": "Buried Giant Studios",
+   "at": "2026-12-06T13:51:00.259Z"
+  },
+  "468108": {
+   "v": 5,
+   "id": "468108",
+   "type": "boardgame",
+   "best": "1〜4",
+   "rec": "1〜5",
+   "minTime": 60,
+   "maxTime": 60,
+   "age": 10,
+   "rating": 7.29,
+   "weight": 1.5,
+   "rank": null,
+   "mechanics": [
+    "Dice Rolling",
+    "End Game Bonuses",
+    "Pattern Building",
+    "Random Production",
+    "Set Collection"
+   ],
+   "categories": [
+    "Animals",
+    "Industry / Manufacturing"
+   ],
+   "designers": [
+    "Adam Hill",
+    "Ben Pinchback",
+    "Matt Riddle"
+   ],
+   "artists": [
+    "Andrew Bosley"
+   ],
+   "publishers": [
+    "Allplay"
+   ],
+   "families": [
+    "Animals: Badgers",
+    "Animals: Gophers",
+    "Animals: Meerkat",
+    "Animals: Moles",
+    "Theme: Jewelry",
+    "Theme: Mining"
+   ],
+   "desc": "Return to the cozy town of River Valley! But this time, dig a little deeper. Glass is so last year.\n\nNow, it's all about the rare, radiant gemstones under our idyllic little town of River Valley. Miners, craftspeople, and artisans of all kinds have converged to make and sell the most beautiful jewelry in the land.\n\nOn your turn, roll dice to gather gems. Use your unique movement rules and player powers to explore the mine. Carefully lay tiles to improve your potential spoils. Finally, use your gems to craft exquisite jewelry to build a powerful scoring engine!\n\nWhile River Valley Jewelcraft is a return to the setting and soul of River Valley Glassworks, it's a completely brand new game with completely unique gameplay and components.\n\n—description from the publisher",
+   "expansions": [
+    {
+     "id": "469935",
+     "name": "River Valley Jewelcraft: Mastercrafts and Other Fineries"
+    }
+   ],
+   "bases": [],
+   "en": "River Valley Jewelcraft",
+   "ja": "",
+   "minp": 1,
+   "maxp": 5,
+   "time": 60,
+   "year": 2026,
+   "thumb": "https://cf.geekdo-images.com/zLYF9i0S5dim8GVg2sASOA__small/img/Uaa29WN-H6efDxxQzUMTMkznXAg=/fit-in/200x150/filters:strip_icc()/pic9517763.jpg",
+   "image": "https://cf.geekdo-images.com/zLYF9i0S5dim8GVg2sASOA__original/img/SO36bKPCRCZc0mHjqHzBRT0YNbo=/0x0/filters:format(jpeg)/pic9517763.jpg",
+   "box": [
+    27.4,
+    17.3,
+    7
+   ],
+   "versions": [
+    {
+     "id": "796991",
+     "name": "English edition",
+     "year": 2027,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/B_LUxg913zucCevXKzQOYQ__small/img/ys_WtSSxgG0-fjMuVrN_klMEDFM=/fit-in/200x150/filters:strip_icc()/pic9517764.png",
+     "image": "https://cf.geekdo-images.com/B_LUxg913zucCevXKzQOYQ__original/img/Rr0eBmraSBqVs44azurx-ORh0e4=/0x0/filters:format(png)/pic9517764.png",
+     "size": [
+      27.4,
+      17.3,
+      7
+     ],
+     "pub": [
+      "Allplay"
+     ]
+    }
+   ],
+   "maker": "Allplay",
+   "at": "2026-12-06T13:50:49.483Z"
+  },
   "468799": {
    "v": 5,
    "id": "468799",
@@ -63056,6 +63783,246 @@
    "maker": "Boardgame shop Asobiba",
    "at": "2026-11-30T02:45:29.397Z"
   },
+  "471406": {
+   "v": 5,
+   "id": "471406",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": 40,
+   "maxTime": 80,
+   "age": 12,
+   "rating": 9,
+   "weight": null,
+   "rank": null,
+   "mechanics": [
+    "Action Drafting",
+    "Solo / Solitaire Game",
+    "Track Movement",
+    "Variable Player Powers",
+    "Variable Set-up",
+    "Worker Placement, Different Worker Types"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Exploration",
+    "Fantasy"
+   ],
+   "designers": [
+    "Zheng Kong"
+   ],
+   "artists": [
+    "Meng Chunlin"
+   ],
+   "publishers": [
+    "Dranda Games"
+   ],
+   "families": [],
+   "desc": "There have always been tales of dragons at the edge of the world. \"Here be dragons\", the old maps said. But no one took them seriously. How wrong you were! Since the rise of the new continents, dragons have been appearing over the horizon, and of course, you set forth to investigate!\n\nIn Explorers of Navoria: World's Edge, the dragons are in trouble, as their lands crumble off the edge of the world. Now, you need to help save the dragons and their eggs before it's too late!\n\nIntroducing, new asymmetric player boards, asymmetric personal tracks, a new resource type, a new board location, additional cards, a new solo campaign, and more!\n\n—description from the designer",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "371932",
+     "name": "Explorers of Navoria"
+    }
+   ],
+   "en": "Explorers of Navoria: World's Edge",
+   "ja": "",
+   "minp": 1,
+   "maxp": 5,
+   "time": 80,
+   "year": 2027,
+   "thumb": "https://cf.geekdo-images.com/_w5JYoAegWYovXN571WcfQ__small/img/PvWzs00qOZ3vtZc6aF2D4y_OjZU=/fit-in/200x150/filters:strip_icc()/pic9605658.jpg",
+   "image": "https://cf.geekdo-images.com/_w5JYoAegWYovXN571WcfQ__original/img/1iglkG_NscFkl185Ib05Sl0gybo=/0x0/filters:format(jpeg)/pic9605658.jpg",
+   "box": [
+    28,
+    22,
+    5
+   ],
+   "versions": [
+    {
+     "id": "802425",
+     "name": "English edition",
+     "year": 2027,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/_w5JYoAegWYovXN571WcfQ__small/img/PvWzs00qOZ3vtZc6aF2D4y_OjZU=/fit-in/200x150/filters:strip_icc()/pic9605658.jpg",
+     "image": "https://cf.geekdo-images.com/_w5JYoAegWYovXN571WcfQ__original/img/1iglkG_NscFkl185Ib05Sl0gybo=/0x0/filters:format(jpeg)/pic9605658.jpg",
+     "size": [
+      28,
+      22,
+      5
+     ],
+     "pub": [
+      "Dranda Games"
+     ]
+    }
+   ],
+   "maker": "Dranda Games",
+   "at": "2026-12-06T13:50:54.922Z"
+  },
+  "471578": {
+   "v": 5,
+   "id": "471578",
+   "type": "boardgame",
+   "best": "",
+   "rec": "",
+   "minTime": 60,
+   "maxTime": 90,
+   "age": 8,
+   "rating": 8.31,
+   "weight": null,
+   "rank": null,
+   "mechanics": [
+    "Contracts",
+    "Grid Coverage",
+    "Income",
+    "Open Drafting",
+    "Pattern Building",
+    "Set Collection",
+    "Solo / Solitaire Game",
+    "Square Grid",
+    "Tile Placement",
+    "Turn Order: Stat-Based"
+   ],
+   "categories": [
+    "Animals",
+    "Fantasy",
+    "Nautical",
+    "Puzzle"
+   ],
+   "designers": [
+    "Frank West"
+   ],
+   "artists": [
+    "Dragolisco",
+    "Frank West"
+   ],
+   "publishers": [
+    "The City of Games"
+   ],
+   "families": [
+    "Animals: Fish / Fishes",
+    "Animals: Penguins",
+    "Components: Meeples (Animal) / Animeeples",
+    "Components: Polyominoes",
+    "Components: Wooden pieces & boards",
+    "Game: The City of Kings",
+    "Islands: Fictional"
+   ],
+   "desc": "The Isle of Penguins is a competitive open-drafting and penguin-placement board game.\n\nAs a citizen of Squalls End, your expedition to the frozen lands of the north has suddenly become a rescue mission, and you must rescue as many penguins as possible before the ice melts. To succeed, you'll travel to ice floes, gather fish, study ancient lessons, and clear rocks from your uniquely shaped raft. As you rescue penguins, you must find a way to fit them all on your raft while protecting their eggs and keeping families together.\n\nThe game features:\n\n     Open Drafting: Manage your speed to stay ahead in the rescue, and claim the discoveries you need most.\n     Penguin Placement: Rescue penguins, create families, and protect eggs, as you try to fit everything onto your raft.\n     Simultaneous Play: Everyone searches the ice together, placing tiles onto their raft at the same time.\n     Multiple Modes: Family, advanced, and expert modes, from young explorer to seasoned rescuer.\n\nIn The Isle of Penguins, every penguin matters. Will you master the ancient lessons, fill your raft, and bring every penguin home?\n\n—description from the publisher",
+   "expansions": [
+    {
+     "id": "473675",
+     "name": "The Isle of Penguins: Late Arrivals"
+    },
+    {
+     "id": "473674",
+     "name": "The Isle of Penguins: Tablets + Bonuses"
+    }
+   ],
+   "bases": [],
+   "en": "The Isle of Penguins",
+   "ja": "",
+   "minp": 1,
+   "maxp": 4,
+   "time": 90,
+   "year": 2027,
+   "thumb": "https://cf.geekdo-images.com/Hb6H3ZkYDmGOr4PPFj-_jQ__small/img/KSKtV76JAbTWpriX72VCXt6bkCo=/fit-in/200x150/filters:strip_icc()/pic9618668.jpg",
+   "image": "https://cf.geekdo-images.com/Hb6H3ZkYDmGOr4PPFj-_jQ__original/img/9NVfQQ0eOaor2FA2a-UjyzJl5Ww=/0x0/filters:format(jpeg)/pic9618668.jpg",
+   "box": [
+    30,
+    30,
+    8
+   ],
+   "versions": [
+    {
+     "id": "802743",
+     "name": "English edition",
+     "year": 2027,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/Hb6H3ZkYDmGOr4PPFj-_jQ__small/img/KSKtV76JAbTWpriX72VCXt6bkCo=/fit-in/200x150/filters:strip_icc()/pic9618668.jpg",
+     "image": "https://cf.geekdo-images.com/Hb6H3ZkYDmGOr4PPFj-_jQ__original/img/9NVfQQ0eOaor2FA2a-UjyzJl5Ww=/0x0/filters:format(jpeg)/pic9618668.jpg",
+     "size": [
+      30,
+      30,
+      8
+     ],
+     "pub": [
+      "The City of Games"
+     ]
+    }
+   ],
+   "maker": "The City of Games",
+   "at": "2026-12-06T13:50:57.571Z"
+  },
+  "478323": {
+   "v": 5,
+   "id": "478323",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": null,
+   "maxTime": null,
+   "age": 10,
+   "rating": 7.5,
+   "weight": null,
+   "rank": null,
+   "mechanics": [],
+   "categories": [
+    "Expansion for Base-game"
+   ],
+   "designers": [
+    "Haakon Gaarder"
+   ],
+   "artists": [
+    "Haakon Gaarder"
+   ],
+   "publishers": [
+    "GEM Games"
+   ],
+   "families": [],
+   "desc": "An expansion for DECKO introducing the Pistachio deck, 52 new market cards to replace the vanilla market card deck, or they can be combined into a double deck with both pistachio and vanilla! New jokers and wildcards are also included.",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "449146",
+     "name": "DECKO"
+    }
+   ],
+   "en": "DECKO: Pistachio expansion",
+   "ja": "",
+   "minp": 2,
+   "maxp": 5,
+   "time": null,
+   "year": 2027,
+   "thumb": "https://cf.geekdo-images.com/jm9tm1Zb8rvZTFL0jDWzgA__small/img/sxL65VKA69Eh0hyWfdCxww-gMxY=/fit-in/200x150/filters:strip_icc()/pic9779810.png",
+   "image": "https://cf.geekdo-images.com/jm9tm1Zb8rvZTFL0jDWzgA__original/img/c9T3y2jsaZ4Vi_Q1ATegwbaiSY4=/0x0/filters:format(png)/pic9779810.png",
+   "box": [
+    23,
+    23,
+    2.5
+   ],
+   "versions": [
+    {
+     "id": "814255",
+     "name": "English edition",
+     "year": 2027,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/jm9tm1Zb8rvZTFL0jDWzgA__small/img/sxL65VKA69Eh0hyWfdCxww-gMxY=/fit-in/200x150/filters:strip_icc()/pic9779810.png",
+     "image": "https://cf.geekdo-images.com/jm9tm1Zb8rvZTFL0jDWzgA__original/img/c9T3y2jsaZ4Vi_Q1ATegwbaiSY4=/0x0/filters:format(png)/pic9779810.png",
+     "size": [
+      23,
+      23,
+      2.5
+     ],
+     "pub": [
+      "GEM Games"
+     ]
+    }
+   ],
+   "maker": "GEM Games",
+   "at": "2026-12-06T13:51:13.722Z"
+  },
   "483679": {
    "v": 5,
    "id": "483679",
@@ -63166,7 +64133,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-12-06T13:46:58.208Z",
+ "updatedAt": "2026-12-06T13:51:39.247Z",
  "exps": {
   "453": {
    "id": "453",
@@ -72628,6 +73595,16 @@
    "time": null,
    "at": "2026-11-26T02:47:09.238Z"
   },
+  "463522": {
+   "id": "463522",
+   "en": "Flame & Forge: Unlikely Allies",
+   "thumb": "https://cf.geekdo-images.com/eIxqip6NMy9QtxNON1mchQ__small/img/G-AIN-Yd5Uztc_omuHv4T7ReH-Q=/fit-in/200x150/filters:strip_icc()/pic9372169.jpg",
+   "year": 2026,
+   "minp": 1,
+   "maxp": 4,
+   "time": null,
+   "at": "2026-12-06T13:51:19.084Z"
+  },
   "463523": {
    "id": "463523",
    "en": "Keep the Heroes Out!: Dungeons Below",
@@ -72788,6 +73765,16 @@
    "time": 15,
    "at": "2026-11-26T14:10:51.782Z"
   },
+  "469935": {
+   "id": "469935",
+   "en": "River Valley Jewelcraft: Mastercrafts and Other Fineries",
+   "thumb": "https://cf.geekdo-images.com/qFVkGqC64eM1iXkS-UHNDA__small/img/9SaFf4lWJwXixICLMU44hQ_QzfY=/fit-in/200x150/filters:strip_icc()/pic9838978.jpg",
+   "year": 2026,
+   "minp": 1,
+   "maxp": 5,
+   "time": 60,
+   "at": "2026-12-06T13:51:19.084Z"
+  },
   "470201": {
    "id": "470201",
    "en": "Age of Steam Expansion: Pittsburgh Metro / Denmark",
@@ -72898,6 +73885,26 @@
    "time": 45,
    "at": "2026-11-26T14:10:51.782Z"
   },
+  "473674": {
+   "id": "473674",
+   "en": "The Isle of Penguins: Tablets + Bonuses",
+   "thumb": "https://cf.geekdo-images.com/527PTPZZJ1nttnraoNvUiw__small/img/LifpJYZ9f1QvjQdQ5kglJOq7nqA=/fit-in/200x150/filters:strip_icc()/pic9656725.jpg",
+   "year": 2027,
+   "minp": 1,
+   "maxp": 6,
+   "time": 90,
+   "at": "2026-12-06T13:51:19.084Z"
+  },
+  "473675": {
+   "id": "473675",
+   "en": "The Isle of Penguins: Late Arrivals",
+   "thumb": "https://cf.geekdo-images.com/Kp_pHE3e8nMRMGZHegm1cA__small/img/ez_Hz-BbIEph8S09dVsCZKfg6JU=/fit-in/200x150/filters:strip_icc()/pic9656723.jpg",
+   "year": 2027,
+   "minp": 1,
+   "maxp": 6,
+   "time": 90,
+   "at": "2026-12-06T13:51:19.084Z"
+  },
   "474430": {
    "id": "474430",
    "en": "Odin: Thor's Hammer Promo Card",
@@ -72927,6 +73934,16 @@
    "maxp": 4,
    "time": 120,
    "at": "2026-11-26T14:06:15.261Z"
+  },
+  "475384": {
+   "id": "475384",
+   "en": "Rosalie: New Bloom Expansion",
+   "thumb": "https://cf.geekdo-images.com/ueoRQQ0XbrWYb_TNoWtmWA__small/img/u2vKb-JEep9zuvRxZqQPK3hnIXA=/fit-in/200x150/filters:strip_icc()/pic9732260.jpg",
+   "year": 2027,
+   "minp": 1,
+   "maxp": 4,
+   "time": null,
+   "at": "2026-12-06T13:51:19.084Z"
   },
   "475576": {
    "id": "475576",
@@ -78515,6 +79532,10 @@
     }
    ]
   },
+  "439907": {
+   "at": "2026-12-06T13:51:23.365Z",
+   "sets": []
+  },
   "443601": {
    "at": "2026-11-27T05:42:39.513Z",
    "sets": []
@@ -78574,6 +79595,14 @@
      ]
     }
    ]
+  },
+  "444517": {
+   "at": "2026-12-06T13:51:32.962Z",
+   "sets": []
+  },
+  "445086": {
+   "at": "2026-12-06T13:51:34.592Z",
+   "sets": []
   },
   "446476": {
    "at": "2026-11-27T05:42:36.270Z",
@@ -78766,6 +79795,10 @@
     }
    ]
   },
+  "452264": {
+   "at": "2026-12-06T13:51:37.745Z",
+   "sets": []
+  },
   "453526": {
    "at": "2026-11-27T05:46:38.725Z",
    "sets": []
@@ -78825,6 +79858,25 @@
   "457604": {
    "at": "2026-11-27T13:11:40.053Z",
    "sets": []
+  },
+  "457742": {
+   "at": "2026-12-06T13:51:31.374Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 80,
+       "h": 80,
+       "n": 189,
+       "note": ""
+      }
+     ]
+    }
+   ]
   },
   "459138": {
    "at": "2026-11-27T05:45:35.375Z",
@@ -78913,6 +79965,18 @@
     }
    ]
   },
+  "465670": {
+   "at": "2026-12-06T13:51:29.815Z",
+   "sets": []
+  },
+  "468035": {
+   "at": "2026-12-06T13:51:28.258Z",
+   "sets": []
+  },
+  "468108": {
+   "at": "2026-12-06T13:51:21.791Z",
+   "sets": []
+  },
   "468799": {
    "at": "2026-11-30T01:19:42.771Z",
    "sets": [
@@ -78941,6 +80005,33 @@
   },
   "469351": {
    "at": "2026-11-28T05:16:18.880Z",
+   "sets": []
+  },
+  "471406": {
+   "at": "2026-12-06T13:51:25.067Z",
+   "sets": []
+  },
+  "471578": {
+   "at": "2026-12-06T13:51:26.625Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "Discovery, Family, Reference, and Solo cards",
+       "w": 70,
+       "h": 70,
+       "n": 192,
+       "note": "Including four reference cards."
+      }
+     ]
+    }
+   ]
+  },
+  "478323": {
+   "at": "2026-12-06T13:51:36.168Z",
    "sets": []
   },
   "483679": {
