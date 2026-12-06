@@ -26,7 +26,10 @@ const mechJa = (m) => MECH[m] || m;
 // hiyoko＝ひよこの杜に預けている（2026-11-30）
 // 3つ目はアイコン（11/30：単色の線のSVG。色は CSS の color。箱の上はアイコンだけ、一覧・詳細・絞り込みはアイコン＋文字）
 const ICO = (b) => `<svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${b}</g></svg>`;
-const FLAGS = [["unopened", "未開封", ICO('<g><path d="M4 8.5 12 5l8 3.5v8L12 20l-8-3.5z"/><path d="M4 8.5 12 12l8-3.5M12 12v8"/><path d="M8 6.8l8 3.5v3"/></g>')], ["untranslated", "未訳", ICO('<g><path d="M5 5h9a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H9l-3 2.5V14H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M7 11.5 9.5 7.5l2.5 4M7.9 10h3.2"/><path d="M18 10h1a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5v2L16 18h-3"/></g>')], ["unplayed", "未プレイ", ICO('<g><path d="M10 4.5a2.3 2.3 0 0 1 2.3 2.3c0 .8-.4 1.4-.9 1.8 2.3.4 5.6 1.5 5.6 3.1 0 .9-1.3 1.2-2.6.9l1.8 5.4c.2.6-.2 1-.8 1h-2.6L10 15.8 7.2 19h-2.6c-.6 0-1-.4-.8-1l1.8-5.4C4.3 12.9 3 12.6 3 11.7 3 10.1 6.3 9 8.6 8.6c-.5-.4-.9-1-.9-1.8A2.3 2.3 0 0 1 10 4.5z"/><path d="M19 2.8v3.4M17.3 4.5h3.4"/></g>')], ["hiyoko", "ひよこの杜", ICO('<g><path d="M9.5 9.2A3.6 3.6 0 1 1 15.6 8c2.6.9 4.4 3.3 4.4 6.2 0 3.4-2.9 5.8-7 5.8s-8-2-8-5.5c0-2.4 1.8-4.4 4.5-5.3z"/><path d="M16.8 7.6l2.4.6-2 1.4"/><path d="M7.6 12.6c2.2-.3 4.2.8 4.9 2.9-1.9.9-4.3.4-4.9-2.9z"/><path d="M10 20.3v1.2M14 20.3v1.2"/></g><circle cx="14.2" cy="7.4" r=".95" fill="currentColor"/>')]];
+const FLAGS = [["unopened", "未開封", ICO('<g><path d="M4 8.5 12 5l8 3.5v8L12 20l-8-3.5z"/><path d="M4 8.5 12 12l8-3.5M12 12v8"/><path d="M8 6.8l8 3.5v3"/></g>')], ["untranslated", "未訳", ICO('<g><path d="M5 5h9a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H9l-3 2.5V14H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M7 11.5 9.5 7.5l2.5 4M7.9 10h3.2"/><path d="M18 10h1a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5v2L16 18h-3"/></g>')], ["unplayed", "未プレイ", ICO('<g><path d="M10 4.5a2.3 2.3 0 0 1 2.3 2.3c0 .8-.4 1.4-.9 1.8 2.3.4 5.6 1.5 5.6 3.1 0 .9-1.3 1.2-2.6.9l1.8 5.4c.2.6-.2 1-.8 1h-2.6L10 15.8 7.2 19h-2.6c-.6 0-1-.4-.8-1l1.8-5.4C4.3 12.9 3 12.6 3 11.7 3 10.1 6.3 9 8.6 8.6c-.5-.4-.9-1-.9-1.8A2.3 2.3 0 0 1 10 4.5z"/><path d="M19 2.8v3.4M17.3 4.5h3.4"/></g>')], ["hiyoko", "ひよこの杜", ICO('<g><path d="M9.5 9.2A3.6 3.6 0 1 1 15.6 8c2.6.9 4.4 3.3 4.4 6.2 0 3.4-2.9 5.8-7 5.8s-8-2-8-5.5c0-2.4 1.8-4.4 4.5-5.3z"/><path d="M16.8 7.6l2.4.6-2 1.4"/><path d="M7.6 12.6c2.2-.3 4.2.8 4.9 2.9-1.9.9-4.3.4-4.9-2.9z"/><path d="M10 20.3v1.2M14 20.3v1.2"/></g><circle cx="14.2" cy="7.4" r=".95" fill="currentColor"/>')], ["incoming", "到着予定", ICO('<g><path d="M2.5 6.5h10.5v9.5H2.5z"/><path d="M13 9.5h4l3.5 3.5v3H13"/><circle cx="6.5" cy="17.5" r="1.7"/><circle cx="16.5" cy="17.5" r="1.7"/></g>')]];
+// incoming＝到着予定（予約・クラファンなど、まだ届いていない。12/6）。届く時期のメモは g.eta
+const isIncoming = (g) => (g.flags || []).includes("incoming");
+const etaKey = (e) => { const m = String(e || "").normalize("NFKC").match(/(\d{4})\D{0,3}(\d{1,2})?/); return m ? m[1] + String(m[2] || 13).padStart(2, "0") : "999999"; };
 const flagIcons = (g) => (g.flags || []).map((f) => FLAGS.find((x) => x[0] === f)).filter(Boolean).map(([k, l, ic]) => `<span class="tflag f-${k}" title="${l}">${ic}</span>`).join("");
 const flagTags = (g, cls = "tag flag") => (g.flags || []).map((f) => FLAGS.find((x) => x[0] === f)).filter(Boolean).map(([k, l, ic]) => `<span class="${cls} f-${k}">${ic} ${l}</span>`).join("");
 const LS_OVIEW = "bgb.ownedview.v1";
@@ -198,6 +201,20 @@ function ownedBox(b) {
   f.innerHTML = `<div class="r"><input placeholder="名前・メカニクス・デザイナーで検索" enterkeyhint="search"><button>探す</button></div>`;
   f.onsubmit = (e) => { e.preventDefault(); OS.q = f.querySelector("input").value.trim(); OS.n = Infinity; location.hash = "#owned"; };
   el.appendChild(f);
+  // 到着予定（届く時期の順）
+  const inc = owned.filter(isIncoming).sort((a, c) => etaKey(a.eta).localeCompare(etaKey(c.eta)));
+  if (inc.length) {
+    el.insertAdjacentHTML("beforeend", `<div class="lbl2">到着予定（${inc.length}）</div>`);
+    for (const g of inc) {
+      const img = ownedImg(g), t = ownedTitle(g);
+      const r = document.createElement("div");
+      r.className = "row incoming"; r.style.cursor = "pointer";
+      r.innerHTML = `<div class="thumb" ${img ? `style="background-image:url('${esc(img)}')"` : ""}>${img ? "" : "🎲"}</div>
+        <div class="rt"><div class="t">${esc(t.main)}</div><div class="s">${esc(g.eta || "時期未定")}${g.parent ? ` ・ ${esc(g.parent)} の拡張` : ""}</div></div>`;
+      r.onclick = () => { OS.sheet = g; OS.edit = false; location.hash = "#owned"; };
+      el.appendChild(r);
+    }
+  }
   const recent = [...bases].sort((a, c) => String(c.added || "").localeCompare(String(a.added || ""))).slice(0, 4);
   if (recent.length) el.insertAdjacentHTML("beforeend", `<div class="lbl2">最近の登録</div>`);
   for (const g of recent) {
@@ -301,7 +318,7 @@ function buildOwnedPage(root) {
 function unregisteredText() {
   const rows = owned.filter((g) => !ownedInfo[bggId(g)] && !(g.img && !g.bgg)).map((g) => [
     g.name, g.nameEn, g.bgg || "BGG未設定", g.parent && `本体:${g.parent}`, g.includes && `メモ:${g.includes}`,
-    g.flags?.length && `状態:${g.flags.map((f) => FLAGS.find(([k]) => k === f)?.[1] || f).join("・")}`,
+    g.flags?.length && `状態:${g.flags.map((f) => FLAGS.find(([k]) => k === f)?.[1] || f).join("・")}`, g.eta && `届く予定:${g.eta}`,
   ].filter(Boolean).join(" / "));
   return rows.length ? `所持ゲームの登録依頼（${rows.length}件）\n${rows.map((r) => "・" + r).join("\n")}` : "";
 }
@@ -319,10 +336,11 @@ function drawAdd() {
   const form = document.createElement("form");
   form.className = "add card";
   form.innerHTML = OS.bulk
-    ? `<textarea name="names" rows="6" placeholder="1行に1つずつゲーム名を貼り付け"></textarea><div class="r"><span class="s" style="flex:1;font-size:12px;color:var(--muted)">登録済みの名前は飛ばします</span><button>まとめて追加</button></div>`
+    ? `<textarea name="names" rows="6" placeholder="1行に1つずつゲーム名を貼り付け"></textarea><label class="ck"><input type="checkbox" name="inc">全部「到着予定」にする</label><div class="r"><span class="s" style="flex:1;font-size:12px;color:var(--muted)">登録済みの名前は飛ばします</span><button>まとめて追加</button></div>`
     : `<div class="r"><input name="name" placeholder="ゲーム名" required><button>追加</button></div>
       <input name="parent" list="ownedBases" placeholder="拡張のときは本体の名前（任意）"><datalist id="ownedBases">${baseNames.map((n) => `<option value="${esc(n)}">`).join("")}</datalist>
-      <input name="bgg" placeholder="BGGのURL（任意）" inputmode="url">`;
+      <input name="bgg" placeholder="BGGのURL（任意）" inputmode="url">
+      <div class="r"><label class="ck"><input type="checkbox" name="inc">到着予定</label><input name="eta" placeholder="届く時期（例：2027年3月）" style="flex:1"></div>`;
   form.insertAdjacentHTML("beforeend", `<button type="button" class="linkbtn">${OS.bulk ? "1件ずつ追加に戻す" : "まとめて貼り付けで追加"}</button>`);
   form.querySelector(".linkbtn").onclick = () => { OS.bulk = !OS.bulk; drawAdd(); };
   form.onsubmit = (e) => {
@@ -337,6 +355,7 @@ function drawAdd() {
       const g = { name, key: norm(name), bgg: OS.bulk ? "" : f.get("bgg").trim(), added: now };
       const parent = OS.bulk ? "" : String(f.get("parent") || "").trim();
       if (parent) g.parent = parent;
+      if (f.get("inc")) { g.flags = ["incoming"]; const eta = OS.bulk ? "" : String(f.get("eta") || "").trim(); if (eta) g.eta = eta; }
       owned.unshift(g);
     }
     store.set("bgb.ownedgone.v1", [...ownedGone]); OS.adding = false; OS.bulk = false; drawAdd(); saveOwned();
@@ -602,7 +621,7 @@ function closeSheet() { if (history.state?.sheet) history.back(); else { OS.shee
 
 function tile({ g, kids, kidHit }) {
   const t = document.createElement("button");
-  t.className = "tile";
+  t.className = "tile" + (isIncoming(g) ? " incoming" : "");
   const img = ownedImg(g), tt = ownedTitle(g), meta = [shortPlayers(g), shortTime(g)].filter(Boolean);
   t.innerHTML = `<div class="tart"><span class="tbox">${img ? `<img src="${esc(img)}" alt="" loading="lazy" onload="noteAspect(this)">` : `<span class="tname">${esc(tt.main)}</span>`}
       ${g.flags?.length ? `<div class="tflags">${flagIcons(g)}</div>` : ""}
@@ -660,11 +679,11 @@ function groupTile({ g, kids: kids0, kidHit }) {
   const top = (k) => k.related || isStandalone(k); // 関連作品・独立拡張は本体と同じ大きさで横に
   const kids = [...kids0.filter(top), ...kids0.filter((k) => !top(k))], nS = kids0.filter(top).length;
   const t = document.createElement("div");
-  t.className = "tile tgroup";
+  t.className = "tile tgroup" + (isIncoming(g) ? " incoming" : "");
   const terms = OS.q.split(/[\s　]+/).map(norm).filter(Boolean);
   const hitK = (k) => kidHit && terms.every((x) => hay(k).includes(x));
   const art = (x, cls) => { const img = ownedImg(x), tt = ownedTitle(x); return `<button type="button" class="gpart ${cls}" title="${esc(tt.main)}">${img ? `<img src="${esc(img)}" alt="" loading="lazy" onload="noteAspect(this)">` : `<span class="tname">${esc(tt.main)}</span>`}</button>`; };
-  t.innerHTML = art(g, "gbase") + kids.map((k) => art(k, "gexp" + (k.inbox ? " inbox" : "") + (hitK(k) ? " hit" : ""))).join("");
+  t.innerHTML = art(g, "gbase") + kids.map((k) => art(k, "gexp" + (k.inbox ? " inbox" : "") + (isIncoming(k) ? " incoming" : "") + (hitK(k) ? " hit" : ""))).join("");
   const base = t.firstElementChild;
   base.insertAdjacentHTML("beforeend", `${g.flags?.length ? `<div class="tflags">${flagIcons(g)}</div>` : ""}${g.fav ? `<span class="tfav" title="お気に入り">★</span>` : ""}`);
   // 拡張のアイコンは本体と違う状態だけ（同じ印がずらっと並ばないように）
@@ -717,6 +736,7 @@ function drawSheet() {
     <div class="shero">${img ? `<img src="${esc(img)}" alt="">` : `<div class="noimg">${base ? "🧩" : "🎲"}</div>`}
       <div class="sttl"><h2><button class="favbtn${g.fav ? " on" : ""}" data-a="fav" aria-label="お気に入り" title="お気に入り">${g.fav ? "★" : "☆"}</button>${esc(t.main)}</h2>${t.sub ? `<div class="en">${esc(t.sub)}</div>` : ""}
         ${base ? `<button class="plink" data-a="base">本体：${esc(ownedTitle(base).main)} ›</button>` : ""}
+        ${isIncoming(g) ? `<div class="etarow">${FLAGS.find((x) => x[0] === "incoming")[2]} 到着予定${g.eta ? `：${esc(g.eta)}` : ""}<button data-a="arrived">届いた</button></div>` : ""}
         <div class="stags">${flagTags(g)}${OS.memo ? "" : `<button class="memobtn" data-a="memo">${g.includes ? `<span class="tag">${esc(g.includes)}</span> ✎` : "＋メモ"}</button>`}</div>
         ${OS.memo ? `<form class="memoform"><input name="m" value="${esc(g.includes || "")}" placeholder="例：拡張入り・スリーブ済み"><button>保存</button><button type="button" data-a="memox">やめる</button></form>` : ""}
         <div class="sacts"><button data-a="edit" class="${OS.edit ? "on" : ""}">✎ 編集</button>${g.bgg ? `<a href="${esc(g.bgg)}" target="_blank" rel="noopener">BGG ↗</a>` : ""}${bodogeSlug(g) ? `<a href="https://bodoge.hoobby.net/games/${esc(bodogeSlug(g))}" target="_blank" rel="noopener">ボードゲーマ ↗</a>` : ""}</div></div></div>
@@ -733,6 +753,12 @@ function drawSheet() {
     if (v !== (g.includes || "")) { if (v) g.includes = v; else delete g.includes; g.edited = [...new Set([...(g.edited || []), "includes"])]; }
     OS.memo = false; saveOwned();
   };
+  // 届いた：到着予定を外して未開封にする
+  w.querySelector("[data-a=arrived]")?.addEventListener("click", () => {
+    g.flags = [...new Set([...(g.flags || []).filter((f) => f !== "incoming"), "unopened"])];
+    delete g.eta; g.arrived = new Date().toISOString();
+    g.edited = [...new Set([...(g.edited || []), "flags", "eta"])]; saveOwned();
+  });
   w.querySelector("[data-a=fav]").onclick = () => { g.fav = !g.fav; if (!g.fav) delete g.fav; saveOwned(); };
   w.querySelector("[data-a=edit]").onclick = () => { OS.edit = !OS.edit; drawSheet(); };
   w.querySelector("[data-a=base]")?.addEventListener("click", () => { OS.sheet = base; OS.edit = false; OS.sleeveEdit = false; drawSheet(); });
@@ -854,6 +880,7 @@ function editPanel(g) {
     <label>箱の寸法 cm（BGGの寸法が実物と違うとき。例：11×6.5×3.5。空ならBGG）<input name="dims" value="${esc(g.dims ? g.dims.join("×") : "")}" placeholder="${esc((oinfo(g)?.box || []).join("×"))}" inputmode="decimal"></label>
     <label>箱の大きさ（大中小の表示用）<select name="box"><option value="">自動（${(({ auto, cm }) => boxLabel(auto) + (cm ? `・BGG ${cmText(cm)}` : "・寸法なし"))(boxSize({ ...g, box: "" }))}）</option>${BOXES.map(([k, l]) => `<option value="${k}"${g.box === k ? " selected" : ""}>${l}</option>`).join("")}</select></label>
     <div class="lbl">状態</div><div class="flagck">${FLAGS.map(([k, l, ic]) => `<label><input type="checkbox" name="flag_${k}"${(g.flags || []).includes(k) ? " checked" : ""}>${ic}${l}</label>`).join("")}</div>
+    <label>届く予定（到着予定のとき。例：2027年3月・クラファン）<input name="eta" value="${esc(g.eta || "")}" placeholder="時期やメモ"></label>
     ${g.parent ? `<label><input type="checkbox" name="related"${g.related ? " checked" : ""}>関連作品（同じシリーズの別のゲーム。混ぜては遊ばない。本体と同じ大きさで並べる）</label>` : ""}
     ${g.parent ? `<label><input type="checkbox" name="inbox"${g.inbox ? " checked" : ""}>箱の中身（ビッグボックスなどの中に入っている。整列には出さない）</label>` : ""}
     ${g.parent ? `<label><input type="checkbox" name="standalone"${isStandalone(g) ? " checked" : ""}>独立拡張（単体でも遊べる。まとまりで本体と同じ大きさ）</label>` : ""}
@@ -886,9 +913,9 @@ function editPanel(g) {
       g.name = f.name.trim();
       for (const x of owned) if (x.parent && norm(x.parent) === norm(oldName)) x.parent = g.name;   // 拡張の紐づけも付け替え
     }
-    for (const k of ["nameEn", "players", "parent", "includes", "bgg", "bodoge", "from", "maker"]) {
+    for (const k of ["nameEn", "players", "parent", "includes", "bgg", "bodoge", "from", "maker", "eta"]) {
       const v = f[k].trim();
-      if (v !== (g[k] || "")) { if (v) g[k] = v; else delete g[k]; if (["parent", "includes", "bgg", "bodoge", "maker"].includes(k)) edited.add(k); }
+      if (v !== (g[k] || "")) { if (v) g[k] = v; else delete g[k]; if (["parent", "includes", "bgg", "bodoge", "maker", "eta"].includes(k)) edited.add(k); }
     }
     if (f.box !== (g.box || "")) { if (f.box) g.box = f.box; else delete g.box; }
     if (g.parent && !!f.related !== !!g.related) { g.related = !!f.related; edited.add("related"); }
@@ -1114,7 +1141,7 @@ function sleeveTotals(body) {
   const by = new Map();
   let games = 0;
   for (const g of owned) {
-    if (OS.slvUnopened && !(g.flags || []).includes("unopened")) continue;
+    if (OS.slvUnopened && !(g.flags || []).some((f) => f === "unopened" || f === "incoming")) continue;
     let rows = g.sleeves || [], fromBgg = false;
     if (!rows.length && OS.slvBgg) { rows = setCards(bggSleeveSets(g)[0]); fromBgg = true; }
     if (rows.length) games++;
@@ -1128,7 +1155,7 @@ function sleeveTotals(body) {
     }
   }
   const rows = [...by.values()].sort((a, b) => a.area - b.area);
-  body.innerHTML = `<div class="sopts"><label class="ck"><input type="checkbox" data-o="slvUnopened"${OS.slvUnopened ? " checked" : ""}>未開封のゲームだけ</label>
+  body.innerHTML = `<div class="sopts"><label class="ck"><input type="checkbox" data-o="slvUnopened"${OS.slvUnopened ? " checked" : ""}>未開封・到着予定のゲームだけ</label>
       <label class="ck"><input type="checkbox" data-o="slvBgg"${OS.slvBgg ? " checked" : ""}>未登録のゲームはBGGのデータで数える</label></div>
     ${rows.length ? `<table><tr><th>サイズ(mm)<small>${games}ゲーム</small></th><th>必要</th><th>済み</th><th>あと</th></tr>${rows.map((r) => {
       // 手持ちで合うスリーブと在庫

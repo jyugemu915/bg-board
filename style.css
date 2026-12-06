@@ -381,3 +381,12 @@ form.sform select[name=sid]{flex:1;min-width:0;font:inherit;font-size:14px;paddi
 .seg .fi,.tag .fi,label .fi{margin-right:2px}
 /* BGGへのリンク（12/1）：発売カレンダー・気になるゲームの行の右 */
 .bggl{display:inline-grid;place-items:center;font-size:9.5px;font-weight:700;letter-spacing:.02em;color:#8a7356;border:1px solid #d8ccb4;background:#fbf8f1;border-radius:5px;padding:2px 5px;text-decoration:none;line-height:1.3;flex:none;align-self:center;margin-right:2px}
+/* 到着予定（12/6）：箱絵を薄く・点線の枠 */
+.tile.incoming .tbox img,.tgroup.incoming .gbase img,.tgroup .gpart.incoming img{opacity:.5;filter:grayscale(.35)}
+.tile.incoming .tbox,.tgroup .gpart.incoming{outline:1.5px dashed #8a7356;outline-offset:-1.5px}
+.tgroup.incoming .gbase{outline:1.5px dashed #8a7356;outline-offset:-1.5px}
+.tflags .tflag.f-incoming{background:#e8f1f7f2}
+.row.incoming .thumb{opacity:.6}
+.etarow{display:flex;align-items:center;gap:6px;font-size:13px;color:#5d594f;margin:4px 0}
+.etarow .fi{width:16px;height:16px;color:#8a7356}
+.etarow button{margin-left:auto;white-space:nowrap;flex:none;font-size:12px;padding:3px 10px;border-radius:999px;border:1px solid #c9bb9f;background:#fbf8f1;color:#5d594f}
