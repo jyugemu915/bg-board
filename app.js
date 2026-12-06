@@ -67,8 +67,8 @@ function markRead(urls) { urls.forEach((u) => read.add(u)); store.set(LS_READ, [
 // 既存の配置に新しいボックスを一度だけ足す
 // 気になるゲームは「ほしいもの」のページへ移した（12/6）。ホームのボックスは一度だけ外す
 // 所持ゲームのボックスはホームから外す（12/6。タブから開く。追加ボタンで戻せる）
-if (!store.get("bgb.moved.owned", false)) { layout = layout.filter((b) => b.type !== "owned"); store.set("bgb.moved.owned", true); }
-if (!store.get("bgb.moved.watch", false)) { layout = layout.filter((b) => b.type !== "watch"); store.set("bgb.moved.watch", true); }
+if (!store.get("bgb.moved.owned2", false)) { layout = layout.filter((b) => b.type !== "owned"); store.set("bgb.moved.owned2", true); }
+if (!store.get("bgb.moved.watch2", false)) { layout = layout.filter((b) => b.type !== "watch"); store.set("bgb.moved.watch2", true); }
 if (!layout.some((b) => b.type === "funding") && !store.get("bgb.added.funding", false)) {
   const i = layout.findIndex((b) => b.type === "shop");
   layout.splice(i < 0 ? layout.length : i, 0, { id: "bf", type: "funding", col: 1 });
@@ -90,15 +90,17 @@ if (!layout.some((b) => b.type === "expnew") && !store.get("bgb.added.expnew", f
   store.set("bgb.added.expnew", true);
 }
 // 所持ゲームの拡張・プロモが見当たらないとのこと（12/6）：発売カレンダーのすぐ下へ移し、開いた状態にする
-if (!store.get("bgb.added.expnew2", false)) {
+if (!store.get("bgb.added.expnew3", false)) {
   const ex = layout.find((b) => b.type === "expnew");
   if (ex) { layout = layout.filter((b) => b !== ex); ex.collapsed = false; } 
   // スマホは左の列→右の列の順に縦に並ぶので、左の列の発売カレンダーのすぐ下へ
   const i = layout.findIndex((b) => b.type === "calendar");
   layout.splice(i < 0 ? 0 : i + 1, 0, ex || { id: "bx", type: "expnew", col: 0 });
   layout.find((b) => b.type === "expnew").col = i < 0 ? 0 : layout[i].col;
-  store.set("bgb.added.expnew2", true);
+  store.set("bgb.added.expnew3", true);
 }
+// 上の入れ替えを保存する（12/7：保存していなかったため、次に開くと元の配置に戻っていた）
+store.set(LS_LAYOUT, layout);
 for (const b of layout) if (b.unreadOnly === undefined) b.unreadOnly = b.type === "maker" || b.type === "news";
 let editing = false;
 let news = null, sources = null, events = null, bgg = null, crowd = null;
