@@ -1799,7 +1799,9 @@
    "flags": [
     "hiyoko"
    ],
-   "includes": "Ravensburger 青い箱"
+   "includes": "Ravensburger 青い箱",
+   "parent": "ザッツ・ノット・ア・ハット",
+   "related": true
   },
   {
    "name": "ドミニオン 拡張：陰謀",
