@@ -437,3 +437,7 @@ form.sform select[name=sid]{flex:1;min-width:0;font:inherit;font-size:14px;paddi
 .wrow .vb .bggl,.wrow .vb .incbtn{margin-left:0}
 .wrow .row .xc{position:absolute;top:2px;right:2px;border:0;background:none;color:#b3a993;font-size:13px;padding:2px 4px}
 .wrow .rt{min-width:0}
+/* 所持ゲーム：申し送りボタンを上部の追加の隣へ（12/7） */
+.ohead .osync{margin-left:auto;font-size:12px;padding:6px 10px;white-space:nowrap}
+.ohead .osync+.pill{margin-left:0}
+.ohead{flex-wrap:wrap;row-gap:6px}

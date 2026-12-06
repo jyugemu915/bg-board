@@ -254,7 +254,7 @@ function renderOwnedPage() {
 
 function buildOwnedPage(root) {
   root.innerHTML = `
-    <div class="ohead"><h1>所持ゲーム</h1><span id="oCount" class="muted"></span><button id="oAddBtn" class="pill">＋ 追加</button></div>
+    <div class="ohead"><h1>所持ゲーム</h1><span id="oCount" class="muted"></span><button type="button" data-a="sync" class="pill syncbtn osync" title="画面で追加・変更・削除した内容を、Claude に反映を頼む文章にしてコピー（箱絵の高画質化・BGGの詳細取得・機種変更でも消えないように）">Claudeに申し送り</button><button id="oAddBtn" class="pill">＋ 追加</button></div>
     <div id="oAdd"></div>
     <div class="osearch"><input id="oQ" type="search" placeholder="名前・英語名・メカニクス・カテゴリー・デザイナー・出版社" enterkeyhint="search" autocomplete="off"></div>
     <div class="ofilters">
@@ -273,7 +273,7 @@ function buildOwnedPage(root) {
       <span class="ogrp" id="gMeta"><span class="flbl">下</span><div class="seg sm" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></span>
       <span class="ogrp" id="gExp"><span class="flbl">拡張</span><div class="seg sm" id="oExp"><button data-v="show" title="拡張の箱も本体の横・下に並べる">並べる</button><button data-v="badge" title="本体の箱だけ（右上に＋拡張n）">本体だけ</button></div></span></div>
     <div id="oList"></div>
-    <div class="foot"><button type="button" data-a="sync" class="syncbtn" title="画面で追加・変更・削除した内容を、Claude に反映を頼む文章にしてコピー（箱絵の高画質化・BGGの詳細取得・機種変更でも消えないように）">Claudeに申し送り</button><button type="button" data-a="req" title="BGGの詳細が取れていないゲームを、チャットで登録を頼むための文章にしてコピー">未登録をコピー</button><button type="button" data-a="exp">書き出し</button><label>読み込み<input type="file" accept=".json" hidden></label></div>
+    <div class="foot"><button type="button" data-a="req" title="BGGの詳細が取れていないゲームを、チャットで登録を頼むための文章にしてコピー">未登録をコピー</button><button type="button" data-a="exp">書き出し</button><label>読み込み<input type="file" accept=".json" hidden></label></div>
 `;
   const $ = (id) => root.querySelector("#" + id);
   const segs = [["oPl", "players", (v) => +v], ["oTime", "time"], ["oWt", "weight"], ["oFlag", "flag"], ["oView", "view"], ["oNm", null], ["oBox", "boxes"], ["oMeta", "meta"], ["oExp", "exps"]];
