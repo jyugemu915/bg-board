@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T04:38:19.643Z",
+ "updatedAt": "2026-12-07T10:39:45.745Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -37,8 +37,8 @@
    "name": "Table Games in the World",
    "channel": "記事",
    "kind": "news",
-   "ok": false,
-   "error": "The operation was aborted due to timeout",
+   "ok": true,
+   "error": "",
    "feed": "https://tgiw.info/feed"
   },
   {
@@ -60,6 +60,36 @@
   }
  ],
  "items": [
+  {
+   "title": "宮崎延岡にボードゲームカフェ「のまぼど」12月4日オープン",
+   "url": "https://tgiw.info/2026/12/nomabodo-nobeoka-2.html",
+   "date": "2026-12-07T01:00:51.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "ボードゲームデータベース「play:game」リニューアル",
+   "url": "https://tgiw.info/2026/12/playgame-new.html",
+   "date": "2026-12-05T00:41:32.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "ダイソーで『かなとり』『バブバブパニック』発売",
+   "url": "https://tgiw.info/2026/12/daiso5.html",
+   "date": "2026-12-04T10:57:48.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": null
+  },
   {
    "title": "同じ数字が4枚そろったらタップ！『タップ4』",
    "url": "https://note.com/bluefinchgames/n/naf45a17cf577",
@@ -122,6 +152,21 @@
    "label": "ショップ"
   },
   {
+   "title": "ベストとワースト回答に得点『エクストリームス・オンリー』日本語版、1月22日発売",
+   "url": "https://tgiw.info/2026/12/extremes-onlyj.html",
+   "date": "2026-12-03T08:53:03.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": {
+    "date": "2027-01-22",
+    "label": "1月22日",
+    "exact": true,
+    "kind": "発売"
+   }
+  },
+  {
    "title": "シーフズマーケット 通常版【PICKPOCKET GAMES】※和訳なし",
    "url": "https://bluefinch.base.shop/items/166246092",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/ba8d70ead2129b918320ade3118a29c8.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
@@ -135,12 +180,77 @@
    "label": "ショップ"
   },
   {
+   "title": "アスモデ社、カクテルゲームズを買収",
+   "url": "https://tgiw.info/2026/12/asmodee-acquired-cocktail-games.html",
+   "date": "2026-12-02T07:47:56.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "埼玉川越に「JELLY JELLY CAFE 川越店」12月1日オープン",
+   "url": "https://tgiw.info/2026/12/jelly-jelly-cafe-kawagoe.html",
+   "date": "2026-12-02T05:52:18.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": null
+  },
+  {
    "title": "動物たちのレストラン経営！料理の腕を競う『クリッターキッチン』",
    "url": "https://note.com/bluefinchgames/n/ne3c613033327",
    "date": "2026-12-02T05:19:55.000Z",
    "image": "https://assets.st-note.com/img/1796200507-4fXwrHNCgJj6lZU9OdsPe8AQ.jpg",
    "source": "ブルーフィンチゲームズ",
    "kind": "maker",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "アクリル牌で遊びやすく『ボムバスターズ：プロキット』日本語版、12月18日発売",
+   "url": "https://tgiw.info/2026/12/bomb-busters-the-pro-kitj.html",
+   "date": "2026-12-01T05:49:29.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": {
+    "date": "2026-12-18",
+    "label": "12月18日",
+    "exact": true,
+    "kind": "発売"
+   }
+  },
+  {
+   "title": "ボードゲーム紹介：百択島サバイバルクラフト（I・O・O Island Of One hundred choices）",
+   "url": "https://tgiw.info/2026/11/island-of-one-hundred-choices.html",
+   "date": "2026-11-29T23:39:13.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "ボードゲーム紹介：イザベラ・バードの足あと（The Travels of Isabella Lucy Bird）",
+   "url": "https://tgiw.info/2026/11/the-travels-of-isabella-lucy-bird.html",
+   "date": "2026-11-29T01:09:17.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "ボードゲーム紹介：ドナウのしずく（Ein Tropfen der Donau）",
+   "url": "https://tgiw.info/2026/11/ein-tropfen-der-donau.html",
+   "date": "2026-11-28T06:32:44.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
    "label": "記事",
    "release": null
   },
@@ -10202,6 +10312,36 @@
   "https://boardgamegeekstore.com/blogs/news/december-2022": "http://boardgamegeekstore.com/cdn/shop/articles/Dec_Store_Update_-_Hero_Image_d94e766d-efec-47f4-a4d1-1d13029ee8d9.webp?v=1683935529",
   "https://boardgamegeekstore.com/blogs/news/march-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.png?v=1683935162",
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
-  "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578"
+  "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
+  "https://tgiw.info/2026/12/nomabodo-nobeoka-2.html": {
+   "failedAt": "2026-12-07T10:39:45.745Z"
+  },
+  "https://tgiw.info/2026/12/playgame-new.html": {
+   "failedAt": "2026-12-07T10:39:45.745Z"
+  },
+  "https://tgiw.info/2026/12/daiso5.html": {
+   "failedAt": "2026-12-07T10:39:45.745Z"
+  },
+  "https://tgiw.info/2026/12/extremes-onlyj.html": {
+   "failedAt": "2026-12-07T10:39:45.745Z"
+  },
+  "https://tgiw.info/2026/12/asmodee-acquired-cocktail-games.html": {
+   "failedAt": "2026-12-07T10:39:45.745Z"
+  },
+  "https://tgiw.info/2026/12/jelly-jelly-cafe-kawagoe.html": {
+   "failedAt": "2026-12-07T10:39:45.745Z"
+  },
+  "https://tgiw.info/2026/12/bomb-busters-the-pro-kitj.html": {
+   "failedAt": "2026-12-07T10:39:45.745Z"
+  },
+  "https://tgiw.info/2026/11/island-of-one-hundred-choices.html": {
+   "failedAt": "2026-12-07T10:39:45.745Z"
+  },
+  "https://tgiw.info/2026/11/the-travels-of-isabella-lucy-bird.html": {
+   "failedAt": "2026-12-07T10:39:45.745Z"
+  },
+  "https://tgiw.info/2026/11/ein-tropfen-der-donau.html": {
+   "failedAt": "2026-12-07T10:39:45.745Z"
+  }
  }
 }
