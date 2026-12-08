@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T04:28:45.193Z",
+ "updatedAt": "2026-12-08T21:27:51.747Z",
  "status": [
   {
    "name": "ボドファン",
@@ -8,6 +8,20 @@
   }
  ],
  "bodofun": [
+  {
+   "site": "ボドファン",
+   "id": "bodofun:frontside-triple-cork-1440",
+   "title": "対戦カードゲーム「フロントサイドトリプルコークフォーティーンフォーティ」を届けたい",
+   "url": "https://bodofun.hoobby.net/projects/frontside-triple-cork-1440",
+   "image": "https://subcdn.en-jine.com/projects/images/8950/2e3a8cc8b52e351c7a87fe42fbe7a2bf.jpg?r=640x361&c=640x358",
+   "total": 0,
+   "goal": 30000,
+   "rate": 0,
+   "currency": "¥",
+   "end": "2027-01-10T15:00:00.000Z",
+   "delivery": "2027年2月末",
+   "owner": ""
+  },
   {
    "site": "ボドファン",
    "id": "bodofun:forest-fortune-3rd",
@@ -42,7 +56,7 @@
    "title": "『BANANOVA』＆『Apocalypse』新作トリックテイキング2作品 同時制作プロジェクト",
    "url": "https://bodofun.hoobby.net/projects/bananova",
    "image": "https://subcdn.en-jine.com/projects/images/8102/d5a0638c53aaad004407565c10a5dbfe.jpg?r=640x360&c=640x358",
-   "total": 136000,
+   "total": 139200,
    "goal": 400000,
    "rate": 34,
    "currency": "¥",
@@ -328,20 +342,6 @@
    "currency": "¥",
    "end": null,
    "delivery": "9月〜10月中",
-   "owner": ""
-  },
-  {
-   "site": "ボドファン",
-   "id": "bodofun:agitator",
-   "title": "新作ボドゲ『AGITATOR（アジテーター）』制作プロジェクト",
-   "url": "https://bodofun.hoobby.net/projects/agitator",
-   "image": "https://subcdn.en-jine.com/projects/images/8437/cf060f6e733360e3407758cbb9c5fb52.jpg?r=640x364&c=640x358",
-   "total": 490200,
-   "goal": 300000,
-   "rate": 163,
-   "currency": "¥",
-   "end": null,
-   "delivery": "10月上旬",
    "owner": ""
   }
  ],

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T04:28:12.654Z",
+ "updatedAt": "2026-12-08T21:26:35.898Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -61,6 +61,16 @@
  ],
  "items": [
   {
+   "title": "東大阪で特別展「ボードゲームで森羅万象を学ぶ」",
+   "url": "https://tgiw.info/2026/12/amusement2026.html",
+   "date": "2026-12-08T09:20:47.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": null
+  },
+  {
    "title": "宮崎延岡にボードゲームカフェ「のまぼど」12月4日オープン",
    "url": "https://tgiw.info/2026/12/nomabodo-nobeoka-2.html",
    "date": "2026-12-07T01:00:51.000Z",
@@ -95,6 +105,16 @@
    "url": "https://note.com/bluefinchgames/n/naf45a17cf577",
    "date": "2026-12-04T08:31:20.000Z",
    "image": "https://assets.st-note.com/img/1796381355-D2403mOPT5ynCclAoxpSEJHM.jpg",
+   "source": "ブルーフィンチゲームズ",
+   "kind": "maker",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "手札の並びは変えられない！『ライトナウ』",
+   "url": "https://note.com/bluefinchgames/n/n2ab17272beb4",
+   "date": "2026-12-04T05:08:51.000Z",
+   "image": "https://assets.st-note.com/img/1796722395-fMX7E9sRnFiAl8kgvHP6ZLjB.jpg",
    "source": "ブルーフィンチゲームズ",
    "kind": "maker",
    "label": "記事",
@@ -238,16 +258,6 @@
    "title": "ボードゲーム紹介：イザベラ・バードの足あと（The Travels of Isabella Lucy Bird）",
    "url": "https://tgiw.info/2026/11/the-travels-of-isabella-lucy-bird.html",
    "date": "2026-11-29T01:09:17.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
-   "label": "記事",
-   "release": null
-  },
-  {
-   "title": "ボードゲーム紹介：ドナウのしずく（Ein Tropfen der Donau）",
-   "url": "https://tgiw.info/2026/11/ein-tropfen-der-donau.html",
-   "date": "2026-11-28T06:32:44.000Z",
    "image": "",
    "source": "Table Games in the World",
    "kind": "news",
@@ -409,7 +419,7 @@
    "url": "https://boardgamegeekstore.com/products/carcassonne-halflings",
    "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/Carcassonne-Halflings.png?v=1762550151",
    "price": "$8.00",
-   "status": "sale",
+   "status": "sold",
    "firstSeen": "2025-11-28T14:36:34.000Z",
    "saleAt": "2026-11-27T22:14:16.414Z",
    "restock": true,
@@ -1271,16 +1281,6 @@
    "url": "https://note.com/bluefinchgames/n/n7c0aeb3cbe9e",
    "date": "2026-08-07T09:04:05.000Z",
    "image": "https://assets.st-note.com/img/1786090536-E6LplnNSAr45VGFP3esabhvg.jpg",
-   "source": "ブルーフィンチゲームズ",
-   "kind": "maker",
-   "label": "記事",
-   "release": null
-  },
-  {
-   "title": "20世紀の出来事で最高の展覧会を作ろう！『エキシビション 20thセンチュリー』",
-   "url": "https://note.com/bluefinchgames/n/n86db48a12c97",
-   "date": "2026-08-07T07:33:30.000Z",
-   "image": "https://assets.st-note.com/img/1786008027-YfL3kM68eIvDpU5VtBwaZzl9.jpg",
    "source": "ブルーフィンチゲームズ",
    "kind": "maker",
    "label": "記事",
@@ -4532,8 +4532,8 @@
   },
   "https://boardgamegeekstore.com/products/carcassonne-halflings": {
    "firstSeen": "2025-11-28T14:36:34.000Z",
-   "status": "sale",
-   "since": "2026-11-27T22:14:16.414Z",
+   "status": "sold",
+   "since": "2026-12-08T21:26:35.898Z",
    "saleAt": "2026-11-27T22:14:16.414Z"
   },
   "https://boardgamegeekstore.com/products/carcassonne-blank-tiles": {
@@ -10314,34 +10314,34 @@
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
   "https://tgiw.info/2026/12/nomabodo-nobeoka-2.html": {
-   "failedAt": "2026-12-07T10:39:45.745Z"
+   "failedAt": "2026-12-08T21:26:35.898Z"
   },
   "https://tgiw.info/2026/12/playgame-new.html": {
-   "failedAt": "2026-12-07T10:39:45.745Z"
+   "failedAt": "2026-12-08T21:26:35.898Z"
   },
   "https://tgiw.info/2026/12/daiso5.html": {
-   "failedAt": "2026-12-07T10:39:45.745Z"
+   "failedAt": "2026-12-08T21:26:35.898Z"
   },
   "https://tgiw.info/2026/12/extremes-onlyj.html": {
-   "failedAt": "2026-12-07T10:39:45.745Z"
+   "failedAt": "2026-12-08T21:26:35.898Z"
   },
   "https://tgiw.info/2026/12/asmodee-acquired-cocktail-games.html": {
-   "failedAt": "2026-12-07T10:39:45.745Z"
+   "failedAt": "2026-12-08T21:26:35.898Z"
   },
   "https://tgiw.info/2026/12/jelly-jelly-cafe-kawagoe.html": {
-   "failedAt": "2026-12-07T10:39:45.745Z"
+   "failedAt": "2026-12-08T21:26:35.898Z"
   },
   "https://tgiw.info/2026/12/bomb-busters-the-pro-kitj.html": {
-   "failedAt": "2026-12-07T10:39:45.745Z"
+   "failedAt": "2026-12-08T21:26:35.898Z"
   },
   "https://tgiw.info/2026/11/island-of-one-hundred-choices.html": {
-   "failedAt": "2026-12-07T10:39:45.745Z"
+   "failedAt": "2026-12-08T21:26:35.898Z"
   },
   "https://tgiw.info/2026/11/the-travels-of-isabella-lucy-bird.html": {
-   "failedAt": "2026-12-07T10:39:45.745Z"
+   "failedAt": "2026-12-08T21:26:35.898Z"
   },
-  "https://tgiw.info/2026/11/ein-tropfen-der-donau.html": {
-   "failedAt": "2026-12-07T10:39:45.745Z"
+  "https://tgiw.info/2026/12/amusement2026.html": {
+   "failedAt": "2026-12-08T21:26:35.898Z"
   }
  }
 }
