@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T22:23:00.948Z",
+ "updatedAt": "2026-12-08T04:28:12.654Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -3134,8 +3134,8 @@
   },
   "https://boardgamegeekstore.com/products/seti-search-for-extraterrestrial-intelligence-dlr-promo-card": {
    "firstSeen": "2026-08-19T07:28:32.000Z",
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-12-08T04:28:12.654Z",
    "saleAt": null
   },
   "https://boardgamegeekstore.com/products/seti-space-agencies-space-agencies-promo-card": {
@@ -6362,8 +6362,8 @@
   },
   "https://boardgamegeekstore.com/products/27": {
    "firstSeen": "2024-08-12T16:59:06.000Z",
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-12-08T04:28:12.654Z",
    "saleAt": null
   },
   "https://boardgamegeekstore.com/products/nonaga": {
