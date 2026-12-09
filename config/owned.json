@@ -2230,11 +2230,30 @@
   {
    "name": "フレイム＆フォージ",
    "bgg": "https://boardgamegeek.com/boardgame/457742",
-   "eta": "Kickstarter・2026〜27年",
    "flags": [
-    "incoming"
+    "unopened"
    ],
-   "from": "クラファン 12/6"
+   "from": "クラファン 12/6（12/9 到着）"
+  },
+  {
+   "name": "フレイム＆フォージ 拡張：アンライクリー・アライズ",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/463522",
+   "parent": "フレイム＆フォージ",
+   "flags": [
+    "unopened"
+   ],
+   "maker": "Brueh Games",
+   "from": "写真 12/9（クラファン到着）"
+  },
+  {
+   "name": "フレイム＆フォージ ドラゴンズ・ホード（木製コンポーネント）",
+   "parent": "フレイム＆フォージ",
+   "flags": [
+    "unopened"
+   ],
+   "maker": "Brueh Games",
+   "includes": "Dragon's Hoard Wooden Bits（アップグレード用の木製コマ）。BGG未登録",
+   "from": "写真 12/9（クラファン到着）"
   },
   {
    "name": "蒸気の時代 デラックス版 拡張マップセット vol.V",
@@ -2548,6 +2567,16 @@
    "bgg": "https://boardgamegeek.com/boardgameexpansion/433316",
    "parent": "キープ・ザ・ヒーローズ・アウト",
    "from": "拡張一覧から追加"
+  },
+  {
+   "name": "キープ・ザ・ヒーローズ・アウト 拡張：ダンジョンズ・ビロウ",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/463523",
+   "parent": "キープ・ザ・ヒーローズ・アウト",
+   "flags": [
+    "unopened"
+   ],
+   "maker": "Brueh Games",
+   "from": "写真 12/9（クラファン到着）"
   },
   {
    "name": "Whirling Witchcraft: Fantastic Familiars",
