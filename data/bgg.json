@@ -307,7 +307,7 @@
   "メモリーチ": {
    "label": "メモリーチ",
    "miss": true,
-   "at": "2026-11-25T01:56:03.877Z"
+   "at": "2026-12-09T02:25:09.166Z"
   },
   "モールキング": {
    "label": "モールキング",
@@ -332,7 +332,7 @@
   "ペントリーニ": {
    "label": "ペントリーニ",
    "miss": true,
-   "at": "2026-11-25T01:56:14.437Z"
+   "at": "2026-12-09T02:25:11.966Z"
   },
   "エイダの図書館エイダの書庫iボード版": {
    "label": "エイダの図書館(エイダの書庫) Iボード版",
@@ -437,7 +437,7 @@
   "フリップタウンwritestuffgames": {
    "label": "フリップタウン【WRITE STUFF GAMES】",
    "miss": true,
-   "at": "2026-11-25T01:56:53.659Z"
+   "at": "2026-12-09T02:25:17.490Z"
   },
   "フリップ7ウィズアベンジェンスtheopgames": {
    "label": "フリップ7：ウィズ・ア・ベンジェンス【THE OP GAMES】",
@@ -462,7 +462,7 @@
   "ローリー": {
    "label": "ローリー",
    "miss": true,
-   "at": "2026-11-25T02:07:09.624Z"
+   "at": "2026-12-09T02:25:14.917Z"
   },
   "フリップ712デイズオブフリップマスtheopgames": {
    "label": "フリップ7：12デイズ・オブ・フリップマス【THE OP GAMES】",
@@ -4783,7 +4783,27 @@
    "thumb": "https://cf.geekdo-images.com/_S5lFau5BYJuT-H2KbDIbw__small/img/rsvMtXXt_hjN52-tnSzr5rm2KLM=/fit-in/200x150/filters:strip_icc()/pic8035599.png",
    "query": "Tapestry: Revised, Adjusted, Rebalanced Civilization Pack",
    "at": "2026-12-06T22:07:49.499Z"
+  },
+  "フレイム&フォージ拡張アンライクリーアライズ": {
+   "label": "フレイム＆フォージ 拡張：アンライクリー・アライズ",
+   "miss": true,
+   "at": "2026-12-09T02:24:58.581Z"
+  },
+  "フレイム&フォージドラゴンズホード木製コンポーネント": {
+   "label": "フレイム＆フォージ ドラゴンズ・ホード（木製コンポーネント）",
+   "miss": true,
+   "at": "2026-12-09T02:25:03.887Z"
+  },
+  "キープザヒーローズアウト拡張ダンジョンズビロウ": {
+   "label": "キープ・ザ・ヒーローズ・アウト 拡張：ダンジョンズ・ビロウ",
+   "id": "333255",
+   "name": "Keep the Heroes Out!",
+   "image": "https://cf.geekdo-images.com/lfFKMNCzIJesp8IFHK8dEw__original/img/qtWs6Wg0a241k2D1TWWbesVwu-s=/0x0/filters:format(jpeg)/pic6985339.jpg",
+   "thumb": "https://cf.geekdo-images.com/lfFKMNCzIJesp8IFHK8dEw__small/img/3et-UTpNaMhKlHPgnj89mkTkGkU=/fit-in/200x150/filters:strip_icc()/pic6985339.jpg",
+   "query": "id:333255",
+   "at": "2026-12-09T02:25:06.568Z",
+   "alias": "333255"
   }
  },
- "updatedAt": "2026-12-08T21:27:51.804Z"
+ "updatedAt": "2026-12-09T02:25:17.491Z"
 }
