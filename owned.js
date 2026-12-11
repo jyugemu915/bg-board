@@ -875,7 +875,9 @@ function infoBlock(g, i) {
   p.innerHTML = `<dl>${facts.join("")}</dl>
     ${i.categories?.length ? `<div class="lbl">カテゴリー</div><div class="mechs">${chips(i.categories, "cat", catJa)}</div>` : ""}
     ${i.mechanics?.length ? `<div class="lbl">メカニクス</div><div class="mechs">${chips(i.mechanics, "mech", mechJa)}</div>` : ""}
-    ${i.desc ? `<details class="desc"><summary>説明（BGG・英語）</summary><p>${esc(i.desc).replace(/\n/g, "<br>")}</p></details>`
+    ${i.desc && descJa[i.id] ? `<details class="desc" open><summary>説明</summary><p>${esc(descJa[i.id]).replace(/\n/g, "<br>")}</p>
+        <details class="desc en"><summary>原文（BGG・英語）</summary><p>${esc(i.desc).replace(/\n/g, "<br>")}</p></details></details>`
+      : i.desc ? `<details class="desc"><summary>説明（BGG・英語）</summary><p>${esc(i.desc).replace(/\n/g, "<br>")}</p></details>`
       : i.v < 3 ? `<div class="s">カテゴリー以外の追加情報（出版社・アーティスト・説明）は次の自動取得で入ります。</div>` : ""}`;
   // タップで絞り込み・検索
   const jump = (patch) => { Object.assign(OS, { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", n: Infinity }, patch); closeSheet(); drawOwned(); window.scrollTo(0, 0); };

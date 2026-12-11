@@ -111,6 +111,9 @@ let ownedGone = new Set(store.get("bgb.ownedgone.v1", []));
 const okey = (g) => g.key || norm(g.name);
 let ownedInfo = {}, expInfo = {}, sleeveInfo = {}, bodogeInfo = {};
 fetch("data/owned-info.json?" + Date.now()).then((r) => r.json()).then((d) => { ownedInfo = d.games || {}; expInfo = d.exps || {}; sleeveInfo = d.sleeves || {}; bodogeInfo = d.bodoge || {}; render(); }).catch(() => {});
+// BGG説明文の和訳（config/desc-ja.json。BGG ID → 日本語。Claude が意訳したもの。ないものは英語のまま）
+let descJa = {};
+fetch("config/desc-ja.json?" + Date.now()).then((r) => r.json()).then((d) => { descJa = d || {}; render(); }).catch(() => {});
 let ownedCfg = null;   // config/owned.json（申し送りで画面との違いを出すのに使う）
 const SYNC_FIELDS = ["parent", "includes", "bgg", "flags", "img", "bodoge", "maker", "dims", "standalone", "inbox", "related", "eta"];
 // スリーブ・お気に入り・箱の大きさの手動設定（12/6）：config はスマホ側が空のときだけ写す（機種変更・別の端末用。スマホ側の変更は上書きしない）
