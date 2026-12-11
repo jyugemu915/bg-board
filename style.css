@@ -444,3 +444,12 @@ form.sform select[name=sid]{flex:1;min-width:0;font:inherit;font-size:14px;paddi
 .ohead .osync{margin-left:auto;font-size:12px;padding:6px 10px;white-space:nowrap}
 .ohead .osync+.pill{margin-left:0}
 .ohead{flex-wrap:wrap;row-gap:6px}
+.ssum .buyl{background:#fbf6ea;border:1px solid var(--line);border-radius:10px;padding:2px 10px 6px;margin:6px 0 10px}
+.ssum .buyl .catg{margin-top:6px}
+.ssum .buyr{border-top:1px dashed var(--line);padding:6px 0}
+.ssum .lbl3+.buyr{border-top:0}
+.ssum .buym.left{color:var(--accent);font-weight:600}
+.ssum .buyn{border:0;background:none;padding:0;font:inherit;font-weight:600;color:var(--ink);text-align:left}
+.ssum .buyn small{font-weight:400;color:var(--muted)}
+.ssum .buym{font-size:13px;margin:2px 0}
+.ssum .buyr .r{display:flex;align-items:center;gap:8px}

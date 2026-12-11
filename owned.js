@@ -67,7 +67,7 @@ const boxLabel = (t) => BOXES.find((x) => x[0] === t)?.[1] || "";
 const cmText = (cm) => cm ? `${cm[0]}×${cm[1]}${cm[2] ? `×${cm[2]}` : ""}cm` : "";
 
 // スリーブ：g.sleeves = [{ name, w, h, n, sid, kind, done }]（カードの名前・サイズmm・枚数・手持ちスリーブのID・スリーブの名前・スリーブ済み）
-// 手持ちのスリーブ：localStorage bgb.sleevecat.v1 = [{ id, brand, name, w, h, pack, stock, note, img, url, fav, preset, sz:2 }]（img=商品画像、url=商品ページ）
+// 手持ちのスリーブ：localStorage bgb.sleevecat.v1 = [{ id, brand, name, w, h, pack, stock, note, buy, img, url, fav, preset, sz:2 }]（img=商品画像、url=商品ページ、buy=購入予定のメモ。買ったら ""）
 //   w×h はスリーブの大きさ（袋の表示・mm）、pack は1袋の枚数、stock は在庫枚数、fav は「よく使う」（自動で選ぶときに優先）
 //   config/sleeves.json の候補（preset）を取り込む。画面で削除した候補は bgb.sleevecat.removed に入れて戻さない
 // よくあるカードのサイズ（カードの大きさ・mm）
@@ -89,7 +89,7 @@ fetch("config/sleeves.json?" + Date.now()).then((r) => r.json()).then((d) => {
     if (have) { for (const k of ["img", "url"]) if (it[k] && !have[k]) { have[k] = it[k]; add++; } continue; }
     if (rm.has(it.id)) continue;
     const saved = (ownedCfg?.sleeveCat || []).find((x) => x.id === it.id) || {};   // 申し送りで残した在庫・★
-    sleeveCat.push({ id: it.id, brand: p.brand, name: [p.brand, p.line, it.label].filter(Boolean).join(" "), w: it.w, h: it.h, pack: p.pack, note: p.note, img: it.img, url: it.url, preset: 1, sz: 2, ...(saved.stock != null ? { stock: saved.stock } : {}), ...(saved.fav ? { fav: saved.fav } : {}) }); add++;
+    sleeveCat.push({ id: it.id, brand: p.brand, name: [p.brand, p.line, it.label].filter(Boolean).join(" "), w: it.w, h: it.h, pack: p.pack, note: p.note, img: it.img, url: it.url, preset: 1, sz: 2, ...(saved.stock != null ? { stock: saved.stock } : {}), ...(saved.fav ? { fav: saved.fav } : {}), ...(saved.buy ? { buy: saved.buy } : {}) }); add++;
   }
   if (add) { saveCat(); drawSleeveSum(); }
 }).catch(() => {});
@@ -348,9 +348,9 @@ function syncRows() {
   }
   // 手持ちのスリーブ：自分で足したもの・在庫やメモ・★を付けたものを config の sleeveCat と比べる
   // 候補（preset）は在庫・★だけ、自分で足したものは全部
-  const catPick = (x) => JSON.stringify(Object.fromEntries((x.preset ? ["id", "preset", "stock", "fav"] : ["id", "brand", "name", "w", "h", "pack", "stock", "note", "fav", "sz"]).filter((k) => x[k] != null && x[k] !== "").map((k) => [k, x[k]])));
-  const mineCat = sleeveCat.filter((x) => !x.preset || x.stock != null || x.fav);
+  const catPick = (x) => JSON.stringify(Object.fromEntries((x.preset ? ["id", "preset", "stock", "fav", "buy"] : ["id", "brand", "name", "w", "h", "pack", "stock", "note", "buy", "fav", "sz"]).filter((k) => x[k] != null && x[k] !== "").map((k) => [k, x[k]])));
   const cfgCat = new Map((ownedCfg.sleeveCat || []).map((x) => [x.id, catPick(x)]));
+  const mineCat = sleeveCat.filter((x) => !x.preset || x.stock != null || x.fav || x.buy || cfgCat.has(x.id));
   for (const x of mineCat) if (cfgCat.get(x.id) !== catPick(x)) rows.push(["手持ち", catPick(x)]);
   // ほしいもの：config/notify.json の wish と比べる（通知の対象に入れる・外す）
   if (wishCfg) {
@@ -1147,6 +1147,23 @@ function sleeveCatalog(body) {
   };
   const list = [...sleeveCat].sort((a, b) => !!b.fav - !!a.fav || (a.brand || "ん").localeCompare(b.brand || "ん", "ja") || a.w * a.h - b.w * b.h);
   body.innerHTML = list.length ? `<div class="s">★はよく使うスリーブ（ゲームのスリーブ欄で優先して選ばれます）。大きさは袋に書いてあるスリーブの寸法です。</div>` : `<div class="s">よく使うスリーブを登録しておくと、ゲームのスリーブ欄でサイズに合うものが自動で選ばれ、何袋いるかも表示されます。スリーブ側からは、使っているゲームを確認できます。</div>`;
+  // 買う予定：購入予定のメモがあるもの・在庫より「これから」が多いもの（12/11）
+  const buys = list.map((x) => { const u = use(x), lack = x.stock != null && x.stock !== "" ? u.need - +x.stock : 0; return { x, u, lack }; }).filter((o) => o.x.buy || o.lack > 0);
+  if (buys.length) body.insertAdjacentHTML("beforeend", `<div class="buyl"><div class="lbl3 catg">🛒 買う予定（${buys.length}）</div>${buys.map(({ x, u, lack }) => `<div class="buyr">
+      <button class="buyn" data-open="${esc(x.id)}">${esc(x.name)} <small>${x.w}×${x.h}mm</small></button>
+      ${x.buy ? `<div class="buym">${esc(x.buy)}</div>` : ""}
+      ${lack > 0 ? `<div class="buym left">在庫より ${lack}枚足りない${x.pack ? `（${Math.ceil(lack / x.pack)}袋）` : ""}</div>` : ""}
+      ${u.rows.some((o) => !o.r.done) ? `<div class="todos">${u.rows.filter((o) => !o.r.done).map((o) => gameChip(o.g, ` ${o.r.n || "?"}枚`)).join("")}</div>` : ""}
+      <div class="r">${x.url ? `<a class="slink" href="${esc(x.url)}" target="_blank" rel="noopener">商品ページ ↗</a>` : ""}${x.buy ? `<span style="flex:1"></span><button class="ghostbtn" data-bought="${esc(x.id)}">買った（メモを消す）</button>` : ""}</div></div>`).join("")}</div>`);
+  body.querySelectorAll("[data-open]").forEach((b) => b.onclick = () => { OS.slvOpen = b.dataset.open; drawSleeveSum(); document.querySelector(".ssum .cat.open")?.scrollIntoView({ block: "start" }); });
+  body.querySelectorAll("[data-bought]").forEach((b) => b.onclick = () => {
+    const x = catById(b.dataset.bought); if (!x) return;
+    const add = prompt(`「${x.name}」の購入予定メモを消します。\n在庫に足す枚数があれば入れてください（空欄でもOK）`, x.pack || "");
+    if (add === null) return;
+    const n = parseInt(String(add).replace(/[^\d]/g, ""));
+    if (Number.isFinite(n) && n > 0) x.stock = (+x.stock || 0) + n;
+    x.buy = ""; saveCat(); drawSleeveSum();
+  });
   let group = null;
   for (const x of list) {
     const gname = x.fav ? "★ よく使う" : x.brand || "その他";
@@ -1155,7 +1172,7 @@ function sleeveCatalog(body) {
     const d = document.createElement("div");
     d.className = "cat" + (open ? " open" : "");
     const fc = fitCards(x);
-    d.innerHTML = `<button class="cath${x.img ? " hasimg" : ""}">${slvImg(x)}<span class="cn">${x.fav ? "★ " : ""}${esc(x.name)}</span><span class="cs">${x.w}×${x.h}mm${x.pack ? `・1袋${x.pack}枚` : ""}</span>
+    d.innerHTML = `<button class="cath${x.img ? " hasimg" : ""}">${slvImg(x)}<span class="cn">${x.fav ? "★ " : ""}${esc(x.name)}${x.buy ? " 🛒" : ""}</span><span class="cs">${x.w}×${x.h}mm${x.pack ? `・1袋${x.pack}枚` : ""}</span>
         ${fc.length ? `<span class="cf">カード ${fc.map(([k, l]) => `${k}`).join("・")}</span>` : ""}
         <span class="cc">使用 ${u.used}枚${u.need ? `・<b class="${short ? "left" : ""}">これから ${u.need}枚</b>` : ""}${x.stock !== undefined && x.stock !== "" ? `・在庫 ${x.stock}枚` : ""}</span></button>`;
     d.querySelector(".cath").onclick = () => { OS.slvOpen = open ? null : x.id; drawSleeveSum(); };
@@ -1185,6 +1202,7 @@ function catForm(x) {
     <div class="r"><input name="brand" value="${esc(x?.brand || "")}" placeholder="メーカー（まとめて表示）"><label class="ck"><input type="checkbox" name="fav"${x?.fav ? " checked" : ""}>★よく使う</label></div>
     <div class="r"><input name="size" value="${x ? esc(sizeKey(x)) : ""}" placeholder="スリーブの大きさ mm（袋の表示。例：65×90）" required inputmode="decimal"><input name="pack" value="${esc(x?.pack || "")}" placeholder="1袋の枚数" inputmode="numeric" class="num"></div>
     <div class="r"><input name="stock" value="${esc(x?.stock ?? "")}" placeholder="在庫の枚数（任意）" inputmode="numeric"><input name="note" value="${esc(x?.note || "")}" placeholder="メモ（厚さ・買った店など）"></div>
+    <input name="buy" value="${esc(x?.buy || "")}" placeholder="🛒 購入予定のメモ（例：2袋買う。入れると「買う予定」に出ます）">
     <input name="img" value="${esc(x?.img || "")}" placeholder="画像のURL（任意）" inputmode="url">
     <input name="url" value="${esc(x?.url || "")}" placeholder="商品ページのURL（任意）" inputmode="url">
     <div class="r">${x ? `<button type="button" class="ghostbtn" data-a="del">削除</button>` : ""}<span style="flex:1"></span><button>${x ? "保存" : "登録"}</button></div>`;
@@ -1201,7 +1219,7 @@ function catForm(x) {
     if (!sz) { alert("サイズは「63.5×88」の形で入れてください"); return; }
     const num = (t) => { const n = parseInt(String(t).replace(/[^\d]/g, "")); return Number.isFinite(n) ? n : undefined; };
     const o = x || { id: "s" + Date.now().toString(36) };
-    Object.assign(o, { name: v.name.trim(), brand: v.brand.trim() || undefined, fav: v.fav ? 1 : undefined, w: sz[0], h: sz[1], pack: num(v.pack), stock: num(v.stock), note: v.note.trim() || undefined, img: v.img.trim() || undefined, url: v.url.trim() || undefined, sz: 2 });
+    Object.assign(o, { name: v.name.trim(), brand: v.brand.trim() || undefined, fav: v.fav ? 1 : undefined, w: sz[0], h: sz[1], pack: num(v.pack), stock: num(v.stock), note: v.note.trim() || undefined, buy: v.buy.trim() || (x?.buy != null ? "" : undefined), img: v.img.trim() || undefined, url: v.url.trim() || undefined, sz: 2 });
     for (const k of Object.keys(o)) if (o[k] === undefined) delete o[k];
     if (!x) sleeveCat.push(o);
     // 名前を変えたら、ゲーム側に残している名前も直す

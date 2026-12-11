@@ -117,13 +117,35 @@
   {
    "name": "キープ・ザ・ヒーローズ・アウト",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/333255"
+   "bgg": "https://boardgamegeek.com/boardgame/333255",
+   "sleeves": [
+    {
+     "name": "カード",
+     "w": 57.5,
+     "h": 89,
+     "n": 213,
+     "sid": "eg-h-bridge",
+     "kind": "Engames ハード ブリッジ",
+     "done": true
+    }
+   ]
   },
   {
    "name": "キープ・ザ・ヒーローズ・アウト 拡張：ボスバトル",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/394150",
-   "parent": "キープ・ザ・ヒーローズ・アウト"
+   "parent": "キープ・ザ・ヒーローズ・アウト",
+   "sleeves": [
+    {
+     "name": "カード",
+     "w": 57.5,
+     "h": 89,
+     "n": 334,
+     "sid": "eg-h-bridge",
+     "kind": "Engames ハード ブリッジ",
+     "done": true
+    }
+   ]
   },
   {
    "name": "キープ・ザ・ヒーローズ・アウト 拡張：アンダーグラウンドマーケット",
@@ -2554,19 +2576,52 @@
    "name": "Keep the Heroes Out!: The Great Dreamer Expansion",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/351549",
    "parent": "キープ・ザ・ヒーローズ・アウト",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "sleeves": [
+    {
+     "name": "カード",
+     "w": 57.5,
+     "h": 89,
+     "n": 19,
+     "sid": "eg-h-bridge",
+     "kind": "Engames ハード ブリッジ",
+     "done": true
+    }
+   ]
   },
   {
    "name": "Keep the Heroes Out!: The Sparkling Guardian Expansion",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/404357",
    "parent": "キープ・ザ・ヒーローズ・アウト",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "sleeves": [
+    {
+     "name": "カード",
+     "w": 57.5,
+     "h": 89,
+     "n": 17,
+     "sid": "eg-h-bridge",
+     "kind": "Engames ハード ブリッジ",
+     "done": true
+    }
+   ]
   },
   {
    "name": "Keep the Heroes Out!: Playing with Fire",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/433316",
    "parent": "キープ・ザ・ヒーローズ・アウト",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "sleeves": [
+    {
+     "name": "カード",
+     "w": 57.5,
+     "h": 89,
+     "n": 23,
+     "sid": "eg-h-bridge",
+     "kind": "Engames ハード ブリッジ",
+     "done": true
+    }
+   ]
   },
   {
    "name": "キープ・ザ・ヒーローズ・アウト 拡張：ダンジョンズ・ビロウ",
@@ -2576,7 +2631,17 @@
     "unopened"
    ],
    "maker": "Brueh Games",
-   "from": "写真 12/9（クラファン到着）"
+   "from": "写真 12/9（クラファン到着）",
+   "sleeves": [
+    {
+     "name": "カード",
+     "w": 57.5,
+     "h": 89,
+     "n": 165,
+     "sid": "eg-h-bridge",
+     "kind": "Engames ハード ブリッジ"
+    }
+   ]
   },
   {
    "name": "Whirling Witchcraft: Fantastic Familiars",
@@ -2680,5 +2745,12 @@
   "エクスプローラーズ・オブ・ナヴォリア 拡張：ワールズエッジ",
   "モノポリー",
   "アークス ミニチュアパック"
+ ],
+ "sleeveCat": [
+  {
+   "id": "eg-h-bridge",
+   "preset": 1,
+   "buy": "キープ・ザ・ヒーローズ・アウト用（シリーズ全部これ）。届いた拡張ダンジョンズ・ビロウの分が少し足りない。拡張は約165枚（目安）→ 足りない分に合わせて1〜2袋"
+  }
  ]
 }

@@ -147,7 +147,7 @@ fetch("config/owned.json?" + Date.now()).then((r) => r.json()).then((d) => {
   for (const x of d.sleeveCat || []) {
     const have = typeof catById === "function" && catById(x.id);
     if (!have) { if (!x.preset) { sleeveCat.push(x); changed = true; } continue; }   // 候補（preset）は config/sleeves.json の取り込み側で在庫・★を写す
-    for (const k of ["stock", "note", "fav", "pack"]) if (x[k] != null && have[k] == null) { have[k] = x[k]; changed = true; }
+    for (const k of ["stock", "note", "fav", "pack", "buy"]) if (x[k] != null && have[k] == null) { have[k] = x[k]; changed = true; }
   }
   if (d.sleeveCat?.length) saveCat();
   if (changed) { store.set(LS_OWNED, owned); render(); }
