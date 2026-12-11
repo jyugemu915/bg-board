@@ -1949,7 +1949,7 @@
   "ひらがなポーカー": {
    "label": "ひらがなポーカー",
    "miss": true,
-   "at": "2026-11-26T14:09:21.424Z"
+   "at": "2026-12-11T02:09:34.049Z"
   },
   "お邪魔者": {
    "label": "お邪魔者",
@@ -2084,7 +2084,7 @@
   "人狼バトルロイヤル": {
    "label": "人狼バトルロイヤル",
    "miss": true,
-   "at": "2026-11-26T22:16:12.773Z"
+   "at": "2026-12-11T02:09:36.799Z"
   },
   "ヘラス": {
    "label": "ヘラス",
@@ -4807,7 +4807,16 @@
    "query": "id:333255",
    "at": "2026-12-09T02:25:06.568Z",
    "alias": "333255"
+  },
+  "clanktraveler'shat": {
+   "label": "Clank!: Traveler's Hat",
+   "id": "315328",
+   "name": "Clank! Adventuring Party: Lightning Reflexes Promo Card",
+   "image": "https://cf.geekdo-images.com/IEQPAVWIMsz5GaEJ2C-ERQ__original/img/AoD2Xv_t9tBdxovPyDvQLxPpOaQ=/0x0/filters:format(png)/pic5552150.png",
+   "thumb": "https://cf.geekdo-images.com/IEQPAVWIMsz5GaEJ2C-ERQ__small/img/aagTVSC0FZjdtsKOKKwDxmlDGHo=/fit-in/200x150/filters:strip_icc()/pic5552150.png",
+   "query": "Clank!",
+   "at": "2026-12-11T02:09:45.328Z"
   }
  },
- "updatedAt": "2026-12-10T09:47:45.729Z"
+ "updatedAt": "2026-12-11T02:09:45.330Z"
 }
