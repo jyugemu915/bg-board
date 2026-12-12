@@ -26,8 +26,9 @@ const mechJa = (m) => MECH[m] || m;
 // hiyoko＝ひよこの杜に預けている（2026-11-30）
 // 3つ目はアイコン（11/30：単色の線のSVG。色は CSS の color。箱の上はアイコンだけ、一覧・詳細・絞り込みはアイコン＋文字）
 const ICO = (b) => `<svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${b}</g></svg>`;
-const FLAGS = [["unopened", "未開封", ICO('<g><path d="M4 8.5 12 5l8 3.5v8L12 20l-8-3.5z"/><path d="M4 8.5 12 12l8-3.5M12 12v8"/><path d="M8 6.8l8 3.5v3"/></g>')], ["untranslated", "未訳", ICO('<g><path d="M5 5h9a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H9l-3 2.5V14H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M7 11.5 9.5 7.5l2.5 4M7.9 10h3.2"/><path d="M18 10h1a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5v2L16 18h-3"/></g>')], ["unplayed", "未プレイ", ICO('<g><path d="M10 4.5a2.3 2.3 0 0 1 2.3 2.3c0 .8-.4 1.4-.9 1.8 2.3.4 5.6 1.5 5.6 3.1 0 .9-1.3 1.2-2.6.9l1.8 5.4c.2.6-.2 1-.8 1h-2.6L10 15.8 7.2 19h-2.6c-.6 0-1-.4-.8-1l1.8-5.4C4.3 12.9 3 12.6 3 11.7 3 10.1 6.3 9 8.6 8.6c-.5-.4-.9-1-.9-1.8A2.3 2.3 0 0 1 10 4.5z"/><path d="M19 2.8v3.4M17.3 4.5h3.4"/></g>')], ["hiyoko", "ひよこの杜", ICO('<g><path d="M9.5 9.2A3.6 3.6 0 1 1 15.6 8c2.6.9 4.4 3.3 4.4 6.2 0 3.4-2.9 5.8-7 5.8s-8-2-8-5.5c0-2.4 1.8-4.4 4.5-5.3z"/><path d="M16.8 7.6l2.4.6-2 1.4"/><path d="M7.6 12.6c2.2-.3 4.2.8 4.9 2.9-1.9.9-4.3.4-4.9-2.9z"/><path d="M10 20.3v1.2M14 20.3v1.2"/></g><circle cx="14.2" cy="7.4" r=".95" fill="currentColor"/>')], ["incoming", "到着予定", ICO('<g><path d="M2.5 6.5h10.5v9.5H2.5z"/><path d="M13 9.5h4l3.5 3.5v3H13"/><circle cx="6.5" cy="17.5" r="1.7"/><circle cx="16.5" cy="17.5" r="1.7"/></g>')]];
+const FLAGS = [["unopened", "未開封", ICO('<g><path d="M4 8.5 12 5l8 3.5v8L12 20l-8-3.5z"/><path d="M4 8.5 12 12l8-3.5M12 12v8"/><path d="M8 6.8l8 3.5v3"/></g>')], ["untranslated", "未訳", ICO('<g><path d="M5 5h9a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H9l-3 2.5V14H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M7 11.5 9.5 7.5l2.5 4M7.9 10h3.2"/><path d="M18 10h1a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5v2L16 18h-3"/></g>')], ["unplayed", "未プレイ", ICO('<g><path d="M10 4.5a2.3 2.3 0 0 1 2.3 2.3c0 .8-.4 1.4-.9 1.8 2.3.4 5.6 1.5 5.6 3.1 0 .9-1.3 1.2-2.6.9l1.8 5.4c.2.6-.2 1-.8 1h-2.6L10 15.8 7.2 19h-2.6c-.6 0-1-.4-.8-1l1.8-5.4C4.3 12.9 3 12.6 3 11.7 3 10.1 6.3 9 8.6 8.6c-.5-.4-.9-1-.9-1.8A2.3 2.3 0 0 1 10 4.5z"/><path d="M19 2.8v3.4M17.3 4.5h3.4"/></g>')], ["hiyoko", "ひよこの杜", ICO('<g><path d="M9.5 9.2A3.6 3.6 0 1 1 15.6 8c2.6.9 4.4 3.3 4.4 6.2 0 3.4-2.9 5.8-7 5.8s-8-2-8-5.5c0-2.4 1.8-4.4 4.5-5.3z"/><path d="M16.8 7.6l2.4.6-2 1.4"/><path d="M7.6 12.6c2.2-.3 4.2.8 4.9 2.9-1.9.9-4.3.4-4.9-2.9z"/><path d="M10 20.3v1.2M14 20.3v1.2"/></g><circle cx="14.2" cy="7.4" r=".95" fill="currentColor"/>')], ["incoming", "到着予定", ICO('<g><path d="M2.5 6.5h10.5v9.5H2.5z"/><path d="M13 9.5h4l3.5 3.5v3H13"/><circle cx="6.5" cy="17.5" r="1.7"/><circle cx="16.5" cy="17.5" r="1.7"/></g>')], ["sell", "売却候補", ICO('<g><path d="M3.5 12.2V4.5a1 1 0 0 1 1-1h7.7l8.3 8.3a1.4 1.4 0 0 1 0 2l-6.3 6.3a1.4 1.4 0 0 1-2 0z"/><path d="M9 9.2 11 12l2-2.8M9.4 12.4h3.2M9.4 14h3.2M11 12v4"/></g>')]];
 // incoming＝到着予定（予約・クラファンなど、まだ届いていない。12/6）。届く時期のメモは g.eta
+// sell＝売却候補（12/12）。相場は g.sale（config から。saleBlock で詳細に表示）
 const isIncoming = (g) => (g.flags || []).includes("incoming");
 const etaKey = (e) => { const m = String(e || "").normalize("NFKC").match(/(\d{4})\D{0,3}(\d{1,2})?/); return m ? m[1] + String(m[2] || 13).padStart(2, "0") : "999999"; };
 const flagIcons = (g) => (g.flags || []).map((f) => FLAGS.find((x) => x[0] === f)).filter(Boolean).map(([k, l, ic]) => `<span class="tflag f-${k}" title="${l}">${ic}</span>`).join("");
@@ -327,7 +328,7 @@ function buildOwnedPage(root) {
 // ===== Claude への申し送り（12/6） =====
 // 画面で追加・変更・削除した内容（config/owned.json との違い）を、チャットに貼る文章にする。Claude が config に反映すると、違いは消える
 const FLAG_JA = (fs) => (fs || []).map((f) => FLAGS.find(([k]) => k === f)?.[1] || f).join("・") || "なし";
-const SYNC_LABEL = { sleeves: "スリーブ", fav: "お気に入り", box: "箱の大きさ", parent: "本体", includes: "メモ", bgg: "BGG", flags: "状態", img: "箱絵", bodoge: "ボードゲーマ", maker: "メーカー", dims: "寸法cm", standalone: "独立拡張", inbox: "箱の中身", related: "関連作品", eta: "届く予定" };
+const SYNC_LABEL = { sleeves: "スリーブ", fav: "お気に入り", box: "箱の大きさ", parent: "本体", includes: "メモ", bgg: "BGG", flags: "状態", img: "箱絵", bodoge: "ボードゲーマ", maker: "メーカー", dims: "寸法cm", standalone: "独立拡張", inbox: "箱の中身", related: "関連作品", eta: "届く予定", sale: "相場" };
 const ALL_SYNC = () => [...SYNC_FIELDS, ...PERSONAL_FIELDS];
 const slvJson = (v) => JSON.stringify((v || []).map(({ name, w, h, n, sid, kind, done }) => ({ name, w, h, n, ...(sid ? { sid } : {}), ...(kind ? { kind } : {}), ...(done ? { done: true } : {}) })));
 const syncShow = (f, v) => f === "sleeves" ? (v?.length ? slvJson(v) : "なし") : f === "box" ? ({ L: "大", M: "中", S: "小" }[v] || "自動") : f === "flags" ? FLAG_JA(v) : f === "dims" ? (v || []).join("×") || "なし" : typeof v === "boolean" ? (v ? "はい" : "いいえ") : v || "なし";
@@ -453,7 +454,7 @@ function drawOwned() {
   if (terms.length) rows = rows.map((r) => ({ ...r, kidHit: !hit(r.g) && r.kids.some(hit) })).filter((r) => hit(r.g) || r.kidHit);
   rows = sortRows(rows);
   const active = terms.length || OS.flag || OS.players || OS.time || OS.weight || OS.cat || OS.mech;
-  $("oHits").textContent = active ? `${rows.length} 件` : "";
+  $("oHits").textContent = active ? `${rows.length} 件${OS.flag === "sell" ? ((t, n) => n ? `・目安の合計 約${t.toLocaleString()}円（買取 ${rows.reduce((a, { g }) => a + (typeof g.sale?.buy === "number" ? g.sale.buy : 0), 0).toLocaleString()}円）` : "")(rows.reduce((a, { g }) => a + (typeof g.sale?.est === "number" ? g.sale.est : 0), 0), rows.filter(({ g }) => g.sale).length) : ""}` : "";
   $("oClear").hidden = !active;
   const list = $("oList");
   list.className = ({ pack: "opack", shelf: "ogrid", mosaic: "omosaic", align: "oalign" }[OS.view] || "olist") + (OS.meta === "off" && OS.view !== "list" ? " nometa" : "");
@@ -801,6 +802,7 @@ function drawSheet() {
         ${base ? `<button class="plink" data-a="base">本体：${esc(ownedTitle(base).main)} ›</button>` : ""}
         ${isIncoming(g) ? `<div class="etarow">${FLAGS.find((x) => x[0] === "incoming")[2]} 到着予定${g.eta ? `：${esc(g.eta)}` : ""}<button data-a="arrived">届いた</button></div>` : ""}
         <div class="sflags">${FLAGS.map(([k, l, ic]) => `<button class="sflag f-${k}${(g.flags || []).includes(k) ? " on" : ""}" data-flag="${k}" aria-pressed="${(g.flags || []).includes(k)}">${ic}${l}</button>`).join("")}</div>
+        ${saleBlock(g)}
         <div class="stags">${OS.memo ? "" : `<button class="memobtn" data-a="memo">${g.includes ? `<span class="tag">${esc(g.includes)}</span> ✎` : "＋メモ"}</button>`}</div>
         ${OS.memo ? `<form class="memoform"><input name="m" value="${esc(g.includes || "")}" placeholder="例：拡張入り・スリーブ済み"><button>保存</button><button type="button" data-a="memox">やめる</button></form>` : ""}
         <div class="sacts"><button data-a="edit" class="${OS.edit ? "on" : ""}">✎ 編集</button>${g.bgg ? `<a href="${esc(g.bgg)}" target="_blank" rel="noopener">BGG ↗</a>` : ""}${bodogeSlug(g) ? `<a href="https://bodoge.hoobby.net/games/${esc(bodogeSlug(g))}" target="_blank" rel="noopener">ボードゲーマ ↗</a>` : ""}</div></div></div>
@@ -855,6 +857,15 @@ function drawSheet() {
   }
   body.appendChild(expBlock(g, base || g, i));
   w.querySelector(".sheet").scrollTop = keep;
+}
+
+// 売却候補の相場（12/12）。config の sale：{ est（売れそうな値段の目安・円）, buy（駿河屋の買取・円）, m（メルカリ）, y（ヤフオク）, shop（中古の販売価格など）, note, at（調べた日） }
+const yenJa = (n) => n == null || n === "" ? "" : typeof n === "number" ? `${n.toLocaleString()}円` : String(n);
+function saleBlock(g) {
+  const s = g.sale;
+  if (!s || !(g.flags || []).includes("sell")) return "";
+  const rows = [["目安", yenJa(s.est)], ["メルカリ", s.m], ["ヤフオク", s.y], ["買取", s.buy != null ? (typeof s.buy === "number" ? `駿河屋 ${yenJa(s.buy)}` : s.buy) : ""], ["中古販売", s.shop], ["メモ", s.note]].filter(([, v]) => v);
+  return `<div class="salebox"><div class="salehd">💴 相場${s.at ? `<span>（${esc(s.at)} 調べ）</span>` : ""}</div><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl></div>`;
 }
 
 function infoBlock(g, i) {

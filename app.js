@@ -115,7 +115,7 @@ fetch("data/owned-info.json?" + Date.now()).then((r) => r.json()).then((d) => { 
 let descJa = {};
 fetch("config/desc-ja.json?" + Date.now()).then((r) => r.json()).then((d) => { descJa = d || {}; render(); }).catch(() => {});
 let ownedCfg = null;   // config/owned.json（申し送りで画面との違いを出すのに使う）
-const SYNC_FIELDS = ["parent", "includes", "bgg", "flags", "img", "bodoge", "maker", "dims", "standalone", "inbox", "related", "eta"];
+const SYNC_FIELDS = ["parent", "includes", "bgg", "flags", "img", "bodoge", "maker", "dims", "standalone", "inbox", "related", "eta", "sale"];
 // スリーブ・お気に入り・箱の大きさの手動設定（12/6）：config はスマホ側が空のときだけ写す（機種変更・別の端末用。スマホ側の変更は上書きしない）
 const PERSONAL_FIELDS = ["sleeves", "fav", "box"];
 const cfgVal = (v) => (v == null || v === "" || v === false || (Array.isArray(v) && !v.length) ? null : JSON.stringify(v));
@@ -137,7 +137,7 @@ fetch("config/owned.json?" + Date.now()).then((r) => r.json()).then((d) => {
   // 画面の「＋所持」で先に登録した拡張（同じBGG ID）は、もう一度取り込まない
   const uiIds = new Set(owned.filter((g) => g.from === "拡張一覧から追加").map(bggId).filter(Boolean));
   const add = (d.games || []).filter((g) => g?.name && !have.has(norm(g.name)) && !ownedGone.has(norm(g.name)) && !uiIds.has(bggId(g)))
-    .map((g) => ({ name: g.name, key: norm(g.name), bgg: g.bgg || "", ...(g.parent ? { parent: g.parent } : {}), ...(g.includes ? { includes: g.includes } : {}), ...(g.flags ? { flags: g.flags } : {}), ...(g.img ? { img: g.img } : {}), ...(g.bodoge ? { bodoge: g.bodoge } : {}), ...(g.maker ? { maker: g.maker } : {}), ...(g.dims ? { dims: g.dims } : {}), ...(g.standalone != null ? { standalone: g.standalone } : {}), ...(g.inbox ? { inbox: true } : {}), ...(g.related ? { related: true } : {}), ...(g.eta ? { eta: g.eta } : {}), ...(g.sleeves ? { sleeves: g.sleeves } : {}), ...(g.fav ? { fav: true } : {}), ...(g.box ? { box: g.box } : {}),
+    .map((g) => ({ name: g.name, key: norm(g.name), bgg: g.bgg || "", ...(g.parent ? { parent: g.parent } : {}), ...(g.includes ? { includes: g.includes } : {}), ...(g.flags ? { flags: g.flags } : {}), ...(g.sale ? { sale: g.sale } : {}), ...(g.img ? { img: g.img } : {}), ...(g.bodoge ? { bodoge: g.bodoge } : {}), ...(g.maker ? { maker: g.maker } : {}), ...(g.dims ? { dims: g.dims } : {}), ...(g.standalone != null ? { standalone: g.standalone } : {}), ...(g.inbox ? { inbox: true } : {}), ...(g.related ? { related: true } : {}), ...(g.eta ? { eta: g.eta } : {}), ...(g.sleeves ? { sleeves: g.sleeves } : {}), ...(g.fav ? { fav: true } : {}), ...(g.box ? { box: g.box } : {}),
       from: g.from || "写真から登録", added: new Date().toISOString() }));
   if (add.length) { owned = [...add, ...owned]; changed = true; }
   // config の remove：間違えて登録したものをスマホからも消す（11/30）
