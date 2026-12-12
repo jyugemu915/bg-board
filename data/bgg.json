@@ -1,5 +1,14 @@
 {
  "games": {
+  "8282": {
+   "label": "8282",
+   "id": "42206",
+   "name": "7 Ate 9",
+   "image": "https://cf.geekdo-images.com/Fd2GDAyPA18EBk6cXRI0Mw__original/img/mkKPiVdaUsMOpB6GQNJY_TC5XfU=/0x0/filters:format(jpeg)/pic585440.jpg",
+   "thumb": "https://cf.geekdo-images.com/Fd2GDAyPA18EBk6cXRI0Mw__small/img/Qj7DH2Oriad1K6UA-iroc7PtpD0=/fit-in/200x150/filters:strip_icc()/pic585440.jpg",
+   "query": "8282",
+   "at": "2026-12-12T04:27:34.205Z"
+  },
   "シャドウブロック": {
    "label": "シャドウ・ブロック",
    "id": "262443",
@@ -4816,7 +4825,136 @@
    "thumb": "https://cf.geekdo-images.com/IEQPAVWIMsz5GaEJ2C-ERQ__small/img/aagTVSC0FZjdtsKOKKwDxmlDGHo=/fit-in/200x150/filters:strip_icc()/pic5552150.png",
    "query": "Clank!",
    "at": "2026-12-11T02:09:45.328Z"
+  },
+  "スチームパンクラリー": {
+   "label": "スチームパンクラリー",
+   "miss": true,
+   "at": "2026-12-12T04:26:19.419Z"
+  },
+  "ザクイーンズニューキャピタルファウンダーズエディション": {
+   "label": "ザ・クイーンズ・ニューキャピタル ファウンダーズエディション",
+   "miss": true,
+   "at": "2026-12-12T04:26:24.659Z"
+  },
+  "はらぺこバハムート": {
+   "label": "はらぺこバハムート",
+   "miss": true,
+   "at": "2026-12-12T04:26:27.236Z"
+  },
+  "12王国の女王": {
+   "label": "12王国の女王",
+   "id": "370869",
+   "name": "Queen of 12",
+   "image": "https://cf.geekdo-images.com/XmL8DHUFAUYaP7FDyF4kAw__original/img/Oto0deSKiF-nUTQw4Q_auh7hzKg=/0x0/filters:format(jpeg)/pic7295938.jpg",
+   "thumb": "https://cf.geekdo-images.com/XmL8DHUFAUYaP7FDyF4kAw__small/img/JDXHuy-z04gsGg0-BxHp2pNO9DQ=/fit-in/200x150/filters:strip_icc()/pic7295938.jpg",
+   "query": "12王国の女王",
+   "at": "2026-12-12T04:26:32.378Z"
+  },
+  "ミリメモリー": {
+   "label": "ミリメモリー",
+   "id": "367929",
+   "name": "Millimemory",
+   "image": "https://cf.geekdo-images.com/jb3zuDK-46OdVXgZAfVVUQ__original/img/1cXJNS50b1meXBMkNtsItZc51bM=/0x0/filters:format(png)/pic9460530.png",
+   "thumb": "https://cf.geekdo-images.com/jb3zuDK-46OdVXgZAfVVUQ__small/img/6L2aQ79i6Zr9xWpVGz4ioxQGDcY=/fit-in/200x150/filters:strip_icc()/pic9460530.png",
+   "query": "ミリメモリー",
+   "at": "2026-12-12T04:26:37.523Z"
+  },
+  "デモンヌキ": {
+   "label": "デモンヌキ",
+   "miss": true,
+   "at": "2026-12-12T04:26:40.315Z"
+  },
+  "カラーフラッシュ": {
+   "label": "カラーフラッシュ",
+   "id": "378010",
+   "name": "Color Flush",
+   "image": "https://cf.geekdo-images.com/3nB96Q_CMk679d-pf24Hkw__original/img/hbBsRef6YcJqV2824HUbeSp8ujU=/0x0/filters:format(png)/pic7274653.png",
+   "thumb": "https://cf.geekdo-images.com/3nB96Q_CMk679d-pf24Hkw__small/img/sucWJjzAanKjEbzfAQiVKTk-bK4=/fit-in/200x150/filters:strip_icc()/pic7274653.png",
+   "query": "カラーフラッシュ",
+   "at": "2026-12-12T04:26:46.449Z"
+  },
+  "タタモカツ": {
+   "label": "タタモカツ",
+   "miss": true,
+   "at": "2026-12-12T04:26:50.499Z"
+  },
+  "ミッションコンプリート": {
+   "label": "ミッションコンプリート",
+   "miss": true,
+   "at": "2026-12-12T04:26:53.405Z"
+  },
+  "スパイシー": {
+   "label": "スパイシー",
+   "id": "299169",
+   "name": "Spicy",
+   "image": "https://cf.geekdo-images.com/eLJJ7f5I106enEFkSfxmnQ__original/img/dH1wpQ36ZJDG-uur4JAAcoz8CY8=/0x0/filters:format(png)/pic5181748.png",
+   "thumb": "https://cf.geekdo-images.com/eLJJ7f5I106enEFkSfxmnQ__small/img/nyTH5PgSWie1DZMZVJ7tnzEL-hk=/fit-in/200x150/filters:strip_icc()/pic5181748.png",
+   "query": "スパイシー",
+   "at": "2026-12-12T04:26:58.550Z"
+  },
+  "マインドアップ": {
+   "label": "マインドアップ！",
+   "miss": true,
+   "at": "2026-12-12T04:27:01.120Z"
+  },
+  "キャッスルコンボ": {
+   "label": "キャッスルコンボ",
+   "id": "416851",
+   "name": "Castle Combo",
+   "image": "https://cf.geekdo-images.com/rGomBfj0FGrZM-w3h5HFWQ__original/img/XtVFdYXLAxdGOjQOGCkrms-hLUU=/0x0/filters:format(png)/pic8250341.png",
+   "thumb": "https://cf.geekdo-images.com/rGomBfj0FGrZM-w3h5HFWQ__small/img/DnptKBxT6l_W2B3jGXdnEDEkDM0=/fit-in/200x150/filters:strip_icc()/pic8250341.png",
+   "query": "キャッスルコンボ",
+   "at": "2026-12-12T04:27:07.858Z"
+  },
+  "アウフデアピルシュ": {
+   "label": "アウフ・デア・ピルシュ",
+   "miss": true,
+   "at": "2026-12-12T04:27:10.425Z"
+  },
+  "ハングリーモンキー": {
+   "label": "ハングリーモンキー",
+   "miss": true,
+   "at": "2026-12-12T04:27:13.004Z"
+  },
+  "ボンバーダム": {
+   "label": "ボンバーダム！",
+   "miss": true,
+   "at": "2026-12-12T04:27:15.576Z"
+  },
+  "リバーサラーズ": {
+   "label": "リバーサラーズ",
+   "miss": true,
+   "at": "2026-12-12T04:27:18.152Z"
+  },
+  "ブラックジャッキー": {
+   "label": "ブラックジャッキー",
+   "miss": true,
+   "at": "2026-12-12T04:27:21.047Z"
+  },
+  "タイニーエピックメックス": {
+   "label": "タイニーエピックメックス",
+   "miss": true,
+   "at": "2026-12-12T04:27:23.625Z"
+  },
+  "マンチキン英語版": {
+   "label": "マンチキン（英語版）",
+   "id": "1927",
+   "name": "Munchkin",
+   "image": "https://cf.geekdo-images.com/J-ts3MW0UhDzs621TR6cog__original/img/FbqPPCilgZKND2xmhWJgkfjZiYE=/0x0/filters:format(jpeg)/pic1871016.jpg",
+   "thumb": "https://cf.geekdo-images.com/J-ts3MW0UhDzs621TR6cog__small/img/8hVkpMC5pDLr6ARI_4gI4N3aF5M=/fit-in/200x150/filters:strip_icc()/pic1871016.jpg",
+   "query": "マンチキン",
+   "at": "2026-12-12T04:27:29.061Z"
+  },
+  "ココペリ": {
+   "label": "ココペリ",
+   "miss": true,
+   "at": "2026-12-12T04:27:37.982Z"
+  },
+  "ミニミニシヴィライゼーション": {
+   "label": "ミニミニシヴィライゼーション",
+   "miss": true,
+   "at": "2026-12-12T04:27:40.556Z"
   }
  },
- "updatedAt": "2026-12-12T04:21:09.520Z"
+ "updatedAt": "2026-12-12T04:27:40.557Z"
 }
