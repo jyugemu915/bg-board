@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T11:14:07.298Z",
+ "updatedAt": "2026-12-13T09:09:56.201Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -60,6 +60,16 @@
   }
  ],
  "items": [
+  {
+   "title": "神奈川登戸にボードゲームスペース「MARS」12月12日オープン",
+   "url": "https://tgiw.info/2026/12/mars-noborito.html",
+   "date": "2026-12-12T23:25:57.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": null
+  },
   {
    "title": "日本版The One Hundred 2026、1位に『アルナックの失われし遺跡』",
    "url": "https://tgiw.info/2026/12/the_one_hundred_2026.html",
@@ -240,16 +250,6 @@
     "exact": true,
     "kind": "発売"
    }
-  },
-  {
-   "title": "アスモデ社、カクテルゲームズを買収",
-   "url": "https://tgiw.info/2026/12/asmodee-acquired-cocktail-games.html",
-   "date": "2026-12-02T07:47:56.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
-   "label": "記事",
-   "release": null
   },
   {
    "title": "動物たちのレストラン経営！料理の腕を競う『クリッターキッチン』",
@@ -10335,14 +10335,11 @@
   "https://tgiw.info/2026/12/extremes-onlyj.html": {
    "failedAt": "2026-12-12T11:14:07.298Z"
   },
-  "https://tgiw.info/2026/12/asmodee-acquired-cocktail-games.html": {
-   "failedAt": "2026-12-12T11:14:07.298Z"
-  },
   "https://tgiw.info/2026/12/amusement2026.html": {
    "failedAt": "2026-12-12T11:14:07.298Z"
   },
   "https://tgiw.info/2026/12/tateyoko.html": {
-   "failedAt": "2026-12-12T04:18:30.289Z"
+   "failedAt": "2026-12-13T09:09:56.201Z"
   },
   "https://tgiw.info/2026/12/verdienstkreuz-kramer.html": {
    "failedAt": "2026-12-12T11:14:07.298Z"
@@ -10351,7 +10348,10 @@
    "failedAt": "2026-12-12T11:14:07.298Z"
   },
   "https://tgiw.info/2026/12/the_one_hundred_2026.html": {
-   "failedAt": "2026-12-12T04:18:30.289Z"
+   "failedAt": "2026-12-13T09:09:56.201Z"
+  },
+  "https://tgiw.info/2026/12/mars-noborito.html": {
+   "failedAt": "2026-12-13T09:09:56.201Z"
   }
  }
 }
