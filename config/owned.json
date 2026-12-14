@@ -3197,15 +3197,6 @@
    "from": "ほしいものから"
   },
   {
-   "name": "Keep the Heroes Out!: Dungeons Below",
-   "bgg": "https://boardgamegeek.com/boardgameexpansion/463523",
-   "parent": "キープ・ザ・ヒーローズ・アウト",
-   "flags": [
-    "incoming"
-   ],
-   "from": "ほしいものから"
-  },
-  {
    "name": "Holiday Hills: Polar Promo",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/456351",
    "parent": "ホリデーヒルズ",
@@ -3296,7 +3287,8 @@
   "アークス ミニチュアパック",
   "スチームパンクラリー フュージョン",
   "ミニミニシヴィライゼーション",
-  "フレイム＆フォージ ドラゴンズ・ホード（木製コンポーネント）"
+  "フレイム＆フォージ ドラゴンズ・ホード（木製コンポーネント）",
+  "Keep the Heroes Out!: Dungeons Below"
  ],
  "sleeveCat": [
   {
