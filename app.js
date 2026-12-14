@@ -117,7 +117,7 @@ fetch("config/desc-ja.json?" + Date.now()).then((r) => r.json()).then((d) => { d
 let ownedCfg = null;   // config/owned.json（申し送りで画面との違いを出すのに使う）
 const SYNC_FIELDS = ["parent", "includes", "bgg", "flags", "img", "bodoge", "maker", "dims", "standalone", "inbox", "related", "eta", "sale"];
 // スリーブ・お気に入り・箱の大きさの手動設定（12/6）：config はスマホ側が空のときだけ写す（機種変更・別の端末用。スマホ側の変更は上書きしない）
-const PERSONAL_FIELDS = ["sleeves", "fav", "box"];
+const PERSONAL_FIELDS = ["sleeves", "fav", "box", "rate"];   // rate：自分の評価 1〜10（12/14）
 const cfgVal = (v) => (v == null || v === "" || v === false || (Array.isArray(v) && !v.length) ? null : JSON.stringify(v));
 // 箱絵は同じ絵（BGG の pic 番号・高画質版 data/img/<key>.webp）なら同じとみなす（画面は小さいサムネイル、config は原寸のため。12/14）
 const imgSame = (a, b) => { const k = (u) => /(?:^|\/)data\/img\/([^./?]+)\.webp/.exec(u || "")?.[1] || imgKey(u) || u || null; return k(a) === k(b); };
@@ -140,7 +140,7 @@ fetch("config/owned.json?" + Date.now()).then((r) => r.json()).then((d) => {
   // 画面の「＋所持」で先に登録した拡張（同じBGG ID）は、もう一度取り込まない
   const uiIds = new Set(owned.filter((g) => g.from === "拡張一覧から追加").map(bggId).filter(Boolean));
   const add = (d.games || []).filter((g) => g?.name && !have.has(norm(g.name)) && !ownedGone.has(norm(g.name)) && !uiIds.has(bggId(g)))
-    .map((g) => ({ name: g.name, key: norm(g.name), bgg: g.bgg || "", ...(g.parent ? { parent: g.parent } : {}), ...(g.includes ? { includes: g.includes } : {}), ...(g.flags ? { flags: g.flags } : {}), ...(g.sale ? { sale: g.sale } : {}), ...(g.img ? { img: g.img } : {}), ...(g.bodoge ? { bodoge: g.bodoge } : {}), ...(g.maker ? { maker: g.maker } : {}), ...(g.dims ? { dims: g.dims } : {}), ...(g.standalone != null ? { standalone: g.standalone } : {}), ...(g.inbox ? { inbox: true } : {}), ...(g.related ? { related: true } : {}), ...(g.eta ? { eta: g.eta } : {}), ...(g.sleeves ? { sleeves: g.sleeves } : {}), ...(g.fav ? { fav: true } : {}), ...(g.box ? { box: g.box } : {}),
+    .map((g) => ({ name: g.name, key: norm(g.name), bgg: g.bgg || "", ...(g.parent ? { parent: g.parent } : {}), ...(g.includes ? { includes: g.includes } : {}), ...(g.flags ? { flags: g.flags } : {}), ...(g.sale ? { sale: g.sale } : {}), ...(g.img ? { img: g.img } : {}), ...(g.bodoge ? { bodoge: g.bodoge } : {}), ...(g.maker ? { maker: g.maker } : {}), ...(g.dims ? { dims: g.dims } : {}), ...(g.standalone != null ? { standalone: g.standalone } : {}), ...(g.inbox ? { inbox: true } : {}), ...(g.related ? { related: true } : {}), ...(g.eta ? { eta: g.eta } : {}), ...(g.sleeves ? { sleeves: g.sleeves } : {}), ...(g.fav ? { fav: true } : {}), ...(g.box ? { box: g.box } : {}), ...(g.rate ? { rate: g.rate } : {}),
       from: g.from || "写真から登録", added: new Date().toISOString() }));
   if (add.length) { owned = [...add, ...owned]; changed = true; }
   // config の remove：間違えて登録したものをスマホからも消す（11/30）
@@ -168,7 +168,10 @@ fetch("config/notify.json?" + Date.now()).then((r) => r.json()).then((d) => {
   // config の wish（ほしいもの）を取り込む。スマホで外したもの（wishGone）は戻さない
   let ch = false;
   for (const w of wishCfg) {
-    if (!w?.q || wishGone.has(norm(w.q)) || watch.some((x) => norm(x.q) === norm(w.q) || (w.bgg && x.bgg === w.bgg))) continue;
+    const same = w?.q && watch.find((x) => norm(x.q) === norm(w.q) || (w.bgg && x.bgg === w.bgg));
+    // 優先度：スマホ側が空のときに一度だけ写す（あとでスマホで消したものは戻さない）
+    if (same && w.prio && same.prio == null && !same.pseen) { same.prio = w.prio; same.pseen = 1; ch = true; }
+    if (!w?.q || wishGone.has(norm(w.q)) || same) continue;
     watch.push({ ...w, added: w.added || new Date().toISOString() }); ch = true;
   }
   if (ch) store.set(LS_WATCH, watch);
@@ -546,6 +549,8 @@ function watchMatches(w) {
   const rels = (news?.releases || []).filter((r) => has(r.game) || r.links.some((l) => has(l.title)));
   return { items, rels };
 }
+// ほしいものの優先度（1〜5。12/14）
+const PRIO_JA = { 5: "絶対ほしい", 4: "かなりほしい", 3: "ほしい", 2: "いつか", 1: "様子見" };
 function watchBox(b) {
   const st = (ui[b.id] ||= { open: null });
   const t = todayStr();
@@ -563,8 +568,8 @@ function watchBox(b) {
   };
   el.appendChild(form);
   if (!watch.length) el.insertAdjacentHTML("beforeend", `<div class="empty">ほしいゲームの名前を入れておくと、記事・ショップ・発売日から関係する情報を集めます。名前の一部（例：コーヒーラッシュ）でも大丈夫です。所持ゲームの拡張・プロモは、ホームの「所持ゲームの拡張・プロモ」や所持ゲームの詳細の「＋ほしい」からも入れられます。</div>`);
-  // 新しい情報があるものを上に
-  rows.sort((a, c) => (c.items.some((i) => !read.has(i.url)) - a.items.some((i) => !read.has(i.url))));
+  // 優先度が高いもの → 新しい情報があるものを上に
+  rows.sort((a, c) => (+c.w.prio || 0) - (+a.w.prio || 0) || (c.items.some((i) => !read.has(i.url)) - a.items.some((i) => !read.has(i.url))));
   for (const r of rows) {
     const next = r.rels.filter((x) => !x.date || x.date >= t).sort((a, c) => (a.date || "9999").localeCompare(c.date || "9999"))[0];
     const last = r.rels.filter((x) => x.date && x.date < t).sort((a, c) => c.date.localeCompare(a.date))[0];
@@ -582,8 +587,15 @@ function watchBox(b) {
     row.className = "wrow";
     const wimg = (r.w.thumb && hq(r.w.thumb)) || art(r.w.q) || [...r.items, ...r.rels].map((x) => x.image).find(Boolean);
     row.innerHTML = `<div class="row"><div class="thumb" ${wimg ? `style="background-image:url('${esc(wimg)}')"` : ""}>${wimg ? "" : "⭐"}</div>
-      <div class="rt"><div class="t">${esc(r.w.q)}${notified(r.w) ? `<span class="bell" title="新しい情報をプッシュ通知">🔔</span>` : ""}${fresh ? `<span class="tag new">新着 ${fresh}</span>` : ""}</div><div class="s wrap">${bits.join(" ・ ")}</div></div>
+      <div class="rt"><div class="t">${esc(r.w.q)}${notified(r.w) ? `<span class="bell" title="新しい情報をプッシュ通知">🔔</span>` : ""}${fresh ? `<span class="tag new">新着 ${fresh}</span>` : ""}</div><div class="s wrap">${bits.join(" ・ ")}</div>
+        <div class="prio" title="優先度（タップで付ける・同じところをもう一度で消す）">${[1, 2, 3, 4, 5].map((n) => `<button data-prio="${n}" class="${+r.w.prio >= n ? "on" : ""}" aria-label="優先度${n}">★</button>`).join("")}<span>${PRIO_JA[r.w.prio] || "優先度"}</span></div></div>
       <div class="vb">${r.w.bgg ? `<a class="bggl" href="${esc(r.w.bgg)}" target="_blank" rel="noopener">BGG</a>` : bggBtn(r.w.q)}<button class="incbtn" data-buy title="購入した（予約・クラファン支援も）：到着予定として所持ゲームへ移す">購入</button></div><button class="x xc" title="削除">✕</button></div>`;
+    row.querySelectorAll("[data-prio]").forEach((b) => b.onclick = (e) => {
+      e.stopPropagation();
+      const n = +b.dataset.prio;
+      if (+r.w.prio === n) delete r.w.prio; else r.w.prio = n;
+      store.set(LS_WATCH, watch); render();
+    });
     row.querySelector(".rt").onclick = () => { st.open = st.open === r.w.q ? null : r.w.q; render(); };
     row.querySelector(".x").onclick = () => { if (confirm(`「${r.w.q}」をほしいものから外しますか？`)) { wishRemove(r.idx); render(); } };
     row.querySelector("[data-buy]").onclick = () => {

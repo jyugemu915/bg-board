@@ -457,3 +457,31 @@ form.sform select[name=sid]{flex:1;min-width:0;font:inherit;font-size:14px;paddi
 .ssum .buyn small{font-weight:400;color:var(--muted)}
 .ssum .buym{font-size:13px;margin:2px 0}
 .ssum .buyr .r{display:flex;align-items:center;gap:8px}
+/* 詳細検索（ポップアップ。12/14） */
+.findbtn{flex:none;font-size:12.5px}
+.findbtn.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.box .findbtn{margin:6px 0 2px}
+.findsheet{padding-bottom:16px}
+.fhead{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;background:var(--card);padding:14px 0 8px}
+.fhead h2{margin:0;font-size:17px}
+.findsheet .ofilters{margin:12px 0 6px;gap:10px}
+.findsheet .frow{flex-wrap:wrap;row-gap:4px}
+.findsheet .seg{flex:1 1 auto;min-width:0;flex-wrap:wrap;border-radius:14px}
+.ffoot{position:sticky;bottom:-16px;display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--card);padding:10px 0 12px;border-top:1px solid var(--line);margin-top:8px}
+.ffoot .pill{margin-left:auto;padding:8px 18px;font-size:14px}
+/* 自分の評価（1〜10） */
+.srate{display:flex;align-items:center;gap:6px;margin-top:8px;flex-wrap:wrap}
+.srate .flbl{width:auto}
+.rbtns{display:grid;grid-template-columns:repeat(10,1fr);gap:2px;width:100%;max-width:280px}
+.rbtns button{min-width:0;height:26px;padding:0;border-radius:6px;border:1px solid #e3d9c6;background:#fbf8f1;color:#a89f8e;font-size:11px;cursor:pointer}
+.rbtns button.on{background:#f3ead8;border-color:#c9b48f;color:#5d4a2c}
+.rbtns button.cur{background:#8a7356;border-color:#8a7356;color:#fff;font-weight:700}
+.srate .rv{font-size:13px;font-weight:700;color:#5d4a2c}
+.srate .rv small{font-weight:400;color:var(--muted);margin-left:1px}
+.tag.rate{background:#f3ead8;color:#5d4a2c}
+/* ほしいものの優先度（1〜5） */
+.prio{display:flex;align-items:center;gap:0;margin-top:3px}
+.prio button{border:0;background:none;padding:0 2px;font-size:15px;line-height:1;color:#ddd3c0;cursor:pointer}
+.prio button.on{color:#e0a100}
+.prio span{font-size:11px;color:var(--muted);margin-left:5px}
+.fhead .sx{position:static}
