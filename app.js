@@ -585,7 +585,9 @@ function watchBox(b) {
     if (r.w.base) bits.unshift(`${esc(r.w.base)} の拡張`);
     const row = document.createElement("div");
     row.className = "wrow";
-    const wimg = (r.w.thumb && hq(r.w.thumb)) || art(r.w.q) || [...r.items, ...r.rels].map((x) => x.image).find(Boolean);
+    // 箱絵：登録時の箱絵 → BGG ID の情報（owned-info の exps・games。12/14）→ 名前で BGG → 記事・ショップの画像
+    const wid = r.w.bgg && bggId(r.w), winfo = wid && (expInfo[wid] || ownedInfo[wid]);
+    const wimg = (r.w.thumb && hq(r.w.thumb)) || (winfo?.thumb && hq(winfo.thumb)) || art(r.w.q) || [...r.items, ...r.rels].map((x) => x.image).find(Boolean);
     row.innerHTML = `<div class="row"><div class="thumb" ${wimg ? `style="background-image:url('${esc(wimg)}')"` : ""}>${wimg ? "" : "⭐"}</div>
       <div class="rt"><div class="t">${esc(r.w.q)}${notified(r.w) ? `<span class="bell" title="新しい情報をプッシュ通知">🔔</span>` : ""}${fresh ? `<span class="tag new">新着 ${fresh}</span>` : ""}</div><div class="s wrap">${bits.join(" ・ ")}</div>
         <div class="prio" title="優先度（タップで付ける・同じところをもう一度で消す）">${[1, 2, 3, 4, 5].map((n) => `<button data-prio="${n}" class="${+r.w.prio >= n ? "on" : ""}" aria-label="優先度${n}">★</button>`).join("")}<span>${PRIO_JA[r.w.prio] || "優先度"}</span></div></div>

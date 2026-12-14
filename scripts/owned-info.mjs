@@ -107,14 +107,16 @@ for (const id of ids) {
 }
 // 拡張の簡易情報（英語名・箱絵・人数・発売年）を20件ずつまとめて取得
 db.exps ||= {};
-const expIds = [...new Set(Object.values(db.games).flatMap((g) => (g.expansions || []).map((e) => e.id)))]
-  .filter((id) => !db.games[id] && (!db.exps[id] || Date.now() - Date.parse(db.exps[id].at) > REFRESH_DAYS * 864e5));
+// ほしいもの（config/notify.json の wish）の BGG ID も同じ簡易情報で取る（箱絵を出すため。12/14）
+const wishIds = ((await read("../config/notify.json", {})).wish || []).map((w) => idOf(w.bgg)).filter(Boolean);
+const expIds = [...new Set([...wishIds, ...Object.values(db.games).flatMap((g) => (g.expansions || []).map((e) => e.id))])]
+  .filter((id) => !db.games[id] && (!db.exps[id] || (wishIds.includes(id) && db.exps[id].image == null) || Date.now() - Date.parse(db.exps[id].at) > REFRESH_DAYS * 864e5));
 let nb = 0;
 for (let i = 0; i < expIds.length && nb < EXP_BATCHES; i += 20, nb++) {
   try {
     const xml = await api(`thing?id=${expIds.slice(i, i + 20).join(",")}`);
     for (const [, id, it] of xml.matchAll(/<item type="\w+" id="(\d+)">([\s\S]*?)<\/item>/g)) {
-      db.exps[id] = { id, en: attr(it, "name", "primary"), thumb: text(it, "thumbnail"), year: +attr(it, "yearpublished") || null,
+      db.exps[id] = { id, en: attr(it, "name", "primary"), thumb: text(it, "thumbnail"), image: text(it, "image"), year: +attr(it, "yearpublished") || null,
         minp: +attr(it, "minplayers") || null, maxp: +attr(it, "maxplayers") || null, time: +attr(it, "playingtime") || null, at: new Date().toISOString() };
     }
   } catch (e) { console.log("ERR exps", e.message); break; }

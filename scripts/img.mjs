@@ -27,6 +27,8 @@ const info = read("data/owned-info.json", {});
 for (const g of Object.values(info.games || {})) add(g.image);
 for (const g of Object.values(read("data/bgg.json", {}).games || {})) add(g.image);
 for (const b of Object.values(info.bodoge || {})) add(b.img);
+// ほしいもの（config/notify.json の wish）の箱絵（12/14）
+for (const w of read("config/notify.json", {}).wish || []) { const id = /boardgame(?:expansion|accessory)?\/(\d+)/.exec(w.bgg || "")?.[1]; add(w.thumb && !/__(small|thumb)|fit-in\/200x150/.test(w.thumb) ? w.thumb : info.exps?.[id]?.image || info.games?.[id]?.image); }
 for (const g of read("config/owned.json", {}).games || []) add(g.img);
 // 別の版の箱絵への自動切り替えはしない（持っている版をあえて選んでいるため）
 
