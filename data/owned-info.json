@@ -31282,6 +31282,244 @@
    "maker": "Cwali",
    "at": "2026-11-30T02:38:35.199Z"
   },
+  "183682": {
+   "v": 5,
+   "id": "183682",
+   "type": "boardgameexpansion",
+   "best": "3〜4",
+   "rec": "1〜5",
+   "minTime": 90,
+   "maxTime": 120,
+   "age": 12,
+   "rating": 8.23,
+   "weight": 3.36,
+   "rank": null,
+   "mechanics": [
+    "Cooperative Game",
+    "Deck, Bag, and Pool Building",
+    "Point to Point Movement",
+    "Worker Placement"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Medieval",
+    "Religious",
+    "Travel"
+   ],
+   "designers": [
+    "Inka Brand",
+    "Markus Brand",
+    "Reiner Stockhausen"
+   ],
+   "artists": [
+    "Klemens Franz"
+   ],
+   "publishers": [
+    "dlp games",
+    "Arrakis Games",
+    "Baldar",
+    "Capstone Games",
+    "Cranio Creations",
+    "Engames",
+    "GaGa Games",
+    "Korea Boardgames",
+    "Matagot",
+    "MeepleBR",
+    "Surfin' Meeple China",
+    "Swan Panasia Co., Ltd."
+   ],
+   "families": [
+    "Cities: Orléans (France)",
+    "Country: France",
+    "Game: Orléans"
+   ],
+   "desc": "Orl&eacute;ans: Invasion, the first large expansion for the award-winning game \"Orl&eacute;ans\", contains six scenarios designed by Reiner Stockhausen and Inka & Markus Brand. It also includes a new set of Place Tiles that can be used with or without any of the scenarios.\n\nThe new scenarios are:\n\n    Prosperity: An extensive scenario introducing new Events and a Carpenter that all players may use to build Structures for victory points, designed by Inka and Markus Brand.\n    Invasion: A cooperative scenario in which players have to work together to fend off an invasion while fulfilling personal objectives, designed by Inka and Markus Brand.\n    The Duel: A two-player scenario in which both players race to be the first to complete a series of objectives, designed by Reiner Stockhausen.\n\nIn addition, Invasion contains three single-player challenges by Reiner Stockhausen.\n\n    The Dignitary: You are an important dignitary trying to gather as many Citizens as possible.\n    Capital Vierzon: Develop the city of Vierzon to become the capital of its region.\n    Traveling Salesman: Travel through the country and make important deliveries to faraway cities.",
+   "expansions": [
+    {
+     "id": "286020",
+     "name": "Orléans: Gaming Room"
+    }
+   ],
+   "bases": [
+    {
+     "id": "164928",
+     "name": "Orléans"
+    },
+    {
+     "id": "171905",
+     "name": "Orléans: Deluxe Edition"
+    }
+   ],
+   "en": "Orléans: Invasion",
+   "ja": "オルレアン 侵略",
+   "minp": 1,
+   "maxp": 5,
+   "time": 120,
+   "year": 2015,
+   "thumb": "https://cf.geekdo-images.com/-O8aknZBX_3iod1HTAH4uw__small/img/hnzu52dCMB_QHIrK2aNnmE1VpjI=/fit-in/200x150/filters:strip_icc()/pic6228512.jpg",
+   "image": "https://cf.geekdo-images.com/-O8aknZBX_3iod1HTAH4uw__original/img/xr8azD8f8GzfrZLegbcFlG-ei24=/0x0/filters:format(jpeg)/pic6228512.jpg",
+   "box": [
+    31.5,
+    22.6,
+    5.6
+   ],
+   "versions": [
+    {
+     "id": "581467",
+     "name": "Japanese edition",
+     "year": 2021,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/LEmVn_OODaIdgY8h1At73Q__small/img/TjGtz2u_h-4Pj3qwzes8QwRk3uA=/fit-in/200x150/filters:strip_icc()/pic6573473.jpg",
+     "image": "https://cf.geekdo-images.com/LEmVn_OODaIdgY8h1At73Q__original/img/tI-UOCXHlfXQGcNlXgnabl-plFM=/0x0/filters:format(jpeg)/pic6573473.jpg",
+     "size": null,
+     "pub": [
+      "Engames"
+     ]
+    },
+    {
+     "id": "567654",
+     "name": "English edition 2021",
+     "year": 2021,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/-O8aknZBX_3iod1HTAH4uw__small/img/hnzu52dCMB_QHIrK2aNnmE1VpjI=/fit-in/200x150/filters:strip_icc()/pic6228512.jpg",
+     "image": "https://cf.geekdo-images.com/-O8aknZBX_3iod1HTAH4uw__original/img/xr8azD8f8GzfrZLegbcFlG-ei24=/0x0/filters:format(jpeg)/pic6228512.jpg",
+     "size": [
+      31.5,
+      22.6,
+      7
+     ],
+     "pub": [
+      "Capstone Games",
+      "dlp games"
+     ]
+    },
+    {
+     "id": "572715",
+     "name": "Portuguese edition",
+     "year": 2021,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/0ZU8KFvbl00HJ51dsRzp7g__small/img/Qmgr81_89oBZ8Y0IbP6aCF5Xyg0=/fit-in/200x150/filters:strip_icc()/pic7545630.png",
+     "image": "https://cf.geekdo-images.com/0ZU8KFvbl00HJ51dsRzp7g__original/img/PMUx5v9bOJtZxQJhHDijKbA_ags=/0x0/filters:format(png)/pic7545630.png",
+     "size": null,
+     "pub": [
+      "dlp games",
+      "MeepleBR"
+     ]
+    },
+    {
+     "id": "473393",
+     "name": "Russian edition",
+     "year": 2020,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/BYOyWzLSh5x2UWOBh8vtjw__small/img/Sv1GZ1aZW7-fIRoiMWSNSeUyMeQ=/fit-in/200x150/filters:strip_icc()/pic6822328.png",
+     "image": "https://cf.geekdo-images.com/BYOyWzLSh5x2UWOBh8vtjw__original/img/gXYEPBra9CI5ye-3oMOMvkfqCBI=/0x0/filters:format(png)/pic6822328.png",
+     "size": [
+      31,
+      22.5,
+      7.2
+     ],
+     "pub": [
+      "GaGa Games"
+     ]
+    },
+    {
+     "id": "397633",
+     "name": "Spanish edition",
+     "year": 2018,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/gAQAsJWRNSt2BwuDlife7A__small/img/pVNqCJS6Lfjw4Zrx2gVPGvEzsiM=/fit-in/200x150/filters:strip_icc()/pic6528378.jpg",
+     "image": "https://cf.geekdo-images.com/gAQAsJWRNSt2BwuDlife7A__original/img/KVjQddJ1PQlfnyIdVafgB0EzC-o=/0x0/filters:format(jpeg)/pic6528378.jpg",
+     "size": [
+      31.5,
+      22.6,
+      5.6
+     ],
+     "pub": [
+      "Arrakis Games"
+     ]
+    },
+    {
+     "id": "338701",
+     "name": "Dutch edition",
+     "year": 2017,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/ATro5-bFtrDabwZO1ZVn9g__small/img/BlXjpINbdyJpeQRdlua19QP7-HE=/fit-in/200x150/filters:strip_icc()/pic3750118.jpg",
+     "image": "https://cf.geekdo-images.com/ATro5-bFtrDabwZO1ZVn9g__original/img/YuH9vu4LaxNyU3vyzfc8ZZvPPVw=/0x0/filters:format(jpeg)/pic3750118.jpg",
+     "size": [
+      31.8,
+      22.7,
+      7.2
+     ],
+     "pub": [
+      "White Goblin Games"
+     ]
+    },
+    {
+     "id": "366100",
+     "name": "Polish edition",
+     "year": 2017,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/96irebpjbTy_ldnS_Ol9sQ__small/img/_z9KFBkmYfC0Vv6yvt5mv59ZPA0=/fit-in/200x150/filters:strip_icc()/pic7012198.jpg",
+     "image": "https://cf.geekdo-images.com/96irebpjbTy_ldnS_Ol9sQ__original/img/QGDGEuHW6BYwHo_3qw4ms6le8lw=/0x0/filters:format(jpeg)/pic7012198.jpg",
+     "size": [
+      31.5,
+      22.5,
+      7.2
+     ],
+     "pub": [
+      "Baldar",
+      "dlp games",
+      "Matagot"
+     ]
+    },
+    {
+     "id": "314135",
+     "name": "English edition 2016",
+     "year": 2016,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/MUG5XCNHpiHUd55cY5wnRw__small/img/_3KIA6cKb7ZhOlYeVC3dporstww=/fit-in/200x150/filters:strip_icc()/pic9545198.jpg",
+     "image": "https://cf.geekdo-images.com/MUG5XCNHpiHUd55cY5wnRw__original/img/szXgDa5A2CNrWBqnngxq8Zzsf3c=/0x0/filters:format(jpeg)/pic9545198.jpg",
+     "size": null,
+     "pub": [
+      "Tasty Minstrel Games"
+     ]
+    },
+    {
+     "id": "326667",
+     "name": "French edition",
+     "year": 2016,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/7oKs33zYIFLlkQmHZvh3zQ__small/img/wBp7aNp3oVy8cIbNzuJn6jr0QAg=/fit-in/200x150/filters:strip_icc()/pic3178854.jpg",
+     "image": "https://cf.geekdo-images.com/7oKs33zYIFLlkQmHZvh3zQ__original/img/gXc4Vpv4p6HcSzH-_P7XkN9cYKs=/0x0/filters:format(jpeg)/pic3178854.jpg",
+     "size": [
+      31.5,
+      22.6,
+      5.6
+     ],
+     "pub": [
+      "Matagot"
+     ]
+    },
+    {
+     "id": "284288",
+     "name": "English/German edition 2015",
+     "year": 2015,
+     "lang": "English・German",
+     "thumb": "https://cf.geekdo-images.com/wf60z7ZAybO7Y4OEMY3aIA__small/img/AMHYqxtRXB5x7-VbYn68-WKfUTA=/fit-in/200x150/filters:strip_icc()/pic2660026.jpg",
+     "image": "https://cf.geekdo-images.com/wf60z7ZAybO7Y4OEMY3aIA__original/img/OA75_cZwCvf6hbXNsV6Bppiv8IE=/0x0/filters:format(jpeg)/pic2660026.jpg",
+     "size": [
+      31.5,
+      22.6,
+      5.6
+     ],
+     "pub": [
+      "dlp games"
+     ]
+    }
+   ],
+   "maker": "Engames",
+   "at": "2026-12-14T06:39:37.794Z"
+  },
   "186279": {
    "v": 5,
    "id": "186279",
@@ -32019,6 +32257,285 @@
    ],
    "maker": "Level 99 Games",
    "at": "2026-11-30T02:45:57.965Z"
+  },
+  "204814": {
+   "v": 5,
+   "id": "204814",
+   "type": "boardgameexpansion",
+   "best": "3〜4",
+   "rec": "2〜4",
+   "minTime": 90,
+   "maxTime": 90,
+   "age": 12,
+   "rating": 8.38,
+   "weight": 3.21,
+   "rank": null,
+   "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Pick-up and Deliver",
+    "Point to Point Movement",
+    "Worker Placement"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Medieval",
+    "Religious",
+    "Travel"
+   ],
+   "designers": [
+    "Reiner Stockhausen"
+   ],
+   "artists": [
+    "Klemens Franz"
+   ],
+   "publishers": [
+    "dlp games",
+    "Arrakis Games",
+    "Baldar",
+    "BGA Plus",
+    "Capstone Games",
+    "Cranio Creations",
+    "Engames",
+    "GaGa Games",
+    "Korea Boardgames",
+    "Matagot",
+    "MeepleBR",
+    "Surfin' Meeple China"
+   ],
+   "families": [
+    "Cities: Orléans (France)",
+    "Country: France",
+    "Game: Orléans"
+   ],
+   "desc": "Orl&eacute;ans: Trade & Intrigue is the second large expansion for the award-winning game Orl&eacute;ans.\n\nThis expansion adds new place tiles and four new modules:\n\n     Orders: a new set of cards, each depicting goods and a city - collect the goods and turn them in at the city for victory points\n     New Events: a completely new set of 34 Hour Glass Tiles from which 18 are semi-randomly chosen for each game\n     New Beneficial Deeds: a replacement Beneficial Deeds board providing completely new rewards for sending away your Followers\n     Intrigue: a replacement Beneficial Deeds board allowing you to attack and hinder your opponents or even steal from them",
+   "expansions": [
+    {
+     "id": "286020",
+     "name": "Orléans: Gaming Room"
+    }
+   ],
+   "bases": [
+    {
+     "id": "164928",
+     "name": "Orléans"
+    },
+    {
+     "id": "171905",
+     "name": "Orléans: Deluxe Edition"
+    }
+   ],
+   "en": "Orléans: Trade & Intrigue",
+   "ja": "オルレアン 交易と陰謀",
+   "minp": 2,
+   "maxp": 5,
+   "time": 90,
+   "year": 2016,
+   "thumb": "https://cf.geekdo-images.com/oIkUXEamzeUHHf-Jhow_zg__small/img/wbOQBQrLGZRxaOxlYzJ6sMgF6e4=/fit-in/200x150/filters:strip_icc()/pic6228509.jpg",
+   "image": "https://cf.geekdo-images.com/oIkUXEamzeUHHf-Jhow_zg__original/img/2bfq1WL5ILWHI7eDP-YmcHsZ3Pc=/0x0/filters:format(jpeg)/pic6228509.jpg",
+   "box": [
+    31.5,
+    22.5,
+    3.8
+   ],
+   "versions": [
+    {
+     "id": "581468",
+     "name": "Japanese edition",
+     "year": 2021,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/aIj9JFR1nhBbPc_18cjiWw__small/img/IRN7Jinovy1eiuGjsJNUKK8soMo=/fit-in/200x150/filters:strip_icc()/pic6573474.jpg",
+     "image": "https://cf.geekdo-images.com/aIj9JFR1nhBbPc_18cjiWw__original/img/AuDehs5xe04Me2n0ZEYc1SjQmf0=/0x0/filters:format(jpeg)/pic6573474.jpg",
+     "size": null,
+     "pub": [
+      "Engames"
+     ]
+    },
+    {
+     "id": "779481",
+     "name": "Italian second edition",
+     "year": 2025,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/W9cmojdjKRv_1W6bS1DsaA__small/img/KQM3nFj26lIEgtuyBxk_0A4Vybc=/fit-in/200x150/filters:strip_icc()/pic9202829.png",
+     "image": "https://cf.geekdo-images.com/W9cmojdjKRv_1W6bS1DsaA__original/img/Jxg5UTeH4zUdr8Mc6CxEaGubYRE=/0x0/filters:format(png)/pic9202829.png",
+     "size": null,
+     "pub": [
+      "Cranio Creations"
+     ]
+    },
+    {
+     "id": "567653",
+     "name": "English second edition",
+     "year": 2021,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/oIkUXEamzeUHHf-Jhow_zg__small/img/wbOQBQrLGZRxaOxlYzJ6sMgF6e4=/fit-in/200x150/filters:strip_icc()/pic6228509.jpg",
+     "image": "https://cf.geekdo-images.com/oIkUXEamzeUHHf-Jhow_zg__original/img/2bfq1WL5ILWHI7eDP-YmcHsZ3Pc=/0x0/filters:format(jpeg)/pic6228509.jpg",
+     "size": [
+      31.5,
+      22.6,
+      2.5
+     ],
+     "pub": [
+      "Capstone Games",
+      "dlp games"
+     ]
+    },
+    {
+     "id": "572716",
+     "name": "Portuguese edition",
+     "year": 2021,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/JVRuxVCv5sPMiqyi1JsoCg__small/img/w1tVCbBMNzAoshy5oEgeeV2xfjA=/fit-in/200x150/filters:strip_icc()/pic6320662.png",
+     "image": "https://cf.geekdo-images.com/JVRuxVCv5sPMiqyi1JsoCg__original/img/aBNkROdxu5j3lZePxdCa3iE4hak=/0x0/filters:format(png)/pic6320662.png",
+     "size": [
+      32,
+      22,
+      4
+     ],
+     "pub": [
+      "dlp games",
+      "MeepleBR"
+     ]
+    },
+    {
+     "id": "473394",
+     "name": "Russian edition",
+     "year": 2020,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/JC1RFjza1tHvZ3Knm4YsLg__small/img/K6fAR7OlB2pn_7DHUM_UG9urOWM=/fit-in/200x150/filters:strip_icc()/pic6822336.png",
+     "image": "https://cf.geekdo-images.com/JC1RFjza1tHvZ3Knm4YsLg__original/img/GWSHL2uD53awivue7CeAu0FVZNM=/0x0/filters:format(png)/pic6822336.png",
+     "size": [
+      57.1,
+      31,
+      4
+     ],
+     "pub": [
+      "GaGa Games"
+     ]
+    },
+    {
+     "id": "615197",
+     "name": "English/German second edition",
+     "year": 2018,
+     "lang": "English・German",
+     "thumb": "https://cf.geekdo-images.com/ZV4EV7a4_YAtNG7Y22eJWw__small/img/TcdIDeiERfWWdEziLGbR61vMeK0=/fit-in/200x150/filters:strip_icc()/pic6084417.jpg",
+     "image": "https://cf.geekdo-images.com/ZV4EV7a4_YAtNG7Y22eJWw__original/img/kRFVRy4QqkX0L4ql87wr3Lbw17M=/0x0/filters:format(jpeg)/pic6084417.jpg",
+     "size": [
+      31.6,
+      22.6,
+      4
+     ],
+     "pub": [
+      "dlp games"
+     ]
+    },
+    {
+     "id": "397634",
+     "name": "Spanish edition",
+     "year": 2018,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/P9Xkuvpb36wvcHkp4ddPPw__small/img/74cJCussvlqiqH0AzFzTMpYTFl0=/fit-in/200x150/filters:strip_icc()/pic6528377.jpg",
+     "image": "https://cf.geekdo-images.com/P9Xkuvpb36wvcHkp4ddPPw__original/img/2HAEQAh2oNE1KU_muyQcJu4FlvU=/0x0/filters:format(jpeg)/pic6528377.jpg",
+     "size": [
+      31.8,
+      22.2,
+      4.4
+     ],
+     "pub": [
+      "Arrakis Games"
+     ]
+    },
+    {
+     "id": "338702",
+     "name": "Dutch edition",
+     "year": 2017,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/YQXM47mnHwmqc3i6jiTuKA__small/img/MVRGpr7PM7H7VCj2XXpSmEcCP2M=/fit-in/200x150/filters:strip_icc()/pic3750000.jpg",
+     "image": "https://cf.geekdo-images.com/YQXM47mnHwmqc3i6jiTuKA__original/img/LOa2Tjf_FIGidPBfIfbh5efGb84=/0x0/filters:format(jpeg)/pic3750000.jpg",
+     "size": [
+      31.8,
+      22.7,
+      3.8
+     ],
+     "pub": [
+      "White Goblin Games"
+     ]
+    },
+    {
+     "id": "350861",
+     "name": "English first edition",
+     "year": 2017,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/ZdlbeJ3JKhNYYIzODkZUTw__small/img/GFsjJ_E-IsVLVuyxJWQwIqdQLNk=/fit-in/200x150/filters:strip_icc()/pic3578081.png",
+     "image": "https://cf.geekdo-images.com/ZdlbeJ3JKhNYYIzODkZUTw__original/img/jA2krwFAB_C9YcCF3ncLaPMnqMQ=/0x0/filters:format(png)/pic3578081.png",
+     "size": [
+      30.2,
+      21.2,
+      1.8
+     ],
+     "pub": [
+      "Tasty Minstrel Games"
+     ]
+    },
+    {
+     "id": "358932",
+     "name": "French edition",
+     "year": 2017,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/h281MbqnNw-NLA97PM-cIA__small/img/DwMVXZrR3ERldoxKW5YFIIaURok=/fit-in/200x150/filters:strip_icc()/pic3731669.jpg",
+     "image": "https://cf.geekdo-images.com/h281MbqnNw-NLA97PM-cIA__original/img/MGkqxLIienEWWp7RHRjLfpc9L7Y=/0x0/filters:format(jpeg)/pic3731669.jpg",
+     "size": null,
+     "pub": [
+      "Matagot"
+     ]
+    },
+    {
+     "id": "339536",
+     "name": "Italian first edition",
+     "year": 2017,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/XE2BTvWMuG7Yyx79Bj1ClQ__small/img/V9Yy4JlbxUiyjartsr-ss3MuxaM=/fit-in/200x150/filters:strip_icc()/pic8032660.jpg",
+     "image": "https://cf.geekdo-images.com/XE2BTvWMuG7Yyx79Bj1ClQ__original/img/mk1ifOrUVmva4mLfncCAlhvzCjE=/0x0/filters:format(jpeg)/pic8032660.jpg",
+     "size": null,
+     "pub": [
+      "Cranio Creations"
+     ]
+    },
+    {
+     "id": "366101",
+     "name": "Polish edition",
+     "year": 2017,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/srYy3dkoda3zFpx_l-9Dzw__small/img/mdNKK5i5spa3xljB8DlE6S-_3vE=/fit-in/200x150/filters:strip_icc()/pic7012194.jpg",
+     "image": "https://cf.geekdo-images.com/srYy3dkoda3zFpx_l-9Dzw__original/img/CQ0oFeZr2ZbofEmd8GRtb4hYCBw=/0x0/filters:format(jpeg)/pic7012194.jpg",
+     "size": [
+      31.5,
+      22.5,
+      3.8
+     ],
+     "pub": [
+      "Baldar",
+      "dlp games"
+     ]
+    },
+    {
+     "id": "319407",
+     "name": "English/German first edition",
+     "year": 2016,
+     "lang": "English・German",
+     "thumb": "https://cf.geekdo-images.com/4RmBqzxx0bQx-BIX_Z95PQ__small/img/m9XBd82QqbtMOBljKpq7IIJaIAw=/fit-in/200x150/filters:strip_icc()/pic3149685.jpg",
+     "image": "https://cf.geekdo-images.com/4RmBqzxx0bQx-BIX_Z95PQ__original/img/dhFH59xfOXoOzhNAPCT2OnqI6NI=/0x0/filters:format(jpeg)/pic3149685.jpg",
+     "size": [
+      31.8,
+      22.2,
+      4.4
+     ],
+     "pub": [
+      "dlp games"
+     ]
+    }
+   ],
+   "maker": "Engames",
+   "at": "2026-12-14T06:39:40.376Z"
   },
   "206051": {
    "v": 5,
@@ -34689,6 +35206,107 @@
    ],
    "maker": "Oink Games",
    "at": "2026-11-30T02:44:57.566Z"
+  },
+  "231964": {
+   "v": 5,
+   "id": "231964",
+   "type": "boardgameexpansion",
+   "best": "5",
+   "rec": "5",
+   "minTime": 90,
+   "maxTime": null,
+   "age": 12,
+   "rating": 8.01,
+   "weight": 2.88,
+   "rank": null,
+   "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Point to Point Movement",
+    "Worker Placement"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Medieval",
+    "Religious",
+    "Travel"
+   ],
+   "designers": [
+    "Reiner Stockhausen"
+   ],
+   "artists": [
+    "Klemens Franz"
+   ],
+   "publishers": [
+    "dlp games",
+    "Engames",
+    "GaGa Games",
+    "Matagot",
+    "Tasty Minstrel Games"
+   ],
+   "families": [
+    "Game: Orléans"
+   ],
+   "desc": "This box brings the player count for Orl&eacute;ans from 4 to 5. It includes:\n\n     Player components in black color\n     Extra Character and Technology Tiles and coins for use when playing with 5 players\n     A reminder card for how many Goods, Character and Technology Tiles to use with each player count (only in TMG edition)\n     A re-release of The Trip To Tours solo scenario (only in TMG edition)",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "164928",
+     "name": "Orléans"
+    }
+   ],
+   "en": "Orléans: 5th Player Box",
+   "ja": "オルレアン 5人プレイ用拡張",
+   "minp": 1,
+   "maxp": 5,
+   "time": null,
+   "year": 2017,
+   "thumb": "https://cf.geekdo-images.com/snUG3smPn2ryh9E8E_3GnQ__small/img/iwztM5WVP2PSd-590DGtwhy5c4c=/fit-in/200x150/filters:strip_icc()/pic4215099.jpg",
+   "image": "https://cf.geekdo-images.com/snUG3smPn2ryh9E8E_3GnQ__original/img/VZDEznLjsppcxDub3XkQQim6Rz8=/0x0/filters:format(jpeg)/pic4215099.jpg",
+   "box": [
+    30.2,
+    21.2,
+    1.8
+   ],
+   "versions": [
+    {
+     "id": "668736",
+     "name": "Japanese edition",
+     "year": 2021,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/50fAsN8nhTEUWHgw_GYMpg__small/img/msHTh6pbpbwNeG6gbM0ggKNQS74=/fit-in/200x150/filters:strip_icc()/pic6573476.jpg",
+     "image": "https://cf.geekdo-images.com/50fAsN8nhTEUWHgw_GYMpg__original/img/38dhhkdwE787VgrobBlMMAhgYZQ=/0x0/filters:format(jpeg)/pic6573476.jpg",
+     "size": null,
+     "pub": [
+      "Engames"
+     ]
+    },
+    {
+     "id": "390921",
+     "name": "French edition",
+     "year": 2017,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/_1WmobRVwTTvkL1EjYUopg__small/img/DG5OTNUyVj6Ro9auQQs4Da8E2t8=/fit-in/200x150/filters:strip_icc()/pic3923986.jpg",
+     "image": "https://cf.geekdo-images.com/_1WmobRVwTTvkL1EjYUopg__original/img/xELgImFBVVctklcCXRibIQcjVRw=/0x0/filters:format(jpeg)/pic3923986.jpg",
+     "size": null,
+     "pub": [
+      "Matagot"
+     ]
+    },
+    {
+     "id": "363132",
+     "name": "Tasty Minstrel English edition",
+     "year": null,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/snUG3smPn2ryh9E8E_3GnQ__small/img/iwztM5WVP2PSd-590DGtwhy5c4c=/fit-in/200x150/filters:strip_icc()/pic4215099.jpg",
+     "image": "https://cf.geekdo-images.com/snUG3smPn2ryh9E8E_3GnQ__original/img/VZDEznLjsppcxDub3XkQQim6Rz8=/0x0/filters:format(jpeg)/pic4215099.jpg",
+     "size": null,
+     "pub": [
+      "Tasty Minstrel Games"
+     ]
+    }
+   ],
+   "maker": "Engames",
+   "at": "2026-12-14T06:39:35.204Z"
   },
   "231965": {
    "v": 5,
@@ -43136,6 +43754,343 @@
    "maker": "Hobby Japan",
    "at": "2026-11-30T02:36:41.055Z"
   },
+  "286985": {
+   "v": 5,
+   "id": "286985",
+   "type": "boardgameexpansion",
+   "best": "2",
+   "rec": "1〜3",
+   "minTime": 60,
+   "maxTime": 90,
+   "age": 14,
+   "rating": 7.73,
+   "weight": 2.71,
+   "rank": null,
+   "mechanics": [
+    "Commodity Speculation",
+    "Turn Order: Time Track",
+    "Variable Player Powers",
+    "Worker Placement"
+   ],
+   "categories": [
+    "Economic",
+    "Expansion for Base-game",
+    "Fantasy"
+   ],
+   "designers": [
+    "Jonny Pac",
+    "Carl Van Ostrand",
+    "Drake Villareal"
+   ],
+   "artists": [
+    "Mihajlo Dimitrievski"
+   ],
+   "publishers": [
+    "Final Frontier Games",
+    "Devil Dice Games",
+    "Fabrika Igr",
+    "Galakta",
+    "Mosaico Jogos",
+    "Pegasus Spiele",
+    "Super Meeple",
+    "TCG Factory",
+    "TLAMA games"
+   ],
+   "families": [
+    "Components: 3-Dimensional (3D)",
+    "Game: Merchants Cove",
+    "Setting: The Five Realms"
+   ],
+   "desc": "As Mr. Nasty, the infamous innkeeper, you give customers a simple promise: a stiff drink, soft bed, and swift kick in the pants for those who start trouble. You won't sell large goods at the piers like other merchants in town. Instead, you'll offer room and board to tired adventurers after the markets close for the day. But space is limited and customers are fussy—the last thing you want is folks yapping about a bad experience…\n\nThe Innkeeper is a new merchant you can play as. It is centered around a speculation game, where you try to prepare rooms for the most common adventurers in play at the end of each round. If you plan well and satisfy your guests, you can yield an ever-increasing income. However, if you fail, you can expect brawls to break out—which can hurt your business!\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "277700",
+     "name": "Merchants Cove"
+    }
+   ],
+   "en": "Merchants Cove: The Innkeeper",
+   "ja": "",
+   "minp": 1,
+   "maxp": 5,
+   "time": 90,
+   "year": 2021,
+   "thumb": "https://cf.geekdo-images.com/33pm1iZL3X8tzqqG0Ba8RA__small/img/uxoKmGJpgul00lZhQvG_mzfNYLM=/fit-in/200x150/filters:strip_icc()/pic6136541.jpg",
+   "image": "https://cf.geekdo-images.com/33pm1iZL3X8tzqqG0Ba8RA__original/img/fTjyBQHpaPCVzVyDsbUXLHd2CNM=/0x0/filters:format(jpeg)/pic6136541.jpg",
+   "box": [
+    29.7,
+    29.7,
+    7.1
+   ],
+   "versions": [
+    {
+     "id": "613066",
+     "name": "Czech edition",
+     "year": 2022,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/Hy-1v7JfPjHfCTBtpQ55rA__small/img/LlEh73_jFp-Zd_89yF3kyGMSyX0=/fit-in/200x150/filters:strip_icc()/pic6844068.jpg",
+     "image": "https://cf.geekdo-images.com/Hy-1v7JfPjHfCTBtpQ55rA__original/img/rVoHKVu78sb1_mefNe5GlNKkWAs=/0x0/filters:format(jpeg)/pic6844068.jpg",
+     "size": [
+      30,
+      30,
+      5
+     ],
+     "pub": [
+      "Final Frontier Games",
+      "TLAMA games"
+     ]
+    },
+    {
+     "id": "597972",
+     "name": "German edition",
+     "year": 2022,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/n1lzyDpChM7HerN8N1B43w__small/img/1mdXMWND6y1QtUXF1SNK_bS8qHA=/fit-in/200x150/filters:strip_icc()/pic7053641.jpg",
+     "image": "https://cf.geekdo-images.com/n1lzyDpChM7HerN8N1B43w__original/img/gWSbpjlUNX-H7gcuhswvLKY9j-c=/0x0/filters:format(jpeg)/pic7053641.jpg",
+     "size": null,
+     "pub": [
+      "Pegasus Spiele"
+     ]
+    },
+    {
+     "id": "600705",
+     "name": "Polish edition",
+     "year": 2022,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/sjziYpAxlUfECJHSewCpFw__small/img/h4kZY128tKmgmpnsH7XHeGf3Ct4=/fit-in/200x150/filters:strip_icc()/pic7443765.jpg",
+     "image": "https://cf.geekdo-images.com/sjziYpAxlUfECJHSewCpFw__original/img/SHlFShNQowNBIb7q5qYwQMPNr_0=/0x0/filters:format(jpeg)/pic7443765.jpg",
+     "size": null,
+     "pub": [
+      "Galakta"
+     ]
+    },
+    {
+     "id": "641045",
+     "name": "Russian edition",
+     "year": 2022,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/8CBWImU_ZzCauUpdxlGkNQ__small/img/zxlqiAZT6uACD1OudjTdL92Scng=/fit-in/200x150/filters:strip_icc()/pic7196949.jpg",
+     "image": "https://cf.geekdo-images.com/8CBWImU_ZzCauUpdxlGkNQ__original/img/rjq5aMe11wYgveqg13SUhWyxY2g=/0x0/filters:format(jpeg)/pic7196949.jpg",
+     "size": null,
+     "pub": [
+      "Fabrika Igr"
+     ]
+    },
+    {
+     "id": "468159",
+     "name": "English edition",
+     "year": 2021,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/33pm1iZL3X8tzqqG0Ba8RA__small/img/uxoKmGJpgul00lZhQvG_mzfNYLM=/fit-in/200x150/filters:strip_icc()/pic6136541.jpg",
+     "image": "https://cf.geekdo-images.com/33pm1iZL3X8tzqqG0Ba8RA__original/img/fTjyBQHpaPCVzVyDsbUXLHd2CNM=/0x0/filters:format(jpeg)/pic6136541.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Final Frontier Games"
+     ]
+    },
+    {
+     "id": "561677",
+     "name": "French edition",
+     "year": 2021,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/9hvVktBWMCZ1qmwJgmdtvw__small/img/W-17DK8UZ6Z1ndtqbkXGHqECp5o=/fit-in/200x150/filters:strip_icc()/pic6230113.jpg",
+     "image": "https://cf.geekdo-images.com/9hvVktBWMCZ1qmwJgmdtvw__original/img/z638NAHcIMnUHWG3feluBlYmLJE=/0x0/filters:format(jpeg)/pic6230113.jpg",
+     "size": null,
+     "pub": [
+      "Super Meeple"
+     ]
+    },
+    {
+     "id": "560300",
+     "name": "Spanish edition",
+     "year": 2021,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/HIf4EBpfsBSrfPDzPBfDJw__small/img/Ls3rDRx9PVm724EVodNSynwr_J8=/fit-in/200x150/filters:strip_icc()/pic6119190.jpg",
+     "image": "https://cf.geekdo-images.com/HIf4EBpfsBSrfPDzPBfDJw__original/img/yM3SQEoxhDcBGbAKoM9k0QMG0BE=/0x0/filters:format(jpeg)/pic6119190.jpg",
+     "size": null,
+     "pub": [
+      "Final Frontier Games",
+      "TCG Factory"
+     ]
+    }
+   ],
+   "maker": "Final Frontier Games",
+   "at": "2026-12-14T06:39:53.411Z"
+  },
+  "286986": {
+   "v": 5,
+   "id": "286986",
+   "type": "boardgameexpansion",
+   "best": "2〜3",
+   "rec": "1〜4",
+   "minTime": 60,
+   "maxTime": 90,
+   "age": 14,
+   "rating": 7.88,
+   "weight": 2.43,
+   "rank": null,
+   "mechanics": [
+    "Commodity Speculation",
+    "Dice Rolling",
+    "Line Drawing",
+    "Turn Order: Time Track",
+    "Variable Player Powers",
+    "Worker Placement"
+   ],
+   "categories": [
+    "Economic",
+    "Expansion for Base-game",
+    "Fantasy"
+   ],
+   "designers": [
+    "Jonny Pac",
+    "Carl Van Ostrand",
+    "Drake Villareal"
+   ],
+   "artists": [
+    "Mihajlo Dimitrievski"
+   ],
+   "publishers": [
+    "Final Frontier Games",
+    "Devil Dice Games",
+    "Fabrika Igr",
+    "Galakta",
+    "Mosaico Jogos",
+    "Pegasus Spiele",
+    "Super Meeple",
+    "TCG Factory",
+    "TLAMA games"
+   ],
+   "families": [
+    "Components: 3-Dimensional (3D)",
+    "Components: Dry Erase Markers / Dry Erase Surfaces",
+    "Game: Merchants Cove",
+    "Setting: The Five Realms"
+   ],
+   "desc": "As Haggatha the Oracle, you deal in fortunes for the unfortunate. Read the stars, divine the future, and twist the fates in your attempts to part folks from their precious gold. Weary adventurers visit your shop in search of hope and guidance. You offer this through lucky charms and horoscopes, but sometimes you need to do a little voodoo, too. Just be careful not to let your dark dabblings—or dirty dishes—scare away too many honest customers!\n\nThe Oracle is a new merchant you can play as. It is centered around a roll & write style game, with a pen, dry-erase board, and custom dice tray. Each turn you throw a handful of runes (a coin, bone, voodoo meeple, and dice) into a divided dish, then you record the results on your board in various ways to perform actions—and predict the future!\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "277700",
+     "name": "Merchants Cove"
+    }
+   ],
+   "en": "Merchants Cove: The Oracle",
+   "ja": "",
+   "minp": 1,
+   "maxp": 5,
+   "time": 90,
+   "year": 2021,
+   "thumb": "https://cf.geekdo-images.com/7cbtLCnmJXRBs4_SOqFPSA__small/img/5GAH20n8x_hszLmuBbreElwE9Ow=/fit-in/200x150/filters:strip_icc()/pic6136543.jpg",
+   "image": "https://cf.geekdo-images.com/7cbtLCnmJXRBs4_SOqFPSA__original/img/PKbdM_bDj-w924pQU9YTFIj7WQg=/0x0/filters:format(jpeg)/pic6136543.jpg",
+   "box": [
+    29.7,
+    29.7,
+    7.1
+   ],
+   "versions": [
+    {
+     "id": "613067",
+     "name": "Czech edition",
+     "year": 2022,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/M3scMXJ3UIsWaEfnosqLeQ__small/img/e6BaBJHbPBvKfb8PqIwSfN1EmgI=/fit-in/200x150/filters:strip_icc()/pic6844073.jpg",
+     "image": "https://cf.geekdo-images.com/M3scMXJ3UIsWaEfnosqLeQ__original/img/9lin_6UJxf13Vg7-gp-DUrFmwqg=/0x0/filters:format(jpeg)/pic6844073.jpg",
+     "size": [
+      30,
+      30,
+      5
+     ],
+     "pub": [
+      "Final Frontier Games",
+      "TLAMA games"
+     ]
+    },
+    {
+     "id": "597973",
+     "name": "German edition",
+     "year": 2022,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/u5VEaSNxAw0u-5jBgbjOlw__small/img/3WbK9glTqcxJp4KpMqnMF2VutOg=/fit-in/200x150/filters:strip_icc()/pic6657353.jpg",
+     "image": "https://cf.geekdo-images.com/u5VEaSNxAw0u-5jBgbjOlw__original/img/0A7qYbu4jxhndegJBBX6m2krXCM=/0x0/filters:format(jpeg)/pic6657353.jpg",
+     "size": null,
+     "pub": [
+      "Pegasus Spiele"
+     ]
+    },
+    {
+     "id": "600704",
+     "name": "Polish edition",
+     "year": 2022,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/h-fpCm_8Wgppxo6VDjM1-Q__small/img/uICqZws30txeuJoEoLZOgvMcXkM=/fit-in/200x150/filters:strip_icc()/pic7443767.png",
+     "image": "https://cf.geekdo-images.com/h-fpCm_8Wgppxo6VDjM1-Q__original/img/BwESAhrGcSNeUcEXhHKfK1kSwVI=/0x0/filters:format(png)/pic7443767.png",
+     "size": null,
+     "pub": [
+      "Galakta"
+     ]
+    },
+    {
+     "id": "641046",
+     "name": "Russian edition",
+     "year": 2022,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/vxabG1qUh5EPjvgEVes4Dw__small/img/67rKhbygvMJ8PCGym1-pGtiyyO0=/fit-in/200x150/filters:strip_icc()/pic7196950.jpg",
+     "image": "https://cf.geekdo-images.com/vxabG1qUh5EPjvgEVes4Dw__original/img/eCY44A5yNx1nm2yMKKk5kMbNUlg=/0x0/filters:format(jpeg)/pic7196950.jpg",
+     "size": null,
+     "pub": [
+      "Fabrika Igr"
+     ]
+    },
+    {
+     "id": "468160",
+     "name": "English edition",
+     "year": 2021,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/7cbtLCnmJXRBs4_SOqFPSA__small/img/5GAH20n8x_hszLmuBbreElwE9Ow=/fit-in/200x150/filters:strip_icc()/pic6136543.jpg",
+     "image": "https://cf.geekdo-images.com/7cbtLCnmJXRBs4_SOqFPSA__original/img/PKbdM_bDj-w924pQU9YTFIj7WQg=/0x0/filters:format(jpeg)/pic6136543.jpg",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Final Frontier Games"
+     ]
+    },
+    {
+     "id": "562781",
+     "name": "French edition",
+     "year": 2021,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/DLv7t8y65yoDgV-kj2B1oQ__small/img/wq69w1Wdwfp7UzfKz5L1QoZfmlY=/fit-in/200x150/filters:strip_icc()/pic6230137.jpg",
+     "image": "https://cf.geekdo-images.com/DLv7t8y65yoDgV-kj2B1oQ__original/img/O3mpHncIUarWTs6bVTgpPOUhUmg=/0x0/filters:format(jpeg)/pic6230137.jpg",
+     "size": null,
+     "pub": [
+      "Super Meeple"
+     ]
+    },
+    {
+     "id": "560301",
+     "name": "Spanish edition",
+     "year": 2021,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/RiTyrJ10U6hCN69mPTkZNA__small/img/me_OX7v4NgopHCoJSpSj1T5ayEA=/fit-in/200x150/filters:strip_icc()/pic6119193.jpg",
+     "image": "https://cf.geekdo-images.com/RiTyrJ10U6hCN69mPTkZNA__original/img/Dcu3rLH15-iirBSzSRt0xcC8LAg=/0x0/filters:format(jpeg)/pic6119193.jpg",
+     "size": null,
+     "pub": [
+      "Final Frontier Games",
+      "TCG Factory"
+     ]
+    }
+   ],
+   "maker": "Final Frontier Games",
+   "at": "2026-12-14T06:39:50.744Z"
+  },
   "287220": {
    "v": 5,
    "id": "287220",
@@ -44167,6 +45122,175 @@
    ],
    "maker": "Oink Games",
    "at": "2026-11-30T02:44:29.130Z"
+  },
+  "295361": {
+   "v": 5,
+   "id": "295361",
+   "type": "boardgameexpansion",
+   "best": "3",
+   "rec": "1〜5",
+   "minTime": 60,
+   "maxTime": 90,
+   "age": 14,
+   "rating": 7.82,
+   "weight": 2.8,
+   "rank": null,
+   "mechanics": [
+    "Commodity Speculation",
+    "Deck, Bag, and Pool Building",
+    "Mancala",
+    "Turn Order: Time Track",
+    "Variable Player Powers",
+    "Worker Placement"
+   ],
+   "categories": [
+    "Economic",
+    "Expansion for Base-game",
+    "Fantasy"
+   ],
+   "designers": [
+    "Jonny Pac",
+    "Carl Van Ostrand",
+    "Drake Villareal"
+   ],
+   "artists": [
+    "Mihajlo Dimitrievski"
+   ],
+   "publishers": [
+    "Final Frontier Games",
+    "Devil Dice Games",
+    "Fabrika Igr",
+    "Galakta",
+    "Mosaico Jogos",
+    "Pegasus Spiele",
+    "Super Meeple",
+    "TCG Factory",
+    "TLAMA games"
+   ],
+   "families": [
+    "Components: 3-Dimensional (3D)",
+    "Creatures: Dragons",
+    "Game: Merchants Cove",
+    "Setting: The Five Realms"
+   ],
+   "desc": "Dragons are the hottest steeds in demand—and you, Dwelma Draketooth, have the market cornered. As a seventh-generation dragon rancher, your last name is associated with the most sought-after serpents in the 5-Realms. Yet it's not all glamorous! Young dragons are a handful to raise: they are fussy eaters, require lots of room to grow, and leave behind huge, steaming piles... Do you have what it takes to maintain the ranch and the Draketooth Dragons pedigree?\n\nThe Dragon Rancher is a new merchant you can play as. It is centered around a mix of bag-building and mancala-style mechanisms, where you draw food and drop it on your board, piece by piece. Once food is placed, the young dragons can follow the trails—and grow bigger with every bite!\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "277700",
+     "name": "Merchants Cove"
+    }
+   ],
+   "en": "Merchants Cove: The Dragon Rancher",
+   "ja": "",
+   "minp": 1,
+   "maxp": 5,
+   "time": 90,
+   "year": 2021,
+   "thumb": "https://cf.geekdo-images.com/WMYSqszFHthJ4N5NcqXSAA__small/img/HJbTbhBOQf8uObICkwLkixGv3yQ=/fit-in/200x150/filters:strip_icc()/pic6138566.jpg",
+   "image": "https://cf.geekdo-images.com/WMYSqszFHthJ4N5NcqXSAA__original/img/Cq8qQmkW-H_gtOQIe0MVS1Ha71E=/0x0/filters:format(jpeg)/pic6138566.jpg",
+   "box": [
+    30,
+    30,
+    5
+   ],
+   "versions": [
+    {
+     "id": "613065",
+     "name": "Czech edition",
+     "year": 2022,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/uuRQovz2hnYeXw9HFEgPHA__small/img/8buUA5x417Sh3yY7_Ac61SGfBi0=/fit-in/200x150/filters:strip_icc()/pic6844066.jpg",
+     "image": "https://cf.geekdo-images.com/uuRQovz2hnYeXw9HFEgPHA__original/img/T6Ef6SwnMCfzFafeJHq3h5bolLg=/0x0/filters:format(jpeg)/pic6844066.jpg",
+     "size": [
+      30,
+      30,
+      5
+     ],
+     "pub": [
+      "Final Frontier Games",
+      "TLAMA games"
+     ]
+    },
+    {
+     "id": "597974",
+     "name": "German edition",
+     "year": 2022,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/no8VRflzlvdE_ejxAZon4g__small/img/kM1vEAsq440luQd-v6nN9IloNq0=/fit-in/200x150/filters:strip_icc()/pic6657364.jpg",
+     "image": "https://cf.geekdo-images.com/no8VRflzlvdE_ejxAZon4g__original/img/admW1ejQabSFFehAcyYBWjfp3KE=/0x0/filters:format(jpeg)/pic6657364.jpg",
+     "size": null,
+     "pub": [
+      "Pegasus Spiele"
+     ]
+    },
+    {
+     "id": "600706",
+     "name": "Polish edition",
+     "year": 2022,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/JJXfPhftHzGPPFPxaiVHtg__small/img/1K4nd2esvVvCqmmO_WRD4lNUkMs=/fit-in/200x150/filters:strip_icc()/pic7443764.png",
+     "image": "https://cf.geekdo-images.com/JJXfPhftHzGPPFPxaiVHtg__original/img/Blf_WdXY3vGVUkcmdf8zJoSdqFA=/0x0/filters:format(png)/pic7443764.png",
+     "size": null,
+     "pub": [
+      "Galakta"
+     ]
+    },
+    {
+     "id": "641044",
+     "name": "Russian edition",
+     "year": 2022,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/8jguqv7cbThmgiWUhjuBtA__small/img/iGVtMX5lGqg7uMkLokmE49cw5bk=/fit-in/200x150/filters:strip_icc()/pic7196939.jpg",
+     "image": "https://cf.geekdo-images.com/8jguqv7cbThmgiWUhjuBtA__original/img/knlg_jela5Dno9_ntlmQmCZVbKI=/0x0/filters:format(jpeg)/pic7196939.jpg",
+     "size": null,
+     "pub": [
+      "Fabrika Igr"
+     ]
+    },
+    {
+     "id": "483265",
+     "name": "English edition",
+     "year": 2021,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/WMYSqszFHthJ4N5NcqXSAA__small/img/HJbTbhBOQf8uObICkwLkixGv3yQ=/fit-in/200x150/filters:strip_icc()/pic6138566.jpg",
+     "image": "https://cf.geekdo-images.com/WMYSqszFHthJ4N5NcqXSAA__original/img/Cq8qQmkW-H_gtOQIe0MVS1Ha71E=/0x0/filters:format(jpeg)/pic6138566.jpg",
+     "size": [
+      30,
+      30,
+      5
+     ],
+     "pub": [
+      "Final Frontier Games"
+     ]
+    },
+    {
+     "id": "562782",
+     "name": "French edition",
+     "year": 2021,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/eM7fVEgiUeT3dZfPN7nUGQ__small/img/3yB0to8A-S4h4uyq_te8295wotU=/fit-in/200x150/filters:strip_icc()/pic6230132.jpg",
+     "image": "https://cf.geekdo-images.com/eM7fVEgiUeT3dZfPN7nUGQ__original/img/wG__YnKraGqgAfAgpjMzeaR9Eww=/0x0/filters:format(jpeg)/pic6230132.jpg",
+     "size": null,
+     "pub": [
+      "Super Meeple"
+     ]
+    },
+    {
+     "id": "560299",
+     "name": "Spanish edition",
+     "year": 2021,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/h60H1xdJxkBJla4rmzugvA__small/img/fUMamXKpV7SSyplzoz-9azqrNqM=/fit-in/200x150/filters:strip_icc()/pic6119183.jpg",
+     "image": "https://cf.geekdo-images.com/h60H1xdJxkBJla4rmzugvA__original/img/zdqULpHtp3dTqcPU_wAiiEJQWE4=/0x0/filters:format(jpeg)/pic6119183.jpg",
+     "size": null,
+     "pub": [
+      "TCG Factory"
+     ]
+    }
+   ],
+   "maker": "Final Frontier Games",
+   "at": "2026-12-14T06:39:55.997Z"
   },
   "298055": {
    "v": 5,
@@ -50817,6 +51941,331 @@
    "maker": "CMON Global Limited",
    "at": "2026-11-30T02:38:06.479Z"
   },
+  "341254": {
+   "v": 5,
+   "id": "341254",
+   "type": "boardgameexpansion",
+   "best": "3",
+   "rec": "1〜4",
+   "minTime": 30,
+   "maxTime": 120,
+   "age": 12,
+   "rating": 8.72,
+   "weight": 3.11,
+   "rank": null,
+   "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Open Drafting",
+    "Solo / Solitaire Game",
+    "Variable Player Powers",
+    "Worker Placement"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Adventure",
+    "Ancient",
+    "Exploration",
+    "Travel"
+   ],
+   "designers": [
+    "Elwen",
+    "Mín"
+   ],
+   "artists": [
+    "Štěpán Drašťák",
+    "Ondřej Hrdina",
+    "Jiří Kůs",
+    "Jakub Politzer",
+    "František Sedláček",
+    "Milan Vavroň"
+   ],
+   "publishers": [
+    "Czech Games Edition (CGE)",
+    "Cranio Creations",
+    "Devir",
+    "DiceTree Games",
+    "GaGa Games",
+    "Gémklub",
+    "HeidelBÄR Games",
+    "Hobby Japan",
+    "IELLO",
+    "Lautapelit.fi",
+    "Lord of Boards",
+    "MINDOK"
+   ],
+   "families": [
+    "Game: Lost Ruins of Arnak",
+    "Theme: Archaeology / Paleontology"
+   ],
+   "desc": "Return to the mysterious island of Arnak in Lost Ruins of Arnak: Expedition Leaders!\n\nGive your expedition an edge by choosing one of six unique leaders, each equipped with different abilities, skills, and starting decks that offer different strategies and styles of play for you to explore.\n\nIn addition to the leader abilities, which bring a new element of asymmetry to the game, this expansion contains alternative research tracks that offer even more variety and a bigger challenge, new item and artifact cards to create new combos and synergies, along with more guardians & assistants to meet and sites to explore.",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "312484",
+     "name": "Lost Ruins of Arnak"
+    }
+   ],
+   "en": "Lost Ruins of Arnak: Expedition Leaders",
+   "ja": "アルナックの失われし遺跡：調査隊長",
+   "minp": 1,
+   "maxp": 4,
+   "time": 120,
+   "year": 2021,
+   "thumb": "https://cf.geekdo-images.com/U4aoXbKATU7YbA8bAT73FQ__small/img/g0aac2-OQvMbEPXv1vIvSumPmkA=/fit-in/200x150/filters:strip_icc()/pic6253876.png",
+   "image": "https://cf.geekdo-images.com/U4aoXbKATU7YbA8bAT73FQ__original/img/TKJnD49aci6Soc214_MTUe1iNmg=/0x0/filters:format(png)/pic6253876.png",
+   "box": [
+    25.5,
+    18.5,
+    5.8
+   ],
+   "versions": [
+    {
+     "id": "636194",
+     "name": "Japanese edition",
+     "year": 2022,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/0rqaHrbg_VrlL5EJ-iRgmw__small/img/kQLDDzrEpMwtLet6MzUJaxACOVs=/fit-in/200x150/filters:strip_icc()/pic7130716.jpg",
+     "image": "https://cf.geekdo-images.com/0rqaHrbg_VrlL5EJ-iRgmw__original/img/JylgJ98OIjYRDC9b3nDEeC0oLtg=/0x0/filters:format(jpeg)/pic7130716.jpg",
+     "size": null,
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "Hobby Japan"
+     ]
+    },
+    {
+     "id": "743401",
+     "name": "Finnish edition",
+     "year": 2024,
+     "lang": "Finnish",
+     "thumb": "https://cf.geekdo-images.com/bYyzASgZJg8N6OTLHGi6RQ__small/img/QAeLQLKEyPPVwqH-73rhdIWreBM=/fit-in/200x150/filters:strip_icc()/pic8675135.jpg",
+     "image": "https://cf.geekdo-images.com/bYyzASgZJg8N6OTLHGi6RQ__original/img/KooXsgvbc1rUd5w_e2apgRM490s=/0x0/filters:format(jpeg)/pic8675135.jpg",
+     "size": [
+      25.4,
+      19,
+      5.7
+     ],
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "Lautapelit.fi"
+     ]
+    },
+    {
+     "id": "736820",
+     "name": "Portuguese edition",
+     "year": 2024,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/4iKU29KRFa7FCF8xdahVBA__small/img/pTpLs2XMzO51nnl1x9vSjJMDvro=/fit-in/200x150/filters:strip_icc()/pic8566205.jpg",
+     "image": "https://cf.geekdo-images.com/4iKU29KRFa7FCF8xdahVBA__original/img/IC1TmcqV5Risa2F93b99vn__LvY=/0x0/filters:format(jpeg)/pic8566205.jpg",
+     "size": [
+      25.5,
+      18.5,
+      5.8
+     ],
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "Devir"
+     ]
+    },
+    {
+     "id": "606407",
+     "name": "Czech edition",
+     "year": 2022,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/cYa_u8kbBSo6qNBBSXpmhQ__small/img/TUItg-p_I8kIuDfv1BVCxVncGFI=/fit-in/200x150/filters:strip_icc()/pic6806065.jpg",
+     "image": "https://cf.geekdo-images.com/cYa_u8kbBSo6qNBBSXpmhQ__original/img/C7p9PydOgVlED8CBb6i-4_GRksc=/0x0/filters:format(jpeg)/pic6806065.jpg",
+     "size": [
+      25.5,
+      18.5,
+      5.8
+     ],
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "MINDOK"
+     ]
+    },
+    {
+     "id": "598229",
+     "name": "Dutch edition",
+     "year": 2022,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/NgCNYQz68hdRTyGolvlL3A__small/img/8eOeD0T5M0pNI8uZetx_Y8NDqdw=/fit-in/200x150/filters:strip_icc()/pic7033168.jpg",
+     "image": "https://cf.geekdo-images.com/NgCNYQz68hdRTyGolvlL3A__original/img/jPpfgNlGeeirLeEmDhRJa9zmu08=/0x0/filters:format(jpeg)/pic7033168.jpg",
+     "size": [
+      25.5,
+      18.5,
+      5.8
+     ],
+     "pub": [
+      "White Goblin Games"
+     ]
+    },
+    {
+     "id": "598644",
+     "name": "French edition",
+     "year": 2022,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/6-4Ejgg6oAoxZ3cGtAolgg__small/img/pW_QWXmJEyu53QEUOi-7BOmftbw=/fit-in/200x150/filters:strip_icc()/pic6705673.jpg",
+     "image": "https://cf.geekdo-images.com/6-4Ejgg6oAoxZ3cGtAolgg__original/img/XfS0qSDZXrQiWzxUHTK-soW_mOQ=/0x0/filters:format(jpeg)/pic6705673.jpg",
+     "size": null,
+     "pub": [
+      "IELLO"
+     ]
+    },
+    {
+     "id": "605871",
+     "name": "Hungarian edition",
+     "year": 2022,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/CJQX2m34ss7jVt11R4Zm7Q__small/img/V5xc3KegojgHapvsAi-gmEvI_5c=/fit-in/200x150/filters:strip_icc()/pic8824558.jpg",
+     "image": "https://cf.geekdo-images.com/CJQX2m34ss7jVt11R4Zm7Q__original/img/q32iNn_w8FZNRT6thvlUKpPAW_4=/0x0/filters:format(jpeg)/pic8824558.jpg",
+     "size": null,
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "Gémklub"
+     ]
+    },
+    {
+     "id": "611855",
+     "name": "Italian edition",
+     "year": 2022,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/DU9-wv-7lPhl5AsAFc_XEA__small/img/j-sG8Y3pBcA69bnM27nwypoAW1E=/fit-in/200x150/filters:strip_icc()/pic6838069.png",
+     "image": "https://cf.geekdo-images.com/DU9-wv-7lPhl5AsAFc_XEA__original/img/zta6kDHy8QpNKWATFdr9Phe3kL0=/0x0/filters:format(png)/pic6838069.png",
+     "size": [
+      25.5,
+      18.8,
+      5.7
+     ],
+     "pub": [
+      "Cranio Creations",
+      "Czech Games Edition (CGE)"
+     ]
+    },
+    {
+     "id": "632806",
+     "name": "Korean edition",
+     "year": 2022,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/BiSF4Ta9MeJeXnwLDkJCbA__small/img/MsRMh2XKHsjob4OqPe2FPWG6W5U=/fit-in/200x150/filters:strip_icc()/pic6918882.png",
+     "image": "https://cf.geekdo-images.com/BiSF4Ta9MeJeXnwLDkJCbA__original/img/7jwqEBWvYPhmslQjxFVWWYTQjCY=/0x0/filters:format(png)/pic6918882.png",
+     "size": [
+      25.5,
+      18.5,
+      5.8
+     ],
+     "pub": [
+      "DiceTree Games"
+     ]
+    },
+    {
+     "id": "604435",
+     "name": "Polish edition",
+     "year": 2022,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/BgEQIMe7ojaShvv6EiZIJA__small/img/0IF6NCGy2Ff_DMYnK60iQq4bZw8=/fit-in/200x150/filters:strip_icc()/pic8631786.jpg",
+     "image": "https://cf.geekdo-images.com/BgEQIMe7ojaShvv6EiZIJA__original/img/j060-vZyGfqVoIszyJrcg_UNjCA=/0x0/filters:format(jpeg)/pic8631786.jpg",
+     "size": null,
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "Rebel Sp. z o.o."
+     ]
+    },
+    {
+     "id": "609766",
+     "name": "Russian edition",
+     "year": 2022,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/HcqbIWXPWxqq4ijeiUBDqg__small/img/eNVKYO_GvtTraw3zGAVhVTY3c4E=/fit-in/200x150/filters:strip_icc()/pic6929293.png",
+     "image": "https://cf.geekdo-images.com/HcqbIWXPWxqq4ijeiUBDqg__original/img/LXR6aWn8_Li-9t6hht4iltbY9yc=/0x0/filters:format(png)/pic6929293.png",
+     "size": [
+      25.5,
+      18.5,
+      5.6
+     ],
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "GaGa Games"
+     ]
+    },
+    {
+     "id": "616973",
+     "name": "Spanish edition",
+     "year": 2022,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/FfEB6p6ALahXKng5858jXg__small/img/FT9gVlv4FkElG2LPgBRdN5Qs6Wc=/fit-in/200x150/filters:strip_icc()/pic6884729.jpg",
+     "image": "https://cf.geekdo-images.com/FfEB6p6ALahXKng5858jXg__original/img/oCgo3nzKWdON_mUH7SchgILrwhc=/0x0/filters:format(jpeg)/pic6884729.jpg",
+     "size": null,
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "Devir"
+     ]
+    },
+    {
+     "id": "636627",
+     "name": "Thai edition",
+     "year": 2022,
+     "lang": "Thai",
+     "thumb": "https://cf.geekdo-images.com/bZMhtFt8YGjFpOMw4ZTiDQ__small/img/azujmlihn02FPzKG0R-GOPnLWM8=/fit-in/200x150/filters:strip_icc()/pic7132767.jpg",
+     "image": "https://cf.geekdo-images.com/bZMhtFt8YGjFpOMw4ZTiDQ__original/img/w9Bsapr_HHsBMCGvG32lobvY7e0=/0x0/filters:format(jpeg)/pic7132767.jpg",
+     "size": [
+      25.5,
+      18.5,
+      6
+     ],
+     "pub": [
+      "Czech Games Edition (CGE)"
+     ]
+    },
+    {
+     "id": "600935",
+     "name": "Ukrainian edition",
+     "year": 2022,
+     "lang": "Ukrainian",
+     "thumb": "https://cf.geekdo-images.com/cu9X5GXbtpMmTaUTiMda0w__small/img/W69V595-lIelEayA9G0ocLujjJ8=/fit-in/200x150/filters:strip_icc()/pic9553251.jpg",
+     "image": "https://cf.geekdo-images.com/cu9X5GXbtpMmTaUTiMda0w__original/img/F9jueZBHBruewqQ0nCU2rtY-Xh4=/0x0/filters:format(jpeg)/pic9553251.jpg",
+     "size": null,
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "Lord of Boards"
+     ]
+    },
+    {
+     "id": "568903",
+     "name": "English edition",
+     "year": 2021,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/U4aoXbKATU7YbA8bAT73FQ__small/img/g0aac2-OQvMbEPXv1vIvSumPmkA=/fit-in/200x150/filters:strip_icc()/pic6253876.png",
+     "image": "https://cf.geekdo-images.com/U4aoXbKATU7YbA8bAT73FQ__original/img/TKJnD49aci6Soc214_MTUe1iNmg=/0x0/filters:format(png)/pic6253876.png",
+     "size": [
+      25.5,
+      18.8,
+      5.7
+     ],
+     "pub": [
+      "Czech Games Edition (CGE)"
+     ]
+    },
+    {
+     "id": "583691",
+     "name": "German edition",
+     "year": 2021,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/rQhf12z8Q7qsM4PI98SGvQ__small/img/7bhb9KlljbiU5F3bG1AEkZ-X0uI=/fit-in/200x150/filters:strip_icc()/pic6450590.jpg",
+     "image": "https://cf.geekdo-images.com/rQhf12z8Q7qsM4PI98SGvQ__original/img/TJP5lzmRB5KOoWtO7oVWSUYvvew=/0x0/filters:format(jpeg)/pic6450590.jpg",
+     "size": [
+      25.5,
+      18.5,
+      5.7
+     ],
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "HeidelBÄR Games"
+     ]
+    }
+   ],
+   "maker": "Czech Games Edition (CGE)",
+   "at": "2026-12-14T06:39:45.575Z"
+  },
   "341530": {
    "v": 5,
    "id": "341530",
@@ -54010,6 +55459,68 @@
    "maker": "CMYK",
    "at": "2026-11-30T02:40:58.501Z"
   },
+  "354979": {
+   "v": 5,
+   "id": "354979",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": null,
+   "maxTime": null,
+   "age": null,
+   "rating": 7.26,
+   "weight": null,
+   "rank": null,
+   "mechanics": [],
+   "categories": [
+    "Expansion for Base-game",
+    "Music"
+   ],
+   "designers": [],
+   "artists": [
+    "Mihajlo Dimitrievski"
+   ],
+   "publishers": [
+    "Final Frontier Games"
+   ],
+   "families": [
+    "Game: Merchants Cove",
+    "Setting: The Five Realms"
+   ],
+   "desc": "This expansion adds a new Character to play in Merchant's Cove - the Bard.  Assume the role of a fantastical Bard on a journey for fame and glory. Enjoy a unique tempo-dial mechanism in your quest to be the best.\n\nRequires requires board and components from Bardwood Grove or Bardwood Grove: Spirits of the Grove",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "277700",
+     "name": "Merchants Cove"
+    }
+   ],
+   "en": "Merchants Cove: The Entertainer Crossover Pack",
+   "ja": "",
+   "minp": 1,
+   "maxp": 5,
+   "time": null,
+   "year": 2024,
+   "thumb": "https://cf.geekdo-images.com/zk2fU8sHpCmKeQwrUZjgsg__small/img/zAXyZOMSLIqGwERLxv65xVWJew0=/fit-in/200x150/filters:strip_icc()/pic8144398.jpg",
+   "image": "https://cf.geekdo-images.com/zk2fU8sHpCmKeQwrUZjgsg__original/img/Q_Rv7xJCDs5q1GH7d0wpMUY1Uyo=/0x0/filters:format(jpeg)/pic8144398.jpg",
+   "box": null,
+   "versions": [
+    {
+     "id": "596237",
+     "name": "English edition",
+     "year": 2024,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/zk2fU8sHpCmKeQwrUZjgsg__small/img/zAXyZOMSLIqGwERLxv65xVWJew0=/fit-in/200x150/filters:strip_icc()/pic8144398.jpg",
+     "image": "https://cf.geekdo-images.com/zk2fU8sHpCmKeQwrUZjgsg__original/img/Q_Rv7xJCDs5q1GH7d0wpMUY1Uyo=/0x0/filters:format(jpeg)/pic8144398.jpg",
+     "size": null,
+     "pub": [
+      "Final Frontier Games"
+     ]
+    }
+   ],
+   "maker": "Final Frontier Games",
+   "at": "2026-12-14T06:39:58.574Z"
+  },
   "355735": {
    "v": 5,
    "id": "355735",
@@ -56322,6 +57833,123 @@
    ],
    "maker": "Hobby Japan",
    "at": "2026-11-30T02:38:58.366Z"
+  },
+  "364640": {
+   "v": 5,
+   "id": "364640",
+   "type": "boardgameexpansion",
+   "best": "2",
+   "rec": "1〜3",
+   "minTime": 60,
+   "maxTime": 90,
+   "age": 14,
+   "rating": 8.04,
+   "weight": 3.2,
+   "rank": null,
+   "mechanics": [
+    "Action Retrieval",
+    "Deck, Bag, and Pool Building",
+    "Hexagon Grid",
+    "Layering",
+    "Rondel",
+    "Scenario / Mission / Campaign Game",
+    "Solo / Solitaire Game",
+    "Track Movement",
+    "Turn Order: Time Track"
+   ],
+   "categories": [
+    "Economic",
+    "Expansion for Base-game",
+    "Fantasy",
+    "Nautical"
+   ],
+   "designers": [
+    "Carl Van Ostrand",
+    "Drake Villareal"
+   ],
+   "artists": [
+    "Mihajlo Dimitrievski"
+   ],
+   "publishers": [
+    "Final Frontier Games",
+    "Fabrika Igr",
+    "Galakta",
+    "Super Meeple"
+   ],
+   "families": [
+    "Game: Merchants Cove",
+    "Setting: The Five Realms"
+   ],
+   "desc": "Merchants Cove: Master Craft is a big-box expansion for Merchants Cove.\n\nContained in Merchants Cove: Master Craft is a new expansion (The Faction Festival), new modular content (new Rogues, Townsfolk), as well as four new expert Merchants.\n\nIn addition to the new Merchants, the Faction Festival also expands the game in a substantial way. A new board is connected to the bottom of the main board adding tracks for each of the Factions, and brand new mechanisms for each Faction to use. The Wizards will enchant your goods to make them worth more - while the Rogues will help you frame the other players, letting you get rid of corruption by pinning it on your opponents.\n\nThere's a new Faction Hall (The Paladins), new Adventurers (Paladins), new Townsfolk, Rogues, and more.\n\n-description from publisher",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "277700",
+     "name": "Merchants Cove"
+    }
+   ],
+   "en": "Merchants Cove: Master Craft",
+   "ja": "",
+   "minp": 1,
+   "maxp": 5,
+   "time": 90,
+   "year": 2025,
+   "thumb": "https://cf.geekdo-images.com/tnVfO2Nm9LcvTBffkL0Y1A__small/img/a8AvUiNe8Ps4_6ds3aE62_AFkXk=/fit-in/200x150/filters:strip_icc()/pic6913881.jpg",
+   "image": "https://cf.geekdo-images.com/tnVfO2Nm9LcvTBffkL0Y1A__original/img/8YNlyLtURUuJqYoNcneDKATP4Qw=/0x0/filters:format(jpeg)/pic6913881.jpg",
+   "box": [
+    29.7,
+    29.7,
+    7.1
+   ],
+   "versions": [
+    {
+     "id": "619140",
+     "name": "English edition",
+     "year": 2025,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/udcZ4L5MT1NOlLDS_JbMcA__small/img/moxWAeMTmVUrSG3eel_kT1NEpV0=/fit-in/200x150/filters:strip_icc()/pic8970601.png",
+     "image": "https://cf.geekdo-images.com/udcZ4L5MT1NOlLDS_JbMcA__original/img/TcWld6L0fT3iC500wZl8Bunws0g=/0x0/filters:format(png)/pic8970601.png",
+     "size": [
+      29.7,
+      29.7,
+      7.1
+     ],
+     "pub": [
+      "Final Frontier Games"
+     ]
+    },
+    {
+     "id": "703945",
+     "name": "Polish edition",
+     "year": 2025,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/ASiFmk1NljDTfhlWTQ5Zhg__small/img/86tzffExILzAAElodd7dIfJoKtI=/fit-in/200x150/filters:strip_icc()/pic9176590.png",
+     "image": "https://cf.geekdo-images.com/ASiFmk1NljDTfhlWTQ5Zhg__original/img/FWXcdOKUMyF8smJG3wmbKoOx5_g=/0x0/filters:format(png)/pic9176590.png",
+     "size": null,
+     "pub": [
+      "Galakta"
+     ]
+    },
+    {
+     "id": "659209",
+     "name": "Russian edition",
+     "year": 2025,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/WNw0s1KvqNpp0tkVg0jGvg__small/img/2lsWCKxmQU8-eyOVgzIWImJ9RWg=/fit-in/200x150/filters:strip_icc()/pic9491435.jpg",
+     "image": "https://cf.geekdo-images.com/WNw0s1KvqNpp0tkVg0jGvg__original/img/TfjwwJ07V9fvhiOY_Jx0whjhMkk=/0x0/filters:format(jpeg)/pic9491435.jpg",
+     "size": [
+      30,
+      30,
+      12.5
+     ],
+     "pub": [
+      "Fabrika Igr",
+      "Final Frontier Games"
+     ]
+    }
+   ],
+   "maker": "Final Frontier Games",
+   "at": "2026-12-14T06:40:01.159Z"
   },
   "365432": {
    "v": 5,
@@ -59395,6 +61023,294 @@
    ],
    "maker": "Road To Infamy Games (R2i Games)",
    "at": "2026-12-06T14:58:04.534Z"
+  },
+  "382350": {
+   "v": 5,
+   "id": "382350",
+   "type": "boardgameexpansion",
+   "best": "1〜2",
+   "rec": "1〜4",
+   "minTime": 30,
+   "maxTime": 120,
+   "age": 12,
+   "rating": 8.66,
+   "weight": 3.21,
+   "rank": null,
+   "mechanics": [
+    "Cooperative Game",
+    "Deck, Bag, and Pool Building",
+    "Open Drafting",
+    "Scenario / Mission / Campaign Game",
+    "Solo / Solitaire Game",
+    "Variable Player Powers",
+    "Worker Placement"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Adventure",
+    "Ancient",
+    "Exploration",
+    "Travel"
+   ],
+   "designers": [
+    "Elwen",
+    "Mín"
+   ],
+   "artists": [
+    "Roman Bednář",
+    "Štěpán Drašťák",
+    "Ondřej Hrdina",
+    "Jiří Kůs",
+    "Jakub Politzer",
+    "Milan Vavroň"
+   ],
+   "publishers": [
+    "Czech Games Edition (CGE)",
+    "Cranio Creations",
+    "Devir",
+    "DiceTree Games",
+    "Gémklub",
+    "Hobby Japan",
+    "IELLO",
+    "Lord of Boards",
+    "MINDOK",
+    "Rebel Sp. z o.o.",
+    "White Goblin Games"
+   ],
+   "families": [
+    "Game: Lost Ruins of Arnak",
+    "Mechanism: Campaign Games",
+    "Theme: Archaeology / Paleontology"
+   ],
+   "desc": "Follow a trail to learn the fate of Professor Kutil and other missing explorers in Lost Ruins of Arnak: The Missing Expedition.\n\nIn this expansion, you can test the strategies offered by two new leaders, explore new paths to knowledge on two new research tracks, and build your expedition team with new artifacts, items, and assistants.\n\nThis expansion can simply be added to the Lost Ruins of Arnak base game, or it can be discovered as part of a solo or two-player co-operative campaign that consists of six chapters, each with a different set of rules, goals, and achievements.\n\nThis expansion requires the Lost Ruins of Arnak base game and is fully compatible with the Expedition Leaders expansion.\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "312484",
+     "name": "Lost Ruins of Arnak"
+    }
+   ],
+   "en": "Lost Ruins of Arnak: The Missing Expedition",
+   "ja": "アルナックの失われし遺跡：消えた調査隊",
+   "minp": 1,
+   "maxp": 4,
+   "time": 120,
+   "year": 2023,
+   "thumb": "https://cf.geekdo-images.com/TABbfOUUMAuD6R7WEK8PZg__small/img/N7kNan3PbUo_5sK_4KT7A-iddRc=/fit-in/200x150/filters:strip_icc()/pic7412877.jpg",
+   "image": "https://cf.geekdo-images.com/TABbfOUUMAuD6R7WEK8PZg__original/img/tVpMJ721tH_l24mgrNcNSEPhVfY=/0x0/filters:format(jpeg)/pic7412877.jpg",
+   "box": [
+    25.5,
+    18.5,
+    5.5
+   ],
+   "versions": [
+    {
+     "id": "686489",
+     "name": "Japanese edition",
+     "year": 2023,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/r-WjQyErmwgfEm8D5QN5uw__small/img/66KouFvgWkPG8uQB_ITtaLA0Vgo=/fit-in/200x150/filters:strip_icc()/pic7813253.jpg",
+     "image": "https://cf.geekdo-images.com/r-WjQyErmwgfEm8D5QN5uw__original/img/PU4tlThQC5mrwoa-VK7jWR9m30w=/0x0/filters:format(jpeg)/pic7813253.jpg",
+     "size": [
+      25.5,
+      18.5,
+      5.5
+     ],
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "Hobby Japan"
+     ]
+    },
+    {
+     "id": "757310",
+     "name": "Portuguese edition",
+     "year": 2025,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/vs9WDWvtXYzG2Rt3SkV9NA__small/img/bJo8eu-Zl9TGVDfFyfmULC-yB-w=/fit-in/200x150/filters:strip_icc()/pic8853065.jpg",
+     "image": "https://cf.geekdo-images.com/vs9WDWvtXYzG2Rt3SkV9NA__original/img/k_CDnSnT7EcaytxFcmCGZ2sUqTM=/0x0/filters:format(jpeg)/pic8853065.jpg",
+     "size": [
+      25.4,
+      18.5,
+      5.7
+     ],
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "Devir"
+     ]
+    },
+    {
+     "id": "684546",
+     "name": "Dutch edition",
+     "year": 2024,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/ncQJtJ-M31Vt4ls4m_DIXg__small/img/CNjZCrOfcEocP9SIOCo9NPeFo0w=/fit-in/200x150/filters:strip_icc()/pic8136356.jpg",
+     "image": "https://cf.geekdo-images.com/ncQJtJ-M31Vt4ls4m_DIXg__original/img/xCEZRP_-mv_Zr0pqidkM9ykQh-Q=/0x0/filters:format(jpeg)/pic8136356.jpg",
+     "size": null,
+     "pub": [
+      "White Goblin Games"
+     ]
+    },
+    {
+     "id": "707950",
+     "name": "Thai edition",
+     "year": 2024,
+     "lang": "Thai",
+     "thumb": "https://cf.geekdo-images.com/CfBQxd358zUXMxAcfYJkxQ__small/img/c7piehogNJGDWS1qyJZ8sEaJLh0=/fit-in/200x150/filters:strip_icc()/pic8108100.png",
+     "image": "https://cf.geekdo-images.com/CfBQxd358zUXMxAcfYJkxQ__original/img/ua12k6ely-vah9FR3MWS0pP9Vyw=/0x0/filters:format(png)/pic8108100.png",
+     "size": [
+      25.5,
+      19,
+      6
+     ],
+     "pub": [
+      "Czech Games Edition (CGE)"
+     ]
+    },
+    {
+     "id": "688624",
+     "name": "Czech edition",
+     "year": 2023,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/dQLfSVGnYmB2FRlmKN84sg__small/img/p3KKTsnyN_gUGzvo4AwultMgrIQ=/fit-in/200x150/filters:strip_icc()/pic7843251.jpg",
+     "image": "https://cf.geekdo-images.com/dQLfSVGnYmB2FRlmKN84sg__original/img/2wXi4V2ucFtmh1Dfm0_-N_HDaiI=/0x0/filters:format(jpeg)/pic7843251.jpg",
+     "size": [
+      25.5,
+      18.6,
+      5.8
+     ],
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "MINDOK"
+     ]
+    },
+    {
+     "id": "653066",
+     "name": "English edition",
+     "year": 2023,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/TABbfOUUMAuD6R7WEK8PZg__small/img/N7kNan3PbUo_5sK_4KT7A-iddRc=/fit-in/200x150/filters:strip_icc()/pic7412877.jpg",
+     "image": "https://cf.geekdo-images.com/TABbfOUUMAuD6R7WEK8PZg__original/img/tVpMJ721tH_l24mgrNcNSEPhVfY=/0x0/filters:format(jpeg)/pic7412877.jpg",
+     "size": [
+      25.4,
+      18.5,
+      5.3
+     ],
+     "pub": [
+      "Czech Games Edition (CGE)"
+     ]
+    },
+    {
+     "id": "686610",
+     "name": "French edition",
+     "year": 2023,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/Hvqhc5ZpPWTgGrabkOjvTQ__small/img/PlzPMts6ydTb7PrBOP1RWSpnygc=/fit-in/200x150/filters:strip_icc()/pic9324815.jpg",
+     "image": "https://cf.geekdo-images.com/Hvqhc5ZpPWTgGrabkOjvTQ__original/img/HIQcMSlEnIFN2kD3K9QZoQbhIJI=/0x0/filters:format(jpeg)/pic9324815.jpg",
+     "size": null,
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "IELLO"
+     ]
+    },
+    {
+     "id": "679494",
+     "name": "German edition",
+     "year": 2023,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/axpOvW3Qw3Zrx6zjCjhCUA__small/img/BSM7VMUc7linDLl2vQtmqToJa6g=/fit-in/200x150/filters:strip_icc()/pic8995033.png",
+     "image": "https://cf.geekdo-images.com/axpOvW3Qw3Zrx6zjCjhCUA__original/img/4yo1vGtjdAaxB1p8SUo2zngMQnw=/0x0/filters:format(png)/pic8995033.png",
+     "size": null,
+     "pub": [
+      "Czech Games Edition (CGE)"
+     ]
+    },
+    {
+     "id": "680072",
+     "name": "Hungarian edition",
+     "year": 2023,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/jJqowSMSdTEaeLOi5DXSZA__small/img/2rJ95Pz2eD_KXWhhzLKJ9acNCRw=/fit-in/200x150/filters:strip_icc()/pic8079548.jpg",
+     "image": "https://cf.geekdo-images.com/jJqowSMSdTEaeLOi5DXSZA__original/img/k_oeg2swtH-u70XcsC0Vi6pJD2M=/0x0/filters:format(jpeg)/pic8079548.jpg",
+     "size": null,
+     "pub": [
+      "Gémklub"
+     ]
+    },
+    {
+     "id": "686085",
+     "name": "Italian edition",
+     "year": 2023,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/fAKG0iR8dzPymkrDHUr1JQ__small/img/xdVK9cvPl1AvLxC2TyFp75DL9K8=/fit-in/200x150/filters:strip_icc()/pic7807409.png",
+     "image": "https://cf.geekdo-images.com/fAKG0iR8dzPymkrDHUr1JQ__original/img/-UegMqIorptQPBegbhBDdFmgkIM=/0x0/filters:format(png)/pic7807409.png",
+     "size": null,
+     "pub": [
+      "Cranio Creations"
+     ]
+    },
+    {
+     "id": "695102",
+     "name": "Korean edition",
+     "year": 2023,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/GO3HRu1FYOJW4YDTEn-adw__small/img/zAU48XbrMUKnuWDmMf9fyd0hu-k=/fit-in/200x150/filters:strip_icc()/pic7926133.png",
+     "image": "https://cf.geekdo-images.com/GO3HRu1FYOJW4YDTEn-adw__original/img/QsCv03BUezE112XofVYDHVE5WME=/0x0/filters:format(png)/pic7926133.png",
+     "size": [
+      25.4,
+      18.5,
+      5.5
+     ],
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "DiceTree Games"
+     ]
+    },
+    {
+     "id": "657835",
+     "name": "Polish edition",
+     "year": 2023,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/d1KHTyMaylJDRw9AoHqMIQ__small/img/F1cf9IEjT-f1AbTcPbvGs27UNGc=/fit-in/200x150/filters:strip_icc()/pic8631906.jpg",
+     "image": "https://cf.geekdo-images.com/d1KHTyMaylJDRw9AoHqMIQ__original/img/joHhTenVy2N_0lwhpQJEfDLzvQc=/0x0/filters:format(jpeg)/pic8631906.jpg",
+     "size": null,
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "Rebel Sp. z o.o."
+     ]
+    },
+    {
+     "id": "693476",
+     "name": "Spanish edition",
+     "year": 2023,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/b43bG6EMKS9stpniaAUERg__small/img/ND6VDz-T330nUfQyfKJbiMoVlGo=/fit-in/200x150/filters:strip_icc()/pic7907479.jpg",
+     "image": "https://cf.geekdo-images.com/b43bG6EMKS9stpniaAUERg__original/img/Sf8nDWEH0zhbrgeIYEA3PTVPtTE=/0x0/filters:format(jpeg)/pic7907479.jpg",
+     "size": null,
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "Devir"
+     ]
+    },
+    {
+     "id": "681688",
+     "name": "Ukrainian edition",
+     "year": 2023,
+     "lang": "Ukrainian",
+     "thumb": "https://cf.geekdo-images.com/lBk5KlWHehG5wyT4RhmNHA__small/img/hshdoQLvncsZt0A9rACarZLjuto=/fit-in/200x150/filters:strip_icc()/pic7744226.png",
+     "image": "https://cf.geekdo-images.com/lBk5KlWHehG5wyT4RhmNHA__original/img/IuBUDaNVgCwsiGzoaCQS9acROe0=/0x0/filters:format(png)/pic7744226.png",
+     "size": [
+      25.4,
+      18.5,
+      5.3
+     ],
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "Lord of Boards"
+     ]
+    }
+   ],
+   "maker": "Czech Games Edition (CGE)",
+   "at": "2026-12-14T06:39:48.166Z"
   },
   "383981": {
    "v": 5,
@@ -62947,6 +64863,180 @@
    ],
    "maker": "Eagle-Gryphon Games",
    "at": "2026-11-30T02:40:19.762Z"
+  },
+  "398047": {
+   "v": 5,
+   "id": "398047",
+   "type": "boardgameexpansion",
+   "best": "3",
+   "rec": "2〜5",
+   "minTime": 90,
+   "maxTime": 90,
+   "age": 12,
+   "rating": 8.06,
+   "weight": 3,
+   "rank": null,
+   "mechanics": [
+    "Worker Placement"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Medieval"
+   ],
+   "designers": [
+    "Reiner Stockhausen"
+   ],
+   "artists": [
+    "Klemens Franz"
+   ],
+   "publishers": [
+    "dlp games",
+    "Arrakis Games",
+    "Capstone Games",
+    "Cranio Creations",
+    "GaGa Games",
+    "Matagot",
+    "White Goblin Games"
+   ],
+   "families": [
+    "Cities: Orléans (France)",
+    "Country: France",
+    "Game: Orléans",
+    "Theme: Plague Epidemic"
+   ],
+   "desc": "Mon Dieu, quelle horreur! The inhabitants of Orl&eacute;ans have been hit hard as the plague has come upon them, bringing suffering and misery to the population. There are many dead to mourn, and even the plague doctor can bring only limited relief and hope to the long-suffering inhabitants. The clergy also has little to offer in the way of relief. And so, in the end, everyone is on their own and must try to protect their followers as best they can...\n\nWhen you use the Orl&eacute;ans: Die Pest / The Plague expansion, the game conditions are made tougher from the start of play thanks to the \"rat cards\". Sometimes there are fewer monks in the game, sometimes no gears may be placed on place cards or the building of trading stations must be paid for with an additional coin.\n\nNew events are now also linked to the \"corpse tokens\" which players must place a certain number of in their bag at the end of each round. These tokens might be randomly drawn from the bag at the beginning of the round and occupy valuable space on the marketplace because they cannot be used for any action. To get rid of them for good, a player can fulfill indulgence cards through pilgrimage, donations, or other conditions, which also bring victory points at game's end. Fortunately, each player has a \"plague doctor\", a new figure that is available in (almost) every round and can be used universally.\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "164928",
+     "name": "Orléans"
+    },
+    {
+     "id": "171905",
+     "name": "Orléans: Deluxe Edition"
+    }
+   ],
+   "en": "Orléans: The Plague",
+   "ja": "",
+   "minp": 2,
+   "maxp": 5,
+   "time": 90,
+   "year": 2023,
+   "thumb": "https://cf.geekdo-images.com/IpNl8gv4sl2GOh-VgwH1lA__small/img/aFhd2axRHzjPA-DFhQIqSgklhhQ=/fit-in/200x150/filters:strip_icc()/pic7997649.jpg",
+   "image": "https://cf.geekdo-images.com/IpNl8gv4sl2GOh-VgwH1lA__original/img/rBaYCboqdBqYkIY_SktQANLle_M=/0x0/filters:format(jpeg)/pic7997649.jpg",
+   "box": [
+    31.5,
+    22.5,
+    3.8
+   ],
+   "versions": [
+    {
+     "id": "763302",
+     "name": "Dutch edition",
+     "year": 2026,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/8pt8S4dxB_1yXv0d6BlnmA__small/img/csCmXCwGvh2He7zexetfwesGY_I=/fit-in/200x150/filters:strip_icc()/pic9920705.png",
+     "image": "https://cf.geekdo-images.com/8pt8S4dxB_1yXv0d6BlnmA__original/img/Qzfk9qu6rgJZUMYC3zpiDwMWPtc=/0x0/filters:format(png)/pic9920705.png",
+     "size": null,
+     "pub": [
+      "White Goblin Games"
+     ]
+    },
+    {
+     "id": "779196",
+     "name": "Italian edition",
+     "year": 2025,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/jmj0lQ9OofE38EXXhTjHJA__small/img/13rFG8Jpb28KgVORMjcZjjO1vtc=/fit-in/200x150/filters:strip_icc()/pic9206001.png",
+     "image": "https://cf.geekdo-images.com/jmj0lQ9OofE38EXXhTjHJA__original/img/40_HTmjbIfLEjnksBYCI5xNtAMQ=/0x0/filters:format(png)/pic9206001.png",
+     "size": null,
+     "pub": [
+      "Cranio Creations"
+     ]
+    },
+    {
+     "id": "729155",
+     "name": "Russian edition",
+     "year": 2025,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/3tbJVI6swQM94x7xp9E7kg__small/img/KI9Q4F1lJFYIZaHNc6lEl0ZoZTI=/fit-in/200x150/filters:strip_icc()/pic8803308.jpg",
+     "image": "https://cf.geekdo-images.com/3tbJVI6swQM94x7xp9E7kg__original/img/9N0Tzb86_BEMErfQzCntP76LXgo=/0x0/filters:format(jpeg)/pic8803308.jpg",
+     "size": [
+      31.5,
+      22.5,
+      3.8
+     ],
+     "pub": [
+      "dlp games",
+      "GaGa Games"
+     ]
+    },
+    {
+     "id": "695178",
+     "name": "English (NA) edition",
+     "year": 2024,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/IpNl8gv4sl2GOh-VgwH1lA__small/img/aFhd2axRHzjPA-DFhQIqSgklhhQ=/fit-in/200x150/filters:strip_icc()/pic7997649.jpg",
+     "image": "https://cf.geekdo-images.com/IpNl8gv4sl2GOh-VgwH1lA__original/img/rBaYCboqdBqYkIY_SktQANLle_M=/0x0/filters:format(jpeg)/pic7997649.jpg",
+     "size": [
+      31.4,
+      22.5,
+      3.8
+     ],
+     "pub": [
+      "Capstone Games",
+      "dlp games"
+     ]
+    },
+    {
+     "id": "681462",
+     "name": "French edition",
+     "year": 2024,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/mRZvKTBZXgs92DEfg3okNQ__small/img/Z-2eFvmXBhdPKAXJHoSorvg8How=/fit-in/200x150/filters:strip_icc()/pic8265725.png",
+     "image": "https://cf.geekdo-images.com/mRZvKTBZXgs92DEfg3okNQ__original/img/c7AAGc_I3IwfFC7jA_UhsbWXWh8=/0x0/filters:format(png)/pic8265725.png",
+     "size": null,
+     "pub": [
+      "dlp games",
+      "Matagot"
+     ]
+    },
+    {
+     "id": "676116",
+     "name": "English/German edition",
+     "year": 2023,
+     "lang": "English・German",
+     "thumb": "https://cf.geekdo-images.com/HY3wIjH2nWAo6R7xJO6kCQ__small/img/CBRjKIViCvnuTynPJmVzlEZNZzw=/fit-in/200x150/filters:strip_icc()/pic7686247.jpg",
+     "image": "https://cf.geekdo-images.com/HY3wIjH2nWAo6R7xJO6kCQ__original/img/Xh60DS7sEoAYu2NGA7c7NceWqrw=/0x0/filters:format(jpeg)/pic7686247.jpg",
+     "size": [
+      37,
+      22.5,
+      3.2
+     ],
+     "pub": [
+      "dlp games"
+     ]
+    },
+    {
+     "id": "687026",
+     "name": "Spanish edition",
+     "year": 2023,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/4DHrCU4vRzgVTeC7VRlXLA__small/img/X6_s3J6FAkNYjqBmDjLCN1m-tyw=/fit-in/200x150/filters:strip_icc()/pic7821195.jpg",
+     "image": "https://cf.geekdo-images.com/4DHrCU4vRzgVTeC7VRlXLA__original/img/EzzIN2TuIKZG-0KIWFVMucRJVJ8=/0x0/filters:format(jpeg)/pic7821195.jpg",
+     "size": [
+      31.8,
+      22.8,
+      4
+     ],
+     "pub": [
+      "Arrakis Games",
+      "dlp games"
+     ]
+    }
+   ],
+   "maker": "dlp games",
+   "at": "2026-12-14T06:39:32.622Z"
   },
   "398707": {
    "v": 5,
@@ -71135,6 +73225,339 @@
    "maker": "GameHead",
    "at": "2026-11-30T02:42:27.186Z"
   },
+  "439816": {
+   "v": 5,
+   "id": "439816",
+   "type": "boardgameexpansion",
+   "best": "1〜3",
+   "rec": "1〜4",
+   "minTime": 30,
+   "maxTime": 120,
+   "age": 12,
+   "rating": 8.73,
+   "weight": 3.27,
+   "rank": null,
+   "mechanics": [
+    "Deck Construction",
+    "Deck, Bag, and Pool Building",
+    "Open Drafting",
+    "Solo / Solitaire Game",
+    "Worker Placement"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Adventure",
+    "Exploration"
+   ],
+   "designers": [
+    "Elwen",
+    "Mín"
+   ],
+   "artists": [
+    "Ondřej Hrdina",
+    "Jiří Kůs",
+    "Jakub Politzer"
+   ],
+   "publishers": [
+    "Czech Games Edition (CGE)",
+    "Cranio Creations",
+    "Devir",
+    "DiceTree Games",
+    "Gémklub",
+    "HeidelBÄR Games",
+    "Hobby Japan",
+    "IELLO",
+    "Lord of Boards",
+    "MINDOK",
+    "Rebel Sp. z o.o.",
+    "White Goblin Games"
+   ],
+   "families": [
+    "Game: Lost Ruins of Arnak",
+    "Theme: Archaeology / Paleontology"
+   ],
+   "desc": "Twisted Paths is the final major addition to the world of Arnak. Its highlight is a new double-sided map, bigger than the one in the base game, that features two new research tracks, each with unique mechanisms and components.\n\nOn the map, you can choose to explore its daytime side and scale the white stone of the Owl Temple. It uses unique new temple tiles that, if combined together, can become extra idol slots, and a third research token, a lantern, that brings even stronger research rewards. You can also brave the night and journey through the dark caverns of the Spider Temple. This side uses a new resource, dark tablets, used to invoke mysterious altars and place artifacts directly onto the research track to be used when ascending the track. But beware—using the dark tablets can give you strong rewards, but also cost you points should you become too ambitious!\n\nIn addition to the two new maps, the expansion also contains new guardians, sites, and assistants. It also brings some solo content—Rival tiles for the new maps, as well as Purple Rival tiles and Rival Objectives, two mini expansions we've previously released online as print-and-play.\n\nLost Ruins of Arnak: Twisted Paths was previously included in the Adventure Chest, a limited-edition storage box with an original insert designed by CGE.\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "312484",
+     "name": "Lost Ruins of Arnak"
+    }
+   ],
+   "en": "Lost Ruins of Arnak: Twisted Paths",
+   "ja": "アルナックの失われし遺跡：秘境への険路",
+   "minp": 1,
+   "maxp": 4,
+   "time": 120,
+   "year": 2025,
+   "thumb": "https://cf.geekdo-images.com/LnwY556xbt_3qHIISdG46Q__small/img/EeFk0zSWBTyxrKHsfeudqNuOrXU=/fit-in/200x150/filters:strip_icc()/pic9094312.jpg",
+   "image": "https://cf.geekdo-images.com/LnwY556xbt_3qHIISdG46Q__original/img/b0DOafq2klre5cY0GcBNWfEs1gQ=/0x0/filters:format(jpeg)/pic9094312.jpg",
+   "box": [
+    39.7,
+    32.7,
+    11
+   ],
+   "versions": [
+    {
+     "id": "796798",
+     "name": "Japanese edition",
+     "year": 2026,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/MoQy9ENZ5WjxxihoFB1WPA__small/img/8Wbigzz0U7EopIE5q2hmBm-Hl5A=/fit-in/200x150/filters:strip_icc()/pic9502729.jpg",
+     "image": "https://cf.geekdo-images.com/MoQy9ENZ5WjxxihoFB1WPA__original/img/20_ml9JHYLruysf4fLxPirNYZB4=/0x0/filters:format(jpeg)/pic9502729.jpg",
+     "size": null,
+     "pub": [
+      "Hobby Japan"
+     ]
+    },
+    {
+     "id": "773935",
+     "name": "Dutch edition",
+     "year": 2026,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/rKjEK57O2yEf53VhPzWvWA__small/img/xAKsj4WXNYj2267wLGqX58RBv-U=/fit-in/200x150/filters:strip_icc()/pic9680343.jpg",
+     "image": "https://cf.geekdo-images.com/rKjEK57O2yEf53VhPzWvWA__original/img/rvr_miuj8XTyCpvQUBewMUb05aU=/0x0/filters:format(jpeg)/pic9680343.jpg",
+     "size": [
+      36.7,
+      30.2,
+      4.5
+     ],
+     "pub": [
+      "White Goblin Games"
+     ]
+    },
+    {
+     "id": "781924",
+     "name": "French edition",
+     "year": 2026,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/t1v-IHTDay4xvsKNcUfVLg__small/img/xTA5wz-X4PQNM9ZP79gEeO6Kcy0=/fit-in/200x150/filters:strip_icc()/pic9562501.png",
+     "image": "https://cf.geekdo-images.com/t1v-IHTDay4xvsKNcUfVLg__original/img/XeEZ8-pDLSuDrwZts0bwdNuQRMg=/0x0/filters:format(png)/pic9562501.png",
+     "size": null,
+     "pub": [
+      "IELLO"
+     ]
+    },
+    {
+     "id": "773001",
+     "name": "German edition",
+     "year": 2026,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/LnwY556xbt_3qHIISdG46Q__small/img/EeFk0zSWBTyxrKHsfeudqNuOrXU=/fit-in/200x150/filters:strip_icc()/pic9094312.jpg",
+     "image": "https://cf.geekdo-images.com/LnwY556xbt_3qHIISdG46Q__original/img/b0DOafq2klre5cY0GcBNWfEs1gQ=/0x0/filters:format(jpeg)/pic9094312.jpg",
+     "size": [
+      36.7,
+      30.2,
+      4.1
+     ],
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "HeidelBÄR Games"
+     ]
+    },
+    {
+     "id": "790176",
+     "name": "Hungarian edition",
+     "year": 2026,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/fvmsqCgEgAzyfkV0Sz0YMg__small/img/9rZiT4OD5ow4iXsuaGY_fXyah2s=/fit-in/200x150/filters:strip_icc()/pic9386955.jpg",
+     "image": "https://cf.geekdo-images.com/fvmsqCgEgAzyfkV0Sz0YMg__original/img/hWb_ZITwaXOzcptmsr9HjR0bLys=/0x0/filters:format(jpeg)/pic9386955.jpg",
+     "size": [
+      36.7,
+      30.2,
+      4.1
+     ],
+     "pub": [
+      "Gémklub"
+     ]
+    },
+    {
+     "id": "790885",
+     "name": "Polish edition",
+     "year": 2026,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/ZPz_OmZ586DZhe2YY-0BWQ__small/img/IFrWCdnkqy6JntuXIx48PTO2xfk=/fit-in/200x150/filters:strip_icc()/pic9417529.png",
+     "image": "https://cf.geekdo-images.com/ZPz_OmZ586DZhe2YY-0BWQ__original/img/qJvGxoYTZGnFuJxnslZPk0UGRl0=/0x0/filters:format(png)/pic9417529.png",
+     "size": null,
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "Rebel Sp. z o.o."
+     ]
+    },
+    {
+     "id": "805223",
+     "name": "Portuguese edition",
+     "year": 2026,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/hlW5V9FD-ZyPlSMFG6toMQ__small/img/RMUDXBxzsubvKlYihf6ta9P2m2E=/fit-in/200x150/filters:strip_icc()/pic9641843.jpg",
+     "image": "https://cf.geekdo-images.com/hlW5V9FD-ZyPlSMFG6toMQ__original/img/5kQk9yFlAdJAKtAmk60ldM6bB7k=/0x0/filters:format(jpeg)/pic9641843.jpg",
+     "size": [
+      39.7,
+      32.7,
+      11
+     ],
+     "pub": [
+      "Devir"
+     ]
+    },
+    {
+     "id": "788202",
+     "name": "Spanish edition",
+     "year": 2026,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/CnHPQrHDJUba-wqzLX0Axw__small/img/oxZ6UInae6WYiODYWfa_YGufNlY=/fit-in/200x150/filters:strip_icc()/pic9387405.jpg",
+     "image": "https://cf.geekdo-images.com/CnHPQrHDJUba-wqzLX0Axw__original/img/yU-8HGwM-j6CzQFFeRCPybIze4U=/0x0/filters:format(jpeg)/pic9387405.jpg",
+     "size": null,
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "Devir"
+     ]
+    },
+    {
+     "id": "780937",
+     "name": "Czech edition",
+     "year": 2025,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/PMy_O8uAHlDVBgO2fhEvuA__small/img/Zh_1pCY7cTUCMmaeRnOh5NTpPXY=/fit-in/200x150/filters:strip_icc()/pic9222045.png",
+     "image": "https://cf.geekdo-images.com/PMy_O8uAHlDVBgO2fhEvuA__original/img/jwlfTBCFURhmyNy0cB6jB0Hm6vA=/0x0/filters:format(png)/pic9222045.png",
+     "size": null,
+     "pub": [
+      "MINDOK"
+     ]
+    },
+    {
+     "id": "780940",
+     "name": "Czech edition",
+     "year": 2025,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/w_2VW3Up0c3Hqw61uCXcow__small/img/9G8kPTSEONIpJtnTANqbAIPgqRw=/fit-in/200x150/filters:strip_icc()/pic9222047.png",
+     "image": "https://cf.geekdo-images.com/w_2VW3Up0c3Hqw61uCXcow__original/img/KMZm_N-cN3Awxjx8wZKoXH8U-1k=/0x0/filters:format(png)/pic9222047.png",
+     "size": null,
+     "pub": [
+      "MINDOK"
+     ]
+    },
+    {
+     "id": "747570",
+     "name": "English edition",
+     "year": 2025,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/8m4T1bSYZ1DhZFRIHpCSig__small/img/vfiofq7QhTaf_85AHotAvHDXnPY=/fit-in/200x150/filters:strip_icc()/pic8739079.jpg",
+     "image": "https://cf.geekdo-images.com/8m4T1bSYZ1DhZFRIHpCSig__original/img/T36dYSqZH8ztZfC-eiUnSQPvNjs=/0x0/filters:format(jpeg)/pic8739079.jpg",
+     "size": [
+      39.7,
+      32.7,
+      11
+     ],
+     "pub": [
+      "Czech Games Edition (CGE)"
+     ]
+    },
+    {
+     "id": "749690",
+     "name": "German edition",
+     "year": 2025,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/V_YnbKwb8DpJZ-F-yUQl8Q__small/img/JXEMropc6tnGNFWV7PTIIevE1sM=/fit-in/200x150/filters:strip_icc()/pic9033848.jpg",
+     "image": "https://cf.geekdo-images.com/V_YnbKwb8DpJZ-F-yUQl8Q__original/img/C9xGK5J2yjvzDQUV30C5-IJMMNE=/0x0/filters:format(jpeg)/pic9033848.jpg",
+     "size": [
+      39.7,
+      32.7,
+      11
+     ],
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "HeidelBÄR Games"
+     ]
+    },
+    {
+     "id": "766489",
+     "name": "Hungarian edition",
+     "year": 2025,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/YMe7_AniZa3WxKsZrbZuJw__small/img/-b90W1JfUr517eD4dm9-fsPEnsA=/fit-in/200x150/filters:strip_icc()/pic8998214.jpg",
+     "image": "https://cf.geekdo-images.com/YMe7_AniZa3WxKsZrbZuJw__original/img/laJCh8j8Gy1ypWewo5BsdPNec3c=/0x0/filters:format(jpeg)/pic8998214.jpg",
+     "size": [
+      39.7,
+      32.7,
+      11
+     ],
+     "pub": [
+      "Gémklub"
+     ]
+    },
+    {
+     "id": "756375",
+     "name": "Italian edition",
+     "year": 2025,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/iGWYGGN3z_4OqLmHhSHT9Q__small/img/qSYn2NEMdQEZ4yPfi8z2HS7mgr0=/fit-in/200x150/filters:strip_icc()/pic9108490.jpg",
+     "image": "https://cf.geekdo-images.com/iGWYGGN3z_4OqLmHhSHT9Q__original/img/dPl4_6ElzLSVKc36eQ3y9nkXiz4=/0x0/filters:format(jpeg)/pic9108490.jpg",
+     "size": null,
+     "pub": [
+      "Cranio Creations",
+      "Czech Games Edition (CGE)"
+     ]
+    },
+    {
+     "id": "776733",
+     "name": "Italian edition",
+     "year": 2025,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/UBvn8fZfMj_llweSHV4o9g__small/img/a3-nTatiG7BGB-z76I6e6nsEqjg=/fit-in/200x150/filters:strip_icc()/pic9149518.jpg",
+     "image": "https://cf.geekdo-images.com/UBvn8fZfMj_llweSHV4o9g__original/img/H37rR6RKNCqO3wifwRfo1IHclhY=/0x0/filters:format(jpeg)/pic9149518.jpg",
+     "size": null,
+     "pub": [
+      "Cranio Creations",
+      "Czech Games Edition (CGE)"
+     ]
+    },
+    {
+     "id": "785968",
+     "name": "Korean edition",
+     "year": 2025,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/SrdFauLEd3egmMtv4RfB8Q__small/img/NIKdqDGBvt-EwxRIFnJT74LYqJ4=/fit-in/200x150/filters:strip_icc()/pic9304872.png",
+     "image": "https://cf.geekdo-images.com/SrdFauLEd3egmMtv4RfB8Q__original/img/mjKdm8m-8QnKPs7YUfmn8X5h-0U=/0x0/filters:format(png)/pic9304872.png",
+     "size": [
+      39.7,
+      32.7,
+      11
+     ],
+     "pub": [
+      "DiceTree Games"
+     ]
+    },
+    {
+     "id": "771027",
+     "name": "Polish edition",
+     "year": 2025,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/xMaFcjWcMQ_g9e1CGAMfuw__small/img/IGeH0UWPV9o24T9wlhIzym8nND8=/fit-in/200x150/filters:strip_icc()/pic9065927.jpg",
+     "image": "https://cf.geekdo-images.com/xMaFcjWcMQ_g9e1CGAMfuw__original/img/DkxYzzEJCcAAWIuNxfUvU_hL78k=/0x0/filters:format(jpeg)/pic9065927.jpg",
+     "size": null,
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "Rebel Sp. z o.o."
+     ]
+    },
+    {
+     "id": "785374",
+     "name": "Ukrainian edition",
+     "year": 2025,
+     "lang": "Ukrainian",
+     "thumb": "https://cf.geekdo-images.com/E78tFE5RW-lZInPdKx20og__small/img/ZDWJuTSNl4ZPp6-m1CWmBu0-NQk=/fit-in/200x150/filters:strip_icc()/pic9304869.jpg",
+     "image": "https://cf.geekdo-images.com/E78tFE5RW-lZInPdKx20og__original/img/5QLQMhjNVT7-0qC4LCABFj2vG_U=/0x0/filters:format(jpeg)/pic9304869.jpg",
+     "size": null,
+     "pub": [
+      "Czech Games Edition (CGE)",
+      "Lord of Boards"
+     ]
+    }
+   ],
+   "maker": "Hobby Japan",
+   "at": "2026-12-14T06:39:42.984Z"
+  },
   "439907": {
    "v": 5,
    "id": "439907",
@@ -72052,6 +74475,83 @@
    ],
    "maker": "Chris Couch Games",
    "at": "2026-11-30T02:38:19.473Z"
+  },
+  "446477": {
+   "v": 5,
+   "id": "446477",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": 30,
+   "maxTime": 60,
+   "age": 8,
+   "rating": 7.92,
+   "weight": null,
+   "rank": null,
+   "mechanics": [
+    "Area Majority / Influence",
+    "End Game Bonuses",
+    "Hidden Victory Points",
+    "Worker Placement"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Abstract Strategy",
+    "Fantasy"
+   ],
+   "designers": [
+    "Chris Porter"
+   ],
+   "artists": [
+    "Chris Porter"
+   ],
+   "publishers": [
+    "Chris Couch Games"
+   ],
+   "families": [
+    "Holidays: Christmas"
+   ],
+   "desc": "Step into a world of festive charm with this expansion for Holiday Hills! From beautifully adorned wreaths that enhance your holiday displays to prestigious Mayoral Mandates and dazzling Masterpiece designs, this expansion brings new layers of strategy. Prove your decorating prowess and make Jingle Bell Square shine brighter than ever!\n\nIn this expansion, 2-5 players can add up to three different modules to the base game of Holiday Hills.\n\nThe Wreaths Module allows for players to strategically add wreaths to their trees in Jingle Bell Square. Each wreath has hidden bonuses that will either enhance or decrease their point total.\n\nThe Mayoral Mandates module add detailed objectives for players to accomplish by the end of the game or they will earn negative points.\n\nSimilarly, the Gingerbread module also adds positive or negative end-game scoring, but before play begins, player will add their three gingerbread men to different confectionery cards with various requirements. Players must achieve these, or they've burned their cookies and receive negative points!\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "421217",
+     "name": "Holiday Hills"
+    }
+   ],
+   "en": "Holiday Hills: Wreaths and Wonders Expansion",
+   "ja": "",
+   "minp": 2,
+   "maxp": 5,
+   "time": 60,
+   "year": 2025,
+   "thumb": "https://cf.geekdo-images.com/B6wfCBa8VXmt0Xd-YUTKQg__small/img/zRTolKh3qifrjAdb-JaL7KGreQ0=/fit-in/200x150/filters:strip_icc()/pic8883516.jpg",
+   "image": "https://cf.geekdo-images.com/B6wfCBa8VXmt0Xd-YUTKQg__original/img/akj6xRuJy7Pf4_qqATV4yYpNC9M=/0x0/filters:format(jpeg)/pic8883516.jpg",
+   "box": [
+    21.6,
+    15.2,
+    5.1
+   ],
+   "versions": [
+    {
+     "id": "759010",
+     "name": "English edition",
+     "year": 2025,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/B6wfCBa8VXmt0Xd-YUTKQg__small/img/zRTolKh3qifrjAdb-JaL7KGreQ0=/fit-in/200x150/filters:strip_icc()/pic8883516.jpg",
+     "image": "https://cf.geekdo-images.com/B6wfCBa8VXmt0Xd-YUTKQg__original/img/akj6xRuJy7Pf4_qqATV4yYpNC9M=/0x0/filters:format(jpeg)/pic8883516.jpg",
+     "size": [
+      21.6,
+      15.2,
+      5.1
+     ],
+     "pub": [
+      "Chris Couch Games"
+     ]
+    }
+   ],
+   "maker": "Chris Couch Games",
+   "at": "2026-12-14T06:40:06.318Z"
   },
   "446828": {
    "v": 5,
@@ -73956,6 +76456,143 @@
    "maker": "Arclight Games",
    "at": "2026-11-30T02:42:55.735Z"
   },
+  "456350": {
+   "v": 5,
+   "id": "456350",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": null,
+   "maxTime": null,
+   "age": 8,
+   "rating": 7.67,
+   "weight": null,
+   "rank": null,
+   "mechanics": [
+    "Area Majority / Influence"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Abstract Strategy",
+    "Fantasy"
+   ],
+   "designers": [
+    "Chris Porter"
+   ],
+   "artists": [
+    "Chris Porter",
+    "Pretty Useful Co."
+   ],
+   "publishers": [
+    "Chris Couch Games"
+   ],
+   "families": [
+    "Holidays: Christmas",
+    "Promotional: Item"
+   ],
+   "desc": "It's a chilly winter this year and there's extra snow falling in Holiday Hills! Maybe you can put all the extra white fluff to good use while you Decorate the town...Do you wanna build a snowman?\n\nThe Let it Snow Promo adds a new way to reserve Trees so only you can Decorate them for a few turns. As you Push your Sleigh around the Town Board you will collect snowflakes to build your own Snowman!\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "421217",
+     "name": "Holiday Hills"
+    }
+   ],
+   "en": "Holiday Hills: Let it Snow Promo",
+   "ja": "",
+   "minp": 2,
+   "maxp": 5,
+   "time": null,
+   "year": 2025,
+   "thumb": "https://cf.geekdo-images.com/8iKSLEc2TAC_y3xrhGM9zw__small/img/TOhoyue0Ncc4B-qE1vo4-ut1LY8=/fit-in/200x150/filters:strip_icc()/pic9162869.jpg",
+   "image": "https://cf.geekdo-images.com/8iKSLEc2TAC_y3xrhGM9zw__original/img/i9LYgIOOd5-iRcb9X75pVRew2lM=/0x0/filters:format(jpeg)/pic9162869.jpg",
+   "box": null,
+   "versions": [
+    {
+     "id": "776885",
+     "name": "English edition",
+     "year": 2025,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/8iKSLEc2TAC_y3xrhGM9zw__small/img/TOhoyue0Ncc4B-qE1vo4-ut1LY8=/fit-in/200x150/filters:strip_icc()/pic9162869.jpg",
+     "image": "https://cf.geekdo-images.com/8iKSLEc2TAC_y3xrhGM9zw__original/img/i9LYgIOOd5-iRcb9X75pVRew2lM=/0x0/filters:format(jpeg)/pic9162869.jpg",
+     "size": null,
+     "pub": [
+      "Chris Couch Games"
+     ]
+    }
+   ],
+   "maker": "Chris Couch Games",
+   "at": "2026-12-14T06:40:03.736Z"
+  },
+  "456351": {
+   "v": 5,
+   "id": "456351",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": null,
+   "maxTime": null,
+   "age": 8,
+   "rating": 7.8,
+   "weight": null,
+   "rank": null,
+   "mechanics": [
+    "Area Majority / Influence",
+    "Pattern Building"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Abstract Strategy",
+    "Fantasy"
+   ],
+   "designers": [
+    "Chris Porter"
+   ],
+   "artists": [
+    "Chris Porter",
+    "Pretty Useful Co."
+   ],
+   "publishers": [
+    "Chris Couch Games"
+   ],
+   "families": [
+    "Holidays: Christmas",
+    "Promotional: Item"
+   ],
+   "desc": "The Polar Promo includes snow cubes and wooden snowflakes that you'll use to help you gain Cheer Points with Full and Festive Trees. You'll randomly place the Polar Action Tokens in empty spaces along both the top and bottom paths, then flip them over. As you Push Your Sleigh, you'll be able to take the action you pass over.\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "421217",
+     "name": "Holiday Hills"
+    }
+   ],
+   "en": "Holiday Hills: Polar Promo",
+   "ja": "",
+   "minp": 2,
+   "maxp": 5,
+   "time": null,
+   "year": 2026,
+   "thumb": "https://cf.geekdo-images.com/YBpxENboK0vvXwnxu2y2eQ__small/img/WqmlgGf7qX8Q-TsvmpbvaQnH92I=/fit-in/200x150/filters:strip_icc()/pic9162873.jpg",
+   "image": "https://cf.geekdo-images.com/YBpxENboK0vvXwnxu2y2eQ__original/img/CMzTNBHTYnVZyAuhisOcKoua6-A=/0x0/filters:format(jpeg)/pic9162873.jpg",
+   "box": null,
+   "versions": [
+    {
+     "id": "776886",
+     "name": "English edition",
+     "year": 2026,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/YBpxENboK0vvXwnxu2y2eQ__small/img/WqmlgGf7qX8Q-TsvmpbvaQnH92I=/fit-in/200x150/filters:strip_icc()/pic9162873.jpg",
+     "image": "https://cf.geekdo-images.com/YBpxENboK0vvXwnxu2y2eQ__original/img/CMzTNBHTYnVZyAuhisOcKoua6-A=/0x0/filters:format(jpeg)/pic9162873.jpg",
+     "size": null,
+     "pub": [
+      "Chris Couch Games"
+     ]
+    }
+   ],
+   "maker": "Chris Couch Games",
+   "at": "2026-12-14T06:40:11.502Z"
+  },
   "457604": {
    "v": 5,
    "id": "457604",
@@ -74416,6 +77053,153 @@
    ],
    "maker": "数寄ゲームズ (Suki Games)",
    "at": "2026-11-30T02:45:52.760Z"
+  },
+  "461169": {
+   "v": 5,
+   "id": "461169",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": 60,
+   "maxTime": 90,
+   "age": 15,
+   "rating": 7.92,
+   "weight": null,
+   "rank": null,
+   "mechanics": [
+    "Set Collection",
+    "Turn Order: Time Track"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Animals",
+    "Puzzle"
+   ],
+   "designers": [
+    "Totsuca Chuo"
+   ],
+   "artists": [],
+   "publishers": [
+    "uchibacoya",
+    "CrowD Games",
+    "Yellowstar Games"
+   ],
+   "families": [
+    "Animals: Birds",
+    "Components: Meeples (Animal) / Animeeples",
+    "Theme: Nature",
+    "Theme: Zoos, Aquaria, Safari Parks"
+   ],
+   "desc": "Sky Garden: Imitation Egg expansion adds several different birds to the Sky Garden base game: the Northern Hawk-Cuckoo, the Chestnut-winged Cuckoo, the Great spotted Cuckoo and the Black-headed Duck.\n\nEach bird will act as an advanced game piece that will score points in specific ways.",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "447998",
+     "name": "Sky Garden"
+    }
+   ],
+   "en": "Sky Garden: Imitation Egg",
+   "ja": "",
+   "minp": 1,
+   "maxp": 4,
+   "time": 90,
+   "year": 2026,
+   "thumb": "https://cf.geekdo-images.com/QzaexM7ySHibWG9fGxQg0Q__small/img/dJRl959rDG5wHtX7HfYIhKvW_OA=/fit-in/200x150/filters:strip_icc()/pic9391700.png",
+   "image": "https://cf.geekdo-images.com/QzaexM7ySHibWG9fGxQg0Q__original/img/WnY-6ZtHy0kI6BP2QIj61lQ3ON8=/0x0/filters:format(png)/pic9391700.png",
+   "box": [
+    15,
+    10,
+    3
+   ],
+   "versions": [
+    {
+     "id": "809926",
+     "name": "Korean edition",
+     "year": 2026,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/MIxIh57dh8BwJPgF12cBMg__small/img/ZfS4i7gbdlVHwNTYCmyvNXJWwME=/fit-in/200x150/filters:strip_icc()/pic9712934.jpg",
+     "image": "https://cf.geekdo-images.com/MIxIh57dh8BwJPgF12cBMg__original/img/G-SQaTLP1nqQKlaC76-KsJUd5dw=/0x0/filters:format(jpeg)/pic9712934.jpg",
+     "size": null,
+     "pub": [
+      "Yellowstar Games"
+     ]
+    }
+   ],
+   "maker": "uchibacoya",
+   "at": "2026-12-14T06:40:19.336Z"
+  },
+  "461170": {
+   "v": 5,
+   "id": "461170",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": 60,
+   "maxTime": 90,
+   "age": 15,
+   "rating": 7.95,
+   "weight": null,
+   "rank": null,
+   "mechanics": [
+    "Set Collection",
+    "Turn Order: Time Track"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Animals"
+   ],
+   "designers": [
+    "Totsuca Chuo"
+   ],
+   "artists": [],
+   "publishers": [
+    "uchibacoya",
+    "CrowD Games",
+    "Yellowstar Games"
+   ],
+   "families": [
+    "Animals: Birds",
+    "Components: Meeples (Animal) / Animeeples",
+    "Theme: Nature",
+    "Theme: Zoos, Aquaria, Safari Parks"
+   ],
+   "desc": "Sky Garden: Bonded Pair expansion adds several different birds to the Sky Garden base game: the Mandarin Duck (male and female), the Great White Pelican and the Rock Ptarmigan.\n\nEach bird will act as an advanced game piece that will score points in specific ways.",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "447998",
+     "name": "Sky Garden"
+    }
+   ],
+   "en": "Sky Garden: Bonded Pair",
+   "ja": "",
+   "minp": 1,
+   "maxp": 4,
+   "time": 90,
+   "year": 2026,
+   "thumb": "https://cf.geekdo-images.com/F_ageTeP6xkwvCwJTqvijQ__small/img/XSdBHN_XBHYnksjojJSX0nfK3mk=/fit-in/200x150/filters:strip_icc()/pic9391699.png",
+   "image": "https://cf.geekdo-images.com/F_ageTeP6xkwvCwJTqvijQ__original/img/4ctlw3wRqn-vp4Hj05KbbrUPYUU=/0x0/filters:format(png)/pic9391699.png",
+   "box": [
+    15,
+    10,
+    3
+   ],
+   "versions": [
+    {
+     "id": "809925",
+     "name": "Korean edition",
+     "year": 2026,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/BwyyN1yaQaa2N96oRrv-DQ__small/img/lysKOerTxcTxQ33EVPErZxh_R6c=/fit-in/200x150/filters:strip_icc()/pic9712932.jpg",
+     "image": "https://cf.geekdo-images.com/BwyyN1yaQaa2N96oRrv-DQ__original/img/xLMdg_I8UZ9HTDDHufO0uVkC3qQ=/0x0/filters:format(jpeg)/pic9712932.jpg",
+     "size": null,
+     "pub": [
+      "Yellowstar Games"
+     ]
+    }
+   ],
+   "maker": "uchibacoya",
+   "at": "2026-12-14T06:40:16.670Z"
   },
   "461171": {
    "v": 5,
@@ -75133,6 +77917,51 @@
    "maker": "PlayPunk",
    "at": "2026-12-06T14:57:24.958Z"
   },
+  "468034": {
+   "v": 5,
+   "id": "468034",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": null,
+   "maxTime": null,
+   "age": null,
+   "rating": 8.5,
+   "weight": null,
+   "rank": null,
+   "mechanics": [],
+   "categories": [
+    "Expansion for Base-game"
+   ],
+   "designers": [],
+   "artists": [],
+   "publishers": [
+    "Buried Giant Studios"
+   ],
+   "families": [
+    "Game: Arcs"
+   ],
+   "desc": "The Founders left us bereft and alone. Why do they speak only in poetry and paradox? They knew so much, and we know so little. Would they be proud of their children? Ashamed? Perhaps they never cared. Perhaps the torch we carry was never meant to be lit.\n\nThe Lost Vaults & Fated Leaders expansion introduces a wealth of new content to the base game of Arcs.\n\nDiscover a bevy of new leaders, including the new fated leaders. Each fated leader comes with special pieces that alter core rules of the game, like a distilled version of their campaign counterpart. As God's Hand, add a whole new suit of action cards, the faithful. Or, as the Firebrand, offer players a new way of seizing the initiative. The fated leaders are fully compatible with the existing pool of leaders and well-suited to competitive or casual play.\n\nThrough the expanded setup, you can now generate a unique map each time you play, including a totally new feature: the Lost Vaults. Floating silent for generations, these vast edifices can be awakened to gain tactical advantages. Use the Bastion to defend a critical system, travel along the Stone Road to previously inaccessible planets, or explore the Ruins to find catastrophically powerful artifacts.\n\nThese advantages may come in handy with the arrival of a fifth player to the Reach. To help you navigate the froth and chaos of five-player games, we're even adding a new type of action card. Finally, you'll find a whole new court deck of never-before-seen cards,…",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "359871",
+     "name": "Arcs"
+    }
+   ],
+   "en": "Arcs: Lost Vaults & Fated Leaders Expansion",
+   "ja": "",
+   "minp": 2,
+   "maxp": 5,
+   "time": null,
+   "year": 2027,
+   "thumb": "https://cf.geekdo-images.com/iwFN5OBZNw9dooTi07SENg__small/img/5gCtqDFv7BBnTsPnqf3AA5-8v1k=/fit-in/200x150/filters:strip_icc()/pic9542605.png",
+   "image": "https://cf.geekdo-images.com/iwFN5OBZNw9dooTi07SENg__original/img/FBmzFjxDEB-0lRgSxR3MhF1vRfU=/0x0/filters:format(png)/pic9542605.png",
+   "box": null,
+   "versions": [],
+   "maker": "Buried Giant Studios",
+   "at": "2026-12-14T06:40:32.302Z"
+  },
   "468035": {
    "v": 5,
    "id": "468035",
@@ -75181,6 +78010,55 @@
    "versions": [],
    "maker": "Buried Giant Studios",
    "at": "2026-12-06T13:51:00.259Z"
+  },
+  "468037": {
+   "v": 5,
+   "id": "468037",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": null,
+   "maxTime": null,
+   "age": null,
+   "rating": 9.33,
+   "weight": null,
+   "rank": null,
+   "mechanics": [],
+   "categories": [
+    "Expansion for Base-game"
+   ],
+   "designers": [],
+   "artists": [],
+   "publishers": [
+    "Buried Giant Studios"
+   ],
+   "families": [
+    "Game: Arcs"
+   ],
+   "desc": "Halls of Power dramatically widens Arcs's political game. Manipulate the power brokers and revolutionaries with the cunning Socialite, or reimagine the Empire's political system with the Reformer. Players will find new tools of negotiation and points of leverage.\n\nYou must own the Blighted Reach Expansion to use this.\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "359871",
+     "name": "Arcs"
+    },
+    {
+     "id": "363757",
+     "name": "Arcs: The Blighted Reach Expansion"
+    }
+   ],
+   "en": "Arcs: Halls of Power Expansion",
+   "ja": "",
+   "minp": 2,
+   "maxp": 4,
+   "time": null,
+   "year": 2027,
+   "thumb": "https://cf.geekdo-images.com/gff02OfAm71g0d1HcYrANg__small/img/Q8OK9Z59WJU2SvxunecD49Qrm6Y=/fit-in/200x150/filters:strip_icc()/pic9542603.png",
+   "image": "https://cf.geekdo-images.com/gff02OfAm71g0d1HcYrANg__original/img/K-GMxBKKesnCp--9GYEWwHJoRQg=/0x0/filters:format(png)/pic9542603.png",
+   "box": null,
+   "versions": [],
+   "maker": "Buried Giant Studios",
+   "at": "2026-12-14T06:40:34.965Z"
   },
   "468108": {
    "v": 5,
@@ -75429,6 +78307,80 @@
    "maker": "Boardgame shop Asobiba",
    "at": "2026-11-30T02:45:29.397Z"
   },
+  "469935": {
+   "v": 5,
+   "id": "469935",
+   "type": "boardgameexpansion",
+   "best": "1〜5",
+   "rec": "1〜5",
+   "minTime": 60,
+   "maxTime": 60,
+   "age": 10,
+   "rating": 7,
+   "weight": 1,
+   "rank": null,
+   "mechanics": [
+    "End Game Bonuses",
+    "Pattern Building",
+    "Set Collection",
+    "Variable Player Powers"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Animals",
+    "Industry / Manufacturing"
+   ],
+   "designers": [
+    "John Brieger",
+    "Bryan Lue (\"Duckie\")",
+    "Velgus"
+   ],
+   "artists": [
+    "Andrew Bosley"
+   ],
+   "publishers": [
+    "Allplay"
+   ],
+   "families": [
+    "Animals: Badgers",
+    "Animals: Gophers",
+    "Animals: Meerkat",
+    "Animals: Moles"
+   ],
+   "desc": "New gems have been discovered. As such, some more burrowing critters have moved to town to join in on the rush!\n\nMastercrafts and Other Fineries lets players mix and match up to three new modules. With Extra Explorers, add the new characters, including the Hedgehogs. These clever siblings are represented with multiple worker meeples, spreading out across the board and meeting up at their Nest for big bonuses.\n\nEarrings adds a new jewelry type, for additional scoring variety and strategy.\n\nFinally, Masterpieces provides each player with a powerful, private jewelry card to craft. These are important cards that will completely change your strategies.",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "468108",
+     "name": "River Valley Jewelcraft"
+    }
+   ],
+   "en": "River Valley Jewelcraft: Mastercrafts and Other Fineries",
+   "ja": "",
+   "minp": 1,
+   "maxp": 5,
+   "time": 60,
+   "year": 2026,
+   "thumb": "https://cf.geekdo-images.com/qFVkGqC64eM1iXkS-UHNDA__small/img/9SaFf4lWJwXixICLMU44hQ_QzfY=/fit-in/200x150/filters:strip_icc()/pic9838978.jpg",
+   "image": "https://cf.geekdo-images.com/qFVkGqC64eM1iXkS-UHNDA__original/img/ZrNcbeIr6xAdfhmcXt8jdi8G1HQ=/0x0/filters:format(jpeg)/pic9838978.jpg",
+   "box": null,
+   "versions": [
+    {
+     "id": "800011",
+     "name": "English edition",
+     "year": 2026,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/qFVkGqC64eM1iXkS-UHNDA__small/img/9SaFf4lWJwXixICLMU44hQ_QzfY=/fit-in/200x150/filters:strip_icc()/pic9838978.jpg",
+     "image": "https://cf.geekdo-images.com/qFVkGqC64eM1iXkS-UHNDA__original/img/ZrNcbeIr6xAdfhmcXt8jdi8G1HQ=/0x0/filters:format(jpeg)/pic9838978.jpg",
+     "size": null,
+     "pub": [
+      "Allplay"
+     ]
+    }
+   ],
+   "maker": "Allplay",
+   "at": "2026-12-14T06:40:21.919Z"
+  },
   "471406": {
    "v": 5,
    "id": "471406",
@@ -75600,6 +78552,316 @@
    ],
    "maker": "The City of Games",
    "at": "2026-12-06T13:50:57.571Z"
+  },
+  "473674": {
+   "v": 5,
+   "id": "473674",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": 60,
+   "maxTime": 90,
+   "age": 8,
+   "rating": null,
+   "weight": null,
+   "rank": null,
+   "mechanics": [
+    "Contracts",
+    "Grid Coverage",
+    "Income",
+    "Open Drafting",
+    "Pattern Building",
+    "Set Collection",
+    "Solo / Solitaire Game",
+    "Square Grid",
+    "Tile Placement",
+    "Turn Order: Stat-Based"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Animals",
+    "Fantasy",
+    "Nautical",
+    "Puzzle"
+   ],
+   "designers": [
+    "Frank West"
+   ],
+   "artists": [
+    "Dragolisco",
+    "Frank West"
+   ],
+   "publishers": [
+    "The City of Games"
+   ],
+   "families": [
+    "Animals: Penguins",
+    "Game: The City of Kings",
+    "Islands: Fictional"
+   ],
+   "desc": "Tablets + Bonuses is an expansion for The Isle of Penguins that adds new tablets, variable score track bonuses, and additional discovery cards to the game.\n\nTablets:\nDuring setup, you can now randomly select tablets from the 14 double-sided tablets included in the expansion. These new tablets replace those printed on the game board, adding unique options and challenges that were not available in the base game.\n\nScore Track Bonuses:\nYou will now randomly place score track bonuses around the game board during setup. With 24 double-sided tiles to choose from, each game has a different set of shared rewards for players to work towards alongside their personal goals.\n\nDiscovery Cards:\nThe expansion also adds 32 new discovery cards, giving you more objectives to consider as you plan your rescue.\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "471578",
+     "name": "The Isle of Penguins"
+    }
+   ],
+   "en": "The Isle of Penguins: Tablets + Bonuses",
+   "ja": "",
+   "minp": 1,
+   "maxp": 6,
+   "time": 90,
+   "year": 2027,
+   "thumb": "https://cf.geekdo-images.com/527PTPZZJ1nttnraoNvUiw__small/img/LifpJYZ9f1QvjQdQ5kglJOq7nqA=/fit-in/200x150/filters:strip_icc()/pic9656725.jpg",
+   "image": "https://cf.geekdo-images.com/527PTPZZJ1nttnraoNvUiw__original/img/IPKk-ukNrcPwUP54S0JWpkX84Rk=/0x0/filters:format(jpeg)/pic9656725.jpg",
+   "box": [
+    20,
+    20,
+    4
+   ],
+   "versions": [],
+   "maker": "The City of Games",
+   "at": "2026-12-14T06:40:27.150Z"
+  },
+  "473675": {
+   "v": 5,
+   "id": "473675",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": 60,
+   "maxTime": 90,
+   "age": 8,
+   "rating": null,
+   "weight": null,
+   "rank": null,
+   "mechanics": [
+    "Contracts",
+    "Grid Coverage",
+    "Income",
+    "Open Drafting",
+    "Pattern Building",
+    "Set Collection",
+    "Solo / Solitaire Game",
+    "Square Grid",
+    "Tile Placement",
+    "Turn Order: Stat-Based"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Animals",
+    "Fantasy",
+    "Nautical",
+    "Puzzle"
+   ],
+   "designers": [
+    "Frank West"
+   ],
+   "artists": [
+    "Dragolisco",
+    "Frank West"
+   ],
+   "publishers": [
+    "The City of Games"
+   ],
+   "families": [
+    "Animals: Penguins",
+    "Game: The City of Kings",
+    "Islands: Fictional"
+   ],
+   "desc": "Late Arrivals is an expansion for The Isle of Penguins that adds new rafts, more cards, extra penguins, and everything needed to play the family, advanced, and expert modes with up to 6 players.\n\nThe expansion increases the replayability of each mode, with additional lesson cards, penguins, and player boards that introduce new challenges and can be enjoyed at all player counts.\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "471578",
+     "name": "The Isle of Penguins"
+    }
+   ],
+   "en": "The Isle of Penguins: Late Arrivals",
+   "ja": "",
+   "minp": 1,
+   "maxp": 6,
+   "time": 90,
+   "year": 2027,
+   "thumb": "https://cf.geekdo-images.com/Kp_pHE3e8nMRMGZHegm1cA__small/img/ez_Hz-BbIEph8S09dVsCZKfg6JU=/fit-in/200x150/filters:strip_icc()/pic9656723.jpg",
+   "image": "https://cf.geekdo-images.com/Kp_pHE3e8nMRMGZHegm1cA__original/img/Viv0rebZr7JUoO7_CrGJljtk9YE=/0x0/filters:format(jpeg)/pic9656723.jpg",
+   "box": [
+    27,
+    27,
+    40
+   ],
+   "versions": [],
+   "maker": "The City of Games",
+   "at": "2026-12-14T06:40:29.726Z"
+  },
+  "475384": {
+   "v": 5,
+   "id": "475384",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": null,
+   "maxTime": null,
+   "age": null,
+   "rating": 7,
+   "weight": null,
+   "rank": null,
+   "mechanics": [],
+   "categories": [
+    "Expansion for Base-game",
+    "Economic",
+    "Farming",
+    "Industry / Manufacturing",
+    "Science Fiction"
+   ],
+   "designers": [],
+   "artists": [],
+   "publishers": [
+    "uchibacoya",
+    "Yellowstar Games"
+   ],
+   "families": [
+    "Theme: Flowers",
+    "Theme: Gardening",
+    "Theme: Robots"
+   ],
+   "desc": "Three new characters join the game (including a familiar face from Sweetlands), each bringing their own special abilities to the challenge of managing a flourishing rose garden. The expansion also introduces Advanced Skill Tiles for deeper strategic choices and five mystery envelopes that will significantly change how you play Rosalie!\n\nWith the New Bloom Expansion, you can delve even deeper into Rosalie's thoughtful and demanding decisions.",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "465670",
+     "name": "Rosalie"
+    }
+   ],
+   "en": "Rosalie: New Bloom Expansion",
+   "ja": "",
+   "minp": 1,
+   "maxp": 4,
+   "time": null,
+   "year": 2027,
+   "thumb": "https://cf.geekdo-images.com/ueoRQQ0XbrWYb_TNoWtmWA__small/img/u2vKb-JEep9zuvRxZqQPK3hnIXA=/fit-in/200x150/filters:strip_icc()/pic9732260.jpg",
+   "image": "https://cf.geekdo-images.com/ueoRQQ0XbrWYb_TNoWtmWA__original/img/g25supXEcmpX2YHutlEepi7Fws4=/0x0/filters:format(jpeg)/pic9732260.jpg",
+   "box": [
+    31,
+    23.4,
+    5.3
+   ],
+   "versions": [
+    {
+     "id": "809359",
+     "name": "Japanese/English edition",
+     "year": 2027,
+     "lang": "English・Japanese",
+     "thumb": "https://cf.geekdo-images.com/Kqs83TzlZXb13MXTBCTI7A__small/img/uFARCbnEqmvRsn6ZAWjg2ZdnlC0=/fit-in/200x150/filters:strip_icc()/pic9704527.jpg",
+     "image": "https://cf.geekdo-images.com/Kqs83TzlZXb13MXTBCTI7A__original/img/mPrztXThmavTs7yJiRmBdjXYe-8=/0x0/filters:format(jpeg)/pic9704527.jpg",
+     "size": [
+      31,
+      23.4,
+      5.3
+     ],
+     "pub": [
+      "uchibacoya"
+     ]
+    }
+   ],
+   "maker": "uchibacoya",
+   "at": "2026-12-14T06:40:24.494Z"
+  },
+  "476823": {
+   "v": 5,
+   "id": "476823",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": null,
+   "maxTime": null,
+   "age": null,
+   "rating": 8.75,
+   "weight": null,
+   "rank": null,
+   "mechanics": [],
+   "categories": [
+    "Expansion for Base-game",
+    "Fantasy",
+    "Fighting"
+   ],
+   "designers": [],
+   "artists": [],
+   "publishers": [
+    "Brueh Games Inc."
+   ],
+   "families": [],
+   "desc": "Beast\n\n     Draw and Melee Attack\n     Move and Move\n\nScroll\n\n     Portal\n     Move, Melee Attack, and Set Trap\n\nPotion\n\n     Set Trap\n     Look at top 3 Tactic cards keep all that are Melee Attacks and discard the others\n\nEquipment\n\n     Melee Attack and Melee Attack\n     Swarm Ranged Attack",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "333255",
+     "name": "Keep the Heroes Out!"
+    }
+   ],
+   "en": "Keep the Heroes Out!: Year of the Horse Pack",
+   "ja": "",
+   "minp": 1,
+   "maxp": 4,
+   "time": null,
+   "year": 2026,
+   "thumb": "https://cf.geekdo-images.com/0OFhKmvii7W2cd1DckmXKg__small/img/bD7zvnBXhI9OnKV0HRKhkw3UfJ4=/fit-in/200x150/filters:strip_icc()/pic9814995.jpg",
+   "image": "https://cf.geekdo-images.com/0OFhKmvii7W2cd1DckmXKg__original/img/jf1MbeJOahDe6StNq5xN08cPhZo=/0x0/filters:format(jpeg)/pic9814995.jpg",
+   "box": null,
+   "versions": [],
+   "maker": "Brueh Games Inc.",
+   "at": "2026-12-14T06:40:08.896Z"
+  },
+  "476926": {
+   "v": 5,
+   "id": "476926",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": null,
+   "maxTime": null,
+   "age": null,
+   "rating": 5.63,
+   "weight": null,
+   "rank": null,
+   "mechanics": [
+    "Area Movement"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Exploration",
+    "Fantasy"
+   ],
+   "designers": [],
+   "artists": [],
+   "publishers": [
+    "Capstone Games",
+    "SUNNY BIRD"
+   ],
+   "families": [
+    "Theme: Anime / Manga"
+   ],
+   "desc": "Extra Falling content provided to Kickstarter backers, but may also be purchased directly from the publisher. This pack includes six new Partners and four new Floor tiles that you can choose to use in any game. It also adds a Materials Board for each player, with space to store Materials and a slot to reserve a round card.",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "425024",
+     "name": "Falling"
+    }
+   ],
+   "en": "Falling: Kickstarter Pack",
+   "ja": "",
+   "minp": 1,
+   "maxp": 4,
+   "time": null,
+   "year": 2026,
+   "thumb": "https://cf.geekdo-images.com/Pmk-Kml7VgbI7bmkfeNARA__small/img/VuAgog8J4qaEip5-E6R-L-ELGuc=/fit-in/200x150/filters:strip_icc()/pic9746724.jpg",
+   "image": "https://cf.geekdo-images.com/Pmk-Kml7VgbI7bmkfeNARA__original/img/GAhAKP1myi_RlaS7eD5L7ktnaOQ=/0x0/filters:format(jpeg)/pic9746724.jpg",
+   "box": null,
+   "versions": [],
+   "maker": "Capstone Games",
+   "at": "2026-12-14T06:40:14.078Z"
   },
   "477622": {
    "v": 5,
@@ -76064,7 +79326,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-12-14T01:05:38.877Z",
+ "updatedAt": "2026-12-14T06:41:17.630Z",
  "exps": {
   "453": {
    "id": "453",
@@ -90477,6 +93739,25 @@
    "at": "2026-11-27T05:42:45.867Z",
    "sets": []
   },
+  "183682": {
+   "at": "2026-12-14T06:40:40.908Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 59,
+       "h": 91,
+       "n": 32,
+       "note": "Including one rules card."
+      }
+     ]
+    }
+   ]
+  },
   "186279": {
    "at": "2026-11-27T13:11:30.623Z",
    "sets": []
@@ -90537,6 +93818,25 @@
        "h": 89,
        "n": 483,
        "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "204814": {
+   "at": "2026-12-14T06:40:42.477Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 59,
+       "h": 91,
+       "n": 24,
+       "note": "Including one rules card."
       }
      ]
     }
@@ -90799,6 +94099,10 @@
      ]
     }
    ]
+  },
+  "231964": {
+   "at": "2026-12-14T06:40:39.330Z",
+   "sets": []
   },
   "231965": {
    "at": "2026-12-01T06:35:45.707Z",
@@ -91475,6 +94779,44 @@
     }
    ]
   },
+  "286985": {
+   "at": "2026-12-14T06:40:50.389Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "Rogue Cards",
+       "w": 63.5,
+       "h": 89,
+       "n": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "286986": {
+   "at": "2026-12-14T06:40:48.823Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "Rogue Cards",
+       "w": 63.5,
+       "h": 89,
+       "n": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
   "287220": {
    "at": "2026-11-27T05:43:39.831Z",
    "sets": [
@@ -91567,6 +94909,25 @@
   "294233": {
    "at": "2026-11-27T05:48:45.437Z",
    "sets": []
+  },
+  "295361": {
+   "at": "2026-12-14T06:40:51.980Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "Rogue Cards",
+       "w": 63.5,
+       "h": 89,
+       "n": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
   },
   "298055": {
    "at": "2026-11-30T06:39:53.705Z",
@@ -92316,6 +95677,32 @@
    "at": "2026-11-27T05:42:28.352Z",
    "sets": []
   },
+  "341254": {
+   "at": "2026-12-14T06:40:45.666Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "Artifact, Expedition Leader, and item cards",
+       "w": 63,
+       "h": 88,
+       "n": 55,
+       "note": "Including one replacement artifact card, used only when playing with this expansion."
+      },
+      {
+       "name": "Reference cards",
+       "w": 115,
+       "h": 160,
+       "n": 6,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
   "341530": {
    "at": "2026-11-27T13:11:19.722Z",
    "sets": [
@@ -92727,6 +96114,25 @@
    "at": "2026-11-27T05:45:30.706Z",
    "sets": []
   },
+  "354979": {
+   "at": "2026-12-14T06:40:53.552Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 63.5,
+       "h": 89,
+       "n": 28,
+       "note": "Including one non-gameplay card with a QR code linking to the rules."
+      }
+     ]
+    }
+   ]
+  },
   "355735": {
    "at": "2026-12-12T04:29:56.516Z",
    "sets": [
@@ -92942,6 +96348,32 @@
        "h": 67,
        "n": 71,
        "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "364640": {
+   "at": "2026-12-14T06:40:55.170Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 44.5,
+       "h": 63.5,
+       "n": 55,
+       "note": ""
+      },
+      {
+       "name": "",
+       "w": 63.5,
+       "h": 89,
+       "n": 28,
+       "note": "Including four randomizer cards."
       }
      ]
     }
@@ -93276,6 +96708,32 @@
   "379804": {
    "at": "2026-12-06T15:00:11.978Z",
    "sets": []
+  },
+  "382350": {
+   "at": "2026-12-14T06:40:47.243Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "Artifact, Chapter Overview, Encounter, Expedition Leader, and Item cards",
+       "w": 63,
+       "h": 88,
+       "n": 110,
+       "note": ""
+      },
+      {
+       "name": "Reference cards",
+       "w": 115,
+       "h": 160,
+       "n": 2,
+       "note": ""
+      }
+     ]
+    }
+   ]
   },
   "383981": {
    "at": "2026-12-12T04:29:35.735Z",
@@ -93661,6 +97119,25 @@
   "396948": {
    "at": "2026-11-27T05:43:49.537Z",
    "sets": []
+  },
+  "398047": {
+   "at": "2026-12-14T06:40:37.718Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 59,
+       "h": 91,
+       "n": 55,
+       "note": ""
+      }
+     ]
+    }
+   ]
   },
   "398707": {
    "at": "2026-11-27T13:11:08.592Z",
@@ -94660,6 +98137,10 @@
     }
    ]
   },
+  "439816": {
+   "at": "2026-12-14T06:40:44.068Z",
+   "sets": []
+  },
   "439907": {
    "at": "2026-12-06T13:51:23.365Z",
    "sets": []
@@ -94746,6 +98227,10 @@
   },
   "446476": {
    "at": "2026-11-27T05:42:36.270Z",
+   "sets": []
+  },
+  "446477": {
+   "at": "2026-12-14T06:40:58.350Z",
    "sets": []
   },
   "446828": {
@@ -95022,6 +98507,14 @@
     }
    ]
   },
+  "456350": {
+   "at": "2026-12-14T06:40:56.757Z",
+   "sets": []
+  },
+  "456351": {
+   "at": "2026-12-14T06:41:01.546Z",
+   "sets": []
+  },
   "457604": {
    "at": "2026-11-27T13:11:40.053Z",
    "sets": []
@@ -95093,6 +98586,44 @@
   "459499": {
    "at": "2026-11-27T13:10:49.325Z",
    "sets": []
+  },
+  "461169": {
+   "at": "2026-12-14T06:41:06.388Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "Special cards",
+       "w": 63,
+       "h": 88,
+       "n": 10,
+       "note": "Two sets of five cards, one each in English and Japanese."
+      }
+     ]
+    }
+   ]
+  },
+  "461170": {
+   "at": "2026-12-14T06:41:04.738Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "Special cards",
+       "w": 63,
+       "h": 88,
+       "n": 8,
+       "note": "Two sets of four cards, one each in English and Japanese."
+      }
+     ]
+    }
+   ]
   },
   "461171": {
    "at": "2026-11-27T05:45:22.854Z",
@@ -95186,8 +98717,16 @@
    "at": "2026-12-06T14:59:49.771Z",
    "sets": []
   },
+  "468034": {
+   "at": "2026-12-14T06:41:14.558Z",
+   "sets": []
+  },
   "468035": {
    "at": "2026-12-06T13:51:28.258Z",
+   "sets": []
+  },
+  "468037": {
+   "at": "2026-12-14T06:41:16.128Z",
    "sets": []
   },
   "468108": {
@@ -95224,6 +98763,10 @@
    "at": "2026-11-28T05:16:18.880Z",
    "sets": []
   },
+  "469935": {
+   "at": "2026-12-14T06:41:08.179Z",
+   "sets": []
+  },
   "471406": {
    "at": "2026-12-06T13:51:25.067Z",
    "sets": []
@@ -95246,6 +98789,71 @@
      ]
     }
    ]
+  },
+  "473674": {
+   "at": "2026-12-14T06:41:11.358Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "Discovery cards",
+       "w": 70,
+       "h": 70,
+       "n": 32,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "473675": {
+   "at": "2026-12-14T06:41:12.993Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "Discovery and Family cards",
+       "w": 70,
+       "h": 70,
+       "n": 61,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "475384": {
+   "at": "2026-12-14T06:41:09.792Z",
+   "sets": []
+  },
+  "476823": {
+   "at": "2026-12-14T06:40:59.936Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 57.5,
+       "h": 89,
+       "n": 5,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "476926": {
+   "at": "2026-12-14T06:41:03.144Z",
+   "sets": []
   },
   "477622": {
    "at": "2026-12-12T04:30:02.061Z",

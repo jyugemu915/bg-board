@@ -4959,7 +4959,256 @@
    "label": "ミニシヴィライゼーション",
    "miss": true,
    "at": "2026-12-12T08:41:39.022Z"
+  },
+  "3coinsで廉価模倣ボードゲーム8タイトル": {
+   "label": "3COINSで廉価模倣ボードゲーム8タイトル",
+   "miss": true,
+   "at": "2026-12-14T06:37:13.325Z"
+  },
+  "スカルキングダイスゲーム": {
+   "label": "スカルキング　ダイスゲーム",
+   "id": "191071",
+   "name": "Mythical Dice",
+   "image": "https://cf.geekdo-images.com/RgAOz0_78OhnjASEVq-gTg__original/img/_jlZv3I8UCE0VfZeLNQ4o88XtJ0=/0x0/filters:format(png)/pic8715055.png",
+   "thumb": "https://cf.geekdo-images.com/RgAOz0_78OhnjASEVq-gTg__small/img/iqlnwdfMRn1pCR6Q3ZWmPpB5AuQ=/fit-in/200x150/filters:strip_icc()/pic8715055.png",
+   "query": "id:191071",
+   "at": "2026-12-14T06:37:15.938Z",
+   "alias": "191071"
+  },
+  "orléanstheplague": {
+   "label": "Orléans: The Plague",
+   "id": "398047",
+   "name": "Orléans: The Plague",
+   "image": "https://cf.geekdo-images.com/IpNl8gv4sl2GOh-VgwH1lA__original/img/rBaYCboqdBqYkIY_SktQANLle_M=/0x0/filters:format(jpeg)/pic7997649.jpg",
+   "thumb": "https://cf.geekdo-images.com/IpNl8gv4sl2GOh-VgwH1lA__small/img/aFhd2axRHzjPA-DFhQIqSgklhhQ=/fit-in/200x150/filters:strip_icc()/pic7997649.jpg",
+   "query": "Orléans: The Plague",
+   "at": "2026-12-14T06:37:21.201Z"
+  },
+  "orléans5thplayerbox": {
+   "label": "Orléans: 5th Player Box",
+   "id": "231964",
+   "name": "Orléans: 5th Player Box",
+   "image": "https://cf.geekdo-images.com/snUG3smPn2ryh9E8E_3GnQ__original/img/VZDEznLjsppcxDub3XkQQim6Rz8=/0x0/filters:format(jpeg)/pic4215099.jpg",
+   "thumb": "https://cf.geekdo-images.com/snUG3smPn2ryh9E8E_3GnQ__small/img/iwztM5WVP2PSd-590DGtwhy5c4c=/fit-in/200x150/filters:strip_icc()/pic4215099.jpg",
+   "query": "Orléans: 5th Player Box",
+   "at": "2026-12-14T06:37:26.389Z"
+  },
+  "orléansinvasion": {
+   "label": "Orléans: Invasion",
+   "id": "183682",
+   "name": "Orléans: Invasion",
+   "image": "https://cf.geekdo-images.com/-O8aknZBX_3iod1HTAH4uw__original/img/xr8azD8f8GzfrZLegbcFlG-ei24=/0x0/filters:format(jpeg)/pic6228512.jpg",
+   "thumb": "https://cf.geekdo-images.com/-O8aknZBX_3iod1HTAH4uw__small/img/hnzu52dCMB_QHIrK2aNnmE1VpjI=/fit-in/200x150/filters:strip_icc()/pic6228512.jpg",
+   "query": "Orléans: Invasion",
+   "at": "2026-12-14T06:37:31.562Z"
+  },
+  "orléanstrade&intrigue": {
+   "label": "Orléans: Trade & Intrigue",
+   "id": "204814",
+   "name": "Orléans: Trade & Intrigue",
+   "image": "https://cf.geekdo-images.com/oIkUXEamzeUHHf-Jhow_zg__original/img/2bfq1WL5ILWHI7eDP-YmcHsZ3Pc=/0x0/filters:format(jpeg)/pic6228509.jpg",
+   "thumb": "https://cf.geekdo-images.com/oIkUXEamzeUHHf-Jhow_zg__small/img/wbOQBQrLGZRxaOxlYzJ6sMgF6e4=/fit-in/200x150/filters:strip_icc()/pic6228509.jpg",
+   "query": "Orléans: Trade & Intrigue",
+   "at": "2026-12-14T06:37:36.736Z"
+  },
+  "lostruinsofarnaktwistedpaths": {
+   "label": "Lost Ruins of Arnak: Twisted Paths",
+   "id": "439816",
+   "name": "Lost Ruins of Arnak: Twisted Paths",
+   "image": "https://cf.geekdo-images.com/LnwY556xbt_3qHIISdG46Q__original/img/b0DOafq2klre5cY0GcBNWfEs1gQ=/0x0/filters:format(jpeg)/pic9094312.jpg",
+   "thumb": "https://cf.geekdo-images.com/LnwY556xbt_3qHIISdG46Q__small/img/EeFk0zSWBTyxrKHsfeudqNuOrXU=/fit-in/200x150/filters:strip_icc()/pic9094312.jpg",
+   "query": "Lost Ruins of Arnak: Twisted Paths",
+   "at": "2026-12-14T06:37:41.903Z"
+  },
+  "lostruinsofarnakexpeditionleaders": {
+   "label": "Lost Ruins of Arnak: Expedition Leaders",
+   "id": "341254",
+   "name": "Lost Ruins of Arnak: Expedition Leaders",
+   "image": "https://cf.geekdo-images.com/U4aoXbKATU7YbA8bAT73FQ__original/img/TKJnD49aci6Soc214_MTUe1iNmg=/0x0/filters:format(png)/pic6253876.png",
+   "thumb": "https://cf.geekdo-images.com/U4aoXbKATU7YbA8bAT73FQ__small/img/g0aac2-OQvMbEPXv1vIvSumPmkA=/fit-in/200x150/filters:strip_icc()/pic6253876.png",
+   "query": "Lost Ruins of Arnak: Expedition Leaders",
+   "at": "2026-12-14T06:37:47.095Z"
+  },
+  "lostruinsofarnakthemissingexpedition": {
+   "label": "Lost Ruins of Arnak: The Missing Expedition",
+   "id": "382350",
+   "name": "Lost Ruins of Arnak: The Missing Expedition",
+   "image": "https://cf.geekdo-images.com/TABbfOUUMAuD6R7WEK8PZg__original/img/tVpMJ721tH_l24mgrNcNSEPhVfY=/0x0/filters:format(jpeg)/pic7412877.jpg",
+   "thumb": "https://cf.geekdo-images.com/TABbfOUUMAuD6R7WEK8PZg__small/img/N7kNan3PbUo_5sK_4KT7A-iddRc=/fit-in/200x150/filters:strip_icc()/pic7412877.jpg",
+   "query": "Lost Ruins of Arnak: The Missing Expedition",
+   "at": "2026-12-14T06:37:52.297Z"
+  },
+  "merchantscovetheoracle": {
+   "label": "Merchants Cove: The Oracle",
+   "id": "286986",
+   "name": "Merchants Cove: The Oracle",
+   "image": "https://cf.geekdo-images.com/7cbtLCnmJXRBs4_SOqFPSA__original/img/PKbdM_bDj-w924pQU9YTFIj7WQg=/0x0/filters:format(jpeg)/pic6136543.jpg",
+   "thumb": "https://cf.geekdo-images.com/7cbtLCnmJXRBs4_SOqFPSA__small/img/5GAH20n8x_hszLmuBbreElwE9Ow=/fit-in/200x150/filters:strip_icc()/pic6136543.jpg",
+   "query": "Merchants Cove: The Oracle",
+   "at": "2026-12-14T06:37:57.686Z"
+  },
+  "merchantscovetheinnkeeper": {
+   "label": "Merchants Cove: The Innkeeper",
+   "id": "286985",
+   "name": "Merchants Cove: The Innkeeper",
+   "image": "https://cf.geekdo-images.com/33pm1iZL3X8tzqqG0Ba8RA__original/img/fTjyBQHpaPCVzVyDsbUXLHd2CNM=/0x0/filters:format(jpeg)/pic6136541.jpg",
+   "thumb": "https://cf.geekdo-images.com/33pm1iZL3X8tzqqG0Ba8RA__small/img/uxoKmGJpgul00lZhQvG_mzfNYLM=/fit-in/200x150/filters:strip_icc()/pic6136541.jpg",
+   "query": "Merchants Cove: The Innkeeper",
+   "at": "2026-12-14T06:38:02.882Z"
+  },
+  "merchantscovethedragonrancher": {
+   "label": "Merchants Cove: The Dragon Rancher",
+   "id": "295361",
+   "name": "Merchants Cove: The Dragon Rancher",
+   "image": "https://cf.geekdo-images.com/WMYSqszFHthJ4N5NcqXSAA__original/img/Cq8qQmkW-H_gtOQIe0MVS1Ha71E=/0x0/filters:format(jpeg)/pic6138566.jpg",
+   "thumb": "https://cf.geekdo-images.com/WMYSqszFHthJ4N5NcqXSAA__small/img/HJbTbhBOQf8uObICkwLkixGv3yQ=/fit-in/200x150/filters:strip_icc()/pic6138566.jpg",
+   "query": "Merchants Cove: The Dragon Rancher",
+   "at": "2026-12-14T06:38:08.094Z"
+  },
+  "merchantscovetheentertainercrossoverpack": {
+   "label": "Merchants Cove: The Entertainer Crossover Pack",
+   "id": "354979",
+   "name": "Merchants Cove: The Entertainer Crossover Pack",
+   "image": "https://cf.geekdo-images.com/zk2fU8sHpCmKeQwrUZjgsg__original/img/Q_Rv7xJCDs5q1GH7d0wpMUY1Uyo=/0x0/filters:format(jpeg)/pic8144398.jpg",
+   "thumb": "https://cf.geekdo-images.com/zk2fU8sHpCmKeQwrUZjgsg__small/img/zAXyZOMSLIqGwERLxv65xVWJew0=/fit-in/200x150/filters:strip_icc()/pic8144398.jpg",
+   "query": "Merchants Cove: The Entertainer Crossover Pack",
+   "at": "2026-12-14T06:38:13.375Z"
+  },
+  "merchantscovemastercraft": {
+   "label": "Merchants Cove: Master Craft",
+   "id": "364640",
+   "name": "Merchants Cove: Master Craft",
+   "image": "https://cf.geekdo-images.com/tnVfO2Nm9LcvTBffkL0Y1A__original/img/8YNlyLtURUuJqYoNcneDKATP4Qw=/0x0/filters:format(jpeg)/pic6913881.jpg",
+   "thumb": "https://cf.geekdo-images.com/tnVfO2Nm9LcvTBffkL0Y1A__small/img/a8AvUiNe8Ps4_6ds3aE62_AFkXk=/fit-in/200x150/filters:strip_icc()/pic6913881.jpg",
+   "query": "Merchants Cove: Master Craft",
+   "at": "2026-12-14T06:38:18.549Z"
+  },
+  "holidayhillsletitsnowpromo": {
+   "label": "Holiday Hills: Let it Snow Promo",
+   "id": "456350",
+   "name": "Holiday Hills: Let it Snow Promo",
+   "image": "https://cf.geekdo-images.com/8iKSLEc2TAC_y3xrhGM9zw__original/img/i9LYgIOOd5-iRcb9X75pVRew2lM=/0x0/filters:format(jpeg)/pic9162869.jpg",
+   "thumb": "https://cf.geekdo-images.com/8iKSLEc2TAC_y3xrhGM9zw__small/img/TOhoyue0Ncc4B-qE1vo4-ut1LY8=/fit-in/200x150/filters:strip_icc()/pic9162869.jpg",
+   "query": "Holiday Hills: Let it Snow Promo",
+   "at": "2026-12-14T06:38:23.731Z"
+  },
+  "holidayhillswreathsandwondersexpansion": {
+   "label": "Holiday Hills: Wreaths and Wonders Expansion",
+   "id": "446477",
+   "name": "Holiday Hills: Wreaths and Wonders Expansion",
+   "image": "https://cf.geekdo-images.com/B6wfCBa8VXmt0Xd-YUTKQg__original/img/akj6xRuJy7Pf4_qqATV4yYpNC9M=/0x0/filters:format(jpeg)/pic8883516.jpg",
+   "thumb": "https://cf.geekdo-images.com/B6wfCBa8VXmt0Xd-YUTKQg__small/img/zRTolKh3qifrjAdb-JaL7KGreQ0=/fit-in/200x150/filters:strip_icc()/pic8883516.jpg",
+   "query": "Holiday Hills: Wreaths and Wonders Expansion",
+   "at": "2026-12-14T06:38:28.957Z"
+  },
+  "keeptheheroesoutyearofthehorsepack": {
+   "label": "Keep the Heroes Out!: Year of the Horse Pack",
+   "id": "476823",
+   "name": "Keep the Heroes Out!: Year of the Horse Pack",
+   "image": "https://cf.geekdo-images.com/0OFhKmvii7W2cd1DckmXKg__original/img/jf1MbeJOahDe6StNq5xN08cPhZo=/0x0/filters:format(jpeg)/pic9814995.jpg",
+   "thumb": "https://cf.geekdo-images.com/0OFhKmvii7W2cd1DckmXKg__small/img/bD7zvnBXhI9OnKV0HRKhkw3UfJ4=/fit-in/200x150/filters:strip_icc()/pic9814995.jpg",
+   "query": "Keep the Heroes Out!: Year of the Horse Pack",
+   "at": "2026-12-14T06:38:34.215Z"
+  },
+  "keeptheheroesoutdungeonsbelow": {
+   "label": "Keep the Heroes Out!: Dungeons Below",
+   "id": "463523",
+   "name": "Keep the Heroes Out!: Dungeons Below",
+   "image": "https://cf.geekdo-images.com/4NiTZJegm4TWGEnIN4beGw__original/img/xJMbiw5eiGpA7LkB5IVdOR3uNx4=/0x0/filters:format(jpeg)/pic9395515.jpg",
+   "thumb": "https://cf.geekdo-images.com/4NiTZJegm4TWGEnIN4beGw__small/img/qCR1DL2s6bKWoDqpXHmkiElqjNQ=/fit-in/200x150/filters:strip_icc()/pic9395515.jpg",
+   "query": "Keep the Heroes Out!: Dungeons Below",
+   "at": "2026-12-14T06:38:39.599Z"
+  },
+  "holidayhillspolarpromo": {
+   "label": "Holiday Hills: Polar Promo",
+   "id": "456351",
+   "name": "Holiday Hills: Polar Promo",
+   "image": "https://cf.geekdo-images.com/YBpxENboK0vvXwnxu2y2eQ__original/img/CMzTNBHTYnVZyAuhisOcKoua6-A=/0x0/filters:format(jpeg)/pic9162873.jpg",
+   "thumb": "https://cf.geekdo-images.com/YBpxENboK0vvXwnxu2y2eQ__small/img/WqmlgGf7qX8Q-TsvmpbvaQnH92I=/fit-in/200x150/filters:strip_icc()/pic9162873.jpg",
+   "query": "Holiday Hills: Polar Promo",
+   "at": "2026-12-14T06:38:44.777Z"
+  },
+  "fallingkickstarterpack": {
+   "label": "Falling: Kickstarter Pack",
+   "id": "476926",
+   "name": "Falling: Kickstarter Pack",
+   "image": "https://cf.geekdo-images.com/Pmk-Kml7VgbI7bmkfeNARA__original/img/GAhAKP1myi_RlaS7eD5L7ktnaOQ=/0x0/filters:format(jpeg)/pic9746724.jpg",
+   "thumb": "https://cf.geekdo-images.com/Pmk-Kml7VgbI7bmkfeNARA__small/img/VuAgog8J4qaEip5-E6R-L-ELGuc=/fit-in/200x150/filters:strip_icc()/pic9746724.jpg",
+   "query": "Falling: Kickstarter Pack",
+   "at": "2026-12-14T06:38:49.996Z"
+  },
+  "skygardenbondedpair": {
+   "label": "Sky Garden: Bonded Pair",
+   "id": "461170",
+   "name": "Sky Garden: Bonded Pair",
+   "image": "https://cf.geekdo-images.com/F_ageTeP6xkwvCwJTqvijQ__original/img/4ctlw3wRqn-vp4Hj05KbbrUPYUU=/0x0/filters:format(png)/pic9391699.png",
+   "thumb": "https://cf.geekdo-images.com/F_ageTeP6xkwvCwJTqvijQ__small/img/XSdBHN_XBHYnksjojJSX0nfK3mk=/fit-in/200x150/filters:strip_icc()/pic9391699.png",
+   "query": "Sky Garden: Bonded Pair",
+   "at": "2026-12-14T06:38:55.293Z"
+  },
+  "skygardenimitationegg": {
+   "label": "Sky Garden: Imitation Egg",
+   "id": "461169",
+   "name": "Sky Garden: Imitation Egg",
+   "image": "https://cf.geekdo-images.com/QzaexM7ySHibWG9fGxQg0Q__original/img/WnY-6ZtHy0kI6BP2QIj61lQ3ON8=/0x0/filters:format(png)/pic9391700.png",
+   "thumb": "https://cf.geekdo-images.com/QzaexM7ySHibWG9fGxQg0Q__small/img/dJRl959rDG5wHtX7HfYIhKvW_OA=/fit-in/200x150/filters:strip_icc()/pic9391700.png",
+   "query": "Sky Garden: Imitation Egg",
+   "at": "2026-12-14T06:39:00.530Z"
+  },
+  "rivervalleyjewelcraftmastercraftsandotherfineries": {
+   "label": "River Valley Jewelcraft: Mastercrafts and Other Fineries",
+   "id": "469935",
+   "name": "River Valley Jewelcraft: Mastercrafts and Other Fineries",
+   "image": "https://cf.geekdo-images.com/qFVkGqC64eM1iXkS-UHNDA__original/img/ZrNcbeIr6xAdfhmcXt8jdi8G1HQ=/0x0/filters:format(jpeg)/pic9838978.jpg",
+   "thumb": "https://cf.geekdo-images.com/qFVkGqC64eM1iXkS-UHNDA__small/img/9SaFf4lWJwXixICLMU44hQ_QzfY=/fit-in/200x150/filters:strip_icc()/pic9838978.jpg",
+   "query": "River Valley Jewelcraft: Mastercrafts and Other Fineries",
+   "at": "2026-12-14T06:39:05.706Z"
+  },
+  "rosalienewbloomexpansion": {
+   "label": "Rosalie: New Bloom Expansion",
+   "id": "475384",
+   "name": "Rosalie: New Bloom Expansion",
+   "image": "https://cf.geekdo-images.com/ueoRQQ0XbrWYb_TNoWtmWA__original/img/g25supXEcmpX2YHutlEepi7Fws4=/0x0/filters:format(jpeg)/pic9732260.jpg",
+   "thumb": "https://cf.geekdo-images.com/ueoRQQ0XbrWYb_TNoWtmWA__small/img/u2vKb-JEep9zuvRxZqQPK3hnIXA=/fit-in/200x150/filters:strip_icc()/pic9732260.jpg",
+   "query": "Rosalie: New Bloom Expansion",
+   "at": "2026-12-14T06:39:10.945Z"
+  },
+  "theisleofpenguinstablets+bonuses": {
+   "label": "The Isle of Penguins: Tablets + Bonuses",
+   "id": "473674",
+   "name": "The Isle of Penguins: Tablets + Bonuses",
+   "image": "https://cf.geekdo-images.com/527PTPZZJ1nttnraoNvUiw__original/img/IPKk-ukNrcPwUP54S0JWpkX84Rk=/0x0/filters:format(jpeg)/pic9656725.jpg",
+   "thumb": "https://cf.geekdo-images.com/527PTPZZJ1nttnraoNvUiw__small/img/LifpJYZ9f1QvjQdQ5kglJOq7nqA=/fit-in/200x150/filters:strip_icc()/pic9656725.jpg",
+   "query": "The Isle of Penguins: Tablets + Bonuses",
+   "at": "2026-12-14T06:39:16.227Z"
+  },
+  "theisleofpenguinslatearrivals": {
+   "label": "The Isle of Penguins: Late Arrivals",
+   "id": "473675",
+   "name": "The Isle of Penguins: Late Arrivals",
+   "image": "https://cf.geekdo-images.com/Kp_pHE3e8nMRMGZHegm1cA__original/img/Viv0rebZr7JUoO7_CrGJljtk9YE=/0x0/filters:format(jpeg)/pic9656723.jpg",
+   "thumb": "https://cf.geekdo-images.com/Kp_pHE3e8nMRMGZHegm1cA__small/img/ez_Hz-BbIEph8S09dVsCZKfg6JU=/fit-in/200x150/filters:strip_icc()/pic9656723.jpg",
+   "query": "The Isle of Penguins: Late Arrivals",
+   "at": "2026-12-14T06:39:21.457Z"
+  },
+  "arcslostvaults&fatedleadersexpansion": {
+   "label": "Arcs: Lost Vaults & Fated Leaders Expansion",
+   "id": "468034",
+   "name": "Arcs: Lost Vaults & Fated Leaders Expansion",
+   "image": "https://cf.geekdo-images.com/iwFN5OBZNw9dooTi07SENg__original/img/FBmzFjxDEB-0lRgSxR3MhF1vRfU=/0x0/filters:format(png)/pic9542605.png",
+   "thumb": "https://cf.geekdo-images.com/iwFN5OBZNw9dooTi07SENg__small/img/5gCtqDFv7BBnTsPnqf3AA5-8v1k=/fit-in/200x150/filters:strip_icc()/pic9542605.png",
+   "query": "Arcs: Lost Vaults & Fated Leaders Expansion",
+   "at": "2026-12-14T06:39:26.693Z"
+  },
+  "arcshallsofpowerexpansion": {
+   "label": "Arcs: Halls of Power Expansion",
+   "id": "468037",
+   "name": "Arcs: Halls of Power Expansion",
+   "image": "https://cf.geekdo-images.com/gff02OfAm71g0d1HcYrANg__original/img/K-GMxBKKesnCp--9GYEWwHJoRQg=/0x0/filters:format(png)/pic9542603.png",
+   "thumb": "https://cf.geekdo-images.com/gff02OfAm71g0d1HcYrANg__small/img/Q8OK9Z59WJU2SvxunecD49Qrm6Y=/fit-in/200x150/filters:strip_icc()/pic9542603.png",
+   "query": "Arcs: Halls of Power Expansion",
+   "at": "2026-12-14T06:39:32.417Z"
   }
  },
- "updatedAt": "2026-12-14T01:05:38.819Z"
+ "updatedAt": "2026-12-14T06:39:32.417Z"
 }
