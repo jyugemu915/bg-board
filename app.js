@@ -119,6 +119,9 @@ const SYNC_FIELDS = ["parent", "includes", "bgg", "flags", "img", "bodoge", "mak
 // スリーブ・お気に入り・箱の大きさの手動設定（12/6）：config はスマホ側が空のときだけ写す（機種変更・別の端末用。スマホ側の変更は上書きしない）
 const PERSONAL_FIELDS = ["sleeves", "fav", "box"];
 const cfgVal = (v) => (v == null || v === "" || v === false || (Array.isArray(v) && !v.length) ? null : JSON.stringify(v));
+// 箱絵は同じ絵（BGG の pic 番号・高画質版 data/img/<key>.webp）なら同じとみなす（画面は小さいサムネイル、config は原寸のため。12/14）
+const imgSame = (a, b) => { const k = (u) => /(?:^|\/)data\/img\/([^./?]+)\.webp/.exec(u || "")?.[1] || imgKey(u) || u || null; return k(a) === k(b); };
+const fieldSame = (f, a, b) => f === "img" ? imgSame(a, b) : cfgVal(a) === cfgVal(b);
 fetch("config/owned.json?" + Date.now()).then((r) => r.json()).then((d) => {
   ownedCfg = d;
   const have = new Map();
@@ -132,7 +135,7 @@ fetch("config/owned.json?" + Date.now()).then((r) => r.json()).then((d) => {
     for (const f of PERSONAL_FIELDS) if (cfgVal(g[f]) && !(cur.pseen || []).includes(f)) { if (!cfgVal(cur[f])) cur[f] = g[f]; cur.pseen = [...(cur.pseen || []), f]; changed = true; }
     for (const f of SYNC_FIELDS) if (g[f] != null && JSON.stringify(cur[f]) !== JSON.stringify(g[f]) && !(cur.edited || []).includes(f)) { cur[f] = g[f]; changed = true; }
     // 申し送りが config に反映されたら、画面で変えた印（edited）を外す（以後は config の変更がまた届く）
-    if (cur.edited?.length) { const left = cur.edited.filter((f) => !SYNC_FIELDS.includes(f) || cfgVal(cur[f]) !== cfgVal(g[f])); if (left.length !== cur.edited.length) { cur.edited = left; changed = true; } }
+    if (cur.edited?.length) { const left = cur.edited.filter((f) => !SYNC_FIELDS.includes(f) || !fieldSame(f, cur[f], g[f])); if (left.length !== cur.edited.length) { for (const f of cur.edited) if (!left.includes(f) && g[f] != null) cur[f] = g[f]; cur.edited = left; changed = true; } }
   }
   // 画面の「＋所持」で先に登録した拡張（同じBGG ID）は、もう一度取り込まない
   const uiIds = new Set(owned.filter((g) => g.from === "拡張一覧から追加").map(bggId).filter(Boolean));

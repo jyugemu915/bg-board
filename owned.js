@@ -343,7 +343,7 @@ function syncRows() {
       rows.push(["追加", [g.name, g.nameEn, g.bgg || "BGG未設定", ...ALL_SYNC().filter((f) => f !== "bgg" && cfgVal(g[f])).map((f) => `${SYNC_LABEL[f]}:${syncShow(f, g[f])}`), g.from && `登録元:${g.from}`].filter(Boolean).join(" / ")]);
       continue;
     }
-    const diff = ALL_SYNC().filter((f) => f === "sleeves" ? (g.sleeves?.length ? slvJson(g.sleeves) : "") !== (c.sleeves?.length ? slvJson(c.sleeves) : "") : cfgVal(g[f]) !== cfgVal(c[f])).map((f) => `${SYNC_LABEL[f]}:${syncShow(f, g[f])}${f === "img" && g[f] ? "（高画質に）" : ""}`);
+    const diff = ALL_SYNC().filter((f) => f === "sleeves" ? (g.sleeves?.length ? slvJson(g.sleeves) : "") !== (c.sleeves?.length ? slvJson(c.sleeves) : "") : !fieldSame(f, g[f], c[f])).map((f) => `${SYNC_LABEL[f]}:${syncShow(f, g[f])}${f === "img" && g[f] ? "（高画質に）" : ""}`);
     if (g.name !== c.name) diff.unshift(`名前:${g.name}`);
     if (diff.length) rows.push(["変更", `${c.name}${bggId(g) ? `（BGG ${bggId(g)}）` : ""} → ${diff.join(" / ")}`]);
   }

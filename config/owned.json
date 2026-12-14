@@ -10,7 +10,8 @@
    "name": "キャプテンフリップ",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/393325",
-   "includes": "拡張入り"
+   "includes": "拡張入り",
+   "fav": true
   },
   {
    "name": "ハンザ・テウトニカ ビッグボックス",
@@ -43,7 +44,8 @@
    "name": "クルセイダーズ",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/170624",
-   "includes": "拡張入り"
+   "includes": "拡張入り",
+   "fav": true
   },
   {
    "name": "ブルームサービス",
@@ -78,7 +80,8 @@
    "name": "チャレンジャーズ！",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/359970",
-   "includes": "拡張入り"
+   "includes": "拡張入り",
+   "fav": true
   },
   {
    "name": "キュビトス",
@@ -90,7 +93,8 @@
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/217372",
    "img": "https://cf.geekdo-images.com/IGH076JpcXRnqkO4bpcXrg__original/img/bJAYfGBY5T3UpptuOvTwhA6WJs0=/0x0/filters:format(jpeg)/pic3617168.jpg",
-   "includes": "旧版"
+   "includes": "旧版",
+   "fav": true
   },
   {
    "name": "エルドラドを探して 拡張：黄金の神殿",
@@ -218,7 +222,8 @@
   {
    "name": "シヴィライゼーション（シドマイヤーズ・2010年版）",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/77130"
+   "bgg": "https://boardgamegeek.com/boardgame/77130",
+   "fav": true
   },
   {
    "name": "マーチャンツコーブ ビッグボックス",
@@ -467,7 +472,12 @@
   {
    "name": "カリマラ デラックスエディション",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/450967"
+   "bgg": "https://boardgamegeek.com/boardgame/450967",
+   "flags": [
+    "untranslated",
+    "unplayed"
+   ],
+   "box": "L"
   },
   {
    "name": "カルカソンヌ",
@@ -520,7 +530,8 @@
    "name": "ルート",
    "from": "写真 11/26（本体はユーザー確認）",
    "bgg": "https://boardgamegeek.com/boardgame/237182",
-   "box": "L"
+   "box": "L",
+   "fav": true
   },
   {
    "name": "ルート 拡張：クロックワーク",
@@ -583,7 +594,8 @@
   {
    "name": "アクアガーデン",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/322421"
+   "bgg": "https://boardgamegeek.com/boardgame/322421",
+   "box": "L"
   },
   {
    "name": "アクアガーデン 拡張：ニューファシリティ",
@@ -646,12 +658,14 @@
   {
    "name": "パンダロイヤル",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/398996"
+   "bgg": "https://boardgamegeek.com/boardgame/398996",
+   "fav": true
   },
   {
    "name": "オスティア",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/347767"
+   "bgg": "https://boardgamegeek.com/boardgame/347767",
+   "fav": true
   },
   {
    "name": "オスティア 拡張：パイレーツ",
@@ -670,7 +684,8 @@
   {
    "name": "ワーリング・ウィッチクラフト",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/335275"
+   "bgg": "https://boardgamegeek.com/boardgame/335275",
+   "fav": true
   },
   {
    "name": "ワンドラス・クリーチャーズ",
@@ -806,13 +821,15 @@
    "name": "オルレアン アニバーサリーボックス",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/164928",
-   "img": "https://cf.geekdo-images.com/n4J3nzGBxWPwnTuPo8_m5g__original/img/xv1q34pwHgyRT4s0L77jJoUFB4M=/0x0/filters:format(jpeg)/pic8170584.jpg"
+   "img": "https://cf.geekdo-images.com/n4J3nzGBxWPwnTuPo8_m5g__original/img/xv1q34pwHgyRT4s0L77jJoUFB4M=/0x0/filters:format(jpeg)/pic8170584.jpg",
+   "fav": true
   },
   {
    "name": "アルナックの失われし遺跡",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/312484",
-   "includes": "ビッグボックス（全拡張入り）"
+   "includes": "ビッグボックス（全拡張入り）",
+   "box": "L"
   },
   {
    "name": "ブロックス",
@@ -822,7 +839,8 @@
   {
    "name": "クアックス・オブ・クヴェードリンブルク メガボックス",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/349955"
+   "bgg": "https://boardgamegeek.com/boardgame/349955",
+   "fav": true
   },
   {
    "name": "ヘックメック",
@@ -932,7 +950,10 @@
   {
    "name": "ヘラス",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/207330"
+   "bgg": "https://boardgamegeek.com/boardgame/207330",
+   "flags": [
+    "unplayed"
+   ]
   },
   {
    "name": "バタム",
@@ -943,7 +964,10 @@
     10.2,
     4
    ],
-   "maker": "Playte"
+   "maker": "Playte",
+   "flags": [
+    "unplayed"
+   ]
   },
   {
    "name": "ザ・キング・イズ・デッド",
@@ -965,7 +989,10 @@
   {
    "name": "オリジンストーリー",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/454909"
+   "bgg": "https://boardgamegeek.com/boardgame/454909",
+   "flags": [
+    "unplayed"
+   ]
   },
   {
    "name": "マドリノ",
@@ -1155,7 +1182,8 @@
     11,
     6.5,
     3.8
-   ]
+   ],
+   "img": "https://cf.geekdo-images.com/98NMoMXstAbj6d78MSpbsw__original/img/dVXyBQCZw3C4xYuOMH-bMdtUqSA=/0x0/filters:format(jpeg)/pic7523207.jpg"
   },
   {
    "name": "テキパキもぎもぎ",
@@ -1616,7 +1644,8 @@
    "name": "コヨーテ",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/8172",
-   "img": "https://cf.geekdo-images.com/iLZ6OpuQX5_ZlcJJhlIUzA__original/img/M2Zyle75Ztyjy_orDCJm7M2nL8o=/0x0/filters:format(jpeg)/pic2504810.jpg"
+   "img": "https://cf.geekdo-images.com/iLZ6OpuQX5_ZlcJJhlIUzA__original/img/M2Zyle75Ztyjy_orDCJm7M2nL8o=/0x0/filters:format(jpeg)/pic2504810.jpg",
+   "box": "S"
   },
   {
    "name": "イリュージョン",
@@ -1655,7 +1684,7 @@
     4.5
    ],
    "maker": "Playte",
-   "img": "https://cf.geekdo-images.com/-Hg4j3Ddi0OBbaarpphM1g__original/img/Ry5zRExcM5VZeSJ_k1GxlzD7sRU=/0x0/filters:format(jpeg)/pic8905600.jpg"
+   "img": "https://cf.geekdo-images.com/Phu5Sav0gDIwMl7P4iWpJg__original/img/tUW--grga6M6piH4Fj8TuyYIxoE=/0x0/filters:format(jpeg)/pic7679262.jpg"
   },
   {
    "name": "ステレオマインド クラシック",
@@ -1676,11 +1705,12 @@
    "box": "M"
   },
   {
-   "name": "スカルキング",
+   "name": "スカルキング　ダイスゲーム",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/191071",
    "includes": "ダイスゲーム",
-   "img": "https://cf.geekdo-images.com/jiBSBR9OtiadYYzx2tijHQ__original/img/DGbftbi897Vn5t94DtfX-YHl6II=/0x0/filters:format(jpeg)/pic2824776.jpg"
+   "img": "https://cf.geekdo-images.com/jiBSBR9OtiadYYzx2tijHQ__original/img/DGbftbi897Vn5t94DtfX-YHl6II=/0x0/filters:format(jpeg)/pic2824776.jpg",
+   "fav": true
   },
   {
    "name": "宝石の煌き",
@@ -1820,13 +1850,14 @@
    "name": "ザ・クルー 深海に眠る遺跡",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/324856",
-   "box": "S"
+   "box": "M"
   },
   {
    "name": "フォーリング",
    "from": "ひよこの杜 11/30",
    "bgg": "https://boardgamegeek.com/boardgame/425024",
    "flags": [
+    "unplayed",
     "hiyoko"
    ],
    "maker": "SUNNY BIRD",
@@ -1856,7 +1887,8 @@
    "bgg": "https://boardgamegeek.com/boardgame/384213",
    "flags": [
     "hiyoko"
-   ]
+   ],
+   "fav": true
   },
   {
    "name": "フォルマッジオ",
@@ -2197,7 +2229,8 @@
   {
    "name": "ビヨンド・ザ・サン",
    "from": "チャット 12/1",
-   "bgg": "https://boardgamegeek.com/boardgame/317985"
+   "bgg": "https://boardgamegeek.com/boardgame/317985",
+   "fav": true
   },
   {
    "name": "ファラウェイ",
@@ -2263,9 +2296,12 @@
    "name": "フレイム＆フォージ",
    "bgg": "https://boardgamegeek.com/boardgame/457742",
    "flags": [
-    "unopened"
+    "unopened",
+    "untranslated",
+    "unplayed"
    ],
-   "from": "クラファン 12/6（12/9 到着）"
+   "from": "クラファン 12/6（12/9 到着）",
+   "eta": "Kickstarter・2026〜27年"
   },
   {
    "name": "フレイム＆フォージ 拡張：アンライクリー・アライズ",
@@ -2275,16 +2311,6 @@
     "unopened"
    ],
    "maker": "Brueh Games",
-   "from": "写真 12/9（クラファン到着）"
-  },
-  {
-   "name": "フレイム＆フォージ ドラゴンズ・ホード（木製コンポーネント）",
-   "parent": "フレイム＆フォージ",
-   "flags": [
-    "unopened"
-   ],
-   "maker": "Brueh Games",
-   "includes": "Dragon's Hoard Wooden Bits（アップグレード用の木製コマ）。BGG未登録",
    "from": "写真 12/9（クラファン到着）"
   },
   {
@@ -2388,7 +2414,11 @@
    "name": "War Chest: Shock Tactics",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/452783",
    "parent": "ウォーチェスト",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "flags": [
+    "untranslated",
+    "unplayed"
+   ]
   },
   {
    "name": "Terraforming Mars: Milestones & Awards",
@@ -2777,7 +2807,8 @@
     "y": "落札 850〜1,799円（中央値 1,342円・15件）",
     "at": "2026-12-12",
     "buy": "駿河屋 要見積"
-   }
+   },
+   "img": "https://cf.geekdo-images.com/m88Hy34uQyDUceCHiq8VcA__original/img/ufOYdWf2B8vnaVwx1cmTTc_u18c=/0x0/filters:format(png)/pic6357987.png"
   },
   {
    "name": "12王国の女王",
@@ -2806,7 +2837,8 @@
     "y": "落札 1,400〜2,200円（3件）",
     "at": "2026-12-12",
     "buy": 500
-   }
+   },
+   "img": "https://cf.geekdo-images.com/WF1umNtdqTPJm5Awfu5paA__original/img/Rga2X2wGhlZGWnx-utwrpjAWvbw=/0x0/filters:format(png)/pic7736468.png"
   },
   {
    "name": "デモンヌキ",
@@ -3025,7 +3057,8 @@
     "y": "取引なし",
     "note": "国内の中古取引が見つからない",
     "at": "2026-12-12"
-   }
+   },
+   "img": "https://cf.geekdo-images.com/J_lJSdJw6yTy-Iy38CoD-Q__original/img/p88JCZQJ6KP1-Lk3oVqcPBlAVDs=/0x0/filters:format(jpeg)/pic5730019.jpg"
   },
   {
    "name": "ココペリ",
@@ -3057,6 +3090,203 @@
    },
    "maker": "四等星",
    "bodoge": "mini-civilization"
+  },
+  {
+   "name": "Orléans: The Plague",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/398047",
+   "parent": "オルレアン アニバーサリーボックス",
+   "inbox": true,
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Orléans: 5th Player Box",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/231964",
+   "parent": "オルレアン アニバーサリーボックス",
+   "inbox": true,
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Orléans: Invasion",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/183682",
+   "parent": "オルレアン アニバーサリーボックス",
+   "inbox": true,
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Orléans: Trade & Intrigue",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/204814",
+   "parent": "オルレアン アニバーサリーボックス",
+   "inbox": true,
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Lost Ruins of Arnak: Twisted Paths",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/439816",
+   "parent": "アルナックの失われし遺跡",
+   "inbox": true,
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Lost Ruins of Arnak: Expedition Leaders",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/341254",
+   "parent": "アルナックの失われし遺跡",
+   "inbox": true,
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Lost Ruins of Arnak: The Missing Expedition",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/382350",
+   "parent": "アルナックの失われし遺跡",
+   "inbox": true,
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Merchants Cove: The Oracle",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/286986",
+   "parent": "マーチャンツコーブ ビッグボックス",
+   "inbox": true,
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Merchants Cove: The Innkeeper",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/286985",
+   "parent": "マーチャンツコーブ ビッグボックス",
+   "inbox": true,
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Merchants Cove: The Dragon Rancher",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/295361",
+   "parent": "マーチャンツコーブ ビッグボックス",
+   "inbox": true,
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Merchants Cove: The Entertainer Crossover Pack",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/354979",
+   "parent": "マーチャンツコーブ ビッグボックス",
+   "inbox": true,
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Merchants Cove: Master Craft",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/364640",
+   "parent": "マーチャンツコーブ ビッグボックス",
+   "inbox": true,
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Holiday Hills: Let it Snow Promo",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/456350",
+   "parent": "ホリデーヒルズ",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Holiday Hills: Wreaths and Wonders Expansion",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/446477",
+   "parent": "ホリデーヒルズ",
+   "from": "拡張一覧から追加"
+  },
+  {
+   "name": "Keep the Heroes Out!: Year of the Horse Pack",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/476823",
+   "parent": "キープ・ザ・ヒーローズ・アウト",
+   "flags": [
+    "incoming"
+   ],
+   "from": "ほしいものから"
+  },
+  {
+   "name": "Keep the Heroes Out!: Dungeons Below",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/463523",
+   "parent": "キープ・ザ・ヒーローズ・アウト",
+   "flags": [
+    "incoming"
+   ],
+   "from": "ほしいものから"
+  },
+  {
+   "name": "Holiday Hills: Polar Promo",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/456351",
+   "parent": "ホリデーヒルズ",
+   "from": "ほしいものから"
+  },
+  {
+   "name": "Falling: Kickstarter Pack",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/476926",
+   "parent": "フォーリング",
+   "from": "ほしいものから"
+  },
+  {
+   "name": "Sky Garden: Bonded Pair",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/461170",
+   "parent": "スカイガーデン",
+   "from": "ほしいものから"
+  },
+  {
+   "name": "Sky Garden: Imitation Egg",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/461169",
+   "parent": "スカイガーデン",
+   "from": "ほしいものから"
+  },
+  {
+   "name": "River Valley Jewelcraft: Mastercrafts and Other Fineries",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/469935",
+   "parent": "リバーバレー・ジュエルクラフト",
+   "flags": [
+    "incoming"
+   ],
+   "from": "ほしいものから"
+  },
+  {
+   "name": "Rosalie: New Bloom Expansion",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/475384",
+   "parent": "ロザリー",
+   "flags": [
+    "incoming"
+   ],
+   "from": "ほしいものから"
+  },
+  {
+   "name": "The Isle of Penguins: Tablets + Bonuses",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/473674",
+   "parent": "アイル・オブ・ペンギン",
+   "flags": [
+    "incoming"
+   ],
+   "from": "ほしいものから"
+  },
+  {
+   "name": "The Isle of Penguins: Late Arrivals",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/473675",
+   "parent": "アイル・オブ・ペンギン",
+   "flags": [
+    "incoming"
+   ],
+   "from": "ほしいものから"
+  },
+  {
+   "name": "Arcs: Lost Vaults & Fated Leaders Expansion",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/468034",
+   "parent": "アークス",
+   "flags": [
+    "incoming"
+   ],
+   "from": "ほしいものから"
+  },
+  {
+   "name": "Arcs: Halls of Power Expansion",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/468037",
+   "parent": "アークス",
+   "flags": [
+    "incoming"
+   ],
+   "from": "ほしいものから"
+  },
+  {
+   "name": "テストプレイなんてしてないよ デッキ構築",
+   "from": "写真 11/27",
+   "bgg": "https://boardgamegeek.com/boardgame/433704"
   }
  ],
  "remove": [
@@ -3065,7 +3295,8 @@
   "モノポリー",
   "アークス ミニチュアパック",
   "スチームパンクラリー フュージョン",
-  "ミニミニシヴィライゼーション"
+  "ミニミニシヴィライゼーション",
+  "フレイム＆フォージ ドラゴンズ・ホード（木製コンポーネント）"
  ],
  "sleeveCat": [
   {
