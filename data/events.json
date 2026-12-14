@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T13:22:56.857Z",
+ "updatedAt": "2026-12-14T01:05:06.190Z",
  "status": [
   {
    "name": "ゲームマーケット公式",
@@ -14,7 +14,7 @@
   {
    "name": "ボドゲーマ（宮城県）",
    "ok": true,
-   "n": 7
+   "n": 6
   }
  ],
  "trips": [],
@@ -58,19 +58,6 @@
    "note": "ひよ小部屋",
    "place": "ひよこの杜",
    "url": "https://x.com/hiyoko__forest"
-  },
-  {
-   "title": "【告知用⚠️】12/13(日)小牛田おんべこバラージ会〜ひたすらダムで発電して遊ぼう♪〜#28【開催場所注意⚠️】",
-   "date": "2026-12-13",
-   "end": "2026-12-13",
-   "time": "09:45〜20:30",
-   "place": "大崎市図書館 / 大崎市古川前田町２−２８",
-   "pref": "宮城県",
-   "price": "600円",
-   "source": "ボドゲーマ",
-   "url": "https://bodoge.hoobby.net/events/34010",
-   "kind": "local",
-   "image": "https://image-bodoge.cdn-hoobby.net/small_light(dw=1200,dh=630,cw=1200,ch=630,da=s,ds=s,q=90,cc=FFFFFF)/event_image_99ede89c-8fb6-477d-b597-d5a127ba624f.jpeg"
   },
   {
    "title": "途中参加・退場OK！ ボードゲーム会 12/20(日) 13:00~18:00",

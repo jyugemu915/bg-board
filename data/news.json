@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T13:22:53.285Z",
+ "updatedAt": "2026-12-14T01:05:03.219Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -6738,8 +6738,8 @@
   },
   "https://boardgamegeekstore.com/products/paleo-the-hornets": {
    "firstSeen": "2024-05-10T19:29:41.000Z",
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-12-14T01:05:03.219Z",
    "saleAt": null
   },
   "https://boardgamegeekstore.com/products/wolves-the-sticker-sheet": {
