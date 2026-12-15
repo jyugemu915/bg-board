@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T19:35:52.982Z",
+ "updatedAt": "2026-12-15T15:30:33.218Z",
  "status": [
   {
    "name": "ボドファン",
@@ -14,12 +14,26 @@
    "title": "対戦カードゲーム「フロントサイドトリプルコークフォーティーンフォーティ」を届けたい",
    "url": "https://bodofun.hoobby.net/projects/frontside-triple-cork-1440",
    "image": "https://subcdn.en-jine.com/projects/images/8950/e507a1aa969dd1407df629b14005ab07.jpg?r=640x361&c=640x358",
-   "total": 2400,
+   "total": 5200,
    "goal": 30000,
-   "rate": 8,
+   "rate": 17,
    "currency": "¥",
    "end": "2027-01-10T15:00:00.000Z",
    "delivery": "2027年2月末",
+   "owner": ""
+  },
+  {
+   "site": "ボドファン",
+   "id": "bodofun:mot-coin",
+   "title": "MOT COIN第三版を出版したい！",
+   "url": "https://bodofun.hoobby.net/projects/mot-coin",
+   "image": "https://subcdn.en-jine.com/projects/images/9038/a1a820e3cdc2a02e7de5fa82a9a623b8.jpg?r=640x360&c=640x358",
+   "total": null,
+   "goal": null,
+   "rate": null,
+   "currency": "¥",
+   "end": null,
+   "delivery": "2027年4月",
    "owner": ""
   },
   {
@@ -56,9 +70,9 @@
    "title": "『BANANOVA』＆『Apocalypse』新作トリックテイキング2作品 同時制作プロジェクト",
    "url": "https://bodofun.hoobby.net/projects/bananova",
    "image": "https://subcdn.en-jine.com/projects/images/8102/d5a0638c53aaad004407565c10a5dbfe.jpg?r=640x360&c=640x358",
-   "total": 162800,
+   "total": 169800,
    "goal": 400000,
-   "rate": 40,
+   "rate": 42,
    "currency": "¥",
    "end": "2026-12-25T14:59:00.000Z",
    "delivery": "2027年4月",
@@ -328,20 +342,6 @@
    "currency": "¥",
    "end": null,
    "delivery": "9月～10月",
-   "owner": ""
-  },
-  {
-   "site": "ボドファン",
-   "id": "bodofun:yeti-cerpelos",
-   "title": "誰でも簡単でしっかり楽しい「雪男を見つけたい！」「ケルぺろス」W製品化プロジェクト！",
-   "url": "https://bodofun.hoobby.net/projects/yeti-cerpelos",
-   "image": "https://subcdn.en-jine.com/projects/images/8553/7752fae38a233bd31acbe6faf09827d9.jpg?r=640x360&c=640x358",
-   "total": 254350,
-   "goal": 450000,
-   "rate": 56,
-   "currency": "¥",
-   "end": null,
-   "delivery": "9月〜10月中",
    "owner": ""
   }
  ],
