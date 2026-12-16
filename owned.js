@@ -263,7 +263,7 @@ function buildOwnedPage(root) {
   root.innerHTML = `
     <div class="ohead"><h1>所持ゲーム</h1><span id="oCount" class="muted"></span><button type="button" data-a="sync" class="pill syncbtn osync" title="画面で追加・変更・削除した内容を、Claude に反映を頼む文章にしてコピー（箱絵の高画質化・BGGの詳細取得・機種変更でも消えないように）">Claudeに申し送り</button><button id="oAddBtn" class="pill">＋ 追加</button></div>
     <div id="oAdd"></div>
-    <div class="obar"><button id="oFindBtn" class="chip findbtn" title="名前・人数・時間・重さ・状態・評価・カテゴリー・メカニクスで絞り込む">🔍 詳細検索</button><span id="oHits" class="muted"></span><button id="oClear" class="chip ghost" hidden>条件をクリア</button><span style="flex:1"></span>
+    <div class="obar"><button id="oFindBtn" class="chip findbtn" title="名前・人数・時間・重さ・状態・評価・カテゴリー・メカニクスで絞り込む">🔍 詳細検索</button><span id="oHits" class="muted"></span><button id="oClear" class="chip ghost" hidden>条件をクリア</button><span style="flex:1"></span><button id="oColBtn" class="chip findbtn" title="いま表示している所持ゲームの箱絵を並べた画像を作る（保存・共有）">🖼 コラージュ</button>
       <select id="oSort">${SORTS.map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select>
       <div class="seg sm" id="oView"><button data-v="mosaic" title="モザイク：列に分けず、すきまなく敷き詰める">▩</button><button data-v="pack" title="列ごとに詰めて表示">▦</button><button data-v="align" title="整列：箱の大きさごと・同じメーカーを近くに、実際の大きさの比で並べる（形がそろっているか確かめる）">整列</button><button data-v="shelf" title="棚">棚</button><button data-v="list" title="リスト">☰</button></div><button id="oSetBtn" class="chip ghost setbtn" title="表示の設定（名前の表記・箱の下の人数・時間）" aria-label="表示の設定">⚙</button></div>
     <div id="oList"></div>
@@ -310,6 +310,7 @@ function buildOwnedPage(root) {
   $("oFindBtn").onclick = () => { OS.find = true; drawOwned(); };
   $("oSetBtn").onclick = () => { OS.set = true; drawOwned(); };
   root.querySelectorAll("[data-a=setx]").forEach((b) => b.onclick = () => { OS.set = false; drawOwned(); });
+  $("oColBtn").onclick = () => openCollage();
   root.querySelectorAll("[data-a=findx]").forEach((b) => b.onclick = () => { OS.find = false; drawOwned(); });
   $("oQ").onkeydown = (e) => { if (e.key === "Enter" && !e.isComposing) { e.preventDefault(); e.target.blur(); OS.find = false; drawOwned(); } };
   $("oAddBtn").onclick = () => { OS.adding = !OS.adding; drawAdd(); };
@@ -456,6 +457,7 @@ function findConds() {
   return [OS.q.trim() && `「${OS.q.trim()}」`, OS.players && `${OS.players === 6 ? "6人以上" : OS.players + "人"}${OS.best ? "（ベスト）" : ""}`, OS.time && lbl(TIMES, OS.time), OS.weight && lbl(WEIGHTS, OS.weight),
     OS.flag && (OS.flag === "fav" ? "★お気に入り" : OS.flag === "skew" ? "箱絵が斜め" : lbl(FLAGS, OS.flag)), OS.rate && `評価${lbl(RATES, OS.rate)}`, OS.cat && catJa(OS.cat), OS.mech && mechJa(OS.mech)].filter(Boolean);
 }
+let lastOwnedRows = [];
 function drawOwned() {
   const root = document.getElementById("ownedPage");
   if (!root || !opageBuilt) return;
@@ -481,11 +483,12 @@ function drawOwned() {
   let rows = bases.map((g) => ({ g, kids: kids.get(g) || [] })).filter((r) => passFilters(r.g));
   if (terms.length) rows = rows.map((r) => ({ ...r, kidHit: !hit(r.g) && r.kids.some(hit) })).filter((r) => hit(r.g) || r.kidHit);
   rows = sortRows(rows);
+  lastOwnedRows = rows; // コラージュ（collage.js）が今の表示の順・絞り込みで使う
   const conds = findConds();
   const active = conds.length;
   // 詳細検索（ポップアップ）：開閉・件数・条件の数
   $("oFind").hidden = !OS.find;
-  document.body.classList.toggle("noscroll", !!OS.find || !!OS.set || !!OS.sheet);
+  document.body.classList.toggle("noscroll", !!OS.find || !!OS.set || !!OS.sheet || !!OS.col);
   $("oFindGo").textContent = active ? `${rows.length}件を表示` : "閉じる";
   $("oClear2").hidden = !active;
   $("oFindBtn").textContent = active ? `🔍 詳細検索（${active}）` : "🔍 詳細検索";
@@ -826,7 +829,7 @@ function drawSheet() {
   let w = document.getElementById("oSheet");
   if (!w) { w = document.createElement("div"); w.id = "oSheet"; w.className = "sheetwrap"; w.hidden = true; document.body.appendChild(w); }
   const g = OS.sheet;
-  if (!g || !owned.includes(g) || !sheetPage()) { w.hidden = true; w.innerHTML = ""; document.body.classList.toggle("noscroll", !!OS.find && page() === "owned"); if (g && !owned.includes(g)) OS.sheet = null; return; }
+  if (!g || !owned.includes(g) || !sheetPage()) { w.hidden = true; w.innerHTML = ""; document.body.classList.toggle("noscroll", (!!OS.find || !!OS.set || !!OS.col) && page() === "owned"); if (g && !owned.includes(g)) OS.sheet = null; return; }
   const keep = w.querySelector(".sheet")?.scrollTop || 0;
   const { kids, rootOf } = ownedGroups();
   const base = rootOf.get(g) || null, i = oinfo(g), t = ownedTitle(g, base), img = ownedImg(g);
