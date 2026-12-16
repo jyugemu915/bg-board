@@ -5253,7 +5253,41 @@
    "label": "ロッキングラフト【HORRIBLE GUILD】",
    "miss": true,
    "at": "2026-12-15T15:31:01.997Z"
+  },
+  "1人用セブンスシールdevir※和訳なし": {
+   "label": "[１人用]セブンスシール 【DEVIR】※和訳なし",
+   "miss": true,
+   "at": "2026-12-16T09:32:22.314Z"
+  },
+  "1人用コンセルバスsalt&peppergames※和訳なし": {
+   "label": "[１人用]コンセルバス【SALT & PEPPER GAMES】※和訳なし",
+   "miss": true,
+   "at": "2026-12-16T09:32:24.935Z"
+  },
+  "1人用リベンジオブザセブンドワーフスludonova※和訳なし": {
+   "label": "[１人用]リベンジ・オブ・ザ・セブンドワーフス【LUDONOVA】※和訳なし",
+   "miss": true,
+   "at": "2026-12-16T09:32:27.522Z"
+  },
+  "クリエーターへの配慮不十分": {
+   "label": "クリエーターへの配慮不十分",
+   "miss": true,
+   "at": "2026-12-16T09:32:30.101Z"
+  },
+  "3coinsでボードゲームの廉価類似品8タイトル": {
+   "label": "3COINSでボードゲームの廉価類似品8タイトル",
+   "miss": true,
+   "at": "2026-12-16T09:32:32.674Z"
+  },
+  "zenithmetalleadertoken": {
+   "label": "Zenith: Metal Leader Token",
+   "id": "61522",
+   "name": "Zenith",
+   "image": "https://cf.geekdo-images.com/lGwJPUnK10hWEtSuDW2YxA__original/img/Jwmppt_nFGHRRbj_I1kazE1Bg64=/0x0/filters:format(jpeg)/pic2595198.jpg",
+   "thumb": "https://cf.geekdo-images.com/lGwJPUnK10hWEtSuDW2YxA__small/img/Y82WHpHCwH3_qHDz8NSy8QM5HhU=/fit-in/200x150/filters:strip_icc()/pic2595198.jpg",
+   "query": "Zenith",
+   "at": "2026-12-16T09:32:40.434Z"
   }
  },
- "updatedAt": "2026-12-15T15:31:02.003Z"
+ "updatedAt": "2026-12-16T09:32:40.436Z"
 }

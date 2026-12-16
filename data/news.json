@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T15:29:12.333Z",
+ "updatedAt": "2026-12-16T09:31:45.497Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -61,24 +61,170 @@
  ],
  "items": [
   {
-   "title": "フォレストリー&拡張セット【PINK TROUBADOUR】",
-   "url": "https://bluefinch.base.shop/items/169470183",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/895873959d7ca9d9fd04c8d9db069ee1.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "18,000円",
-   "status": "soon",
+   "title": "フォレストリー【PINK TROUBADOUR】",
+   "url": "https://bluefinch.base.shop/items/168351797",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/aee48a9edc2d251576322a68f147eea0.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "14,300円",
+   "status": "sale",
    "firstSeen": "2026-12-15T15:29:12.333Z",
-   "saleAt": null,
-   "date": "2026-12-15T15:29:12.333Z",
+   "saleAt": "2026-12-16T09:31:45.497Z",
+   "date": "2026-12-16T09:31:45.497Z",
    "source": "ブルーフィンチゲームズ",
    "kind": "maker",
    "label": "ショップ"
   },
   {
-   "title": "フォレストリー【PINK TROUBADOUR】",
-   "url": "https://bluefinch.base.shop/items/168351797",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/aee48a9edc2d251576322a68f147eea0.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "14,300円",
-   "status": "soon",
+   "title": "カーペットレーサーズ【PINK TROUBADOUR】",
+   "url": "https://bluefinch.base.shop/items/168352449",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d873e190e94635b2b6c351a6e004296b.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "7,700円",
+   "status": "sale",
+   "firstSeen": "2026-12-15T15:29:12.333Z",
+   "saleAt": "2026-12-16T09:31:45.497Z",
+   "date": "2026-12-16T09:31:45.497Z",
+   "source": "ブルーフィンチゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
+   "title": "ポンドスケープ【PINK TROUBADOUR】",
+   "url": "https://bluefinch.base.shop/items/168352823",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/9d2054920ebbee753e6369bd50b3f3b2.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "5,500円",
+   "status": "sale",
+   "firstSeen": "2026-12-15T15:29:12.333Z",
+   "saleAt": "2026-12-16T09:31:45.497Z",
+   "date": "2026-12-16T09:31:45.497Z",
+   "source": "ブルーフィンチゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
+   "title": "ドロップス・オブ・エビル【HORRIBLE GUILD】",
+   "url": "https://bluefinch.base.shop/items/165734592",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/49a3cce9ad2a76e538ac080b78d99f09.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "9,680円",
+   "status": "sale",
+   "firstSeen": "2026-12-15T15:29:12.333Z",
+   "saleAt": "2026-12-16T09:31:45.497Z",
+   "date": "2026-12-16T09:31:45.497Z",
+   "source": "ブルーフィンチゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
+   "title": "ロッキングラフト【HORRIBLE GUILD】",
+   "url": "https://bluefinch.base.shop/items/154767438",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/06de1f58cb8b5472fe2904328d521e1c.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "6,930円",
+   "status": "sale",
+   "firstSeen": "2026-12-15T15:29:12.333Z",
+   "saleAt": "2026-12-16T09:31:45.497Z",
+   "date": "2026-12-16T09:31:45.497Z",
+   "source": "ブルーフィンチゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
+   "title": "[１人用]セブンスシール 【DEVIR】※和訳なし",
+   "url": "https://bluefinch.base.shop/items/168350726",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/b42c54b9b1d181a005d527a8863bf638.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "6,600円",
+   "status": "sale",
+   "firstSeen": "2026-12-16T09:31:45.497Z",
+   "saleAt": "2026-12-16T09:31:45.497Z",
+   "date": "2026-12-16T09:31:45.497Z",
+   "source": "ブルーフィンチゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
+   "title": "[１人用]コンセルバス【SALT & PEPPER GAMES】※和訳なし",
+   "url": "https://bluefinch.base.shop/items/159398428",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/9344d9ebdbc2eb7c1a83479b04b56a6a.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "6,600円",
+   "status": "sale",
+   "firstSeen": "2026-12-16T09:31:45.497Z",
+   "saleAt": "2026-12-16T09:31:45.497Z",
+   "date": "2026-12-16T09:31:45.497Z",
+   "source": "ブルーフィンチゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
+   "title": "[１人用]リベンジ・オブ・ザ・セブンドワーフス【LUDONOVA】※和訳なし",
+   "url": "https://bluefinch.base.shop/items/159404556",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/0d8a1a1a0139209aada88e1683f894c0.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "5,940円",
+   "status": "sale",
+   "firstSeen": "2026-12-16T09:31:45.497Z",
+   "saleAt": "2026-12-16T09:31:45.497Z",
+   "date": "2026-12-16T09:31:45.497Z",
+   "source": "ブルーフィンチゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
+   "title": "Zenith: Metal Leader Token",
+   "url": "https://boardgamegeekstore.com/products/zenith-metal-leader-token",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/Zenith.png?v=1778267050",
+   "price": "$5.00",
+   "status": "sale",
+   "firstSeen": "2026-05-11T14:28:16.000Z",
+   "saleAt": "2026-12-16T09:31:45.497Z",
+   "restock": true,
+   "date": "2026-12-16T09:31:45.497Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "PlayPunk"
+  },
+  {
+   "title": "Captain Flip: Dolphin",
+   "url": "https://boardgamegeekstore.com/products/captain-flip-dolphin",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/CaptainFlipDolphin.png?v=1778266464",
+   "price": "$3.00",
+   "status": "sale",
+   "firstSeen": "2026-05-11T14:28:14.000Z",
+   "saleAt": "2026-12-16T09:31:45.497Z",
+   "restock": true,
+   "date": "2026-12-16T09:31:45.497Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "PlayPunk"
+  },
+  {
+   "title": "TBSテレビ『マツコの知らない世界』にボードゲーム",
+   "url": "https://tgiw.info/2026/12/matsuko-bg.html",
+   "date": "2026-12-16T00:38:53.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "3COINSがボードゲーム発売中止「クリエーターへの配慮不十分」",
+   "url": "https://tgiw.info/2026/12/3coins-cancel.html",
+   "date": "2026-12-15T23:16:24.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": {
+    "date": "2026-12-19",
+    "label": "12月19日",
+    "exact": true,
+    "kind": "発売"
+   }
+  },
+  {
+   "title": "フォレストリー&拡張セット【PINK TROUBADOUR】",
+   "url": "https://bluefinch.base.shop/items/169470183",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/895873959d7ca9d9fd04c8d9db069ee1.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "18,000円",
+   "status": "sold",
    "firstSeen": "2026-12-15T15:29:12.333Z",
    "saleAt": null,
    "date": "2026-12-15T15:29:12.333Z",
@@ -91,59 +237,7 @@
    "url": "https://bluefinch.base.shop/items/168351997",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/a4272fdf34ac20fe5b21ac5c1fdd218c.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "5,500円",
-   "status": "soon",
-   "firstSeen": "2026-12-15T15:29:12.333Z",
-   "saleAt": null,
-   "date": "2026-12-15T15:29:12.333Z",
-   "source": "ブルーフィンチゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "カーペットレーサーズ【PINK TROUBADOUR】",
-   "url": "https://bluefinch.base.shop/items/168352449",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d873e190e94635b2b6c351a6e004296b.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "7,700円",
-   "status": "soon",
-   "firstSeen": "2026-12-15T15:29:12.333Z",
-   "saleAt": null,
-   "date": "2026-12-15T15:29:12.333Z",
-   "source": "ブルーフィンチゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "ポンドスケープ【PINK TROUBADOUR】",
-   "url": "https://bluefinch.base.shop/items/168352823",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/9d2054920ebbee753e6369bd50b3f3b2.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "5,500円",
-   "status": "soon",
-   "firstSeen": "2026-12-15T15:29:12.333Z",
-   "saleAt": null,
-   "date": "2026-12-15T15:29:12.333Z",
-   "source": "ブルーフィンチゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "ドロップス・オブ・エビル【HORRIBLE GUILD】",
-   "url": "https://bluefinch.base.shop/items/165734592",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/49a3cce9ad2a76e538ac080b78d99f09.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "9,680円",
-   "status": "soon",
-   "firstSeen": "2026-12-15T15:29:12.333Z",
-   "saleAt": null,
-   "date": "2026-12-15T15:29:12.333Z",
-   "source": "ブルーフィンチゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "ロッキングラフト【HORRIBLE GUILD】",
-   "url": "https://bluefinch.base.shop/items/154767438",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/06de1f58cb8b5472fe2904328d521e1c.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "6,930円",
-   "status": "soon",
+   "status": "sold",
    "firstSeen": "2026-12-15T15:29:12.333Z",
    "saleAt": null,
    "date": "2026-12-15T15:29:12.333Z",
@@ -177,7 +271,7 @@
    }
   },
   {
-   "title": "3COINSでボードゲームの廉価酷似品8タイトル",
+   "title": "3COINSでボードゲームの廉価類似品8タイトル",
    "url": "https://tgiw.info/2026/12/3coins-imitation.html",
    "date": "2026-12-14T05:17:29.000Z",
    "image": "",
@@ -250,26 +344,6 @@
    "title": "ボードゲーム棚は縦置き？横置き？",
    "url": "https://tgiw.info/2026/12/tateyoko.html",
    "date": "2026-12-09T09:43:50.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
-   "label": "記事",
-   "release": null
-  },
-  {
-   "title": "東大阪で特別展「ボードゲームで森羅万象を学ぶ」",
-   "url": "https://tgiw.info/2026/12/amusement2026.html",
-   "date": "2026-12-08T09:20:47.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
-   "label": "記事",
-   "release": null
-  },
-  {
-   "title": "宮崎延岡にボードゲームカフェ「のまぼど」12月4日オープン",
-   "url": "https://tgiw.info/2026/12/nomabodo-nobeoka-2.html",
-   "date": "2026-12-07T01:00:51.000Z",
    "image": "",
    "source": "Table Games in the World",
    "kind": "news",
@@ -1871,7 +1945,7 @@
    "url": "https://bluefinch.base.shop/items/165742608",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/2fa288a0289843ec123e10f58bacbc70.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "9,680円",
-   "status": "soon",
+   "status": "sold",
    "firstSeen": null,
    "saleAt": null,
    "date": null,
@@ -1882,9 +1956,9 @@
   {
    "title": "ファウンデイション・オブ・メトロポリス【ARCANE WONDERS】",
    "url": "https://bluefinch.base.shop/items/165742565",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/48511622628a7a21c7dd070552aaab10.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/a1554c003fca91d9af3f88735b8134f2.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "11,000円",
-   "status": "soon",
+   "status": "sold",
    "firstSeen": null,
    "saleAt": null,
    "date": null,
@@ -2001,7 +2075,7 @@
    "url": "https://bluefinch.base.shop/items/165733689",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/365a4ee44994b71378169fe7d25c3cc8.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "2,860円",
-   "status": "sale",
+   "status": "sold",
    "firstSeen": null,
    "saleAt": null,
    "date": null,
@@ -2027,45 +2101,6 @@
    "url": "https://bluefinch.base.shop/items/165130642",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/cf2320cdc99ba00a0a410ae264d2e955.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "5,500円",
-   "status": "sale",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ブルーフィンチゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "リストア【Mandoo Games】",
-   "url": "https://bluefinch.base.shop/items/165129239",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/c09c2aa4f7cf04032ce075af501ed6d9.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "5,500円",
-   "status": "sale",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ブルーフィンチゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "ジャスト・チリン【Mandoo Games】",
-   "url": "https://bluefinch.base.shop/items/165128546",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/b6180e88bc630bd491e44545786e37fc.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "3,520円",
-   "status": "sale",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ブルーフィンチゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "ライトナウ【Mandoo Games】",
-   "url": "https://bluefinch.base.shop/items/165129018",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/00568c8b9f027a47882cf277e515cfe3.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "3,520円",
    "status": "sale",
    "firstSeen": null,
    "saleAt": null,
@@ -2509,6 +2544,142 @@
    ]
   },
   {
+   "key": "s:https://bluefinch.base.shop/items/168351797",
+   "game": "フォレストリー【PINK TROUBADOUR】",
+   "date": "2026-12-16",
+   "label": null,
+   "exact": true,
+   "type": "販売開始",
+   "price": "14,300円",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/aee48a9edc2d251576322a68f147eea0.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "links": [
+    {
+     "source": "ブルーフィンチゲームズ",
+     "url": "https://bluefinch.base.shop/items/168351797",
+     "title": "フォレストリー【PINK TROUBADOUR】"
+    }
+   ]
+  },
+  {
+   "key": "s:https://bluefinch.base.shop/items/168352449",
+   "game": "カーペットレーサーズ【PINK TROUBADOUR】",
+   "date": "2026-12-16",
+   "label": null,
+   "exact": true,
+   "type": "販売開始",
+   "price": "7,700円",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d873e190e94635b2b6c351a6e004296b.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "links": [
+    {
+     "source": "ブルーフィンチゲームズ",
+     "url": "https://bluefinch.base.shop/items/168352449",
+     "title": "カーペットレーサーズ【PINK TROUBADOUR】"
+    }
+   ]
+  },
+  {
+   "key": "s:https://bluefinch.base.shop/items/168352823",
+   "game": "ポンドスケープ【PINK TROUBADOUR】",
+   "date": "2026-12-16",
+   "label": null,
+   "exact": true,
+   "type": "販売開始",
+   "price": "5,500円",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/9d2054920ebbee753e6369bd50b3f3b2.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "links": [
+    {
+     "source": "ブルーフィンチゲームズ",
+     "url": "https://bluefinch.base.shop/items/168352823",
+     "title": "ポンドスケープ【PINK TROUBADOUR】"
+    }
+   ]
+  },
+  {
+   "key": "s:https://bluefinch.base.shop/items/165734592",
+   "game": "ドロップス・オブ・エビル【HORRIBLE GUILD】",
+   "date": "2026-12-16",
+   "label": null,
+   "exact": true,
+   "type": "販売開始",
+   "price": "9,680円",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/49a3cce9ad2a76e538ac080b78d99f09.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "links": [
+    {
+     "source": "ブルーフィンチゲームズ",
+     "url": "https://bluefinch.base.shop/items/165734592",
+     "title": "ドロップス・オブ・エビル【HORRIBLE GUILD】"
+    }
+   ]
+  },
+  {
+   "key": "s:https://bluefinch.base.shop/items/154767438",
+   "game": "ロッキングラフト【HORRIBLE GUILD】",
+   "date": "2026-12-16",
+   "label": null,
+   "exact": true,
+   "type": "販売開始",
+   "price": "6,930円",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/06de1f58cb8b5472fe2904328d521e1c.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "links": [
+    {
+     "source": "ブルーフィンチゲームズ",
+     "url": "https://bluefinch.base.shop/items/154767438",
+     "title": "ロッキングラフト【HORRIBLE GUILD】"
+    }
+   ]
+  },
+  {
+   "key": "s:https://bluefinch.base.shop/items/168350726",
+   "game": "[１人用]セブンスシール 【DEVIR】※和訳なし",
+   "date": "2026-12-16",
+   "label": null,
+   "exact": true,
+   "type": "販売開始",
+   "price": "6,600円",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/b42c54b9b1d181a005d527a8863bf638.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "links": [
+    {
+     "source": "ブルーフィンチゲームズ",
+     "url": "https://bluefinch.base.shop/items/168350726",
+     "title": "[１人用]セブンスシール 【DEVIR】※和訳なし"
+    }
+   ]
+  },
+  {
+   "key": "s:https://bluefinch.base.shop/items/159398428",
+   "game": "[１人用]コンセルバス【SALT & PEPPER GAMES】※和訳なし",
+   "date": "2026-12-16",
+   "label": null,
+   "exact": true,
+   "type": "販売開始",
+   "price": "6,600円",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/9344d9ebdbc2eb7c1a83479b04b56a6a.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "links": [
+    {
+     "source": "ブルーフィンチゲームズ",
+     "url": "https://bluefinch.base.shop/items/159398428",
+     "title": "[１人用]コンセルバス【SALT & PEPPER GAMES】※和訳なし"
+    }
+   ]
+  },
+  {
+   "key": "s:https://bluefinch.base.shop/items/159404556",
+   "game": "[１人用]リベンジ・オブ・ザ・セブンドワーフス【LUDONOVA】※和訳なし",
+   "date": "2026-12-16",
+   "label": null,
+   "exact": true,
+   "type": "販売開始",
+   "price": "5,940円",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/0d8a1a1a0139209aada88e1683f894c0.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "links": [
+    {
+     "source": "ブルーフィンチゲームズ",
+     "url": "https://bluefinch.base.shop/items/159404556",
+     "title": "[１人用]リベンジ・オブ・ザ・セブンドワーフス【LUDONOVA】※和訳なし"
+    }
+   ]
+  },
+  {
    "key": "a:ガウディ:2026-12-18",
    "game": "ガウディ",
    "date": "2026-12-18",
@@ -2585,6 +2756,38 @@
      "source": "Table Games in the World",
      "url": "https://tgiw.info/2026/12/3coins-imitation.html",
      "title": "3COINSでボードゲームの廉価酷似品8タイトル"
+    }
+   ]
+  },
+  {
+   "key": "a:クリエーターへの配慮不十分:2026-12-19",
+   "game": "クリエーターへの配慮不十分",
+   "date": "2026-12-19",
+   "label": "12月19日",
+   "exact": true,
+   "type": "発売",
+   "image": "",
+   "links": [
+    {
+     "source": "Table Games in the World",
+     "url": "https://tgiw.info/2026/12/3coins-cancel.html",
+     "title": "3COINSがボードゲーム発売中止「クリエーターへの配慮不十分」"
+    }
+   ]
+  },
+  {
+   "key": "a:3COINSでボードゲームの廉価類似品8タイトル:2026-12-19",
+   "game": "3COINSでボードゲームの廉価類似品8タイトル",
+   "date": "2026-12-19",
+   "label": "12月19日",
+   "exact": true,
+   "type": "発売",
+   "image": "",
+   "links": [
+    {
+     "source": "Table Games in the World",
+     "url": "https://tgiw.info/2026/12/3coins-imitation.html",
+     "title": "3COINSでボードゲームの廉価類似品8タイトル"
     }
    ]
   },
@@ -2671,23 +2874,6 @@
    ]
   },
   {
-   "key": "s:https://bluefinch.base.shop/items/168351797",
-   "game": "フォレストリー【PINK TROUBADOUR】",
-   "date": null,
-   "label": "近日発売",
-   "exact": false,
-   "type": "近日",
-   "price": "14,300円",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/aee48a9edc2d251576322a68f147eea0.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "links": [
-    {
-     "source": "ブルーフィンチゲームズ",
-     "url": "https://bluefinch.base.shop/items/168351797",
-     "title": "フォレストリー【PINK TROUBADOUR】"
-    }
-   ]
-  },
-  {
    "key": "s:https://bluefinch.base.shop/items/168351997",
    "game": "[拡張]フォレストリー：グローイング・フォワード【PINK TROUBADOUR】",
    "date": null,
@@ -2701,74 +2887,6 @@
      "source": "ブルーフィンチゲームズ",
      "url": "https://bluefinch.base.shop/items/168351997",
      "title": "[拡張]フォレストリー：グローイング・フォワード【PINK TROUBADOUR】"
-    }
-   ]
-  },
-  {
-   "key": "s:https://bluefinch.base.shop/items/168352449",
-   "game": "カーペットレーサーズ【PINK TROUBADOUR】",
-   "date": null,
-   "label": "近日発売",
-   "exact": false,
-   "type": "近日",
-   "price": "7,700円",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d873e190e94635b2b6c351a6e004296b.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "links": [
-    {
-     "source": "ブルーフィンチゲームズ",
-     "url": "https://bluefinch.base.shop/items/168352449",
-     "title": "カーペットレーサーズ【PINK TROUBADOUR】"
-    }
-   ]
-  },
-  {
-   "key": "s:https://bluefinch.base.shop/items/168352823",
-   "game": "ポンドスケープ【PINK TROUBADOUR】",
-   "date": null,
-   "label": "近日発売",
-   "exact": false,
-   "type": "近日",
-   "price": "5,500円",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/9d2054920ebbee753e6369bd50b3f3b2.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "links": [
-    {
-     "source": "ブルーフィンチゲームズ",
-     "url": "https://bluefinch.base.shop/items/168352823",
-     "title": "ポンドスケープ【PINK TROUBADOUR】"
-    }
-   ]
-  },
-  {
-   "key": "s:https://bluefinch.base.shop/items/165734592",
-   "game": "ドロップス・オブ・エビル【HORRIBLE GUILD】",
-   "date": null,
-   "label": "近日発売",
-   "exact": false,
-   "type": "近日",
-   "price": "9,680円",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/49a3cce9ad2a76e538ac080b78d99f09.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "links": [
-    {
-     "source": "ブルーフィンチゲームズ",
-     "url": "https://bluefinch.base.shop/items/165734592",
-     "title": "ドロップス・オブ・エビル【HORRIBLE GUILD】"
-    }
-   ]
-  },
-  {
-   "key": "s:https://bluefinch.base.shop/items/154767438",
-   "game": "ロッキングラフト【HORRIBLE GUILD】",
-   "date": null,
-   "label": "近日発売",
-   "exact": false,
-   "type": "近日",
-   "price": "6,930円",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/06de1f58cb8b5472fe2904328d521e1c.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "links": [
-    {
-     "source": "ブルーフィンチゲームズ",
-     "url": "https://bluefinch.base.shop/items/154767438",
-     "title": "ロッキングラフト【HORRIBLE GUILD】"
     }
    ]
   },
@@ -2948,14 +3066,14 @@
   },
   "https://bluefinch.base.shop/items/165742608": {
    "firstSeen": null,
-   "status": "soon",
-   "since": "2026-12-15T15:29:12.333Z",
+   "status": "sold",
+   "since": "2026-12-16T09:31:45.497Z",
    "saleAt": null
   },
   "https://bluefinch.base.shop/items/165742565": {
    "firstSeen": null,
-   "status": "soon",
-   "since": "2026-12-15T15:29:12.333Z",
+   "status": "sold",
+   "since": "2026-12-16T09:31:45.497Z",
    "saleAt": null
   },
   "https://bluefinch.base.shop/items/165742505": {
@@ -2996,8 +3114,8 @@
   },
   "https://bluefinch.base.shop/items/165733689": {
    "firstSeen": null,
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-12-16T09:31:45.497Z",
    "saleAt": null
   },
   "https://bluefinch.base.shop/items/165129706": {
@@ -3656,9 +3774,9 @@
   },
   "https://boardgamegeekstore.com/products/zenith-metal-leader-token": {
    "firstSeen": "2026-05-11T14:28:16.000Z",
-   "status": "sold",
-   "since": null,
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T09:31:45.497Z",
+   "saleAt": "2026-12-16T09:31:45.497Z"
   },
   "https://boardgamegeekstore.com/products/captain-flip-isla-bomba-message-in-a-bottle": {
    "firstSeen": "2026-05-11T14:28:15.000Z",
@@ -3668,9 +3786,9 @@
   },
   "https://boardgamegeekstore.com/products/captain-flip-dolphin": {
    "firstSeen": "2026-05-11T14:28:14.000Z",
-   "status": "sold",
-   "since": null,
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T09:31:45.497Z",
+   "saleAt": "2026-12-16T09:31:45.497Z"
   },
   "https://boardgamegeekstore.com/products/skulk-hollow-ancient-relics": {
    "firstSeen": "2026-05-06T21:11:47.000Z",
@@ -10496,45 +10614,63 @@
   },
   "https://bluefinch.base.shop/items/169470183": {
    "firstSeen": "2026-12-15T15:29:12.333Z",
-   "status": "soon",
-   "since": "2026-12-15T15:29:12.333Z",
+   "status": "sold",
+   "since": "2026-12-16T09:31:45.497Z",
    "saleAt": null
   },
   "https://bluefinch.base.shop/items/168351797": {
    "firstSeen": "2026-12-15T15:29:12.333Z",
-   "status": "soon",
-   "since": "2026-12-15T15:29:12.333Z",
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T09:31:45.497Z",
+   "saleAt": "2026-12-16T09:31:45.497Z"
   },
   "https://bluefinch.base.shop/items/168351997": {
    "firstSeen": "2026-12-15T15:29:12.333Z",
-   "status": "soon",
-   "since": "2026-12-15T15:29:12.333Z",
+   "status": "sold",
+   "since": "2026-12-16T09:31:45.497Z",
    "saleAt": null
   },
   "https://bluefinch.base.shop/items/168352449": {
    "firstSeen": "2026-12-15T15:29:12.333Z",
-   "status": "soon",
-   "since": "2026-12-15T15:29:12.333Z",
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T09:31:45.497Z",
+   "saleAt": "2026-12-16T09:31:45.497Z"
   },
   "https://bluefinch.base.shop/items/168352823": {
    "firstSeen": "2026-12-15T15:29:12.333Z",
-   "status": "soon",
-   "since": "2026-12-15T15:29:12.333Z",
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T09:31:45.497Z",
+   "saleAt": "2026-12-16T09:31:45.497Z"
   },
   "https://bluefinch.base.shop/items/165734592": {
    "firstSeen": "2026-12-15T15:29:12.333Z",
-   "status": "soon",
-   "since": "2026-12-15T15:29:12.333Z",
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T09:31:45.497Z",
+   "saleAt": "2026-12-16T09:31:45.497Z"
   },
   "https://bluefinch.base.shop/items/154767438": {
    "firstSeen": "2026-12-15T15:29:12.333Z",
-   "status": "soon",
-   "since": "2026-12-15T15:29:12.333Z",
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T09:31:45.497Z",
+   "saleAt": "2026-12-16T09:31:45.497Z"
+  },
+  "https://bluefinch.base.shop/items/168350726": {
+   "firstSeen": "2026-12-16T09:31:45.497Z",
+   "status": "sale",
+   "since": "2026-12-16T09:31:45.497Z",
+   "saleAt": "2026-12-16T09:31:45.497Z"
+  },
+  "https://bluefinch.base.shop/items/159398428": {
+   "firstSeen": "2026-12-16T09:31:45.497Z",
+   "status": "sale",
+   "since": "2026-12-16T09:31:45.497Z",
+   "saleAt": "2026-12-16T09:31:45.497Z"
+  },
+  "https://bluefinch.base.shop/items/159404556": {
+   "firstSeen": "2026-12-16T09:31:45.497Z",
+   "status": "sale",
+   "since": "2026-12-16T09:31:45.497Z",
+   "saleAt": "2026-12-16T09:31:45.497Z"
   }
  },
  "imgCache": {
@@ -10571,26 +10707,20 @@
   "https://boardgamegeekstore.com/blogs/news/march-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.png?v=1683935162",
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
-  "https://tgiw.info/2026/12/nomabodo-nobeoka-2.html": {
-   "failedAt": "2026-12-14T19:35:20.072Z"
-  },
-  "https://tgiw.info/2026/12/amusement2026.html": {
-   "failedAt": "2026-12-14T19:35:20.072Z"
-  },
   "https://tgiw.info/2026/12/tateyoko.html": {
-   "failedAt": "2026-12-14T19:35:20.072Z"
+   "failedAt": "2026-12-16T09:31:45.497Z"
   },
   "https://tgiw.info/2026/12/verdienstkreuz-kramer.html": {
-   "failedAt": "2026-12-14T19:35:20.072Z"
+   "failedAt": "2026-12-16T09:31:45.497Z"
   },
   "https://tgiw.info/2026/12/indie-games-night-market.html": {
-   "failedAt": "2026-12-14T19:35:20.072Z"
+   "failedAt": "2026-12-16T09:31:45.497Z"
   },
   "https://tgiw.info/2026/12/the_one_hundred_2026.html": {
-   "failedAt": "2026-12-14T19:35:20.072Z"
+   "failedAt": "2026-12-16T09:31:45.497Z"
   },
   "https://tgiw.info/2026/12/mars-noborito.html": {
-   "failedAt": "2026-12-14T19:35:20.072Z"
+   "failedAt": "2026-12-16T09:31:45.497Z"
   },
   "https://tgiw.info/2026/12/3coins-imitation.html": {
    "failedAt": "2026-12-15T15:29:12.333Z"
@@ -10600,6 +10730,12 @@
   },
   "https://tgiw.info/2026/12/mkcshop.html": {
    "failedAt": "2026-12-15T15:29:12.333Z"
+  },
+  "https://tgiw.info/2026/12/matsuko-bg.html": {
+   "failedAt": "2026-12-16T09:31:45.497Z"
+  },
+  "https://tgiw.info/2026/12/3coins-cancel.html": {
+   "failedAt": "2026-12-16T09:31:45.497Z"
   }
  }
 }

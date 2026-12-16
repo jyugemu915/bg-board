@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T15:30:33.218Z",
+ "updatedAt": "2026-12-16T09:32:16.969Z",
  "status": [
   {
    "name": "ボドファン",
@@ -8,6 +8,20 @@
   }
  ],
  "bodofun": [
+  {
+   "site": "ボドファン",
+   "id": "bodofun:winning-ayumis-heart",
+   "title": "ギャルゲーのようなアドベンチャーゲーム風重ゲー「俺たちのあゆみちゃん」先行販売プロジェクト",
+   "url": "https://bodofun.hoobby.net/projects/winning-ayumis-heart",
+   "image": "https://subcdn.en-jine.com/projects/images/8731/c0647deb7966c11195b61854fcb1490a.jpg?r=640x460&c=640x358",
+   "total": null,
+   "goal": null,
+   "rate": null,
+   "currency": "¥",
+   "end": null,
+   "delivery": "2027年3～5月頃",
+   "owner": ""
+  },
   {
    "site": "ボドファン",
    "id": "bodofun:frontside-triple-cork-1440",
@@ -42,9 +56,9 @@
    "title": "財宝か使命か……【第3弾　火脈の奔流】FOREST＆FORTUNE　ダイス系ダンジョン探索",
    "url": "https://bodofun.hoobby.net/projects/forest-fortune-3rd",
    "image": "https://subcdn.en-jine.com/projects/images/8819/a54e422691552cd92b8601c3b8823c58.jpg?r=640x396&c=640x358",
-   "total": 237900,
+   "total": 255900,
    "goal": 500000,
-   "rate": 47,
+   "rate": 51,
    "currency": "¥",
    "end": "2026-12-31T14:00:00.000Z",
    "delivery": "2027年5月頃",
@@ -328,20 +342,6 @@
    "currency": "¥",
    "end": null,
    "delivery": "2026年10月頃",
-   "owner": ""
-  },
-  {
-   "site": "ボドファン",
-   "id": "bodofun:the-great-migration",
-   "title": "2人用レースカードゲーム「ヌーの大移動」で遊んで欲しい！",
-   "url": "https://bodofun.hoobby.net/projects/the-great-migration",
-   "image": "https://subcdn.en-jine.com/projects/images/8583/c2886ba64d76b10a10cb4d64a440d159.png?r=640x360&c=640x358",
-   "total": 63000,
-   "goal": 20000,
-   "rate": 315,
-   "currency": "¥",
-   "end": null,
-   "delivery": "9月～10月",
    "owner": ""
   }
  ],
