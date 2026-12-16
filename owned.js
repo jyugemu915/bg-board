@@ -34,7 +34,7 @@ const etaKey = (e) => { const m = String(e || "").normalize("NFKC").match(/(\d{4
 const flagIcons = (g) => (g.flags || []).map((f) => FLAGS.find((x) => x[0] === f)).filter(Boolean).map(([k, l, ic]) => `<span class="tflag f-${k}" title="${l}">${ic}</span>`).join("");
 const flagTags = (g, cls = "tag flag") => (g.flags || []).map((f) => FLAGS.find((x) => x[0] === f)).filter(Boolean).map(([k, l, ic]) => `<span class="${cls} f-${k}">${ic} ${l}</span>`).join("");
 const LS_OVIEW = "bgb.ownedview.v1";
-const OS = { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", rate: "", find: false, n: Infinity, sheet: null, edit: false, adding: false, bulk: false, expN: 8, link: null,
+const OS = { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", rate: "", find: false, set: false, n: Infinity, sheet: null, edit: false, adding: false, bulk: false, expN: 8, link: null,
   sleeveEdit: false, slvTab: "cat", slvQ: "", slvGf: "all", slvOpen: null, slvBgg: false, slvUnopened: false, boxes: "size", meta: "on", exps: "show", ...store.get(LS_OVIEW, { view: "mosaic", sort: "added", mv: 1 }) };
 if (!OS.mv) { OS.view = "mosaic"; OS.mv = 1; } // 2026-11-29：モザイクを既定に（前の保存があっても一度だけ切り替える）
 if (OS.view === "grid") OS.view = "pack";   // 旧設定（棚表示）→ 詰める表示を既定に
@@ -265,10 +265,17 @@ function buildOwnedPage(root) {
     <div id="oAdd"></div>
     <div class="obar"><button id="oFindBtn" class="chip findbtn" title="名前・人数・時間・重さ・状態・評価・カテゴリー・メカニクスで絞り込む">🔍 詳細検索</button><span id="oHits" class="muted"></span><button id="oClear" class="chip ghost" hidden>条件をクリア</button><span style="flex:1"></span>
       <select id="oSort">${SORTS.map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select>
-      <div class="seg sm" id="oView"><button data-v="mosaic" title="モザイク：列に分けず、すきまなく敷き詰める">▩</button><button data-v="pack" title="列ごとに詰めて表示">▦</button><button data-v="align" title="整列：箱の大きさごと・同じメーカーを近くに、実際の大きさの比で並べる（形がそろっているか確かめる）">整列</button><button data-v="shelf" title="棚">棚</button><button data-v="list" title="リスト">☰</button></div></div>
-    <div class="obar2" id="oBar2"><span class="ogrp" id="gNm"><span class="flbl">表記</span><div class="seg sm" id="oNm">${[["both", "両方"], ["ja", "日本語"], ["en", "English"]].map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></span>
-      <span class="ogrp" id="gMeta"><span class="flbl">下</span><div class="seg sm" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></span></div>
+      <div class="seg sm" id="oView"><button data-v="mosaic" title="モザイク：列に分けず、すきまなく敷き詰める">▩</button><button data-v="pack" title="列ごとに詰めて表示">▦</button><button data-v="align" title="整列：箱の大きさごと・同じメーカーを近くに、実際の大きさの比で並べる（形がそろっているか確かめる）">整列</button><button data-v="shelf" title="棚">棚</button><button data-v="list" title="リスト">☰</button></div><button id="oSetBtn" class="chip ghost setbtn" title="表示の設定（名前の表記・箱の下の人数・時間）" aria-label="表示の設定">⚙</button></div>
     <div id="oList"></div>
+    <div id="oSet" class="sheetwrap findwrap" hidden><div class="sback" data-a="setx"></div><div class="sheet findsheet setsheet" role="dialog" aria-label="表示の設定">
+      <div class="fhead"><h2>表示の設定</h2><button class="sx" data-a="setx" aria-label="閉じる">✕</button></div>
+      <p class="muted setnote">棚・詰める・リストの表示で使います（モザイク・整列は箱絵だけ）</p>
+      <div class="ofilters">
+      <div class="frow"><span class="flbl">表記</span><div class="seg" id="oNm">${[["both", "両方"], ["ja", "日本語"], ["en", "English"]].map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
+      <div class="frow"><span class="flbl">箱の下</span><div class="seg" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></div>
+      </div>
+      <div class="ffoot"><button type="button" class="pill" data-a="setx">閉じる</button></div>
+    </div></div>
     <div id="oFind" class="sheetwrap findwrap" hidden><div class="sback" data-a="findx"></div><div class="sheet findsheet" role="dialog" aria-label="詳細検索">
       <div class="fhead"><h2>詳細検索</h2><button class="sx" data-a="findx" aria-label="閉じる">✕</button></div>
       <div class="osearch"><input id="oQ" type="search" placeholder="名前・英語名・メカニクス・カテゴリー・デザイナー・出版社" enterkeyhint="search" autocomplete="off"></div>
@@ -301,6 +308,8 @@ function buildOwnedPage(root) {
   $("oSort").onchange = (e) => { OS.sort = e.target.value; saveView(); drawOwned(); };
   $("oClear").onclick = $("oClear2").onclick = () => { Object.assign(OS, { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", rate: "", n: Infinity }); drawOwned(); };
   $("oFindBtn").onclick = () => { OS.find = true; drawOwned(); };
+  $("oSetBtn").onclick = () => { OS.set = true; drawOwned(); };
+  root.querySelectorAll("[data-a=setx]").forEach((b) => b.onclick = () => { OS.set = false; drawOwned(); });
   root.querySelectorAll("[data-a=findx]").forEach((b) => b.onclick = () => { OS.find = false; drawOwned(); });
   $("oQ").onkeydown = (e) => { if (e.key === "Enter" && !e.isComposing) { e.preventDefault(); e.target.blur(); OS.find = false; drawOwned(); } };
   $("oAddBtn").onclick = () => { OS.adding = !OS.adding; drawAdd(); };
@@ -458,8 +467,7 @@ function drawOwned() {
   if ($("oQ").value !== OS.q) $("oQ").value = OS.q;
   const on = (id, v) => $(id).querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.v === String(v)));
   on("oPl", OS.players); on("oTime", OS.time); on("oWt", OS.weight); on("oFlag", OS.flag); on("oRate", OS.rate); on("oView", OS.view); on("oNm", nameMode); on("oMeta", OS.meta);
-  // モザイクは名前も人数・時間も出さないので、表記・下の切り替えは隠す。リストは箱の大きさを使わない
-  $("gNm").hidden = $("gMeta").hidden = OS.view === "mosaic" || OS.view === "align"; $("oBar2").hidden = $("gNm").hidden && $("gMeta").hidden;
+  $("oSet").hidden = !OS.set;
   $("oBest").checked = OS.best; $("oBest").disabled = !OS.players; $("oSort").value = OS.sort;
   // カテゴリー・メカニクスの候補（多い順）
   const count = (f) => { const m = new Map(); for (const g of bases) for (const x of f(oinfo(g)) || []) m.set(x, (m.get(x) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1]); };
@@ -477,7 +485,7 @@ function drawOwned() {
   const active = conds.length;
   // 詳細検索（ポップアップ）：開閉・件数・条件の数
   $("oFind").hidden = !OS.find;
-  document.body.classList.toggle("noscroll", !!OS.find || !!OS.sheet);
+  document.body.classList.toggle("noscroll", !!OS.find || !!OS.set || !!OS.sheet);
   $("oFindGo").textContent = active ? `${rows.length}件を表示` : "閉じる";
   $("oClear2").hidden = !active;
   $("oFindBtn").textContent = active ? `🔍 詳細検索（${active}）` : "🔍 詳細検索";
@@ -1377,4 +1385,4 @@ function expNewBox(b) {
   return el;
 }
 // 所持ゲームのページを離れたら詳細検索のポップアップは閉じる
-window.addEventListener("hashchange", () => { if (location.hash !== "#owned" && OS.find) { OS.find = false; if (!sheetPage()) document.body.classList.remove("noscroll"); } });
+window.addEventListener("hashchange", () => { if (location.hash !== "#owned" && (OS.find || OS.set)) { OS.find = OS.set = false; if (!sheetPage()) document.body.classList.remove("noscroll"); } });

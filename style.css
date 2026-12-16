@@ -485,3 +485,8 @@ form.sform select[name=sid]{flex:1;min-width:0;font:inherit;font-size:14px;paddi
 .prio button.on{color:#e0a100}
 .prio span{font-size:11px;color:var(--muted);margin-left:5px}
 .fhead .sx{position:static}
+/* 所持ゲーム：表示の設定（12/17。表記・箱の下をメイン画面から移した） */
+.setbtn{padding:4px 10px;font-size:15px}
+.setnote{margin:2px 0 0;font-size:12.5px}
+.setbtn{border-style:solid}
+.setsheet .flbl{width:auto;min-width:3em;white-space:nowrap}
