@@ -38,6 +38,8 @@ const OS = { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat
   sleeveEdit: false, slvTab: "cat", slvQ: "", slvGf: "all", slvOpen: null, slvBgg: false, slvUnopened: false, boxes: "size", meta: "on", exps: "show", ...store.get(LS_OVIEW, { view: "mosaic", sort: "added", mv: 1 }) };
 if (!OS.mv) { OS.view = "mosaic"; OS.mv = 1; } // 2026-11-29：モザイクを既定に（前の保存があっても一度だけ切り替える）
 if (OS.view === "grid") OS.view = "pack";   // 旧設定（棚表示）→ 詰める表示を既定に
+// 12/16：箱（大中小／実寸／そろえる）・拡張（並べる／本体だけ）の切替は画面から外し、大中小・並べるに固定
+OS.boxes = "size"; OS.exps = "show";
 // 箱絵の縦横比（読み込んだ画像から覚えておき、詰める表示の配置に使う）
 const aspects = store.get("bgb.aspect.v1", {});
 // 箱絵の縦横比：高画質版の情報（余白を切ったあとの比）→ 読み込んだ画像から覚えた比 → 正方形
@@ -45,7 +47,7 @@ const aspectOf = (u) => (u && (hqMeta(u)?.a || aspects[u])) || 1;
 // 箱絵が斜め・立体の写真かもしれない（画面で箱絵を選び直したものは除く）
 const skewArt = (g) => !g.edited?.includes?.("img") && !!hqMeta(ownedImg(g))?.s;
 let aspectSave = 0;
-const saveView = () => store.set(LS_OVIEW, { view: OS.view, sort: OS.sort, boxes: OS.boxes, meta: OS.meta, exps: OS.exps, mv: 1 });
+const saveView = () => store.set(LS_OVIEW, { view: OS.view, sort: OS.sort, meta: OS.meta, mv: 1 });
 
 // 箱の大きさ（大中小）：手動（g.box）→ 選んだ版の寸法 → BGGの寸法（日本語版優先）。長い辺で判定（17cm未満＝小：オインク・ボーナンザ級、29cm以上＝大：30cm角級、間は中）、寸法がなければ中箱
 const BOXES = [["L", "大箱"], ["M", "中箱"], ["S", "小箱"]];
@@ -264,10 +266,8 @@ function buildOwnedPage(root) {
     <div class="obar"><button id="oFindBtn" class="chip findbtn" title="名前・人数・時間・重さ・状態・評価・カテゴリー・メカニクスで絞り込む">🔍 詳細検索</button><span id="oHits" class="muted"></span><button id="oClear" class="chip ghost" hidden>条件をクリア</button><span style="flex:1"></span>
       <select id="oSort">${SORTS.map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select>
       <div class="seg sm" id="oView"><button data-v="mosaic" title="モザイク：列に分けず、すきまなく敷き詰める">▩</button><button data-v="pack" title="列ごとに詰めて表示">▦</button><button data-v="align" title="整列：箱の大きさごと・同じメーカーを近くに、実際の大きさの比で並べる（形がそろっているか確かめる）">整列</button><button data-v="shelf" title="棚">棚</button><button data-v="list" title="リスト">☰</button></div></div>
-    <div class="obar2"><span class="ogrp" id="gNm"><span class="flbl">表記</span><div class="seg sm" id="oNm">${[["both", "両方"], ["ja", "日本語"], ["en", "English"]].map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></span>
-      <span class="ogrp" id="gBox"><span class="flbl">箱</span><div class="seg sm" id="oBox"><button data-v="size" title="大箱・中箱・小箱で大きさを変える">大中小</button><button data-v="real" title="箱の実際の大きさ（長い辺）に比例">実寸</button><button data-v="same">そろえる</button></div></span>
-      <span class="ogrp" id="gMeta"><span class="flbl">下</span><div class="seg sm" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></span>
-      <span class="ogrp" id="gExp"><span class="flbl">拡張</span><div class="seg sm" id="oExp"><button data-v="show" title="拡張の箱も本体の横・下に並べる">並べる</button><button data-v="badge" title="本体の箱だけ（右上に＋拡張n）">本体だけ</button></div></span></div>
+    <div class="obar2" id="oBar2"><span class="ogrp" id="gNm"><span class="flbl">表記</span><div class="seg sm" id="oNm">${[["both", "両方"], ["ja", "日本語"], ["en", "English"]].map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></span>
+      <span class="ogrp" id="gMeta"><span class="flbl">下</span><div class="seg sm" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></span></div>
     <div id="oList"></div>
     <div id="oFind" class="sheetwrap findwrap" hidden><div class="sback" data-a="findx"></div><div class="sheet findsheet" role="dialog" aria-label="詳細検索">
       <div class="fhead"><h2>詳細検索</h2><button class="sx" data-a="findx" aria-label="閉じる">✕</button></div>
@@ -286,12 +286,12 @@ function buildOwnedPage(root) {
     <div class="foot"><button type="button" data-a="req" title="BGGの詳細が取れていないゲームを、チャットで登録を頼むための文章にしてコピー">未登録をコピー</button><button type="button" data-a="exp">書き出し</button><label>読み込み<input type="file" accept=".json" hidden></label></div>
 `;
   const $ = (id) => root.querySelector("#" + id);
-  const segs = [["oPl", "players", (v) => +v], ["oTime", "time"], ["oWt", "weight"], ["oFlag", "flag"], ["oRate", "rate"], ["oView", "view"], ["oNm", null], ["oBox", "boxes"], ["oMeta", "meta"], ["oExp", "exps"]];
+  const segs = [["oPl", "players", (v) => +v], ["oTime", "time"], ["oWt", "weight"], ["oFlag", "flag"], ["oRate", "rate"], ["oView", "view"], ["oNm", null], ["oMeta", "meta"]];
   for (const [id, key, conv] of segs) $(id).onclick = (e) => {
     const btn = e.target.closest("button[data-v]");
     if (!btn) return;
     if (id === "oNm") { nameMode = btn.dataset.v; store.set("bgb.ownedname.v2", nameMode); }
-    else { OS[key] = conv ? conv(btn.dataset.v) : btn.dataset.v; if (["view", "boxes", "meta", "sort", "exps"].includes(key)) saveView(); }
+    else { OS[key] = conv ? conv(btn.dataset.v) : btn.dataset.v; if (["view", "meta", "sort"].includes(key)) saveView(); }
     OS.n = Infinity; drawOwned();
   };
   $("oQ").oninput = (e) => { OS.q = e.target.value; OS.n = Infinity; drawOwned(); };
@@ -457,9 +457,9 @@ function drawOwned() {
   // 操作部品の状態
   if ($("oQ").value !== OS.q) $("oQ").value = OS.q;
   const on = (id, v) => $(id).querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.v === String(v)));
-  on("oPl", OS.players); on("oTime", OS.time); on("oWt", OS.weight); on("oFlag", OS.flag); on("oRate", OS.rate); on("oView", OS.view); on("oNm", nameMode); on("oBox", OS.boxes); on("oMeta", OS.meta); on("oExp", OS.exps);
+  on("oPl", OS.players); on("oTime", OS.time); on("oWt", OS.weight); on("oFlag", OS.flag); on("oRate", OS.rate); on("oView", OS.view); on("oNm", nameMode); on("oMeta", OS.meta);
   // モザイクは名前も人数・時間も出さないので、表記・下の切り替えは隠す。リストは箱の大きさを使わない
-  $("gNm").hidden = $("gMeta").hidden = OS.view === "mosaic" || OS.view === "align"; $("gBox").hidden = OS.view === "list" || OS.view === "align"; $("gExp").hidden = OS.view !== "mosaic";
+  $("gNm").hidden = $("gMeta").hidden = OS.view === "mosaic" || OS.view === "align"; $("oBar2").hidden = $("gNm").hidden && $("gMeta").hidden;
   $("oBest").checked = OS.best; $("oBest").disabled = !OS.players; $("oSort").value = OS.sort;
   // カテゴリー・メカニクスの候補（多い順）
   const count = (f) => { const m = new Map(); for (const g of bases) for (const x of f(oinfo(g)) || []) m.set(x, (m.get(x) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1]); };
