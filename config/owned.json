@@ -419,12 +419,16 @@
   {
    "name": "スプレンダー・デュエル",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/364073"
+   "bgg": "https://boardgamegeek.com/boardgame/364073",
+   "parent": "宝石の煌き",
+   "related": true
   },
   {
    "name": "スクエアワン",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/416232"
+   "bgg": "https://boardgamegeek.com/boardgame/416232",
+   "parent": "プロジェクトL",
+   "related": true
   },
   {
    "name": "プロジェクトL",
@@ -671,7 +675,9 @@
    "bgg": "https://boardgamegeek.com/boardgame/447998",
    "flags": [
     "unopened"
-   ]
+   ],
+   "parent": "アクアガーデン",
+   "related": true
   },
   {
    "name": "ディノガーデン",
@@ -680,7 +686,9 @@
    "flags": [
     "unopened",
     "unplayed"
-   ]
+   ],
+   "parent": "アクアガーデン",
+   "related": true
   },
   {
    "name": "ディノガーデン 拡張：ブルートハンターズ",
@@ -724,7 +732,9 @@
   {
    "name": "クアックス＆カンパニー",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/354886"
+   "bgg": "https://boardgamegeek.com/boardgame/354886",
+   "parent": "クアックス・オブ・クヴェードリンブルク メガボックス",
+   "related": true
   },
   {
    "name": "ワーリング・ウィッチクラフト",
@@ -789,7 +799,9 @@
    "name": "ライノヒーロー XXL",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/91514",
-   "img": "https://cf.geekdo-images.com/wTYGeNJBGAdyAQxH5r6Pmg__original/img/RnjF2NsW4Fx34t_Q8eIegsl7z00=/0x0/filters:format(jpeg)/pic4431377.jpg"
+   "img": "https://cf.geekdo-images.com/wTYGeNJBGAdyAQxH5r6Pmg__original/img/RnjF2NsW4Fx34t_Q8eIegsl7z00=/0x0/filters:format(jpeg)/pic4431377.jpg",
+   "parent": "ライノヒーロー",
+   "related": true
   },
   {
    "name": "モンツァ",
@@ -856,14 +868,18 @@
    "name": "ドブル ワンピース",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/63268",
-   "img": "https://cf.geekdo-images.com/T7A-VjMWPdxW2TNDQsav0w__original/img/9Xp0OtO-i0wJl_757hkeYxLN0kA=/0x0/filters:format(jpeg)/pic8180015.jpg"
+   "img": "https://cf.geekdo-images.com/T7A-VjMWPdxW2TNDQsav0w__original/img/9Xp0OtO-i0wJl_757hkeYxLN0kA=/0x0/filters:format(jpeg)/pic8180015.jpg",
+   "parent": "ドブル",
+   "related": true
   },
   {
    "name": "ウミガメの島",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/3383",
    "img": "https://cf.geekdo-images.com/fx3pkidlYiTETo75jQXG0Q__original/img/IORwz0Lh9UvvO55_wvLx4_j7Peg=/0x0/filters:format(jpeg)/pic8306506.jpg",
-   "box": "S"
+   "box": "S",
+   "parent": "マヘ",
+   "related": true
   },
   {
    "name": "オルレアン アニバーサリーボックス",
@@ -904,7 +920,9 @@
    "name": "狩歌 パラダイムシフト",
    "from": "写真 11/26",
    "bgg": "",
-   "bodoge": "https://bodoge.hoobby.net/games/caru-uta-paradigm-shift"
+   "bodoge": "https://bodoge.hoobby.net/games/caru-uta-paradigm-shift",
+   "parent": "狩歌",
+   "related": true
   },
   {
    "name": "ひらがなポーカー",
@@ -1077,7 +1095,9 @@
     4
    ],
    "img": "https://cf.geekdo-images.com/asA8kd9kLpkA4Q_TF8TjUA__original/img/6nC83nGPPCP0xC9hZ_GWjTG6MHo=/0x0/filters:format(png)/pic8249159.png",
-   "box": "S"
+   "box": "S",
+   "parent": "ブラフ",
+   "related": true
   },
   {
    "name": "バッファローチェス",
@@ -1345,7 +1365,9 @@
     6.5,
     3.5
    ],
-   "box": "S"
+   "box": "S",
+   "parent": "インサイダーゲーム",
+   "related": true
   },
   {
    "name": "ファフニル",
@@ -1522,7 +1544,9 @@
     11,
     6.5,
     3.5
-   ]
+   ],
+   "parent": "タウンロクロク",
+   "related": true
   },
   {
    "name": "オインクゲームズ キャッチフレーズカルタ",
@@ -1739,7 +1763,9 @@
     4.5
    ],
    "maker": "Playte",
-   "img": "https://cf.geekdo-images.com/Phu5Sav0gDIwMl7P4iWpJg__original/img/tUW--grga6M6piH4Fj8TuyYIxoE=/0x0/filters:format(jpeg)/pic7679262.jpg"
+   "img": "https://cf.geekdo-images.com/Phu5Sav0gDIwMl7P4iWpJg__original/img/tUW--grga6M6piH4Fj8TuyYIxoE=/0x0/filters:format(jpeg)/pic7679262.jpg",
+   "parent": "ローゼンケーニッヒ",
+   "related": true
   },
   {
    "name": "ステレオマインド クラシック",
@@ -1866,7 +1892,9 @@
   {
    "name": "デック構築なんてしてないよ",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/433704"
+   "bgg": "https://boardgamegeek.com/boardgame/433704",
+   "parent": "テストプレイなんてしてないよ",
+   "related": true
   },
   {
    "name": "ドラダ",
@@ -1938,7 +1966,9 @@
    "bgg": "https://boardgamegeek.com/boardgame/431838",
    "flags": [
     "hiyoko"
-   ]
+   ],
+   "parent": "ドブル",
+   "related": true
   },
   {
    "name": "フロマージュ",
@@ -2315,7 +2345,9 @@
    "flags": [
     "incoming"
    ],
-   "from": "クラファン 12/6"
+   "from": "クラファン 12/6",
+   "parent": "リバーバレー・グラスワークス",
+   "related": true
   },
   {
    "name": "ルクソール プレミアムビッグボックス",
@@ -2890,7 +2922,9 @@
     "m": "取引なし（駿河屋の中古が1,200円で出品中）",
     "y": "取引なし",
     "at": "2026-12-12"
-   }
+   },
+   "parent": "12王国の玉座",
+   "related": true
   },
   {
    "name": "ミリメモリー",
@@ -3376,7 +3410,9 @@
   {
    "name": "スチームパンクラリー フュージョン",
    "bgg": "https://boardgamegeek.com/boardgame/298229",
-   "from": "チャット 12/17（元の版とは別に所持）"
+   "from": "チャット 12/17（元の版とは別に所持）",
+   "parent": "スチームパンクラリー",
+   "related": true
   }
  ],
  "remove": [
