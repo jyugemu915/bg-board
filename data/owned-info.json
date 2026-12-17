@@ -75468,6 +75468,54 @@
    "maker": "Catch Up Games",
    "at": "2026-12-06T14:57:10.859Z"
   },
+  "451710": {
+   "v": 5,
+   "id": "451710",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": null,
+   "maxTime": null,
+   "age": null,
+   "rating": 7.54,
+   "weight": null,
+   "rank": null,
+   "mechanics": [],
+   "categories": [
+    "Expansion for Base-game"
+   ],
+   "designers": [
+    "Matthew Dunstan",
+    "Brett J. Gilbert"
+   ],
+   "artists": [],
+   "publishers": [
+    "Alderac Entertainment Group"
+   ],
+   "families": [
+    "Game:  The Guild of Merchant Explorers"
+   ],
+   "desc": "With this expansion, up to eight players can play The Guild of Merchant Explorers.\n\nContains:\n\n     8 double sided maps (Avenia/Aghon and Cnidaria/Kazan)\n     9 oversized explore cards\n     4 new player colors (green, purple, black, and orange)\n     32 taking post tokens\n     75 coin tokens\n     40 treasure tokens\n     16 crystal tokens\n     40 treasure cards\n     8 special investigate cards",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "350933",
+     "name": "The Guild of Merchant Explorers"
+    }
+   ],
+   "en": "The Guild of Merchant Explorers: Party Pack",
+   "ja": "",
+   "minp": 1,
+   "maxp": 8,
+   "time": null,
+   "year": 2025,
+   "thumb": "https://cf.geekdo-images.com/AfM-4wEloMVV8hgXbDRFXw__small/img/TQI1qRCfIV1b5of7t5VnDnuE4IM=/fit-in/200x150/filters:strip_icc()/pic9035746.jpg",
+   "image": "https://cf.geekdo-images.com/AfM-4wEloMVV8hgXbDRFXw__original/img/ek1pBXCWsbrg_TiYwN8F6yrUhu0=/0x0/filters:format(jpeg)/pic9035746.jpg",
+   "box": null,
+   "versions": [],
+   "maker": "Alderac Entertainment Group",
+   "at": "2026-12-17T00:01:04.204Z"
+  },
   "452264": {
    "v": 5,
    "id": "452264",
@@ -79326,7 +79374,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-12-16T09:32:40.504Z",
+ "updatedAt": "2026-12-17T00:01:08.326Z",
  "exps": {
   "453": {
    "id": "453",
@@ -98517,6 +98565,10 @@
      ]
     }
    ]
+  },
+  "451710": {
+   "at": "2026-12-17T00:01:06.825Z",
+   "sets": []
   },
   "452264": {
    "at": "2026-12-06T13:51:37.745Z",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T09:31:45.497Z",
+ "updatedAt": "2026-12-16T23:57:18.160Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -56,10 +56,280 @@
    "ok": true,
    "error": "",
    "feed": "https://boardgamegeekstore.com",
-   "total": 1169
+   "total": 1122
   }
  ],
  "items": [
+  {
+   "title": "The Voyages of Marco Polo - Secret Paths",
+   "url": "https://boardgamegeekstore.com/products/marco-polo-secret-paths",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/pic4787902.webp?v=1791563591",
+   "price": "$8.00",
+   "status": "sale",
+   "firstSeen": "2026-10-09T15:42:50.000Z",
+   "saleAt": "2026-12-16T23:57:18.160Z",
+   "restock": true,
+   "date": "2026-12-16T23:57:18.160Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "Hans im Glück"
+  },
+  {
+   "title": "Lost Ruins of Arnak: Rat Promo Card",
+   "url": "https://boardgamegeekstore.com/products/lost-ruins-of-arnak-rat-promo-card",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/pic8529528_f738a7e5-32c5-4428-8dfa-434ad9f53094.webp?v=1768368568",
+   "price": "$3.00",
+   "status": "sale",
+   "firstSeen": "2026-08-19T07:32:53.000Z",
+   "saleAt": "2026-12-16T23:57:18.160Z",
+   "restock": true,
+   "date": "2026-12-16T23:57:18.160Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "Czech Games Edition"
+  },
+  {
+   "title": "SETI: Search for Extraterrestrial Intelligence – DLR Promo Card",
+   "url": "https://boardgamegeekstore.com/products/seti-search-for-extraterrestrial-intelligence-dlr-promo-card",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/pic9356295.webp?v=1787001374",
+   "price": "$3.00",
+   "status": "sale",
+   "firstSeen": "2026-08-19T07:28:32.000Z",
+   "saleAt": "2026-12-16T23:57:18.160Z",
+   "restock": true,
+   "date": "2026-12-16T23:57:18.160Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "Czech Games Edition"
+  },
+  {
+   "title": "Wondrous Creatures: Paradisnake Promo Card",
+   "url": "https://boardgamegeekstore.com/products/wondrous-creatures-paradisnake-promo-card",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/WondrousCreatures.png?v=1775682591",
+   "price": "$3.00",
+   "status": "sale",
+   "firstSeen": "2026-04-15T14:25:11.000Z",
+   "saleAt": "2026-12-16T23:57:18.160Z",
+   "restock": true,
+   "date": "2026-12-16T23:57:18.160Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "The Dice Tower"
+  },
+  {
+   "title": "Ezra and Nehemiah: KS Promo – Scroll Tiles",
+   "url": "https://boardgamegeekstore.com/products/ezra_and_nehemiah_ks_promo_scroll_tiles",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/pic7909957.webp?v=1768367770",
+   "price": "$5.00",
+   "status": "sale",
+   "firstSeen": "2026-01-14T22:44:21.000Z",
+   "saleAt": "2026-12-16T23:57:18.160Z",
+   "restock": true,
+   "date": "2026-12-16T23:57:18.160Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "Game Boy Geek"
+  },
+  {
+   "title": "BitsBins: Playing Card Box Deck Boxes (set of 4)",
+   "url": "https://boardgamegeekstore.com/products/bitsbins-playing-card-box-deck-boxes-set-of-4",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/BitsBins_-_100_Card_in_packaging_2.png?v=1762355514",
+   "price": "$18.47",
+   "status": "sale",
+   "firstSeen": "2025-11-28T14:36:32.000Z",
+   "saleAt": "2026-12-16T23:57:18.160Z",
+   "restock": true,
+   "date": "2026-12-16T23:57:18.160Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "BitsBins"
+  },
+  {
+   "title": "Fireball Island: Set of 5 Painted Minis",
+   "url": "https://boardgamegeekstore.com/products/fireball-island-set-of-5-painted-minis",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/IMG_0636-ZF-4031-05572-1-032.jpg?v=1760130872",
+   "price": "$15.00",
+   "status": "sale",
+   "firstSeen": "2025-10-13T16:34:51.000Z",
+   "saleAt": "2026-12-16T23:57:18.160Z",
+   "restock": true,
+   "date": "2026-12-16T23:57:18.160Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "Restoration Games"
+  },
+  {
+   "title": "Giant Rhino Hero",
+   "url": "https://boardgamegeekstore.com/products/giant-rhino-hero",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/games-rhino-hero-XXL-2012446002-1_1800x1800_55e4e2c4-b90b-41fe-99d6-6a84fdd8d0a9.webp?v=1747070163",
+   "price": "$70.00",
+   "status": "sale",
+   "firstSeen": "2025-05-12T20:24:16.000Z",
+   "saleAt": "2026-12-16T23:57:18.160Z",
+   "restock": true,
+   "date": "2026-12-16T23:57:18.160Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "HABA"
+  },
+  {
+   "title": "Castles of Burgundy: 4th Expansion - Monastery Boards",
+   "url": "https://boardgamegeekstore.com/products/castles-of-burgundy-the-4th-expansion",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/products/CASTLEBURG_002.jpg?v=1384899268",
+   "price": "$4.00",
+   "status": "sale",
+   "firstSeen": "2025-04-03T21:50:45.000Z",
+   "saleAt": "2026-12-16T23:57:18.160Z",
+   "restock": true,
+   "date": "2026-12-16T23:57:18.160Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "Ravensburger"
+  },
+  {
+   "title": "Onitama: Moth and Butterfly Promo Cards",
+   "url": "https://boardgamegeekstore.com/products/onitama-moth-and-butterfly-promo-cards",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/Onitama_9b565cfc-790e-4f6d-8557-413b553fc88f.png?v=1741303671",
+   "price": "$5.00",
+   "status": "sale",
+   "firstSeen": "2025-04-03T17:44:39.000Z",
+   "saleAt": "2026-12-16T23:57:18.160Z",
+   "restock": true,
+   "date": "2026-12-16T23:57:18.160Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "The Dice Tower"
+  },
+  {
+   "title": "Earth: Checkered Lily Promo Card",
+   "url": "https://boardgamegeekstore.com/products/earth-checkered-lily-promo-card",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/Earth_Checkered_Lily.png?v=1739916904",
+   "price": "$3.00",
+   "status": "sale",
+   "firstSeen": "2025-04-03T17:44:25.000Z",
+   "saleAt": "2026-12-16T23:57:18.160Z",
+   "restock": true,
+   "date": "2026-12-16T23:57:18.160Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "The Dice Tower"
+  },
+  {
+   "title": "War of the Ring: The Seeing Stones Promo",
+   "url": "https://boardgamegeekstore.com/products/war-of-the-ring-the-seeing-stones-promo",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/War_of_the_Ring_Seeing_Stones_Promo.png?v=1735683165",
+   "price": "$5.00",
+   "status": "sale",
+   "firstSeen": "2024-12-09T22:25:19.000Z",
+   "saleAt": "2026-12-16T23:57:18.160Z",
+   "restock": true,
+   "date": "2026-12-16T23:57:18.160Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "Game Boy Geek"
+  },
+  {
+   "title": "King of Tokyo Duel: Promo Pack",
+   "url": "https://boardgamegeekstore.com/products/king-of-tokyo-duel-promo-pack",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/KotDuel.png?v=1730736316",
+   "price": "$5.00",
+   "status": "sale",
+   "firstSeen": "2024-11-04T18:07:35.000Z",
+   "saleAt": "2026-12-16T23:57:18.160Z",
+   "restock": true,
+   "date": "2026-12-16T23:57:18.160Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "IELLO"
+  },
+  {
+   "title": "Obsession: Dice Tower Promo Guests",
+   "url": "https://boardgamegeekstore.com/products/obsession-dice-tower-promo-guests",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/Obsession.png?v=1715102859",
+   "price": "$5.00",
+   "status": "sale",
+   "firstSeen": "2024-05-10T19:29:24.000Z",
+   "saleAt": "2026-12-16T23:57:18.160Z",
+   "restock": true,
+   "date": "2026-12-16T23:57:18.160Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "The Dice Tower"
+  },
+  {
+   "title": "Grand Austria Hotel: Let's Waltz Expansion Wooden Resources (Meeple Source)",
+   "url": "https://boardgamegeekstore.com/products/grand-austria-hotel-lets-waltz-expansion-wooden-resources-meeple-source",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/Waltz2.png?v=1686017019",
+   "price": "$13.00",
+   "status": "sale",
+   "firstSeen": "2023-06-06T15:57:22.000Z",
+   "saleAt": "2026-12-16T23:57:18.160Z",
+   "restock": true,
+   "date": "2026-12-16T23:57:18.160Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "Meeple Source"
+  },
+  {
+   "title": "Oceans: The Deep - Promo Pack 1",
+   "url": "https://boardgamegeekstore.com/products/oceans-promo-pack-1",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/products/pic5079090.webp?v=1674259463",
+   "price": "$8.00",
+   "status": "sale",
+   "firstSeen": "2023-05-24T17:39:29.000Z",
+   "saleAt": "2026-12-16T23:57:18.160Z",
+   "restock": true,
+   "date": "2026-12-16T23:57:18.160Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "Game Boy Geek"
+  },
+  {
+   "title": "Top Shelf Tokens: Barrels",
+   "url": "https://boardgamegeekstore.com/products/top-shelf-tokens-barrels",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/products/barrels-10-pack-2.png?v=1642201600",
+   "price": "$5.95",
+   "status": "sale",
+   "firstSeen": "2022-01-17T16:47:08.000Z",
+   "saleAt": "2026-12-16T23:57:18.160Z",
+   "restock": true,
+   "date": "2026-12-16T23:57:18.160Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "Top Shelf Gamer"
+  },
+  {
+   "title": "Lost Expedition, The: The Cursed Idol Promo Cards",
+   "url": "https://boardgamegeekstore.com/products/the-lost-expedition-the-cursed-idol-promo-cards",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/products/Lost_Curse.png?v=1547057708",
+   "price": "$5.00",
+   "status": "sale",
+   "firstSeen": "2019-01-21T19:35:26.000Z",
+   "saleAt": "2026-12-16T23:57:18.160Z",
+   "restock": true,
+   "date": "2026-12-16T23:57:18.160Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "Osprey Games"
+  },
   {
    "title": "フォレストリー【PINK TROUBADOUR】",
    "url": "https://bluefinch.base.shop/items/168351797",
@@ -1203,21 +1473,6 @@
    "source": "ホヌゲームズ",
    "kind": "maker",
    "label": "ショップ"
-  },
-  {
-   "title": "ISS Vanguard: Fearless Crew Mini-Expansion",
-   "url": "https://boardgamegeekstore.com/products/iss-vanguard-fearless-crew-mini-expansion",
-   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/ISS_Vanguard_Fearless_Crew.png?v=1714153277",
-   "price": "$5.00",
-   "status": "sold",
-   "firstSeen": "2026-05-06T21:08:38.000Z",
-   "saleAt": "2026-11-23T22:10:24.094Z",
-   "restock": true,
-   "date": "2026-11-23T22:10:24.094Z",
-   "source": "BGG Store",
-   "kind": "news",
-   "label": "ショップ",
-   "vendor": "The Dice Tower"
   },
   {
    "title": "ボードゲームの体験版を作ってみた話",
@@ -3228,9 +3483,9 @@
   },
   "https://boardgamegeekstore.com/products/marco-polo-secret-paths": {
    "firstSeen": "2026-10-09T15:42:50.000Z",
-   "status": "sold",
-   "since": null,
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T23:57:18.160Z",
+   "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/planet-b-pad-of-game-money": {
    "firstSeen": "2026-10-09T15:42:49.000Z",
@@ -3462,15 +3717,15 @@
   },
   "https://boardgamegeekstore.com/products/lost-ruins-of-arnak-rat-promo-card": {
    "firstSeen": "2026-08-19T07:32:53.000Z",
-   "status": "sold",
-   "since": "2026-12-03T22:58:11.208Z",
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T23:57:18.160Z",
+   "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/seti-search-for-extraterrestrial-intelligence-dlr-promo-card": {
    "firstSeen": "2026-08-19T07:28:32.000Z",
-   "status": "sold",
-   "since": "2026-12-08T04:28:12.654Z",
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T23:57:18.160Z",
+   "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/seti-space-agencies-space-agencies-promo-card": {
    "firstSeen": "2026-08-19T07:28:31.000Z",
@@ -4308,9 +4563,9 @@
   },
   "https://boardgamegeekstore.com/products/wondrous-creatures-paradisnake-promo-card": {
    "firstSeen": "2026-04-15T14:25:11.000Z",
-   "status": "sold",
-   "since": null,
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T23:57:18.160Z",
+   "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/super-boss-monster-2-tower-golems-promo-card": {
    "firstSeen": "2026-04-15T14:25:10.000Z",
@@ -4716,9 +4971,9 @@
   },
   "https://boardgamegeekstore.com/products/ezra_and_nehemiah_ks_promo_scroll_tiles": {
    "firstSeen": "2026-01-14T22:44:21.000Z",
-   "status": "sold",
-   "since": "2026-12-02T23:06:07.839Z",
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T23:57:18.160Z",
+   "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/cellulose-scenario-pack-1": {
    "firstSeen": "2026-01-14T22:44:15.000Z",
@@ -4878,9 +5133,9 @@
   },
   "https://boardgamegeekstore.com/products/bitsbins-playing-card-box-deck-boxes-set-of-4": {
    "firstSeen": "2025-11-28T14:36:32.000Z",
-   "status": "sold",
-   "since": null,
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T23:57:18.160Z",
+   "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/bitsbins-storage-pack-for-wyrmspan": {
    "firstSeen": "2025-11-28T14:36:31.000Z",
@@ -5304,9 +5559,9 @@
   },
   "https://boardgamegeekstore.com/products/fireball-island-set-of-5-painted-minis": {
    "firstSeen": "2025-10-13T16:34:51.000Z",
-   "status": "sold",
-   "since": "2026-12-07T22:23:00.948Z",
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T23:57:18.160Z",
+   "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/cleopatra-and-the-society-of-architects-deluxe-edition": {
    "firstSeen": "2025-10-03T20:29:59.000Z",
@@ -5766,9 +6021,9 @@
   },
   "https://boardgamegeekstore.com/products/giant-rhino-hero": {
    "firstSeen": "2025-05-12T20:24:16.000Z",
-   "status": "sold",
-   "since": "2026-12-07T22:23:00.948Z",
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T23:57:18.160Z",
+   "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/pampero-windfarm-connection-tiles": {
    "firstSeen": "2025-05-06T16:58:23.000Z",
@@ -5862,9 +6117,9 @@
   },
   "https://boardgamegeekstore.com/products/castles-of-burgundy-the-4th-expansion": {
    "firstSeen": "2025-04-03T21:50:45.000Z",
-   "status": "sold",
-   "since": "2026-11-27T22:14:16.414Z",
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T23:57:18.160Z",
+   "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/windmill-valley-calendar-ability-promo-cards": {
    "firstSeen": "2025-04-03T17:46:28.000Z",
@@ -6156,9 +6411,9 @@
   },
   "https://boardgamegeekstore.com/products/onitama-moth-and-butterfly-promo-cards": {
    "firstSeen": "2025-04-03T17:44:39.000Z",
-   "status": "sold",
-   "since": "2026-11-28T22:03:16.812Z",
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T23:57:18.160Z",
+   "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/war-for-chicken-island-not-a-dodo-promo-card": {
    "firstSeen": "2025-04-03T17:44:38.000Z",
@@ -6252,9 +6507,9 @@
   },
   "https://boardgamegeekstore.com/products/earth-checkered-lily-promo-card": {
    "firstSeen": "2025-04-03T17:44:25.000Z",
-   "status": "sold",
-   "since": "2026-11-27T04:27:42.588Z",
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T23:57:18.160Z",
+   "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/cosmoctopus-promo-cards-2024": {
    "firstSeen": "2025-04-03T17:44:24.000Z",
@@ -6396,9 +6651,9 @@
   },
   "https://boardgamegeekstore.com/products/war-of-the-ring-the-seeing-stones-promo": {
    "firstSeen": "2024-12-09T22:25:19.000Z",
-   "status": "sold",
-   "since": null,
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T23:57:18.160Z",
+   "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/game-gags-board-game-parody-magnets": {
    "firstSeen": "2024-12-09T22:25:18.000Z",
@@ -6450,9 +6705,9 @@
   },
   "https://boardgamegeekstore.com/products/king-of-tokyo-duel-promo-pack": {
    "firstSeen": "2024-11-04T18:07:35.000Z",
-   "status": "sold",
-   "since": "2026-11-29T14:44:03.571Z",
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T23:57:18.160Z",
+   "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/king-of-tokyo-duel-playmat": {
    "firstSeen": "2024-11-04T18:07:34.000Z",
@@ -7146,9 +7401,9 @@
   },
   "https://boardgamegeekstore.com/products/obsession-dice-tower-promo-guests": {
    "firstSeen": "2024-05-10T19:29:24.000Z",
-   "status": "sold",
-   "since": "2026-11-29T04:20:12.729Z",
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T23:57:18.160Z",
+   "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/tiny-towns-mcpherson-manor-promo-card": {
    "firstSeen": "2024-05-10T19:29:23.000Z",
@@ -7998,9 +8253,9 @@
   },
   "https://boardgamegeekstore.com/products/grand-austria-hotel-lets-waltz-expansion-wooden-resources-meeple-source": {
    "firstSeen": "2023-06-06T15:57:22.000Z",
-   "status": "sold",
-   "since": null,
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T23:57:18.160Z",
+   "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/geekup-bit-set-karuba-tile-trays": {
    "firstSeen": "2023-06-06T15:57:19.000Z",
@@ -8034,9 +8289,9 @@
   },
   "https://boardgamegeekstore.com/products/oceans-promo-pack-1": {
    "firstSeen": "2023-05-24T17:39:29.000Z",
-   "status": "sold",
-   "since": null,
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T23:57:18.160Z",
+   "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/gamegenic-prime-sleeves-board-game": {
    "firstSeen": "2023-05-10T14:27:13.000Z",
@@ -8826,9 +9081,9 @@
   },
   "https://boardgamegeekstore.com/products/top-shelf-tokens-barrels": {
    "firstSeen": "2022-01-17T16:47:08.000Z",
-   "status": "sold",
-   "since": "2026-11-23T04:30:27.619Z",
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T23:57:18.160Z",
+   "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/top-shelf-tokens-corn": {
    "firstSeen": "2022-01-17T16:47:08.000Z",
@@ -10248,9 +10503,9 @@
   },
   "https://boardgamegeekstore.com/products/the-lost-expedition-the-cursed-idol-promo-cards": {
    "firstSeen": "2019-01-21T19:35:26.000Z",
-   "status": "sold",
-   "since": null,
-   "saleAt": null
+   "status": "sale",
+   "since": "2026-12-16T23:57:18.160Z",
+   "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/terraforming-mars-bgg-user-created-corporation-pack": {
    "firstSeen": "2018-08-22T17:33:42.000Z",
@@ -10723,13 +10978,13 @@
    "failedAt": "2026-12-16T09:31:45.497Z"
   },
   "https://tgiw.info/2026/12/3coins-imitation.html": {
-   "failedAt": "2026-12-15T15:29:12.333Z"
+   "failedAt": "2026-12-16T23:57:18.160Z"
   },
   "https://tgiw.info/2026/12/miebgflm3.html": {
-   "failedAt": "2026-12-15T15:29:12.333Z"
+   "failedAt": "2026-12-16T23:57:18.160Z"
   },
   "https://tgiw.info/2026/12/mkcshop.html": {
-   "failedAt": "2026-12-15T15:29:12.333Z"
+   "failedAt": "2026-12-16T23:57:18.160Z"
   },
   "https://tgiw.info/2026/12/matsuko-bg.html": {
    "failedAt": "2026-12-16T09:31:45.497Z"
