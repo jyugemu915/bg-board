@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T07:37:47.873Z",
+ "updatedAt": "2026-12-17T07:52:08.373Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -443,7 +443,7 @@
    "url": "https://bluefinch.base.shop/items/159398428",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/9344d9ebdbc2eb7c1a83479b04b56a6a.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "6,600円",
-   "status": "sale",
+   "status": "sold",
    "firstSeen": "2026-12-16T09:31:45.497Z",
    "saleAt": "2026-12-16T09:31:45.497Z",
    "date": "2026-12-16T09:31:45.497Z",
@@ -10959,8 +10959,8 @@
   },
   "https://bluefinch.base.shop/items/159398428": {
    "firstSeen": "2026-12-16T09:31:45.497Z",
-   "status": "sale",
-   "since": "2026-12-16T09:31:45.497Z",
+   "status": "sold",
+   "since": "2026-12-17T07:52:08.373Z",
    "saleAt": "2026-12-16T09:31:45.497Z"
   },
   "https://bluefinch.base.shop/items/159404556": {
