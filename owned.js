@@ -26,7 +26,8 @@ const mechJa = (m) => MECH[m] || m;
 // hiyoko＝ひよこの杜に預けている（2026-11-30）
 // 3つ目はアイコン（11/30：単色の線のSVG。色は CSS の color。箱の上はアイコンだけ、一覧・詳細・絞り込みはアイコン＋文字）
 const ICO = (b) => `<svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${b}</g></svg>`;
-const FLAGS = [["unopened", "未開封", ICO('<g><path d="M4 8.5 12 5l8 3.5v8L12 20l-8-3.5z"/><path d="M4 8.5 12 12l8-3.5M12 12v8"/><path d="M8 6.8l8 3.5v3"/></g>')], ["untranslated", "未訳", ICO('<g><path d="M5 5h9a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H9l-3 2.5V14H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M7 11.5 9.5 7.5l2.5 4M7.9 10h3.2"/><path d="M18 10h1a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5v2L16 18h-3"/></g>')], ["unplayed", "未プレイ", ICO('<g><path d="M10 4.5a2.3 2.3 0 0 1 2.3 2.3c0 .8-.4 1.4-.9 1.8 2.3.4 5.6 1.5 5.6 3.1 0 .9-1.3 1.2-2.6.9l1.8 5.4c.2.6-.2 1-.8 1h-2.6L10 15.8 7.2 19h-2.6c-.6 0-1-.4-.8-1l1.8-5.4C4.3 12.9 3 12.6 3 11.7 3 10.1 6.3 9 8.6 8.6c-.5-.4-.9-1-.9-1.8A2.3 2.3 0 0 1 10 4.5z"/><path d="M19 2.8v3.4M17.3 4.5h3.4"/></g>')], ["hiyoko", "ひよこの杜", ICO('<g><path d="M9.5 9.2A3.6 3.6 0 1 1 15.6 8c2.6.9 4.4 3.3 4.4 6.2 0 3.4-2.9 5.8-7 5.8s-8-2-8-5.5c0-2.4 1.8-4.4 4.5-5.3z"/><path d="M16.8 7.6l2.4.6-2 1.4"/><path d="M7.6 12.6c2.2-.3 4.2.8 4.9 2.9-1.9.9-4.3.4-4.9-2.9z"/><path d="M10 20.3v1.2M14 20.3v1.2"/></g><circle cx="14.2" cy="7.4" r=".95" fill="currentColor"/>')], ["incoming", "到着予定", ICO('<g><path d="M2.5 6.5h10.5v9.5H2.5z"/><path d="M13 9.5h4l3.5 3.5v3H13"/><circle cx="6.5" cy="17.5" r="1.7"/><circle cx="16.5" cy="17.5" r="1.7"/></g>')], ["sell", "売却候補", ICO('<g><path d="M3.5 12.2V4.5a1 1 0 0 1 1-1h7.7l8.3 8.3a1.4 1.4 0 0 1 0 2l-6.3 6.3a1.4 1.4 0 0 1-2 0z"/><path d="M9 9.2 11 12l2-2.8M9.4 12.4h3.2M9.4 14h3.2M11 12v4"/></g>')]];
+const FLAGS = [["unopened", "未開封", ICO('<g><path d="M4 8.5 12 5l8 3.5v8L12 20l-8-3.5z"/><path d="M4 8.5 12 12l8-3.5M12 12v8"/><path d="M8 6.8l8 3.5v3"/></g>')], ["untranslated", "未訳", ICO('<g><path d="M5 5h9a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H9l-3 2.5V14H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M7 11.5 9.5 7.5l2.5 4M7.9 10h3.2"/><path d="M18 10h1a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5v2L16 18h-3"/></g>')], ["unplayed", "未プレイ", ICO('<g><path d="M10 4.5a2.3 2.3 0 0 1 2.3 2.3c0 .8-.4 1.4-.9 1.8 2.3.4 5.6 1.5 5.6 3.1 0 .9-1.3 1.2-2.6.9l1.8 5.4c.2.6-.2 1-.8 1h-2.6L10 15.8 7.2 19h-2.6c-.6 0-1-.4-.8-1l1.8-5.4C4.3 12.9 3 12.6 3 11.7 3 10.1 6.3 9 8.6 8.6c-.5-.4-.9-1-.9-1.8A2.3 2.3 0 0 1 10 4.5z"/><path d="M19 2.8v3.4M17.3 4.5h3.4"/></g>')], ["hiyoko", "ひよこの杜", ICO('<g><path d="M9.5 9.2A3.6 3.6 0 1 1 15.6 8c2.6.9 4.4 3.3 4.4 6.2 0 3.4-2.9 5.8-7 5.8s-8-2-8-5.5c0-2.4 1.8-4.4 4.5-5.3z"/><path d="M16.8 7.6l2.4.6-2 1.4"/><path d="M7.6 12.6c2.2-.3 4.2.8 4.9 2.9-1.9.9-4.3.4-4.9-2.9z"/><path d="M10 20.3v1.2M14 20.3v1.2"/></g><circle cx="14.2" cy="7.4" r=".95" fill="currentColor"/>')], ["incoming", "到着予定", ICO('<g><path d="M2.5 6.5h10.5v9.5H2.5z"/><path d="M13 9.5h4l3.5 3.5v3H13"/><circle cx="6.5" cy="17.5" r="1.7"/><circle cx="16.5" cy="17.5" r="1.7"/></g>')], ["sell", "売却候補", ICO('<g><path d="M3.5 12.2V4.5a1 1 0 0 1 1-1h7.7l8.3 8.3a1.4 1.4 0 0 1 0 2l-6.3 6.3a1.4 1.4 0 0 1-2 0z"/><path d="M9 9.2 11 12l2-2.8M9.4 12.4h3.2M9.4 14h3.2M11 12v4"/></g>')], ["play", "プレイしたい", ICO('<g><circle cx="12" cy="12" r="8.5"/><path d="M10 8.3v7.4l5.8-3.7z"/></g>')]];
+// play＝プレイしたい（12/17）。#play のページに出る。持っていないものは playList（app.js）
 // incoming＝到着予定（予約・クラファンなど、まだ届いていない。12/6）。届く時期のメモは g.eta
 // sell＝売却候補（12/12）。相場は g.sale（config から。saleBlock で詳細に表示）
 const isIncoming = (g) => (g.flags || []).includes("incoming");
@@ -255,6 +256,9 @@ let opageBuilt = false;
 function renderOwnedPage() {
   const root = document.getElementById("ownedPage");
   if (!opageBuilt) { buildOwnedPage(root); opageBuilt = true; }
+  // 所持ゲーム（#owned）とプレイしたい（#play）は同じ画面。切り替えたら追加フォームを閉じて作り直す
+  const mode = page();
+  if (OS.mode !== mode) { OS.mode = mode; OS.adding = false; OS.n = Infinity; drawAdd(); }
   drawOwned();
   drawSheet();
 }
@@ -384,6 +388,11 @@ function syncRows() {
     const mine = new Set(watch.flatMap((w) => [norm(w.q), w.bgg && bggId(w)]).filter(Boolean));
     for (const c of wishCfg) if (!mine.has(norm(c.q)) && !(c.bgg && mine.has(bggId(c))) && wishGone.has(norm(c.q))) rows.push(["ほしい削除", c.q]);
   }
+  // プレイしたい（持っていない）：config/owned.json の play と比べる
+  const cp = new Set((ownedCfg.play || []).map((x) => norm(x.name)));
+  for (const p of playList) if (!cp.has(okey(p)) && !cp.has(norm(p.name))) rows.push(["プレイ", [p.name, p.bgg || "BGG未設定", p.from && `登録元:${p.from}`].filter(Boolean).join(" / ")]);
+  const mineP = new Set(playList.flatMap((p) => [okey(p), norm(p.name)]));
+  for (const x of ownedCfg.play || []) { const k = norm(x.name); if (!mineP.has(k) && playGone.has(k)) rows.push(["プレイ削除", x.name]); }
   const present = new Set(owned.flatMap((g) => [okey(g), norm(g.name)]));
   for (const c of ownedCfg.games || []) { const k = norm(c.name); if (ownedGone.has(k) && !present.has(k) && !rm.has(k)) rows.push(["削除", c.name]); }
   return rows;
@@ -393,7 +402,7 @@ function syncText() {
   if (!rows?.length) return "";
   const by = (k) => rows.filter((r) => r[0] === k).map((r) => "・" + r[1]);
   return [`bg-board 申し送り（${rows.length}件）`, "画面で変えた内容を config に反映してください（所持ゲームは config/owned.json、箱絵は持っている版のまま高画質に・BGGの詳細も取得。ほしいものは config/notify.json の wish に入れて通知の対象に）。",
-    ...[["追加", "■ 画面で追加"], ["変更", "■ 画面で変更"], ["削除", "■ 画面で削除"], ["手持ち", "■ 手持ちのスリーブ（sleeveCat に入れる）"], ["ほしい", "■ ほしいもの（wish に追加・通知の対象に）"], ["ほしい変更", "■ ほしいものの変更（wish の prio を直す）"], ["ほしい削除", "■ ほしいものから削除（wish から外す）"]].flatMap(([k, h]) => by(k).length ? [h, ...by(k)] : [])].join("\n");
+    ...[["追加", "■ 画面で追加"], ["変更", "■ 画面で変更"], ["削除", "■ 画面で削除"], ["手持ち", "■ 手持ちのスリーブ（sleeveCat に入れる）"], ["ほしい", "■ ほしいもの（wish に追加・通知の対象に）"], ["ほしい変更", "■ ほしいものの変更（wish の prio を直す）"], ["ほしい削除", "■ ほしいものから削除（wish から外す）"], ["プレイ", "■ プレイしたい・持っていない（owned.json の play に追加）"], ["プレイ削除", "■ プレイしたいから削除（play から外す）"]].flatMap(([k, h]) => by(k).length ? [h, ...by(k)] : [])].join("\n");
 }
 async function copySync(btn) {
   const txt = syncText();
@@ -420,6 +429,7 @@ function drawAdd() {
   const box = document.getElementById("oAdd");
   document.getElementById("oAddBtn").classList.toggle("on", OS.adding);
   if (!OS.adding) { box.innerHTML = ""; return; }
+  if (page() === "play") return drawPlayAdd(box);
   const baseNames = ownedGroups().bases.map((g) => g.name);
   const form = document.createElement("form");
   form.className = "add card";
@@ -480,7 +490,14 @@ function drawOwned() {
   // 絞り込み
   const terms = OS.q.split(/[\s　]+/).map(norm).filter(Boolean);
   const hit = (g) => { const h = hay(g); return terms.every((t) => h.includes(t)); };
-  let rows = bases.map((g) => ({ g, kids: kids.get(g) || [] })).filter((r) => passFilters(r.g));
+  const PLAY = page() === "play", hasP = (x) => (x.flags || []).includes("play");
+  root.querySelector(".ohead h1").textContent = PLAY ? "プレイしたい" : "所持ゲーム";
+  root.classList.toggle("playmode", PLAY);
+  let rows = PLAY
+    ? [...playList.map((g) => ({ g, kids: [] })), ...bases.filter((g) => hasP(g) || (kids.get(g) || []).some(hasP)).map((g) => ({ g, kids: (kids.get(g) || []).filter(hasP) }))]
+    : bases.map((g) => ({ g, kids: kids.get(g) || [] }));
+  if (PLAY) $("oCount").textContent = `${rows.length}件${playList.length ? `（持っていない ${playList.length}）` : ""}`;
+  rows = rows.filter((r) => passFilters(r.g));
   if (terms.length) rows = rows.map((r) => ({ ...r, kidHit: !hit(r.g) && r.kids.some(hit) })).filter((r) => hit(r.g) || r.kidHit);
   rows = sortRows(rows);
   lastOwnedRows = rows; // コラージュ（collage.js）が今の表示の順・絞り込みで使う
@@ -498,7 +515,7 @@ function drawOwned() {
   const list = $("oList");
   list.className = ({ pack: "opack", shelf: "ogrid", mosaic: "omosaic", align: "oalign" }[OS.view] || "olist") + (OS.meta === "off" && OS.view !== "list" ? " nometa" : "");
   list.style.gap = ""; list.style.gridTemplateColumns = ""; list.style.gridAutoRows = "";
-  list.innerHTML = rows.length ? "" : `<div class="empty">${active ? "条件に合うゲームがありません。" : "まだ登録がありません。「＋ 追加」から登録するか、棚の写真をチャットで送ってください。"}</div>`;
+  list.innerHTML = rows.length ? "" : `<div class="empty">${active ? "条件に合うゲームがありません。" : PLAY ? "まだありません。「＋ 追加」から入れるか、所持ゲームの詳細で「プレイしたい」をタップしてください。" : "まだ登録がありません。「＋ 追加」から登録するか、棚の写真をチャットで送ってください。"}</div>`;
   const shown = rows.slice(0, OS.n);
   if (OS.view === "align" && shown.length) alignLayout(list, shown);
   else if (OS.view === "pack" && shown.length) packLayout(list, shown.map(tile));
@@ -724,12 +741,13 @@ function closeSheet() { if (history.state?.sheet) history.back(); else { OS.shee
 
 function tile({ g, kids, kidHit }) {
   const t = document.createElement("button");
-  t.className = "tile" + (isIncoming(g) ? " incoming" : "");
+  const notOwn = playList.includes(g);
+  t.className = "tile" + (isIncoming(g) ? " incoming" : "") + (notOwn ? " notown" : "");
   const img = ownedImg(g), tt = ownedTitle(g), meta = [shortPlayers(g), shortTime(g)].filter(Boolean);
   t.innerHTML = `<div class="tart"><span class="tbox">${img ? `<img src="${esc(img)}" alt="" loading="lazy" onload="noteAspect(this)">` : `<span class="tname">${esc(tt.main)}</span>`}
       ${g.flags?.length ? `<div class="tflags">${flagIcons(g)}</div>` : ""}
       ${g.fav ? `<span class="tfav" title="お気に入り">★</span>` : ""}
-      ${kids.length ? `<span class="tbadge${kidHit ? " hit" : ""}">＋拡張${kids.length}</span>` : ""}</span></div>
+      ${kids.length ? `<span class="tbadge${kidHit ? " hit" : ""}">＋拡張${kids.length}</span>` : ""}${notOwn ? `<span class="tnotown">持っていない</span>` : ""}</span></div>
     <div class="tov">${meta.length ? meta.map((m, k) => `<span class="ic">${k ? "⏱" : "👥"}</span>${esc(m.replace(/〜/g, "-"))}`).join(" ") : "&nbsp;"}</div>`;
   if (img) t.dataset.img = img;
   const bs = boxSize(g);
@@ -824,12 +842,14 @@ function listRow({ g, kids, kidHit }) {
 
 // 詳細シート
 // 詳細シートは所持ゲームとスリーブのページで使う（body 直下に置く）
-const sheetPage = () => location.hash === "#owned" || location.hash === "#sleeves";
+const sheetPage = () => location.hash === "#owned" || location.hash === "#play" || location.hash === "#sleeves";
 function drawSheet() {
   let w = document.getElementById("oSheet");
   if (!w) { w = document.createElement("div"); w.id = "oSheet"; w.className = "sheetwrap"; w.hidden = true; document.body.appendChild(w); }
   const g = OS.sheet;
-  if (!g || !owned.includes(g) || !sheetPage()) { w.hidden = true; w.innerHTML = ""; document.body.classList.toggle("noscroll", (!!OS.find || !!OS.set || !!OS.col) && page() === "owned"); if (g && !owned.includes(g)) OS.sheet = null; return; }
+  const known = g && (owned.includes(g) || playList.includes(g));
+  if (!known || !sheetPage()) { w.hidden = true; w.innerHTML = ""; document.body.classList.toggle("noscroll", (!!OS.find || !!OS.set || !!OS.col) && (page() === "owned" || page() === "play")); if (g && !known) OS.sheet = null; return; }
+  if (playList.includes(g)) return drawPlaySheet(w, g);
   const keep = w.querySelector(".sheet")?.scrollTop || 0;
   const { kids, rootOf } = ownedGroups();
   const base = rootOf.get(g) || null, i = oinfo(g), t = ownedTitle(g, base), img = ownedImg(g);
@@ -1388,4 +1408,4 @@ function expNewBox(b) {
   return el;
 }
 // 所持ゲームのページを離れたら詳細検索のポップアップは閉じる
-window.addEventListener("hashchange", () => { if (location.hash !== "#owned" && (OS.find || OS.set)) { OS.find = OS.set = false; if (!sheetPage()) document.body.classList.remove("noscroll"); } });
+window.addEventListener("hashchange", () => { if (location.hash !== "#owned" && location.hash !== "#play" && (OS.find || OS.set)) { OS.find = OS.set = false; if (!sheetPage()) document.body.classList.remove("noscroll"); } });

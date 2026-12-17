@@ -92,7 +92,8 @@ async function info(id) {
 
 const owned = await read("../config/owned.json", { games: [] });
 const db = await read("../data/owned-info.json", { games: {} });
-const ids = [...new Set((owned.games || []).map((g) => idOf(g.bgg)).filter(Boolean))];
+// プレイしたい・持っていないゲーム（config/owned.json の play。12/17）も同じ詳細を取る（人数・時間などで絞り込むため）
+const ids = [...new Set([...(owned.games || []), ...(owned.play || [])].map((g) => idOf(g.bgg)).filter(Boolean))];
 let n = 0;
 for (const id of ids) {
   const cur = db.games[id];

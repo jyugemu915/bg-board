@@ -59,7 +59,7 @@ async function drawCollage() {
   const [, , W0, H0] = COL_SHAPES.find((s) => s[0] === COL.shape) || COL_SHAPES[0];
   const [bg, ink, sub, ph] = COL_BGS[COL.bg] || COL_BGS.beige;
   const W = W0, pad = Math.round(W * 0.035), gap = Math.max(4, Math.round(W * 0.006));
-  const title = COL.showTitle ? (COL.title.trim() || "所持ゲーム") : "";
+  const title = COL.showTitle ? (COL.title.trim() || (page() === "play" ? "プレイしたいゲーム" : "所持ゲーム")) : "";
   const d = new Date(), subt = `${items.length}本・${d.getFullYear()}/${d.getMonth() + 1}/${d.getDate()}`;
   const th = title ? Math.round(W * 0.075) : 0;
   const innerW = W - pad * 2;
@@ -172,13 +172,13 @@ function openCollage() {
   const seg = (id, list) => `<div class="seg" id="${id}">${list.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div>`;
   w.innerHTML = `<div class="sback" data-a="colx"></div><div class="sheet findsheet colsheet" role="dialog" aria-label="コラージュ">
     <div class="fhead"><h2>コラージュ <small id="colN" class="muted"></small></h2><button class="sx" data-a="colx" aria-label="閉じる">✕</button></div>
-    <p class="muted colnote">いま表示している所持ゲーム（詳細検索の絞り込み・並べ替えのまま）の箱絵を1枚の画像にします。</p>
+    <p class="muted colnote">いま表示しているゲーム（詳細検索の絞り込み・並べ替えのまま）の箱絵を1枚の画像にします。</p>
     <div class="ofilters">
       <div class="frow"><span class="flbl">形</span>${seg("colShape", COL_SHAPES.map(([k, l]) => [k, l]))}</div>
       <div class="frow"><span class="flbl">並べ方</span>${seg("colLay", [["fit", "箱の形のまま"], ["grid", "正方形にそろえる"]])}</div>
       <div class="frow"><span class="flbl">拡張</span>${seg("colExps", [["base", "本体だけ"], ["all", "拡張も"]])}<label class="ck"><input type="checkbox" id="colInc">到着予定も</label></div>
       <div class="frow"><span class="flbl">背景</span>${seg("colBg", [["beige", "ベージュ"], ["white", "白"], ["black", "黒"]])}</div>
-      <div class="frow"><span class="flbl">見出し</span><label class="ck"><input type="checkbox" id="colShowT">入れる</label><input id="colTitle" type="text" placeholder="所持ゲーム" autocomplete="off"></div>
+      <div class="frow"><span class="flbl">見出し</span><label class="ck"><input type="checkbox" id="colShowT">入れる</label><input id="colTitle" type="text" placeholder="${page() === "play" ? "プレイしたいゲーム" : "所持ゲーム"}" autocomplete="off"></div>
     </div>
     <div id="colStat" class="muted colstat"></div>
     <div id="colOut" class="colout"></div>

@@ -109,6 +109,11 @@ fetch("data/crowd.json?" + Date.now()).then((r) => r.json()).then((d) => { crowd
 // key＝登録時の名前（画面で名前を変えても同じゲームとして扱う）
 let ownedGone = new Set(store.get("bgb.ownedgone.v1", []));
 const okey = (g) => g.key || norm(g.name);
+// プレイしたいゲームのうち、持っていないもの（12/17）。持っているものは所持ゲームの状態タグ play
+// 項目：{ name, key, bgg, img?, added, from? }。config/owned.json の play と申し送りでやりとり。外したものは playGone
+let playList = store.get("bgb.play.v1", []);
+let playGone = new Set(store.get("bgb.playgone.v1", []));
+const savePlay = () => { store.set("bgb.play.v1", playList); store.set("bgb.playgone.v1", [...playGone]); render(); };
 let ownedInfo = {}, expInfo = {}, sleeveInfo = {}, bodogeInfo = {};
 fetch("data/owned-info.json?" + Date.now()).then((r) => r.json()).then((d) => { ownedInfo = d.games || {}; expInfo = d.exps || {}; sleeveInfo = d.sleeves || {}; bodogeInfo = d.bodoge || {}; render(); }).catch(() => {});
 // BGG説明文の和訳（config/desc-ja.json。BGG ID → 日本語。Claude が意訳したもの。ないものは英語のまま）
@@ -146,6 +151,14 @@ fetch("config/owned.json?" + Date.now()).then((r) => r.json()).then((d) => {
   // config の remove：間違えて登録したものをスマホからも消す（11/30）
   const rm = new Set((d.remove || []).map(norm));
   if (rm.size && owned.some((g) => rm.has(okey(g)))) { owned = owned.filter((g) => !rm.has(okey(g))); changed = true; }
+  // プレイしたい（持っていない）：config の play のうち、スマホにないもの（外したもの・所持したものを除く）を取り込む
+  let playCh = false;
+  for (const x of d.play || []) {
+    const k = norm(x?.name);
+    if (!k || playGone.has(k) || have.has(k) || playList.some((p) => okey(p) === k)) continue;
+    playList.push({ name: x.name, key: k, bgg: x.bgg || "", ...(x.img ? { img: x.img } : {}), from: x.from || "config", added: new Date().toISOString() }); playCh = true;
+  }
+  if (playCh) { store.set("bgb.play.v1", playList); changed = true; }
   // 手持ちのスリーブ（config の sleeveCat）：スマホにないものを足し、在庫・メモ・★が空なら写す
   for (const x of d.sleeveCat || []) {
     const have = typeof catById === "function" && catById(x.id);
@@ -221,14 +234,14 @@ async function loadData() {
 
 function saveLayout() { store.set(LS_LAYOUT, layout); }
 
-// ページ：ホーム（ボード）／ほしいもの（#wish）／所持ゲーム（#owned）／スリーブ（#sleeves）
-const page = () => ({ "#wish": "wish", "#owned": "owned", "#sleeves": "sleeves" })[location.hash] || "home";
+// ページ：ホーム（ボード）／ほしいもの（#wish）／所持ゲーム（#owned）／プレイしたい（#play。所持ゲームの画面を使う）／スリーブ（#sleeves）
+const page = () => ({ "#wish": "wish", "#owned": "owned", "#play": "play", "#sleeves": "sleeves" })[location.hash] || "home";
 function render() {
   const pg = page();
   document.body.dataset.page = pg;
   document.querySelectorAll(".tabs a").forEach((a) => a.classList.toggle("on", a.dataset.pg === pg));
   if (pg === "wish") return renderWishPage();
-  if (pg === "owned") return renderOwnedPage();
+  if (pg === "owned" || pg === "play") return renderOwnedPage();
   if (pg === "sleeves") return renderSleevePage();
   drawSheet?.();
   const cols = document.querySelectorAll(".col");
