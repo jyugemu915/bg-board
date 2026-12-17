@@ -265,16 +265,17 @@ function renderOwnedPage() {
 
 function buildOwnedPage(root) {
   root.innerHTML = `
-    <div class="ohead"><h1>所持ゲーム</h1><span id="oCount" class="muted"></span><button type="button" data-a="sync" class="pill syncbtn osync" title="画面で追加・変更・削除した内容を、Claude に反映を頼む文章にしてコピー（箱絵の高画質化・BGGの詳細取得・機種変更でも消えないように）">Claudeに申し送り</button><button id="oAddBtn" class="pill">＋ 追加</button></div>
+    <div class="ohead"><h1>所持ゲーム</h1><span id="oCount" class="muted"></span><button type="button" data-a="sync" class="pill syncbtn osync" title="画面で追加・変更・削除した内容を、Claude に反映を頼む文章にしてコピー（箱絵の高画質化・BGGの詳細取得・機種変更でも消えないように）">Claudeに申し送り</button></div>
+    <div class="obar otools"><button id="oAddBtn" class="chip tbtn" title="ゲームを追加">＋ 追加</button><button id="oFindBtn" class="chip tbtn findbtn" title="名前・人数・時間・重さ・状態・評価・カテゴリー・メカニクスで絞り込む">🔍 詳細検索</button><button id="oColBtn" class="chip tbtn" title="いま表示しているゲームの箱絵を並べた画像を作る（保存・共有）">🖼 コラージュ</button>
+      <select id="oSort" title="並べ替え">${SORTS.map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select><button id="oSetBtn" class="chip tbtn setbtn" title="表示の設定（並べ方・名前の表記・箱の下の人数・時間）" aria-label="表示の設定">⚙</button></div>
+    <div class="ohits"><span id="oHits" class="muted"></span><button id="oClear" class="chip ghost" hidden>条件をクリア</button></div>
     <div id="oAdd"></div>
-    <div class="obar"><button id="oFindBtn" class="chip findbtn" title="名前・人数・時間・重さ・状態・評価・カテゴリー・メカニクスで絞り込む">🔍 詳細検索</button><span id="oHits" class="muted"></span><button id="oClear" class="chip ghost" hidden>条件をクリア</button><span style="flex:1"></span><button id="oColBtn" class="chip findbtn" title="いま表示している所持ゲームの箱絵を並べた画像を作る（保存・共有）">🖼 コラージュ</button>
-      <select id="oSort">${SORTS.map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select>
-      <div class="seg sm" id="oView"><button data-v="mosaic" title="モザイク：列に分けず、すきまなく敷き詰める">▩</button><button data-v="pack" title="列ごとに詰めて表示">▦</button><button data-v="align" title="整列：箱の大きさごと・同じメーカーを近くに、実際の大きさの比で並べる（形がそろっているか確かめる）">整列</button><button data-v="shelf" title="棚">棚</button><button data-v="list" title="リスト">☰</button></div><button id="oSetBtn" class="chip ghost setbtn" title="表示の設定（名前の表記・箱の下の人数・時間）" aria-label="表示の設定">⚙</button></div>
     <div id="oList"></div>
     <div id="oSet" class="sheetwrap findwrap" hidden><div class="sback" data-a="setx"></div><div class="sheet findsheet setsheet" role="dialog" aria-label="表示の設定">
       <div class="fhead"><h2>表示の設定</h2><button class="sx" data-a="setx" aria-label="閉じる">✕</button></div>
-      <p class="muted setnote">棚・詰める・リストの表示で使います（モザイク・整列は箱絵だけ）</p>
       <div class="ofilters">
+      <div class="frow"><span class="flbl">並べ方</span><div class="seg" id="oView"><button data-v="mosaic" title="すきまなく敷き詰める">▩ モザイク</button><button data-v="pack" title="列ごとに詰めて表示">▦ 詰める</button><button data-v="align" title="箱の大きさごと・同じメーカーを近くに、実際の大きさの比で並べる（形がそろっているか確かめる）">整列</button><button data-v="shelf">棚</button><button data-v="list">☰ リスト</button></div></div>
+      <p class="muted setnote">表記・箱の下は、棚・詰める・リストで使います（モザイク・整列は箱絵だけ）</p>
       <div class="frow"><span class="flbl">表記</span><div class="seg" id="oNm">${[["both", "両方"], ["ja", "日本語"], ["en", "English"]].map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
       <div class="frow"><span class="flbl">箱の下</span><div class="seg" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></div>
       </div>
@@ -512,6 +513,7 @@ function drawOwned() {
   $("oFindBtn").classList.toggle("on", !!active);
   $("oHits").textContent = active ? `${rows.length} 件：${conds.join("・")}${OS.flag === "sell" ? ((t, n) => n ? `・目安の合計 約${t.toLocaleString()}円（買取 ${rows.reduce((a, { g }) => a + (typeof g.sale?.buy === "number" ? g.sale.buy : 0), 0).toLocaleString()}円）` : "")(rows.reduce((a, { g }) => a + (typeof g.sale?.est === "number" ? g.sale.est : 0), 0), rows.filter(({ g }) => g.sale).length) : ""}` : "";
   $("oClear").hidden = !active;
+  root.querySelector(".ohits").hidden = !active;
   const list = $("oList");
   list.className = ({ pack: "opack", shelf: "ogrid", mosaic: "omosaic", align: "oalign" }[OS.view] || "olist") + (OS.meta === "off" && OS.view !== "list" ? " nometa" : "");
   list.style.gap = ""; list.style.gridTemplateColumns = ""; list.style.gridAutoRows = "";
