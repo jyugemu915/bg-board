@@ -32767,6 +32767,165 @@
    "maker": "White Goblin Games",
    "at": "2026-11-30T02:42:45.415Z"
   },
+  "208808": {
+   "v": 5,
+   "id": "208808",
+   "type": "boardgame",
+   "best": "3",
+   "rec": "2〜4",
+   "minTime": 5,
+   "maxTime": 15,
+   "age": 8,
+   "rating": 6.59,
+   "weight": 1.14,
+   "rank": 5795,
+   "mechanics": [
+    "Tile Placement"
+   ],
+   "categories": [
+    "Abstract Strategy"
+   ],
+   "designers": [
+    "Deejay Wheelie Bag"
+   ],
+   "artists": [
+    "Ben Drummond",
+    "Zoe Lee"
+   ],
+   "publishers": [
+    "Big Potato Games",
+    "Cardinal",
+    "Dal Tenda",
+    "HCM Kinzel",
+    "Mercurio"
+   ],
+   "families": [],
+   "desc": "With nothing but four stacks of colored tiles, it's no wonder why Cinco Linko — a.k.a. OK Play — is regarded as the world's easiest to understand game. Don't let that fool you though - whilst this game takes minutes to learn, it takes ages to master. The rules are simple: using your stack of tiles, you try to make a line of five before any of your opponents can. Each tile must line up with the flat side of another (no placing corners on corners) and your line of five can go orthogonally or diagonally. If you manage to use all of your tiles and there's still no winner, you can reposition them one at a time. Whether you're from Albania or Zambia, speaking in Urdu or Zulu or playing against a rabbi or a Jedi, OK Play can go anywhere and be played by anyone, with anyone (even if you can't understand a word the other person is saying).\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [],
+   "en": "Cinco Linko",
+   "ja": "",
+   "minp": 2,
+   "maxp": 4,
+   "time": 15,
+   "year": 2016,
+   "thumb": "https://cf.geekdo-images.com/_HFgArmNSGX_KhEjmZzl_w__small/img/ae7uS0ZGTTmSI_0R0Jd5iZ5Dilc=/fit-in/200x150/filters:strip_icc()/pic4404566.png",
+   "image": "https://cf.geekdo-images.com/_HFgArmNSGX_KhEjmZzl_w__original/img/mWr5MdJMOoYvmizDwAC6rBvhDXU=/0x0/filters:format(png)/pic4404566.png",
+   "box": [
+    20.3,
+    7,
+    7
+   ],
+   "versions": [
+    {
+     "id": "686415",
+     "name": "German second edition",
+     "year": 2022,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/rQYhyCz2V380gepnyfHUBQ__small/img/p1z67aEc_n6xAvA9HVxtv5c0WmA=/fit-in/200x150/filters:strip_icc()/pic7811950.jpg",
+     "image": "https://cf.geekdo-images.com/rQYhyCz2V380gepnyfHUBQ__original/img/uEtIJu-2_TCGbHcnWJmKkOm-_Oc=/0x0/filters:format(jpeg)/pic7811950.jpg",
+     "size": [
+      15.3,
+      7.6,
+      7.1
+     ],
+     "pub": [
+      "HCM Kinzel"
+     ]
+    },
+    {
+     "id": "482119",
+     "name": "English/French second edition",
+     "year": 2019,
+     "lang": "English・French",
+     "thumb": "https://cf.geekdo-images.com/kmqu0ubIrcHeHDl44KJj3A__small/img/1POJMmQVKaqPIdXDqXiAUrXS-m0=/fit-in/200x150/filters:strip_icc()/pic5476147.jpg",
+     "image": "https://cf.geekdo-images.com/kmqu0ubIrcHeHDl44KJj3A__original/img/xzapR3nC674qeIl4zNvb5d07WLw=/0x0/filters:format(jpeg)/pic5476147.jpg",
+     "size": null,
+     "pub": [
+      "Big Potato Games",
+      "Cardinal"
+     ]
+    },
+    {
+     "id": "429981",
+     "name": "English/French first edition",
+     "year": 2018,
+     "lang": "English・French",
+     "thumb": "https://cf.geekdo-images.com/_HFgArmNSGX_KhEjmZzl_w__small/img/ae7uS0ZGTTmSI_0R0Jd5iZ5Dilc=/fit-in/200x150/filters:strip_icc()/pic4404566.png",
+     "image": "https://cf.geekdo-images.com/_HFgArmNSGX_KhEjmZzl_w__original/img/mWr5MdJMOoYvmizDwAC6rBvhDXU=/0x0/filters:format(png)/pic4404566.png",
+     "size": [
+      20.3,
+      7,
+      7
+     ],
+     "pub": [
+      "Big Potato Games"
+     ]
+    },
+    {
+     "id": "583138",
+     "name": "German first edition",
+     "year": 2018,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/jVQxIGySDjWFHc4N_P7EvA__small/img/hh6XUC91JRCnPQJ38wHBpzg7f6s=/fit-in/200x150/filters:strip_icc()/pic6440683.jpg",
+     "image": "https://cf.geekdo-images.com/jVQxIGySDjWFHc4N_P7EvA__original/img/DxbbWoxkQ_3Z7WwiA-3NPQgVd5k=/0x0/filters:format(jpeg)/pic6440683.jpg",
+     "size": [
+      11.1,
+      7.2,
+      7.2
+     ],
+     "pub": [
+      "HCM Kinzel"
+     ]
+    },
+    {
+     "id": "416252",
+     "name": "Spanish edition",
+     "year": 2018,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/XzMaix4qLp9kpUBQQELE1w__small/img/bclsXemQm_uQIalpiASE1zFbLOI=/fit-in/200x150/filters:strip_icc()/pic4252912.jpg",
+     "image": "https://cf.geekdo-images.com/XzMaix4qLp9kpUBQQELE1w__original/img/D37jPJu6mtCZku6sBq0zaZdXulM=/0x0/filters:format(jpeg)/pic4252912.jpg",
+     "size": null,
+     "pub": [
+      "Mercurio"
+     ]
+    },
+    {
+     "id": "368208",
+     "name": "English second edition",
+     "year": 2017,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/Q4h4H15uAVFJq5aoed4aXA__small/img/zZvHNE3CKVDwQjhRf-d1JAV64uI=/fit-in/200x150/filters:strip_icc()/pic3725961.jpg",
+     "image": "https://cf.geekdo-images.com/Q4h4H15uAVFJq5aoed4aXA__original/img/gmAIpLytD9bvfBrLPyORcAvZqXs=/0x0/filters:format(jpeg)/pic3725961.jpg",
+     "size": [
+      25.4,
+      17.1,
+      8.9
+     ],
+     "pub": [
+      "Big Potato Games"
+     ]
+    },
+    {
+     "id": "326050",
+     "name": "English first edition",
+     "year": 2016,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/xazaN8IPpUCQ_TUE38YbxQ__small/img/hmctWeeEgtrJp7sBD2InkMXXISg=/fit-in/200x150/filters:strip_icc()/pic3185052.jpg",
+     "image": "https://cf.geekdo-images.com/xazaN8IPpUCQ_TUE38YbxQ__original/img/HbkYb_FDZq_W7AYRl1XKlFTsCkw=/0x0/filters:format(jpeg)/pic3185052.jpg",
+     "size": [
+      55.9,
+      17.8,
+      38.1
+     ],
+     "pub": [
+      "Big Potato Games"
+     ]
+    }
+   ],
+   "maker": "Big Potato Games",
+   "at": "2026-12-17T13:48:11.306Z"
+  },
   "209418": {
    "v": 5,
    "id": "209418",
@@ -50383,6 +50542,297 @@
    "maker": "GP Games",
    "at": "2026-11-30T02:47:37.095Z"
   },
+  "329484": {
+   "v": 5,
+   "id": "329484",
+   "type": "boardgame",
+   "best": "2",
+   "rec": "2〜4",
+   "minTime": 45,
+   "maxTime": 45,
+   "age": 8,
+   "rating": 6.97,
+   "weight": 1.77,
+   "rank": 3702,
+   "mechanics": [
+    "Layering",
+    "Open Drafting",
+    "Tile Placement",
+    "Variable Phase Order"
+   ],
+   "categories": [
+    "Puzzle"
+   ],
+   "designers": [
+    "Ikhwan Kwon"
+   ],
+   "artists": [
+    "The Creation Studio"
+   ],
+   "publishers": [
+    "Synapses Games",
+    "ADC Blackfire Entertainment",
+    "Brain Games",
+    "Delta Vision Publishing",
+    "Elznir Games",
+    "Fantasmagoria",
+    "Gameland 游戏大陆",
+    "Lucky Duck Games",
+    "Magellan",
+    "Pendragon Game Studio",
+    "Serotonin Games",
+    "White Goblin Games"
+   ],
+   "families": [
+    "Ancient: Egypt",
+    "Components: Non-Traditional Dominoes",
+    "Constructions: Pyramids",
+    "Theme: Construction"
+   ],
+   "desc": "The great Pharaoh Mino has passed, and rule passes to his eldest son: Pharoah Mido. Displeased with the plain appearance of the pyramid in which his father was buried, Mido turns his attention to his own legacy. He wishes for his own resting place to better reflect his majesty and has decreed that 2-4 architects build pyramids encrusted with jewels: a pyramido. The architect who builds the most impressive pyramido will be appointed Vizier and enjoy wealth and power beyond imagination.\n\nPyramido is a tile-placement game in which each stage of the pyramid creates connections between them. Players take turns choosing from the available dominoes to create their pyramid. To maximize their points, players must match the jewel icons on the dominoes and place their markers of the same colors to activate the scoring areas. Each choice of domino and its positioning has a significant impact since the previous stages influence the score throughout the game.\n\n-description from publisher",
+   "expansions": [],
+   "bases": [],
+   "en": "Pyramido",
+   "ja": "",
+   "minp": 2,
+   "maxp": 4,
+   "time": 45,
+   "year": 2023,
+   "thumb": "https://cf.geekdo-images.com/JsgxWcJiLCouryWC4t_RJQ__small/img/NbN5jTLl8d2jbqcJMJjRAO3K8wM=/fit-in/200x150/filters:strip_icc()/pic7295151.jpg",
+   "image": "https://cf.geekdo-images.com/JsgxWcJiLCouryWC4t_RJQ__original/img/MRn6JfRLlbboJzktAdQTxuWlVuo=/0x0/filters:format(jpeg)/pic7295151.jpg",
+   "box": [
+    27.6,
+    19,
+    7
+   ],
+   "versions": [
+    {
+     "id": "674678",
+     "name": "Dutch edition",
+     "year": 2024,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/yK7iUD3YIB6YtloiccRPqA__small/img/Q9A6Vx85YiEz0tSe1-rQosiPxEE=/fit-in/200x150/filters:strip_icc()/pic7655308.jpg",
+     "image": "https://cf.geekdo-images.com/yK7iUD3YIB6YtloiccRPqA__original/img/eWzwdsxkoFMu8tsqls1oJ-8V5FM=/0x0/filters:format(jpeg)/pic7655308.jpg",
+     "size": [
+      27.6,
+      19,
+      7
+     ],
+     "pub": [
+      "White Goblin Games"
+     ]
+    },
+    {
+     "id": "690338",
+     "name": "Baltic edition",
+     "year": 2023,
+     "lang": "Estonian・Latvian・Lithuanian・Russian",
+     "thumb": "https://cf.geekdo-images.com/holZnwkK58iztKLkossb-w__small/img/G3L8_sIvQ1UPSR6hBrnBMp0MpkE=/fit-in/200x150/filters:strip_icc()/pic7829262.jpg",
+     "image": "https://cf.geekdo-images.com/holZnwkK58iztKLkossb-w__original/img/xHuRyR_b569_K71CGdynH405ET4=/0x0/filters:format(jpeg)/pic7829262.jpg",
+     "size": [
+      27.6,
+      19,
+      7
+     ],
+     "pub": [
+      "Brain Games",
+      "Synapses Games"
+     ]
+    },
+    {
+     "id": "666534",
+     "name": "Bulgarian edition",
+     "year": 2023,
+     "lang": "Bulgarian",
+     "thumb": "https://cf.geekdo-images.com/8vfGvEgyn71cYEvnXcXlzQ__small/img/Osaxug7KEAJYM0GUxn5kveW1dxU=/fit-in/200x150/filters:strip_icc()/pic7563194.png",
+     "image": "https://cf.geekdo-images.com/8vfGvEgyn71cYEvnXcXlzQ__original/img/h-f5mgdrruXjwmt_LqvU41B9OkY=/0x0/filters:format(png)/pic7563194.png",
+     "size": [
+      27.6,
+      19,
+      7
+     ],
+     "pub": [
+      "Fantasmagoria",
+      "Synapses Games"
+     ]
+    },
+    {
+     "id": "686599",
+     "name": "Chinese edition",
+     "year": 2023,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/gLBlYT3__DUClKjPSw_KsA__small/img/LnCHASIQSDMhxz-3JPf_vmM89as=/fit-in/200x150/filters:strip_icc()/pic7814901.jpg",
+     "image": "https://cf.geekdo-images.com/gLBlYT3__DUClKjPSw_KsA__original/img/4QWFXKzgEgGjx4ERxBfempXLukY=/0x0/filters:format(jpeg)/pic7814901.jpg",
+     "size": [
+      27.5,
+      19,
+      7
+     ],
+     "pub": [
+      "Gameland 游戏大陆",
+      "Synapses Games"
+     ]
+    },
+    {
+     "id": "666531",
+     "name": "Czech/Slovak edition",
+     "year": 2023,
+     "lang": "Czech・Slovak",
+     "thumb": "https://cf.geekdo-images.com/rDgEqj2L_7XCy9YhubI5lw__small/img/cJEezkw9Ddzy3dS2S72VPffj_-A=/fit-in/200x150/filters:strip_icc()/pic7563195.png",
+     "image": "https://cf.geekdo-images.com/rDgEqj2L_7XCy9YhubI5lw__original/img/nTuFUUKOhoZKpOeciGqk_h-gqkw=/0x0/filters:format(png)/pic7563195.png",
+     "size": [
+      27.6,
+      19,
+      7
+     ],
+     "pub": [
+      "ADC Blackfire Entertainment",
+      "Synapses Games"
+     ]
+    },
+    {
+     "id": "548002",
+     "name": "English/French edition",
+     "year": 2023,
+     "lang": "English・French",
+     "thumb": "https://cf.geekdo-images.com/xXlXf7eMdkaeqCqu86inGA__small/img/Hyhm7M5XiWMB7v7cX5BhQNP--As=/fit-in/200x150/filters:strip_icc()/pic6871680.jpg",
+     "image": "https://cf.geekdo-images.com/xXlXf7eMdkaeqCqu86inGA__original/img/nlICI8VI7uMY5L8UyoHSQ7ykLns=/0x0/filters:format(jpeg)/pic6871680.jpg",
+     "size": null,
+     "pub": [
+      "Synapses Games"
+     ]
+    },
+    {
+     "id": "652684",
+     "name": "German edition",
+     "year": 2023,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/Ku7ni6BhYxFQPIhW4-T4tA__small/img/CL8qgWnFHhZZCrxgAtZRwur6vtk=/fit-in/200x150/filters:strip_icc()/pic7563196.png",
+     "image": "https://cf.geekdo-images.com/Ku7ni6BhYxFQPIhW4-T4tA__original/img/NgK99FIJaZ06DoEFUokYDSADNi4=/0x0/filters:format(png)/pic7563196.png",
+     "size": [
+      27.3,
+      18.9,
+      7
+     ],
+     "pub": [
+      "Elznir Games",
+      "Synapses Games"
+     ]
+    },
+    {
+     "id": "654606",
+     "name": "Hungarian edition",
+     "year": 2023,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/_F5KPIbwwPkIekvzJimfow__small/img/0E72eTYf-P1_erH5RuZzw0awoLk=/fit-in/200x150/filters:strip_icc()/pic7563197.png",
+     "image": "https://cf.geekdo-images.com/_F5KPIbwwPkIekvzJimfow__original/img/BG-HQBg7gMfuGDWDspVQV_YUpxk=/0x0/filters:format(png)/pic7563197.png",
+     "size": null,
+     "pub": [
+      "Delta Vision Publishing",
+      "Synapses Games"
+     ]
+    },
+    {
+     "id": "666533",
+     "name": "Italian edition",
+     "year": 2023,
+     "lang": "Persian",
+     "thumb": "https://cf.geekdo-images.com/ftNYU3FWO60fKfwQbpkkUg__small/img/JEpFqBblWdIw2aL_LczU0lTHJ2k=/fit-in/200x150/filters:strip_icc()/pic7563198.png",
+     "image": "https://cf.geekdo-images.com/ftNYU3FWO60fKfwQbpkkUg__original/img/MxVvazdfpbJUumk4pKOv2jc5j_4=/0x0/filters:format(png)/pic7563198.png",
+     "size": [
+      27.6,
+      19,
+      7
+     ],
+     "pub": [
+      "Pendragon Game Studio",
+      "Synapses Games"
+     ]
+    },
+    {
+     "id": "666532",
+     "name": "Nordic edition",
+     "year": 2023,
+     "lang": "Danish・Finnish・Norwegian・Swedish",
+     "thumb": "https://cf.geekdo-images.com/TJUsHBaGqVb93zBKi2ZYGw__small/img/s47rkrLCE5dyFY9vgjbCwKBM-cA=/fit-in/200x150/filters:strip_icc()/pic7563199.png",
+     "image": "https://cf.geekdo-images.com/TJUsHBaGqVb93zBKi2ZYGw__original/img/4cDMd3oV-8RsoErR8OGO5M255p8=/0x0/filters:format(png)/pic7563199.png",
+     "size": [
+      27.6,
+      19,
+      7
+     ],
+     "pub": [
+      "Serotonin Games",
+      "Synapses Games"
+     ]
+    },
+    {
+     "id": "666529",
+     "name": "Polish edition",
+     "year": 2023,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/TXVtQEI2R9dWTKmDFlyfOw__small/img/qkj7Gej5pVSTn0u6XAM3_Iv5t54=/fit-in/200x150/filters:strip_icc()/pic7563200.png",
+     "image": "https://cf.geekdo-images.com/TXVtQEI2R9dWTKmDFlyfOw__original/img/bB54kqiQBkdtk5NhlwjI25yDizk=/0x0/filters:format(png)/pic7563200.png",
+     "size": [
+      27.4,
+      18.9,
+      7
+     ],
+     "pub": [
+      "Lucky Duck Games",
+      "Synapses Games"
+     ]
+    },
+    {
+     "id": "665544",
+     "name": "Russian edition",
+     "year": 2023,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/dN3ThkbZWEauxw751J2wOw__small/img/sXNRboPHhyqkMu8pOCpDWDIEH1c=/fit-in/200x150/filters:strip_icc()/pic7650216.jpg",
+     "image": "https://cf.geekdo-images.com/dN3ThkbZWEauxw751J2wOw__original/img/3MLtwZUuUdngGzzBXJLVGCEAm8s=/0x0/filters:format(jpeg)/pic7650216.jpg",
+     "size": [
+      27.7,
+      19.4,
+      6.7
+     ],
+     "pub": [
+      "Magellan",
+      "Synapses Games"
+     ]
+    },
+    {
+     "id": "666530",
+     "name": "Spanish edition",
+     "year": 2023,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/hFWXdXMwi7X072HfTUBZUw__small/img/BCa6ip_yBww6afY6r06DDpiHJ7w=/fit-in/200x150/filters:strip_icc()/pic7563201.png",
+     "image": "https://cf.geekdo-images.com/hFWXdXMwi7X072HfTUBZUw__original/img/egO_zZqNfX3UxaG1HgtDJn7w0no=/0x0/filters:format(png)/pic7563201.png",
+     "size": [
+      27.6,
+      19,
+      7
+     ],
+     "pub": [
+      "Synapses Games"
+     ]
+    },
+    {
+     "id": "688517",
+     "name": "Ukrainian edition",
+     "year": 2023,
+     "lang": "Ukrainian",
+     "thumb": "https://cf.geekdo-images.com/RC-QxXB8-PkOStTfBlypFg__small/img/5fGEEQbtjd_cES9QX1knXj9qjv4=/fit-in/200x150/filters:strip_icc()/pic7835941.png",
+     "image": "https://cf.geekdo-images.com/RC-QxXB8-PkOStTfBlypFg__original/img/tVC06IU-A-KzebmyjhAQoNu9eZ4=/0x0/filters:format(png)/pic7835941.png",
+     "size": null,
+     "pub": [
+      "Synapses Games",
+      "Ігромаг"
+     ]
+    }
+   ],
+   "maker": "Brain Games",
+   "at": "2026-12-17T13:48:08.520Z"
+  },
   "329714": {
    "v": 5,
    "id": "329714",
@@ -56886,6 +57336,196 @@
    ],
    "maker": "Alderac Entertainment Group",
    "at": "2026-12-17T03:53:17.585Z"
+  },
+  "359402": {
+   "v": 5,
+   "id": "359402",
+   "type": "boardgame",
+   "best": "3〜4",
+   "rec": "2〜4",
+   "minTime": 45,
+   "maxTime": 75,
+   "age": 14,
+   "rating": 7.23,
+   "weight": 2.91,
+   "rank": 1308,
+   "mechanics": [
+    "Area Majority / Influence",
+    "Dice Rolling",
+    "Modular Board",
+    "Pick-up and Deliver",
+    "Tile Placement",
+    "Variable Player Powers",
+    "Worker Placement with Dice Workers"
+   ],
+   "categories": [
+    "Fantasy",
+    "Nautical",
+    "Pirates"
+   ],
+   "designers": [
+    "Greg Loring-Albright"
+   ],
+   "artists": [
+    "Kyle Ferrin"
+   ],
+   "publishers": [
+    "Leder Games",
+    "2Tomatoes Games",
+    "CrowD Games",
+    "Fox in the Box",
+    "Matagot",
+    "MS Edizioni",
+    "Spielworxx"
+   ],
+   "families": [
+    "Game: Ahoy",
+    "Theme: Pirates"
+   ],
+   "desc": "Ahoy is a lightly asymmetrical game where two to four players take the roles of swashbucklers and soldiers seeking Fame on the high seas.\n\nOne player controls the Bluefin Squadron, a company of sharks and their toothy friends, who patrol these waters and keep order with shot and sword. Another player controls the Mollusk Union, an alliance of undersea creatures and their comrades-in-arms, who fight to reclaim their ancestral home. In games with more people, some players control Smugglers, maverick captains who run blockades to smuggle luxuries and essentials, delivering them to those with the most need — or the most coin. Explore the seas. As you play, you'll make a unique map full of treasure troves, dangerous wreckage, and mighty sea currents, using deluxe double-layer region tiles.\n\nFeaturing development from the same team that brought you Root and Oath, Ahoy offers deep, interactive gameplay in a fast-playing and easy-to-learn design with a colorful setting.",
+   "expansions": [
+    {
+     "id": "437871",
+     "name": "Ahoy: Fang & Fortune"
+    },
+    {
+     "id": "403656",
+     "name": "Ahoy: Rivals & Renegades"
+    },
+    {
+     "id": "434314",
+     "name": "Ahoy: Treasure Pack"
+    }
+   ],
+   "bases": [],
+   "en": "Ahoy",
+   "ja": "",
+   "minp": 2,
+   "maxp": 4,
+   "time": 75,
+   "year": 2022,
+   "thumb": "https://cf.geekdo-images.com/yHPkYCQixecmdL9Sabj6kQ__small/img/8qyAzZxMu7QYM3gqMSYex9IFpO0=/fit-in/200x150/filters:strip_icc()/pic6946121.png",
+   "image": "https://cf.geekdo-images.com/yHPkYCQixecmdL9Sabj6kQ__original/img/DxD2mODd6VeiC7nVTFUFL7URgtk=/0x0/filters:format(png)/pic6946121.png",
+   "box": [
+    30,
+    20.7,
+    5.8
+   ],
+   "versions": [
+    {
+     "id": "703086",
+     "name": "Czech edition",
+     "year": 2024,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/Zs1TvU5DvAh8n_Xsabc9iA__small/img/QFCjVW1n-_a7QjoDDqgCtAlHXXs=/fit-in/200x150/filters:strip_icc()/pic8045616.png",
+     "image": "https://cf.geekdo-images.com/Zs1TvU5DvAh8n_Xsabc9iA__original/img/7NW_RLL0fgxAwnMU-ZoYHsaWuBE=/0x0/filters:format(png)/pic8045616.png",
+     "size": null,
+     "pub": [
+      "Fox in the Box"
+     ]
+    },
+    {
+     "id": "704392",
+     "name": "French edition",
+     "year": 2024,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/V16CUsZb8i3qbEGouedguw__small/img/eYJE5za9Sy9ap7LcQAwj3FizY7s=/fit-in/200x150/filters:strip_icc()/pic8063141.png",
+     "image": "https://cf.geekdo-images.com/V16CUsZb8i3qbEGouedguw__original/img/qgce01oh3dK7SIXNIxB1ckT_JVg=/0x0/filters:format(png)/pic8063141.png",
+     "size": [
+      30,
+      20.7,
+      5.8
+     ],
+     "pub": [
+      "Leder Games",
+      "Matagot"
+     ]
+    },
+    {
+     "id": "690801",
+     "name": "German edition",
+     "year": 2024,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/k-p35lNMjtEV8IATm_6ayg__small/img/HS8PTsF9x0ftIXfZ3ZK-kU0dMzI=/fit-in/200x150/filters:strip_icc()/pic7875168.jpg",
+     "image": "https://cf.geekdo-images.com/k-p35lNMjtEV8IATm_6ayg__original/img/GOPB9u1L-Jv0ggOZnWV_kEUhCmw=/0x0/filters:format(jpeg)/pic7875168.jpg",
+     "size": [
+      30,
+      20.7,
+      5.8
+     ],
+     "pub": [
+      "Leder Games",
+      "Spielworxx"
+     ]
+    },
+    {
+     "id": "665778",
+     "name": "Italian edition",
+     "year": 2024,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/mV6hRuqE-Wfe50BNFHZsmQ__small/img/Iw7yxx_tJnkJ-ZmrqmxF9UiOVbw=/fit-in/200x150/filters:strip_icc()/pic8274449.jpg",
+     "image": "https://cf.geekdo-images.com/mV6hRuqE-Wfe50BNFHZsmQ__original/img/sg-vrycW5laT6qQ8m5wytGRdLcc=/0x0/filters:format(jpeg)/pic8274449.jpg",
+     "size": [
+      30,
+      20.7,
+      5.8
+     ],
+     "pub": [
+      "MS Edizioni"
+     ]
+    },
+    {
+     "id": "738141",
+     "name": "Russian edition",
+     "year": 2024,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/pYCBXhj921o0sh5Hvf_SHg__small/img/_GWEmGyKdc7CXAaCPy-2bPkmSvc=/fit-in/200x150/filters:strip_icc()/pic8924845.jpg",
+     "image": "https://cf.geekdo-images.com/pYCBXhj921o0sh5Hvf_SHg__original/img/PkKCF3WaclMPBO6wcBT8J_9uZAU=/0x0/filters:format(jpeg)/pic8924845.jpg",
+     "size": [
+      29,
+      23,
+      7.3
+     ],
+     "pub": [
+      "CrowD Games",
+      "Leder Games"
+     ]
+    },
+    {
+     "id": "713525",
+     "name": "Spanish edition",
+     "year": 2024,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/AOg0cEMguxyT0OSvl4ZE2A__small/img/BdHIm8Czf8v1l--g72N39OZs8Aw=/fit-in/200x150/filters:strip_icc()/pic8211784.jpg",
+     "image": "https://cf.geekdo-images.com/AOg0cEMguxyT0OSvl4ZE2A__original/img/3U9hV4EP_pSL9I3hUegKpdQQZM0=/0x0/filters:format(jpeg)/pic8211784.jpg",
+     "size": [
+      30,
+      20.7,
+      5.8
+     ],
+     "pub": [
+      "2Tomatoes Games"
+     ]
+    },
+    {
+     "id": "604606",
+     "name": "English edition",
+     "year": 2022,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/yHPkYCQixecmdL9Sabj6kQ__small/img/8qyAzZxMu7QYM3gqMSYex9IFpO0=/fit-in/200x150/filters:strip_icc()/pic6946121.png",
+     "image": "https://cf.geekdo-images.com/yHPkYCQixecmdL9Sabj6kQ__original/img/DxD2mODd6VeiC7nVTFUFL7URgtk=/0x0/filters:format(png)/pic6946121.png",
+     "size": [
+      30,
+      20.7,
+      5.8
+     ],
+     "pub": [
+      "Leder Games"
+     ]
+    }
+   ],
+   "maker": "Leder Games",
+   "at": "2026-12-17T13:48:13.893Z"
   },
   "359871": {
    "v": 5,
@@ -66376,6 +67016,124 @@
    ],
    "maker": "",
    "at": "2026-11-30T02:45:26.512Z"
+  },
+  "400817": {
+   "v": 5,
+   "id": "400817",
+   "type": "boardgame",
+   "best": "3〜4",
+   "rec": "2〜4",
+   "minTime": 120,
+   "maxTime": 180,
+   "age": 12,
+   "rating": 7.94,
+   "weight": 3.55,
+   "rank": 4658,
+   "mechanics": [
+    "Hand Management",
+    "Hexagon Grid",
+    "Modular Board",
+    "Open Drafting",
+    "Variable Player Powers"
+   ],
+   "categories": [
+    "Civilization",
+    "Economic",
+    "Territory Building"
+   ],
+   "designers": [
+    "Jeffrey CCH"
+   ],
+   "artists": [
+    "Arepko",
+    "James Churchill",
+    "Cold Castle Studios",
+    "Daniel Cunha",
+    "Roxy Dai",
+    "Joel Holtzman",
+    "Maciej Janik",
+    "Amanda Phelps",
+    "Jelena Pjevic"
+   ],
+   "publishers": [
+    "Ice Makes",
+    "Devir",
+    "GaGa Games",
+    "TLAMA games"
+   ],
+   "families": [
+    "Mechanism: 4X",
+    "Mechanism: Tableau Building"
+   ],
+   "desc": "When history becomes your canvas, how will your legacy be written?\n\nEpochs: Course of Cultures is a strategic 4X civilization game for 2 to 4 players where you guide your society across 3 epochs: Ancient, Medieval, and Modern. Each decision shapes your path as you expand territory, research inventions, build wonders, and develop your civilization.\n\nOver multiple rounds, you draw invention cards, take actions, and manage cities, trade, and military strength on an evolving map. You may focus on culture, innovation, or conquest, but every choice carries lasting impact.\n\nAt the end of the final epoch, the player with the most prestige from achievements, expansion, and development becomes the greatest ruler.\n\n—description from the publisher",
+   "expansions": [
+    {
+     "id": "456917",
+     "name": "Epochs: Course of Cultures – Middle East and Latin America Expansion"
+    }
+   ],
+   "bases": [],
+   "en": "Epochs: Course of Cultures",
+   "ja": "",
+   "minp": 2,
+   "maxp": 4,
+   "time": 180,
+   "year": 2025,
+   "thumb": "https://cf.geekdo-images.com/JxmQbo0FeleL9LWe7Mvu0g__small/img/kEnjromb4z6vmFFu4pzXsVDFOvk=/fit-in/200x150/filters:strip_icc()/pic9017975.png",
+   "image": "https://cf.geekdo-images.com/JxmQbo0FeleL9LWe7Mvu0g__original/img/ABP314nUlTGQwCe02xmPCaEx2HQ=/0x0/filters:format(png)/pic9017975.png",
+   "box": [
+    29.5,
+    29.5,
+    12
+   ],
+   "versions": [
+    {
+     "id": "805083",
+     "name": "Spanish edition",
+     "year": 2026,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/ABUzuyVc569cVH2qsWJakA__small/img/jtFp61xMNVncsmMwgvBHjkqLMqw=/fit-in/200x150/filters:strip_icc()/pic9642511.jpg",
+     "image": "https://cf.geekdo-images.com/ABUzuyVc569cVH2qsWJakA__original/img/iDyEbEdqaGVfMSQBH9EekEYFpRg=/0x0/filters:format(jpeg)/pic9642511.jpg",
+     "size": null,
+     "pub": [
+      "Devir"
+     ]
+    },
+    {
+     "id": "782028",
+     "name": "Czech edition",
+     "year": 2025,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/2uuLWw-aF7tk8rWNNMkVwQ__small/img/qyopSUwnZVjayAACDTH5rWyQ5Tk=/fit-in/200x150/filters:strip_icc()/pic9224191.jpg",
+     "image": "https://cf.geekdo-images.com/2uuLWw-aF7tk8rWNNMkVwQ__original/img/QtO5UivYxffelAZ0WtenkNZIqUQ=/0x0/filters:format(jpeg)/pic9224191.jpg",
+     "size": [
+      29.5,
+      29.5,
+      10
+     ],
+     "pub": [
+      "TLAMA games"
+     ]
+    },
+    {
+     "id": "680010",
+     "name": "English edition",
+     "year": 2025,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/5sydDA4w_tM6hTerT941LA__small/img/wvk5OMsp0UkHJo8MWEQ1D_53hUg=/fit-in/200x150/filters:strip_icc()/pic7721996.png",
+     "image": "https://cf.geekdo-images.com/5sydDA4w_tM6hTerT941LA__original/img/aF3__aRnEfqrkqQViLVSvHt7DjQ=/0x0/filters:format(png)/pic7721996.png",
+     "size": [
+      29.5,
+      29.5,
+      12
+     ],
+     "pub": [
+      "Ice Makes"
+     ]
+    }
+   ],
+   "maker": "TLAMA games",
+   "at": "2026-12-17T13:48:16.722Z"
   },
   "401114": {
    "v": 5,
@@ -80300,7 +81058,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-12-17T13:46:36.864Z",
+ "updatedAt": "2026-12-17T13:48:28.636Z",
  "exps": {
   "453": {
    "id": "453",
@@ -89785,6 +90543,17 @@
    "time": null,
    "at": "2026-11-26T03:18:01.652Z"
   },
+  "403656": {
+   "id": "403656",
+   "en": "Ahoy: Rivals & Renegades",
+   "thumb": "https://cf.geekdo-images.com/T24CF9Shazu4gDVkbU3Fzw__small/img/JSyAdq2IOjLM5PzKXN_5g5uIynw=/fit-in/200x150/filters:strip_icc()/pic8664111.png",
+   "image": "https://cf.geekdo-images.com/T24CF9Shazu4gDVkbU3Fzw__original/img/XXJjIaM1h1SlGJBNDIVDsxaSfWA=/0x0/filters:format(png)/pic8664111.png",
+   "year": 2025,
+   "minp": 2,
+   "maxp": 4,
+   "time": 75,
+   "at": "2026-12-17T13:48:19.415Z"
+  },
   "403909": {
    "id": "403909",
    "en": "Challengers! Lucky Coins! Bonus Tokens",
@@ -90956,6 +91725,17 @@
    "time": null,
    "at": "2026-11-27T13:10:29.807Z"
   },
+  "434314": {
+   "id": "434314",
+   "en": "Ahoy: Treasure Pack",
+   "thumb": "https://cf.geekdo-images.com/d9FRWlyEAixb-9gB8iu2_g__small/img/LyVISJOObSXceMyQOksx9Pb58nc=/fit-in/200x150/filters:strip_icc()/pic9926453.png",
+   "image": "https://cf.geekdo-images.com/d9FRWlyEAixb-9gB8iu2_g__original/img/wk51wsIEb5hvvIDccCVIMNn-XmM=/0x0/filters:format(png)/pic9926453.png",
+   "year": 2025,
+   "minp": 2,
+   "maxp": 4,
+   "time": 75,
+   "at": "2026-12-17T13:48:19.415Z"
+  },
   "435141": {
    "id": "435141",
    "en": "Carcassonne: Medina Azahara",
@@ -91045,6 +91825,17 @@
    "maxp": 6,
    "time": 40,
    "at": "2026-11-26T03:17:56.834Z"
+  },
+  "437871": {
+   "id": "437871",
+   "en": "Ahoy: Fang & Fortune",
+   "thumb": "https://cf.geekdo-images.com/ARZEgvnEk3Sj8kweURqbPQ__small/img/SRzzXQ1djhlD2_9RxhqdGPYyjP4=/fit-in/200x150/filters:strip_icc()/pic8665618.jpg",
+   "image": "https://cf.geekdo-images.com/ARZEgvnEk3Sj8kweURqbPQ__original/img/7LIt8CTEoOZaWCYQWLM7vwgf6lc=/0x0/filters:format(jpeg)/pic8665618.jpg",
+   "year": 2025,
+   "minp": 3,
+   "maxp": 4,
+   "time": 75,
+   "at": "2026-12-17T13:48:19.415Z"
   },
   "438197": {
    "id": "438197",
@@ -91676,6 +92467,17 @@
    "maxp": null,
    "time": null,
    "at": "2026-11-26T03:31:49.189Z"
+  },
+  "456917": {
+   "id": "456917",
+   "en": "Epochs: Course of Cultures – Middle East and Latin America Expansion",
+   "thumb": "https://cf.geekdo-images.com/RUjFypq2yqqePIPNaJGBXg__small/img/eXq4zUcBJXO7wV9LKGhFfAfvZVc=/fit-in/200x150/filters:strip_icc()/pic9231948.jpg",
+   "image": "https://cf.geekdo-images.com/RUjFypq2yqqePIPNaJGBXg__original/img/T6gqY0xYuaXLPy3xfpUBTfqLhIA=/0x0/filters:format(jpeg)/pic9231948.jpg",
+   "year": 2025,
+   "minp": 2,
+   "maxp": 4,
+   "time": null,
+   "at": "2026-12-17T13:48:19.415Z"
   },
   "456987": {
    "id": "456987",
@@ -94925,6 +95727,10 @@
    "at": "2026-11-27T05:46:34.040Z",
    "sets": []
   },
+  "208808": {
+   "at": "2026-12-17T13:48:23.585Z",
+   "sets": []
+  },
   "209418": {
    "at": "2026-11-30T06:47:51.814Z",
    "sets": [
@@ -96545,6 +97351,10 @@
     }
    ]
   },
+  "329484": {
+   "at": "2026-12-17T13:48:22.016Z",
+   "sets": []
+  },
   "329714": {
    "at": "2026-11-30T05:13:35.603Z",
    "sets": [
@@ -97333,6 +98143,25 @@
        "w": 63.5,
        "h": 88,
        "n": 12,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "359402": {
+   "at": "2026-12-17T13:48:25.194Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 63.5,
+       "h": 88,
+       "n": 47,
        "note": ""
       }
      ]
@@ -98318,6 +99147,25 @@
   "400772": {
    "at": "2026-11-27T13:10:38.113Z",
    "sets": []
+  },
+  "400817": {
+   "at": "2026-12-17T13:48:26.770Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "This card count is preliminary, and may change during production.",
+     "cards": [
+      {
+       "name": "Basic Unit, Invention, Market, and Unique Unit cards",
+       "w": 63.5,
+       "h": 88,
+       "n": 199,
+       "note": ""
+      }
+     ]
+    }
+   ]
   },
   "401114": {
    "at": "2026-12-06T14:59:32.520Z",
