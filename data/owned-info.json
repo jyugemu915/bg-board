@@ -38480,6 +38480,245 @@
    "maker": "Hobby Japan",
    "at": "2026-11-30T02:47:11.141Z"
   },
+  "246431": {
+   "v": 5,
+   "id": "246431",
+   "type": "boardgameexpansion",
+   "best": "2, 4",
+   "rec": "2〜4",
+   "minTime": 30,
+   "maxTime": 60,
+   "age": 10,
+   "rating": 7.74,
+   "weight": 2,
+   "rank": null,
+   "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Delayed Purchase",
+    "Grid Movement",
+    "Hand Management",
+    "Hexagon Grid",
+    "Hot Potato",
+    "Modular Board",
+    "Multi-Use Cards",
+    "Once-Per-Game Abilities",
+    "Open Drafting",
+    "Race",
+    "Variable Player Powers"
+   ],
+   "categories": [
+    "Expansion for Base-game"
+   ],
+   "designers": [
+    "Reiner Knizia"
+   ],
+   "artists": [
+    "Vincent Dutrait",
+    "Franz Vohwinkel"
+   ],
+   "publishers": [
+    "Ravensburger AG",
+    "999 Games",
+    "Arclight Games",
+    "Korea Boardgames",
+    "Lautapelit.fi",
+    "Lavka Games",
+    "Meeple",
+    "Nasza Księgarnia",
+    "Reflexshop",
+    "Well Designed Game"
+   ],
+   "families": [
+    "Continents: South America",
+    "Game: The Quest for El Dorado",
+    "Theme: Tropical"
+   ],
+   "desc": "The Quest for El Dorado: Heroes & Hexes includes three new double-sided terrain tiles that add a new element to the game: curses. When a player stops on a demon space, they must draw and reveal a curse token to see how they're affected. Maybe they have to discard certain cards before they can travel on a particular type of terrain, or perhaps other explorers will move while the cursed one is paralyzed, or maybe you'll be afflicted by a demon, specifically a demon card that's shuffled into your deck and does nothing but frustrate you or get transformed into a half-coin each time you see it.\n\nWhy would you travel to a demonic location when bad things would happen to you? Moving to that space doesn't cost a card, so you might just be being cheap, but additionally some demon spaces have tunnels that allow you to move directly from one hex on a tile to another on that same tile. Is that free movement worth the punishment you might suffer? The expansion includes two blockades that bear a demon symbol, and if you're the first to break such a blockade on your quest across the map, you must suffer the curse that follows.\n\nTo play with this expansion, you must use the \"Caves\" variant of The Quest for El Dorado base game in which mountains are loaded with cave tokens. This expansion includes new cave tokens to be mixed with those of the base game, as well as four new types of expedition cards (with three copies of each) that can be pulled into the market once a stall opens.\n\nEach…",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "217372",
+     "name": "The Quest for El Dorado"
+    }
+   ],
+   "en": "The Quest for El Dorado: Heroes & Hexes",
+   "ja": "エルドラドを探して 新版：拡張 英雄と呪い",
+   "minp": 2,
+   "maxp": 4,
+   "time": 60,
+   "year": 2018,
+   "thumb": "https://cf.geekdo-images.com/QBmpa-_VClr0lEIE132MSw__small/img/aFBGonO3aLLKbU2bWRUqFsD-xaQ=/fit-in/200x150/filters:strip_icc()/pic6214976.jpg",
+   "image": "https://cf.geekdo-images.com/QBmpa-_VClr0lEIE132MSw__original/img/kCMhwzVTDIGT9H7pKhymAUd5wm8=/0x0/filters:format(jpeg)/pic6214976.jpg",
+   "box": [
+    29.7,
+    29.7,
+    4.7
+   ],
+   "versions": [
+    {
+     "id": "668734",
+     "name": "Japanese edition",
+     "year": 2022,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/-2dTtIR7-3z8rRcqaeDANA__small/img/uCCHwMGmAvp32C-K6MWl9hQkQSY=/fit-in/200x150/filters:strip_icc()/pic6544267.jpg",
+     "image": "https://cf.geekdo-images.com/-2dTtIR7-3z8rRcqaeDANA__original/img/3wgoWrbDsBcBeeuscZhYt4UbGKc=/0x0/filters:format(jpeg)/pic6544267.jpg",
+     "size": null,
+     "pub": [
+      "Arclight Games"
+     ]
+    },
+    {
+     "id": "710923",
+     "name": "Meeple English edition",
+     "year": 2023,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/tVBZ9wdU8qqpFowpR416aA__small/img/id4fcaC6bQofGevywQCu4389Sjc=/fit-in/200x150/filters:strip_icc()/pic8148819.jpg",
+     "image": "https://cf.geekdo-images.com/tVBZ9wdU8qqpFowpR416aA__original/img/YIICaLCWtt7tQFVYU5Jw35mtckE=/0x0/filters:format(jpeg)/pic8148819.jpg",
+     "size": [
+      29.7,
+      29.7,
+      4.6
+     ],
+     "pub": [
+      "Meeple"
+     ]
+    },
+    {
+     "id": "605090",
+     "name": "Russian edition",
+     "year": 2023,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/BRcPnJanItdUOoY1dEDKew__small/img/v5uV4KkXV8PSyWFeU9GQVXIY0cg=/fit-in/200x150/filters:strip_icc()/pic9239269.jpg",
+     "image": "https://cf.geekdo-images.com/BRcPnJanItdUOoY1dEDKew__original/img/ug4cPNdPO1NI6DhF6dIiThRxylI=/0x0/filters:format(jpeg)/pic9239269.jpg",
+     "size": [
+      29.8,
+      29.8,
+      7
+     ],
+     "pub": [
+      "Lavka Games"
+     ]
+    },
+    {
+     "id": "673368",
+     "name": "Thai edition",
+     "year": 2023,
+     "lang": "Thai",
+     "thumb": "https://cf.geekdo-images.com/DGhUbqS7spPQgGUW0jk_jQ__small/img/mkxw4D0t92962bS3rqUtJw2Tf3I=/fit-in/200x150/filters:strip_icc()/pic7454425.jpg",
+     "image": "https://cf.geekdo-images.com/DGhUbqS7spPQgGUW0jk_jQ__original/img/kpZso2XBgkde9WvIQARRK8vjKKc=/0x0/filters:format(jpeg)/pic7454425.jpg",
+     "size": [
+      30,
+      30,
+      4
+     ],
+     "pub": [
+      "Korea Boardgames"
+     ]
+    },
+    {
+     "id": "597190",
+     "name": "Nordic edition",
+     "year": 2022,
+     "lang": "Danish・English・Finnish・Norwegian・Swedish",
+     "thumb": "https://cf.geekdo-images.com/9KOFs4-nfTFXgxLg7fbxcA__small/img/-tFc1bTQDBZ1F7Cab7J8VKYZjjY=/fit-in/200x150/filters:strip_icc()/pic6976016.jpg",
+     "image": "https://cf.geekdo-images.com/9KOFs4-nfTFXgxLg7fbxcA__original/img/GPPserlQmFO2TYl5a2ngEHwsIV8=/0x0/filters:format(jpeg)/pic6976016.jpg",
+     "size": null,
+     "pub": [
+      "Lautapelit.fi"
+     ]
+    },
+    {
+     "id": "568888",
+     "name": "Dutch edition",
+     "year": 2021,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/mn9G_Y2_mv3fuavW2BZZBQ__small/img/URciRedWbRaiYGPi2xIhNc030F8=/fit-in/200x150/filters:strip_icc()/pic6524796.png",
+     "image": "https://cf.geekdo-images.com/mn9G_Y2_mv3fuavW2BZZBQ__original/img/Y9Lam0s67lcJsJPRBhBmTL7Lklg=/0x0/filters:format(png)/pic6524796.png",
+     "size": null,
+     "pub": [
+      "999 Games"
+     ]
+    },
+    {
+     "id": "573676",
+     "name": "Hungarian edition",
+     "year": 2021,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/TUcTJ9d4HZE0rsangdTemA__small/img/UNgyaOR_pAInRVUZUeNXX-wrx0A=/fit-in/200x150/filters:strip_icc()/pic8608921.jpg",
+     "image": "https://cf.geekdo-images.com/TUcTJ9d4HZE0rsangdTemA__original/img/3C8NbPQLqrX09rrrTZVsoxgpGgw=/0x0/filters:format(jpeg)/pic8608921.jpg",
+     "size": null,
+     "pub": [
+      "Reflexshop"
+     ]
+    },
+    {
+     "id": "577895",
+     "name": "Korean edition",
+     "year": 2021,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/XzqZzYsRgX1RWX-552Sl4w__small/img/hTR9Ai59kZhYiS7mmLQ-LN-tGP0=/fit-in/200x150/filters:strip_icc()/pic6372508.jpg",
+     "image": "https://cf.geekdo-images.com/XzqZzYsRgX1RWX-552Sl4w__original/img/YdE1EFzpLTfYIKKQ0SsaOncPIDk=/0x0/filters:format(jpeg)/pic6372508.jpg",
+     "size": [
+      29.7,
+      29.7,
+      4.7
+     ],
+     "pub": [
+      "Korea Boardgames"
+     ]
+    },
+    {
+     "id": "518833",
+     "name": "Polish edition",
+     "year": 2021,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/JTTqhPO2BgDp66wRR0cCEg__small/img/Q8SYjE4sMoJ3E6qVKTIQ0gik-Ro=/fit-in/200x150/filters:strip_icc()/pic6220460.jpg",
+     "image": "https://cf.geekdo-images.com/JTTqhPO2BgDp66wRR0cCEg__original/img/U8LtoU-ukrih2poRy_7TRKFkooI=/0x0/filters:format(jpeg)/pic6220460.jpg",
+     "size": [
+      23.5,
+      23.5,
+      5.2
+     ],
+     "pub": [
+      "Nasza Księgarnia"
+     ]
+    },
+    {
+     "id": "511479",
+     "name": "Italian/Spanish edition",
+     "year": 2020,
+     "lang": "Italian・Spanish",
+     "thumb": "https://cf.geekdo-images.com/ka9j6BDBW6xhWCYfp0E_fw__small/img/ceuA98fG5ZcS0wf9H-gwdlZs1jw=/fit-in/200x150/filters:strip_icc()/pic5521005.jpg",
+     "image": "https://cf.geekdo-images.com/ka9j6BDBW6xhWCYfp0E_fw__original/img/tfiAsqYdp57y1SmukIvOTfXVwU8=/0x0/filters:format(jpeg)/pic5521005.jpg",
+     "size": [
+      29.5,
+      29.5,
+      4.9
+     ],
+     "pub": [
+      "Ravensburger AG"
+     ]
+    },
+    {
+     "id": "394543",
+     "name": "English/German edition",
+     "year": 2018,
+     "lang": "English・German",
+     "thumb": "https://cf.geekdo-images.com/T2xZSfhrh1R6buQUTmzVEA__small/img/K-AhenKT65nrf0yPTKsKaD47TF4=/fit-in/200x150/filters:strip_icc()/pic4308150.jpg",
+     "image": "https://cf.geekdo-images.com/T2xZSfhrh1R6buQUTmzVEA__original/img/cDFFLTBsUWWCYMAxEzB1JX7s8lg=/0x0/filters:format(jpeg)/pic4308150.jpg",
+     "size": [
+      29.5,
+      29.5,
+      4.9
+     ],
+     "pub": [
+      "Ravensburger AG"
+     ]
+    }
+   ],
+   "maker": "Arclight Games",
+   "at": "2026-12-17T04:13:42.495Z"
+  },
   "247030": {
    "v": 5,
    "id": "247030",
@@ -47728,6 +47967,341 @@
    ],
    "maker": "Stonemaier Games",
    "at": "2026-12-06T14:59:06.217Z"
+  },
+  "315767": {
+   "v": 5,
+   "id": "315767",
+   "type": "boardgame",
+   "best": "3〜4",
+   "rec": "1〜10",
+   "minTime": 30,
+   "maxTime": 45,
+   "age": 10,
+   "rating": 7.69,
+   "weight": 1.98,
+   "rank": 466,
+   "mechanics": [
+    "Bingo",
+    "End Game Bonuses",
+    "Grid Coverage",
+    "Line Drawing",
+    "Paper-and-Pencil",
+    "Simultaneous Action Selection",
+    "Solo / Solitaire Game",
+    "Square Grid",
+    "Take That",
+    "Variable Set-up"
+   ],
+   "categories": [
+    "Fantasy",
+    "Territory Building"
+   ],
+   "designers": [
+    "Jordy Adan",
+    "John Brieger"
+   ],
+   "artists": [
+    "Davey Baker",
+    "Lucas Ribeiro"
+   ],
+   "publishers": [
+    "Thunderworks Games",
+    "Arclight Games",
+    "Buró",
+    "Gameland 游戏大陆",
+    "Gen-X Games (GenX)",
+    "Grok Games",
+    "Hobby World",
+    "Intrafin Games",
+    "Ludofy Creative",
+    "Mandoo Games",
+    "Ogry Games",
+    "Outland"
+   ],
+   "families": [
+    "Components: Map (Continental / National scale)",
+    "Components: Polyominoes",
+    "Game: Cartographers",
+    "Mechanism: Flip-and-Write",
+    "Setting: World of Ulos"
+   ],
+   "desc": "The expedition to the Western Lands is the kind of honor that comes once in a lifetime for a royal cartographer. But these are dangerous times. War ravages the land, and you are sure to encounter Dragul forces determined to thwart Queen Gimnax's plans for western expansion.\n\nFortunately, brave heroes have risen to the defense of Nalos. Chart their deeds alongside the queen's edicts and secure your place in history.\n\nCartographers Heroes is the sequel to the critically acclaimed map-drawing game Cartographers. It includes all-new map sheets, scoring cards, explore cards, and ambush cards with unique abilities.\n\nCartographers Heroes can be played on its own or mixed with components from the original game for a greater variety of gameplay possibilities.\n\n-description from publisher",
+   "expansions": [
+    {
+     "id": "356086",
+     "name": "Cartographers Heroes: Champions Mini Expansion"
+    },
+    {
+     "id": "425774",
+     "name": "Cartographers: Ambush 2 Mini Expansion"
+    },
+    {
+     "id": "302884",
+     "name": "Cartographers: Ambush Mini Expansion"
+    },
+    {
+     "id": "394559",
+     "name": "Cartographers: Architects Mini Expansion"
+    },
+    {
+     "id": "319272",
+     "name": "Cartographers: Map Pack 1 – Nebblis: Plane of Flame"
+    },
+    {
+     "id": "319273",
+     "name": "Cartographers: Map Pack 2 – Affril: Plane of Knowledge"
+    },
+    {
+     "id": "319274",
+     "name": "Cartographers: Map Pack 3 – Undercity: Depths of Sabek"
+    },
+    {
+     "id": "353862",
+     "name": "Cartographers: Map Pack 4 – Frozen Expanse: Realm of Frost Giants"
+    },
+    {
+     "id": "353864",
+     "name": "Cartographers: Map Pack 5 – Kethra's Steppe: Redtooth & Goldbelly"
+    },
+    {
+     "id": "353865",
+     "name": "Cartographers: Map Pack 6 – Hornhelm: Wasteland Market"
+    },
+    {
+     "id": "399215",
+     "name": "Cartographers: Map Pack Collection"
+    },
+    {
+     "id": "319080",
+     "name": "Cartographers: New Discoveries"
+    },
+    {
+     "id": "273353",
+     "name": "Cartographers: Skills Mini Expansion"
+    },
+    {
+     "id": "319315",
+     "name": "Cartographers: Skills Mini Expansion 2"
+    },
+    {
+     "id": "366050",
+     "name": "Der Kartograph & Die Kartographin: Ferne Expeditionen"
+    }
+   ],
+   "bases": [],
+   "en": "Cartographers Heroes",
+   "ja": "カートグラファー 勇者たちの門出",
+   "minp": 1,
+   "maxp": 100,
+   "time": 45,
+   "year": 2021,
+   "thumb": "https://cf.geekdo-images.com/HIFpoE6wwuriOREJmqizPw__small/img/s-5zTf3OxkhmkZMfNCeLexMW-pU=/fit-in/200x150/filters:strip_icc()/pic5567490.png",
+   "image": "https://cf.geekdo-images.com/HIFpoE6wwuriOREJmqizPw__original/img/14Jiq17EwZ0bKZhyXD3LjcXbTCs=/0x0/filters:format(png)/pic5567490.png",
+   "box": [
+    20.3,
+    14.6,
+    4
+   ],
+   "versions": [
+    {
+     "id": "669145",
+     "name": "Japanese edition",
+     "year": 2022,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/C28_yruqbpo5eIzjvnSzbQ__small/img/Cr5KlnJl1PyrS4DWS2brhNclFd0=/fit-in/200x150/filters:strip_icc()/pic7590050.png",
+     "image": "https://cf.geekdo-images.com/C28_yruqbpo5eIzjvnSzbQ__original/img/103pSaq2CvTQ7G6D8BvMCrBn4Vw=/0x0/filters:format(png)/pic7590050.png",
+     "size": null,
+     "pub": [
+      "Arclight Games",
+      "Thunderworks Games"
+     ]
+    },
+    {
+     "id": "641849",
+     "name": "Buró Spanish edition",
+     "year": 2022,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/iPYiomhPE4VAjjQQIdolPg__small/img/gibTd1slxq2kFag6NHMBz9ntQWM=/fit-in/200x150/filters:strip_icc()/pic7449890.png",
+     "image": "https://cf.geekdo-images.com/iPYiomhPE4VAjjQQIdolPg__original/img/jRyhQvPkkkCtJqJrUKDSZnl3P1w=/0x0/filters:format(png)/pic7449890.png",
+     "size": null,
+     "pub": [
+      "Buró",
+      "Thunderworks Games"
+     ]
+    },
+    {
+     "id": "602992",
+     "name": "Czech edition",
+     "year": 2022,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/yEEu2BAP_wJve1dBw36N9g__small/img/uHwJtOQfPnqWMubeHK1zAmupYx8=/fit-in/200x150/filters:strip_icc()/pic6730867.jpg",
+     "image": "https://cf.geekdo-images.com/yEEu2BAP_wJve1dBw36N9g__original/img/1GdTaS8UVOShNxEAVv18DYZpODs=/0x0/filters:format(jpeg)/pic6730867.jpg",
+     "size": [
+      20.3,
+      14.7,
+      4
+     ],
+     "pub": [
+      "Rexhry",
+      "Thunderworks Games"
+     ]
+    },
+    {
+     "id": "530299",
+     "name": "Polish edition",
+     "year": 2022,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/MlZ12-boBmNiB88gr6vNSQ__small/img/D07izGSuEdqDD78xrIDvM0_UPOw=/fit-in/200x150/filters:strip_icc()/pic6439168.jpg",
+     "image": "https://cf.geekdo-images.com/MlZ12-boBmNiB88gr6vNSQ__original/img/rtQNASedtXAQ8uLAzKPloPydBR8=/0x0/filters:format(jpeg)/pic6439168.jpg",
+     "size": null,
+     "pub": [
+      "Ogry Games",
+      "Thunderworks Games"
+     ]
+    },
+    {
+     "id": "605635",
+     "name": "Portuguese edition",
+     "year": 2022,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/7uK-YKHy1STS5oulRevRGw__small/img/I_N_DHCyvTkt16d23ofra04bhWE=/fit-in/200x150/filters:strip_icc()/pic6782203.png",
+     "image": "https://cf.geekdo-images.com/7uK-YKHy1STS5oulRevRGw__original/img/blfZsWeP5fmoDkaVAaHQQRI7-eM=/0x0/filters:format(png)/pic6782203.png",
+     "size": [
+      24.4,
+      14.5,
+      4
+     ],
+     "pub": [
+      "Grok Games",
+      "Ludofy Creative"
+     ]
+    },
+    {
+     "id": "584132",
+     "name": "Dutch edition",
+     "year": 2021,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/4H2fmlYiSYhZxyPOMQtDkw__small/img/DYISnaXjWe3yDLeP9ByjGX5qgEY=/fit-in/200x150/filters:strip_icc()/pic8041801.jpg",
+     "image": "https://cf.geekdo-images.com/4H2fmlYiSYhZxyPOMQtDkw__original/img/49pOBGTKQEJ4W3ju6e1otDG7pw8=/0x0/filters:format(jpeg)/pic8041801.jpg",
+     "size": null,
+     "pub": [
+      "Intrafin Games",
+      "Thunderworks Games"
+     ]
+    },
+    {
+     "id": "519932",
+     "name": "English edition",
+     "year": 2021,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/HIFpoE6wwuriOREJmqizPw__small/img/s-5zTf3OxkhmkZMfNCeLexMW-pU=/fit-in/200x150/filters:strip_icc()/pic5567490.png",
+     "image": "https://cf.geekdo-images.com/HIFpoE6wwuriOREJmqizPw__original/img/14Jiq17EwZ0bKZhyXD3LjcXbTCs=/0x0/filters:format(png)/pic5567490.png",
+     "size": [
+      20.3,
+      14.6,
+      4
+     ],
+     "pub": [
+      "Thunderworks Games"
+     ]
+    },
+    {
+     "id": "595157",
+     "name": "French edition",
+     "year": 2021,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/sIep6JKd32Y2ec-gp4ZOCw__small/img/4UkIOqIk9LLcOyXA6q8MCmpyANc=/fit-in/200x150/filters:strip_icc()/pic6618328.jpg",
+     "image": "https://cf.geekdo-images.com/sIep6JKd32Y2ec-gp4ZOCw__original/img/houCSEXluPbR3NtzfKnTAEphWlw=/0x0/filters:format(jpeg)/pic6618328.jpg",
+     "size": [
+      20.3,
+      14.6,
+      4
+     ],
+     "pub": [
+      "Intrafin Games"
+     ]
+    },
+    {
+     "id": "574877",
+     "name": "Gen-X Spanish edition",
+     "year": 2021,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/-FDEJgGAQh9xkgqK5rcqQA__small/img/zHZQJ6VotLcgMlENo4reInj3s14=/fit-in/200x150/filters:strip_icc()/pic6330482.jpg",
+     "image": "https://cf.geekdo-images.com/-FDEJgGAQh9xkgqK5rcqQA__original/img/f5yQ_UZsVdhpJU-CwJokTnT76tk=/0x0/filters:format(jpeg)/pic6330482.jpg",
+     "size": [
+      20.3,
+      14.6,
+      4
+     ],
+     "pub": [
+      "Gen-X Games (GenX)",
+      "Thunderworks Games"
+     ]
+    },
+    {
+     "id": "536091",
+     "name": "German edition",
+     "year": 2021,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/kFIwyFHlcmza2LeBRnwGUQ__small/img/hLws5PC6dX0RPIXIfmZ43mD_fNA=/fit-in/200x150/filters:strip_icc()/pic6240098.jpg",
+     "image": "https://cf.geekdo-images.com/kFIwyFHlcmza2LeBRnwGUQ__original/img/RLh-sTmU-kxvvkzFGtf4wB8Ghj4=/0x0/filters:format(jpeg)/pic6240098.jpg",
+     "size": [
+      20.2,
+      14.4,
+      4
+     ],
+     "pub": [
+      "Pegasus Spiele"
+     ]
+    },
+    {
+     "id": "564598",
+     "name": "Hungarian edition",
+     "year": 2021,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/ULCvEte91XmilWJ0FKE_iA__small/img/7DZ305eGPr2lETBvzXjsynzUl30=/fit-in/200x150/filters:strip_icc()/pic6181482.png",
+     "image": "https://cf.geekdo-images.com/ULCvEte91XmilWJ0FKE_iA__original/img/i_6692K5J_RaHbUj-RBnFfEkjyc=/0x0/filters:format(png)/pic6181482.png",
+     "size": [
+      20,
+      14.5,
+      4
+     ],
+     "pub": [
+      "Reflexshop"
+     ]
+    },
+    {
+     "id": "529697",
+     "name": "Korean edition",
+     "year": 2021,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/f34HDgKhpsWp1OsI7v9G4A__small/img/hwgGCWGcuISHf47iK56dJ3w0iOI=/fit-in/200x150/filters:strip_icc()/pic9699509.jpg",
+     "image": "https://cf.geekdo-images.com/f34HDgKhpsWp1OsI7v9G4A__original/img/XIWBzsjf_krSTzdRNebP7HDGINM=/0x0/filters:format(jpeg)/pic9699509.jpg",
+     "size": null,
+     "pub": [
+      "Mandoo Games",
+      "Thunderworks Games"
+     ]
+    },
+    {
+     "id": "576105",
+     "name": "Russian edition",
+     "year": 2021,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/MLQgEx6D1aS3e8Vgj1E3mw__small/img/N5R2_mMqgeri2PO2bTV8SeCIxjU=/fit-in/200x150/filters:strip_icc()/pic6348366.jpg",
+     "image": "https://cf.geekdo-images.com/MLQgEx6D1aS3e8Vgj1E3mw__original/img/1DqSnDV0fDa806btLbxRyRKIj_Q=/0x0/filters:format(jpeg)/pic6348366.jpg",
+     "size": [
+      23.5,
+      15.7,
+      4.7
+     ],
+     "pub": [
+      "Hobby World"
+     ]
+    }
+   ],
+   "maker": "Arclight Games",
+   "at": "2026-12-17T04:13:45.172Z"
   },
   "317985": {
    "v": 5,
@@ -79631,7 +80205,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-12-17T03:59:51.020Z",
+ "updatedAt": "2026-12-17T04:13:53.900Z",
  "exps": {
   "453": {
    "id": "453",
@@ -87675,6 +88249,17 @@
    "time": 30,
    "at": "2026-11-30T05:13:22.493Z"
   },
+  "356086": {
+   "id": "356086",
+   "en": "Cartographers Heroes: Champions Mini Expansion",
+   "thumb": "https://cf.geekdo-images.com/m8tItyxc28gHSXT9viVSJg__small/img/GsmwI8jIhmGBBGhjDBvTYsGxn28=/fit-in/200x150/filters:strip_icc()/pic6873153.png",
+   "image": "https://cf.geekdo-images.com/m8tItyxc28gHSXT9viVSJg__original/img/UVMj71I0KNR4K65reIqFa9ny7R4=/0x0/filters:format(png)/pic6873153.png",
+   "year": 2022,
+   "minp": 1,
+   "maxp": null,
+   "time": 45,
+   "at": "2026-12-17T04:13:47.784Z"
+  },
   "356205": {
    "id": "356205",
    "en": "Dominion: Seaside – Update Pack",
@@ -94738,6 +95323,53 @@
    "at": "2026-11-27T13:11:29.072Z",
    "sets": []
   },
+  "246431": {
+   "at": "2026-12-17T04:13:50.445Z",
+   "sets": [
+    {
+     "name": "Ravensburger 'The Quest for El Dorado' English 1st (2017) and 2nd (2018) eds",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 44,
+       "h": 68,
+       "n": 60,
+       "note": "Including two sets of 19 cards, one each in English and German. If you only want to sleeve one language, you'll need 41 sleeves."
+      }
+     ]
+    },
+    {
+     "name": "999 Games Dutch edition (2021)",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 57,
+       "h": 89,
+       "n": 60,
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Lautapelit.fi Danish/English/Finnish/Norwegian/Swedish edition (2022)",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 56,
+       "h": 87,
+       "n": 60,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
   "247030": {
    "at": "2026-12-01T06:35:47.316Z",
    "sets": [
@@ -95564,6 +96196,25 @@
        "w": 115,
        "h": 180,
        "n": 10,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "315767": {
+   "at": "2026-12-17T04:13:52.004Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 63,
+       "h": 89,
+       "n": 43,
        "note": ""
       }
      ]
