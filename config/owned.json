@@ -4,7 +4,10 @@
   {
    "name": "マジックメイズ・タワー",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/396749"
+   "bgg": "https://boardgamegeek.com/boardgame/396749",
+   "flags": [
+    "unplayed"
+   ]
   },
   {
    "name": "キャプテンフリップ",
@@ -110,13 +113,20 @@
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/394094",
    "flags": [
-    "unplayed"
+    "unplayed",
+    "play"
    ]
   },
   {
    "name": "マーキュリアル：アルケミア",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/389094"
+   "bgg": "https://boardgamegeek.com/boardgame/389094",
+   "flags": [
+    "unopened",
+    "untranslated",
+    "unplayed",
+    "play"
+   ]
   },
   {
    "name": "キープ・ザ・ヒーローズ・アウト",
@@ -287,7 +297,11 @@
   {
    "name": "HIT! エクストリーム",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/435979"
+   "bgg": "https://boardgamegeek.com/boardgame/435979",
+   "flags": [
+    "untranslated",
+    "unplayed"
+   ]
   },
   {
    "name": "クランプス ホリデーハボック",
@@ -317,7 +331,10 @@
   {
    "name": "ジングルベルロール",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/443697"
+   "bgg": "https://boardgamegeek.com/boardgame/443697",
+   "flags": [
+    "unplayed"
+   ]
   },
   {
    "name": "ペーパーテイルズ",
@@ -385,7 +402,7 @@
    ],
    "maker": "KOSMOS",
    "includes": "コスモス版",
-   "img": "https://cf.geekdo-images.com/Phu5Sav0gDIwMl7P4iWpJg__original/img/tUW--grga6M6piH4Fj8TuyYIxoE=/0x0/filters:format(jpeg)/pic7679262.jpg",
+   "img": "https://cf.geekdo-images.com/nckay6SDuI6iKSAisBgf7w__original/img/fLqMEZlgiV9JtM0foypf0TMmsfk=/0x0/filters:format(jpeg)/pic1210877.jpg",
    "box": "S"
   },
   {
@@ -619,7 +636,10 @@
    "name": "アクアガーデン",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/322421",
-   "box": "L"
+   "box": "L",
+   "flags": [
+    "unplayed"
+   ]
   },
   {
    "name": "アクアガーデン 拡張：ニューファシリティ",
@@ -658,7 +678,8 @@
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/447999",
    "flags": [
-    "unopened"
+    "unopened",
+    "unplayed"
    ]
   },
   {
@@ -730,7 +751,10 @@
   {
    "name": "エスケーププラン",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/142379"
+   "bgg": "https://boardgamegeek.com/boardgame/142379",
+   "flags": [
+    "unplayed"
+   ]
   },
   {
    "name": "ウェザーマシン",
@@ -978,7 +1002,8 @@
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/207330",
    "flags": [
-    "unplayed"
+    "unplayed",
+    "play"
    ]
   },
   {
@@ -992,7 +1017,8 @@
    ],
    "maker": "Playte",
    "flags": [
-    "unplayed"
+    "unplayed",
+    "play"
    ]
   },
   {
@@ -1744,7 +1770,8 @@
    "name": "宝石の煌き",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/148228",
-   "img": "https://cf.geekdo-images.com/rwOMxx4q5yuElIvo-1-OFw__original/img/Y2tUGY2nPTGd_epJYKQXPkQD8AM=/0x0/filters:format(jpeg)/pic1904079.jpg"
+   "img": "https://cf.geekdo-images.com/rwOMxx4q5yuElIvo-1-OFw__original/img/Y2tUGY2nPTGd_epJYKQXPkQD8AM=/0x0/filters:format(jpeg)/pic1904079.jpg",
+   "box": "M"
   },
   {
    "name": "フィッシェン",
@@ -1887,7 +1914,8 @@
    "bgg": "https://boardgamegeek.com/boardgame/425024",
    "flags": [
     "unplayed",
-    "hiyoko"
+    "hiyoko",
+    "play"
    ],
    "maker": "SUNNY BIRD",
    "includes": ""
@@ -2218,7 +2246,10 @@
    "nameEn": "DECKO",
    "from": "チャット 11/30",
    "bgg": "https://boardgamegeek.com/boardgame/449146",
-   "box": "M"
+   "box": "M",
+   "flags": [
+    "play"
+   ]
   },
   {
    "name": "テラフォーミングマーズ 拡張：ヘラス＆エリシウム",
@@ -2328,7 +2359,8 @@
    "flags": [
     "unopened",
     "untranslated",
-    "unplayed"
+    "unplayed",
+    "play"
    ],
    "from": "クラファン 12/6（12/9 到着）",
    "eta": "Kickstarter・2026〜27年"
@@ -2640,7 +2672,11 @@
    "name": "Sail: Seafarers Expansion",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/393101",
    "parent": "セイル",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "flags": [
+    "unopened",
+    "untranslated"
+   ]
   },
   {
    "name": "Keep the Heroes Out!: The Great Dreamer Expansion",
@@ -3316,7 +3352,8 @@
    "includes": "韓国語版",
    "from": "チャット 12/17",
    "img": "https://cf.geekdo-images.com/dJBUEHeh00B5HY0QzKifYw__original/img/U6VSmhOJwSWHTeoFxQ6P_BctEJo=/0x0/filters:format(jpeg)/pic5468682.jpg",
-   "maker": "Popcorn Games"
+   "maker": "Popcorn Games",
+   "box": "S"
   },
   {
    "name": "エルドラドを探して 拡張：ヒーローズ＆ヘクセス",
