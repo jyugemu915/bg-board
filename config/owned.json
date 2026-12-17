@@ -3427,7 +3427,9 @@
    "img": "https://image-bodoge.cdn-hoobby.net/small_light(dw=500,dh=500,da=l,ds=s)/picture_bf1aabf6-13e4-422e-9dde-1b04b9ecd69d.jpeg",
    "maker": "Zoch",
    "includes": "Geistesblitz Happy Birthday（2025・BGG未登録）",
-   "from": "チャット 12/17"
+   "from": "チャット 12/17",
+   "parent": "おばけキャッチ",
+   "related": true
   }
  ],
  "remove": [
