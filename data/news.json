@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T05:22:09.985Z",
+ "updatedAt": "2026-12-17T05:30:12.967Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -60,6 +60,21 @@
   }
  ],
  "items": [
+  {
+   "title": "化石を発掘して博物館に展示『フォッシリウム』日本語版、12月17日発売",
+   "url": "https://tgiw.info/2026/12/fossiliumj.html",
+   "date": "2026-12-17T05:27:28.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": {
+    "date": "2026-12-17",
+    "label": "12月17日",
+    "exact": true,
+    "kind": "発売"
+   }
+  },
   {
    "title": "2人用協力ミステリー『卓上探偵団DUO 密室のサナトリウム』1月16日発売",
    "url": "https://tgiw.info/2026/12/sealed-sanatorium.html",
@@ -614,16 +629,6 @@
    "kind": "news",
    "label": "ショップ",
    "vendor": "The Dice Tower"
-  },
-  {
-   "title": "ゲームデザイナーのW.クラマーにドイツ連邦共和国功労勲章",
-   "url": "https://tgiw.info/2026/12/verdienstkreuz-kramer.html",
-   "date": "2026-12-10T02:39:36.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
-   "label": "記事",
-   "release": null
   },
   {
    "title": "同じ数字が4枚そろったらタップ！『タップ4』",
@@ -2936,6 +2941,22 @@
      "source": "ブルーフィンチゲームズ",
      "url": "https://bluefinch.base.shop/items/159404556",
      "title": "[１人用]リベンジ・オブ・ザ・セブンドワーフス【LUDONOVA】※和訳なし"
+    }
+   ]
+  },
+  {
+   "key": "a:フォッシリウム:2026-12-17",
+   "game": "フォッシリウム",
+   "date": "2026-12-17",
+   "label": "12月17日",
+   "exact": true,
+   "type": "発売",
+   "image": "",
+   "links": [
+    {
+     "source": "Table Games in the World",
+     "url": "https://tgiw.info/2026/12/fossiliumj.html",
+     "title": "化石を発掘して博物館に展示『フォッシリウム』日本語版、12月17日発売"
     }
    ]
   },
@@ -10983,9 +11004,6 @@
   "https://boardgamegeekstore.com/blogs/news/march-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.png?v=1683935162",
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
-  "https://tgiw.info/2026/12/verdienstkreuz-kramer.html": {
-   "failedAt": "2026-12-16T09:31:45.497Z"
-  },
   "https://tgiw.info/2026/12/indie-games-night-market.html": {
    "failedAt": "2026-12-16T09:31:45.497Z"
   },
@@ -11012,6 +11030,9 @@
   },
   "https://tgiw.info/2026/12/sealed-sanatorium.html": {
    "failedAt": "2026-12-17T05:22:09.985Z"
+  },
+  "https://tgiw.info/2026/12/fossiliumj.html": {
+   "failedAt": "2026-12-17T05:30:12.967Z"
   }
  }
 }
