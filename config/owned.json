@@ -3430,6 +3430,11 @@
    "from": "チャット 12/17",
    "parent": "おばけキャッチ",
    "related": true
+  },
+  {
+   "name": "Tanbo",
+   "bgg": "https://boardgamegeek.com/boardgame/436638",
+   "from": "チャット 12/17"
   }
  ],
  "remove": [
