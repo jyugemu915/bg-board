@@ -1984,7 +1984,8 @@
    "from": "ひよこの杜 11/30",
    "bgg": "https://boardgamegeek.com/boardgame/430533",
    "flags": [
-    "hiyoko"
+    "hiyoko",
+    "play"
    ],
    "parent": "フロマージュ"
   },
@@ -3412,7 +3413,11 @@
    "bgg": "https://boardgamegeek.com/boardgame/298229",
    "from": "チャット 12/17（元の版とは別に所持）",
    "parent": "スチームパンクラリー",
-   "related": true
+   "related": true,
+   "flags": [
+    "unplayed",
+    "play"
+   ]
   }
  ],
  "remove": [

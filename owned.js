@@ -498,7 +498,11 @@ function drawOwned() {
   root.querySelector(".ohead h1").textContent = PLAY ? "プレイしたい" : "所持ゲーム";
   root.classList.toggle("playmode", PLAY);
   let rows = PLAY
-    ? [...playList.map((g) => ({ g, kids: [] })), ...bases.filter((g) => hasP(g) || (kids.get(g) || []).some(hasP)).map((g) => ({ g, kids: (kids.get(g) || []).filter(hasP) }))]
+    // 関連作品（related）・独立拡張は単体で、拡張は本体と一緒に出す（12/17）
+    ? [...playList.map((g) => ({ g, kids: [] })), ...bases.flatMap((g) => {
+        const ks = kids.get(g) || [], solo = (k) => k.related || isStandalone(k), exps = ks.filter((k) => hasP(k) && !solo(k)), rel = ks.filter((k) => hasP(k) && solo(k));
+        return [...(hasP(g) || exps.length ? [{ g, kids: exps }] : []), ...rel.map((k) => ({ g: k, kids: [] }))];
+      })]
     : bases.map((g) => ({ g, kids: kids.get(g) || [] }));
   if (PLAY) $("oCount").textContent = `${rows.length}件${playList.length ? `（持っていない ${playList.length}）` : ""}`;
   rows = rows.filter((r) => passFilters(r.g));
