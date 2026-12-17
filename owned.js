@@ -267,8 +267,8 @@ function renderOwnedPage() {
 function buildOwnedPage(root) {
   root.innerHTML = `
     <div class="ohead"><h1>所持ゲーム</h1><span id="oCount" class="muted"></span><button type="button" data-a="sync" class="pill syncbtn osync" title="画面で追加・変更・削除した内容を、Claude に反映を頼む文章にしてコピー（箱絵の高画質化・BGGの詳細取得・機種変更でも消えないように）">Claudeに申し送り</button></div>
-    <div class="obar otools"><button id="oAddBtn" class="chip tbtn" title="ゲームを追加">＋ 追加</button><button id="oFindBtn" class="chip tbtn findbtn" title="名前・人数・時間・重さ・状態・評価・カテゴリー・メカニクスで絞り込む">🔍 詳細検索</button><button id="oColBtn" class="chip tbtn" title="いま表示しているゲームの箱絵を並べた画像を作る（保存・共有）">🖼 コラージュ</button>
-      <select id="oSort" title="並べ替え">${SORTS.map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select><button id="oSetBtn" class="chip tbtn setbtn" title="表示の設定（並べ方・名前の表記・箱の下の人数・時間）" aria-label="表示の設定">⚙</button></div>
+    <div class="obar otools"><button id="oAddBtn" class="chip tbtn" title="ゲームを追加">＋追加</button><button id="oFindBtn" class="chip tbtn findbtn" title="名前・人数・時間・重さ・状態・評価・カテゴリー・メカニクスで絞り込む"><span class="ic">🔍 </span>詳細検索</button><button id="oColBtn" class="chip tbtn" title="いま表示しているゲームの箱絵を並べた画像を作る（保存・共有）"><span class="ic">🖼 </span>コラージュ</button>
+      <select id="oSort" title="並べ替え">${SORTS.map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select><button id="oIconBtn" class="chip tbtn iconbtn" title="箱絵の上の状態アイコン（未開封・未プレイなど）と★を表示／隠す" aria-label="状態アイコンと★の表示">${ICO('<g><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></g>')}<span class="slash"></span></button><button id="oSetBtn" class="chip tbtn setbtn" title="表示の設定（並べ方・名前の表記・箱の下の人数・時間）" aria-label="表示の設定">⚙</button></div>
     <div class="ohits"><span id="oHits" class="muted"></span><button id="oClear" class="chip ghost" hidden>条件をクリア</button></div>
     <div id="oAdd"></div>
     <div id="oList"></div>
@@ -276,7 +276,6 @@ function buildOwnedPage(root) {
       <div class="fhead"><h2>表示の設定</h2><button class="sx" data-a="setx" aria-label="閉じる">✕</button></div>
       <div class="ofilters">
       <div class="frow"><span class="flbl">並べ方</span><div class="seg" id="oView"><button data-v="mosaic" title="すきまなく敷き詰める">▩ モザイク</button><button data-v="pack" title="列ごとに詰めて表示">▦ 詰める</button><button data-v="align" title="箱の大きさごと・同じメーカーを近くに、実際の大きさの比で並べる（形がそろっているか確かめる）">整列</button><button data-v="shelf">棚</button><button data-v="list">☰ リスト</button></div></div>
-      <div class="frow"><span class="flbl">状態アイコン</span><div class="seg" id="oIcons"><button data-v="on" title="箱絵の上に未開封・未プレイなどのアイコンを出す">表示</button><button data-v="off" title="箱絵の上のアイコンを隠す（詳細・絞り込みでは見られます）">隠す</button></div></div>
       <p class="muted setnote">表記・箱の下は、棚・詰める・リストで使います（モザイク・整列は箱絵だけ）</p>
       <div class="frow"><span class="flbl">表記</span><div class="seg" id="oNm">${[["both", "両方"], ["ja", "日本語"], ["en", "English"]].map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
       <div class="frow"><span class="flbl">箱の下</span><div class="seg" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></div>
@@ -300,7 +299,7 @@ function buildOwnedPage(root) {
     <div class="foot"><button type="button" data-a="req" title="BGGの詳細が取れていないゲームを、チャットで登録を頼むための文章にしてコピー">未登録をコピー</button><button type="button" data-a="exp">書き出し</button><label>読み込み<input type="file" accept=".json" hidden></label></div>
 `;
   const $ = (id) => root.querySelector("#" + id);
-  const segs = [["oPl", "players", (v) => +v], ["oTime", "time"], ["oWt", "weight"], ["oFlag", "flag"], ["oRate", "rate"], ["oView", "view"], ["oNm", null], ["oMeta", "meta"], ["oIcons", "icons"]];
+  const segs = [["oPl", "players", (v) => +v], ["oTime", "time"], ["oWt", "weight"], ["oFlag", "flag"], ["oRate", "rate"], ["oView", "view"], ["oNm", null], ["oMeta", "meta"]];
   for (const [id, key, conv] of segs) $(id).onclick = (e) => {
     const btn = e.target.closest("button[data-v]");
     if (!btn) return;
@@ -316,6 +315,7 @@ function buildOwnedPage(root) {
   $("oClear").onclick = $("oClear2").onclick = () => { Object.assign(OS, { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", rate: "", n: Infinity }); drawOwned(); };
   $("oFindBtn").onclick = () => { OS.find = true; drawOwned(); };
   $("oSetBtn").onclick = () => { OS.set = true; drawOwned(); };
+  $("oIconBtn").onclick = () => { OS.icons = OS.icons === "off" ? "on" : "off"; saveView(); drawOwned(); };
   root.querySelectorAll("[data-a=setx]").forEach((b) => b.onclick = () => { OS.set = false; drawOwned(); });
   $("oColBtn").onclick = () => openCollage();
   root.querySelectorAll("[data-a=findx]").forEach((b) => b.onclick = () => { OS.find = false; drawOwned(); });
@@ -481,7 +481,8 @@ function drawOwned() {
   // 操作部品の状態
   if ($("oQ").value !== OS.q) $("oQ").value = OS.q;
   const on = (id, v) => $(id).querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.v === String(v)));
-  on("oPl", OS.players); on("oTime", OS.time); on("oWt", OS.weight); on("oFlag", OS.flag); on("oRate", OS.rate); on("oView", OS.view); on("oNm", nameMode); on("oMeta", OS.meta); on("oIcons", OS.icons);
+  on("oPl", OS.players); on("oTime", OS.time); on("oWt", OS.weight); on("oFlag", OS.flag); on("oRate", OS.rate); on("oView", OS.view); on("oNm", nameMode); on("oMeta", OS.meta);
+  $("oIconBtn").classList.toggle("off", OS.icons === "off"); $("oIconBtn").setAttribute("aria-pressed", OS.icons !== "off");
   $("oSet").hidden = !OS.set;
   $("oBest").checked = OS.best; $("oBest").disabled = !OS.players; $("oSort").value = OS.sort;
   // カテゴリー・メカニクスの候補（多い順）
@@ -511,7 +512,7 @@ function drawOwned() {
   document.body.classList.toggle("noscroll", !!OS.find || !!OS.set || !!OS.sheet || !!OS.col);
   $("oFindGo").textContent = active ? `${rows.length}件を表示` : "閉じる";
   $("oClear2").hidden = !active;
-  $("oFindBtn").textContent = active ? `🔍 詳細検索（${active}）` : "🔍 詳細検索";
+  $("oFindBtn").innerHTML = `<span class="ic">🔍 </span>詳細検索${active ? `（${active}）` : ""}`;
   $("oFindBtn").classList.toggle("on", !!active);
   $("oHits").textContent = active ? `${rows.length} 件：${conds.join("・")}${OS.flag === "sell" ? ((t, n) => n ? `・目安の合計 約${t.toLocaleString()}円（買取 ${rows.reduce((a, { g }) => a + (typeof g.sale?.buy === "number" ? g.sale.buy : 0), 0).toLocaleString()}円）` : "")(rows.reduce((a, { g }) => a + (typeof g.sale?.est === "number" ? g.sale.est : 0), 0), rows.filter(({ g }) => g.sale).length) : ""}` : "";
   $("oClear").hidden = !active;
