@@ -18,7 +18,8 @@
         "Navoria",
         "ナヴォリア"
       ],
-      "from": "クラファン開始前（12/6）"
+      "from": "クラファン開始前（12/6）",
+      "prio": 5
     },
     {
       "q": "My Very First Games – Animal Upon Animal Junior",
@@ -28,7 +29,8 @@
         "Animal upon Animal",
         "ワニに乗る"
       ],
-      "from": "チャットで追加（12/7）"
+      "from": "チャットで追加（12/7）",
+      "prio": 4
     },
     {
       "q": "はじめてのゲーム・フィッシング",
@@ -38,7 +40,8 @@
         "Here Fishy Fishy",
         "Fische angeln"
       ],
-      "from": "チャットで追加（12/7）"
+      "from": "チャットで追加（12/7）",
+      "prio": 4
     },
     {
       "q": "アズールキッズ",
@@ -47,7 +50,8 @@
       "words": [
         "Azul Kids"
       ],
-      "from": "チャットで追加（12/7）"
+      "from": "チャットで追加（12/7）",
+      "prio": 4
     },
     {
       "q": "Capy Cabana",
@@ -56,7 +60,8 @@
       "words": [
         "カピカバナ"
       ],
-      "from": "Xの写真から追加（12/13）"
+      "from": "Xの写真から追加（12/13）",
+      "prio": 1
     },
     {
       "q": "Pock（IELLO 屋外ダイスゲーム）",
@@ -64,7 +69,8 @@
       "words": [
         "ポック"
       ],
-      "from": "Xの写真から追加（12/13）"
+      "from": "Xの写真から追加（12/13）",
+      "prio": 1
     },
     {
       "q": "ピニャコラダイス バーマンズエディション",
@@ -75,7 +81,8 @@
         "Pina Coladice",
         "ピニャコラダイス"
       ],
-      "from": "Xの写真から追加（12/13）"
+      "from": "Xの写真から追加（12/13）",
+      "prio": 1
     },
     {
       "q": "コーヒーラッシュ：ウィンター",
@@ -85,7 +92,8 @@
         "Coffee Rush Winter",
         "コーヒーラッシュ ウィンター"
       ],
-      "from": "発売カレンダーから（12/14）"
+      "from": "発売カレンダーから（12/14）",
+      "prio": 3
     },
     {
       "q": "Terraforming Mars: 2vs2",
@@ -97,7 +105,8 @@
         "Terraforming Mars 2vs2",
         "テラフォーミングマーズ 2vs2"
       ],
-      "from": "拡張の新着から（12/14）"
+      "from": "拡張の新着から（12/14）",
+      "prio": 2
     },
     {
       "q": "Can't Stop: 5-6 Player Expansion",
@@ -108,7 +117,8 @@
       "words": [
         "キャントストップ 拡張"
       ],
-      "from": "拡張の新着から（12/14）"
+      "from": "拡張の新着から（12/14）",
+      "prio": 1
     },
     {
       "q": "Origin Story: Heroes & Villains",
@@ -119,7 +129,8 @@
       "words": [
         "オリジンストーリー 拡張"
       ],
-      "from": "拡張の新着から（12/14）"
+      "from": "拡張の新着から（12/14）",
+      "prio": 2
     },
     {
       "q": "Lost Ruins of Arnak: Surprise Shipment",
@@ -130,7 +141,8 @@
       "words": [
         "Surprise Shipment"
       ],
-      "from": "拡張の新着から（12/14）"
+      "from": "拡張の新着から（12/14）",
+      "prio": 5
     },
     {
       "q": "Dominion: Arcana",
@@ -142,7 +154,8 @@
         "ドミニオン アルカナ",
         "ドミニオン：アルカナ"
       ],
-      "from": "拡張の新着から（12/14）"
+      "from": "拡張の新着から（12/14）",
+      "prio": 5
     },
     {
       "q": "Rats of Wistar: Mechanical Otter Promo Card",
@@ -152,7 +165,8 @@
       "words": [
         "Mechanical Otter"
       ],
-      "from": "拡張の新着から（12/14）"
+      "from": "拡張の新着から（12/14）",
+      "prio": 4
     },
     {
       "q": "Rats of Wistar: Clans & Portals",
@@ -164,7 +178,8 @@
         "Clans & Portals",
         "ラッツ・オブ・ウィスター 拡張"
       ],
-      "from": "拡張の新着から（12/14）"
+      "from": "拡張の新着から（12/14）",
+      "prio": 4
     },
     {
       "q": "Faraway: Beyond the Veil",
@@ -175,7 +190,8 @@
       "words": [
         "ファラウェイ 拡張"
       ],
-      "from": "拡張の新着から（12/14）"
+      "from": "拡張の新着から（12/14）",
+      "prio": 5
     },
     {
       "q": "Got Five: Ghost!",
@@ -187,7 +203,8 @@
         "Got Five Ghost",
         "ゴットファイブ ゴースト"
       ],
-      "from": "拡張の新着から（12/14）"
+      "from": "拡張の新着から（12/14）",
+      "prio": 5
     }
   ]
 }

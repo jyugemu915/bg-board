@@ -1591,7 +1591,8 @@
    "name": "テラフォーミングマーズ",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/167791",
-   "img": "https://cf.geekdo-images.com/o70_PGXYqmaieODnS-I9xQ__original/img/aAoVnG2gMw8A3oRrUJt5TU_UjpQ=/0x0/filters:format(jpeg)/pic5470390.jpg"
+   "img": "https://cf.geekdo-images.com/o70_PGXYqmaieODnS-I9xQ__original/img/aAoVnG2gMw8A3oRrUJt5TU_UjpQ=/0x0/filters:format(jpeg)/pic5470390.jpg",
+   "rate": 7
   },
   {
    "name": "おばけキャッチ",
@@ -1732,7 +1733,8 @@
    "bgg": "https://boardgamegeek.com/boardgame/191071",
    "includes": "ダイスゲーム",
    "img": "https://cf.geekdo-images.com/jiBSBR9OtiadYYzx2tijHQ__original/img/DGbftbi897Vn5t94DtfX-YHl6II=/0x0/filters:format(jpeg)/pic2824776.jpg",
-   "fav": true
+   "fav": true,
+   "rate": 8
   },
   {
    "name": "宝石の煌き",
@@ -1825,7 +1827,8 @@
   {
    "name": "テストプレイなんてしてないよ",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/31016"
+   "bgg": "https://boardgamegeek.com/boardgame/31016",
+   "img": "https://cf.geekdo-images.com/gubbSc4UUK2jE43du0m6aA__original/img/fXWsDHqd_khrGZXTLrd4H2hyVRA=/0x0/filters:format(jpeg)/pic6385851.jpg"
   },
   {
    "name": "デック構築なんてしてないよ",
@@ -2259,7 +2262,8 @@
    "from": "チャット 12/1",
    "bgg": "https://boardgamegeek.com/boardgame/385761",
    "includes": "限定 青の箱",
-   "img": "https://cf.geekdo-images.com/Z-JYHpkqCmTqhUILwXy4SQ__original/img/TM7ycBCOuMpJLFSTlyUVarUezGw=/0x0/filters:format(png)/pic7570099.png"
+   "img": "https://cf.geekdo-images.com/Z-JYHpkqCmTqhUILwXy4SQ__original/img/TM7ycBCOuMpJLFSTlyUVarUezGw=/0x0/filters:format(png)/pic7570099.png",
+   "rate": 9
   },
   {
    "name": "チャレンジャーズ！ ビーチカップ",
@@ -3297,9 +3301,16 @@
    "from": "ほしいものから"
   },
   {
-   "name": "テストプレイなんてしてないよ デッキ構築",
-   "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/433704"
+   "name": "The Guild of Merchant Explorers: The Queen's Special Orders",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/358682",
+   "parent": "ギルド・オブ・マーチャント・エクスプローラーズ",
+   "from": "拡張一覧から追加 12/17"
+  },
+  {
+   "name": "GOLD（韓国語版）",
+   "bgg": "https://boardgamegeek.com/boardgame/306680",
+   "includes": "韓国語版",
+   "from": "チャット 12/17"
   }
  ],
  "remove": [
@@ -3310,7 +3321,8 @@
   "スチームパンクラリー フュージョン",
   "ミニミニシヴィライゼーション",
   "フレイム＆フォージ ドラゴンズ・ホード（木製コンポーネント）",
-  "Keep the Heroes Out!: Dungeons Below"
+  "Keep the Heroes Out!: Dungeons Below",
+  "テストプレイなんてしてないよ デッキ構築"
  ],
  "sleeveCat": [
   {
