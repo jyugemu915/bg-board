@@ -46626,6 +46626,123 @@
    "maker": "Corax Games",
    "at": "2026-11-30T02:45:34.619Z"
   },
+  "306680": {
+   "v": 5,
+   "id": "306680",
+   "type": "boardgame",
+   "best": "3〜4",
+   "rec": "2〜5",
+   "minTime": 15,
+   "maxTime": 15,
+   "age": 6,
+   "rating": 6.65,
+   "weight": 1,
+   "rank": 3851,
+   "mechanics": [
+    "Memory"
+   ],
+   "categories": [
+    "American West",
+    "Children's Game",
+    "Memory"
+   ],
+   "designers": [
+    "Reiner Knizia"
+   ],
+   "artists": [
+    "Melanie Friedli"
+   ],
+   "publishers": [
+    "Game Factory",
+    "Atalia",
+    "Old Teddys",
+    "Popcorn Games",
+    "Rebel Sp. z o.o.",
+    "White Goblin Games"
+   ],
+   "families": [
+    "Series: Game Factory Metal Box",
+    "Series: Mini Tins (Game Factory)"
+   ],
+   "desc": "Gold is calling! Everyone rushes to Mount Goldrush, the last remaining gold mine. Which gold miner will unearth the most gold and possibly outwit their rivals along the way?\n\nIn this clever memory game by Reiner Knizia, you - as a gold digger - try to get the most gold out of the mine. A lucky hand, a good memory and a tactical flair help to outsmart one or the other annoying rival on the way to fame.\n\nReveal 2 cards.\nFind the nuggets.\nTrick your rivals.\nExtract the most gold.\n\nWatch out for the dynamite!",
+   "expansions": [],
+   "bases": [],
+   "en": "GOLD",
+   "ja": "",
+   "minp": 2,
+   "maxp": 5,
+   "time": 15,
+   "year": 2020,
+   "thumb": "https://cf.geekdo-images.com/O2Dsoc2CfpnQXxojyLGB1A__small/img/rNnsEQJdxF7iOM7RYFMrWhYAn6E=/fit-in/200x150/filters:strip_icc()/pic5529511.png",
+   "image": "https://cf.geekdo-images.com/O2Dsoc2CfpnQXxojyLGB1A__original/img/5ZTE5Hvds-YXdZzskmpZwiRTcX4=/0x0/filters:format(png)/pic5529511.png",
+   "box": null,
+   "versions": [
+    {
+     "id": "805740",
+     "name": "Dutch edition",
+     "year": 2026,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/31H29BLyz8Dm2zph9vfOag__small/img/hhWqnoJKLUdHiaM_ioTj5Nm5APY=/fit-in/200x150/filters:strip_icc()/pic9503277.png",
+     "image": "https://cf.geekdo-images.com/31H29BLyz8Dm2zph9vfOag__original/img/XMbjjyGoM-6MOLLyCHMoem9-_2U=/0x0/filters:format(png)/pic9503277.png",
+     "size": null,
+     "pub": [
+      "White Goblin Games"
+     ]
+    },
+    {
+     "id": "582171",
+     "name": "Polish edition",
+     "year": 2021,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/CHJct69wfJovBlzaRnjcHA__small/img/Zl3FJRns6wnKSpDPHC6It4ML58E=/fit-in/200x150/filters:strip_icc()/pic6427399.jpg",
+     "image": "https://cf.geekdo-images.com/CHJct69wfJovBlzaRnjcHA__original/img/wR8H4cL6lj4Av7-Vb04jh6_wC4U=/0x0/filters:format(jpeg)/pic6427399.jpg",
+     "size": null,
+     "pub": [
+      "Game Factory",
+      "Rebel Sp. z o.o."
+     ]
+    },
+    {
+     "id": "547516",
+     "name": "French edition",
+     "year": 2020,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/O2Dsoc2CfpnQXxojyLGB1A__small/img/rNnsEQJdxF7iOM7RYFMrWhYAn6E=/fit-in/200x150/filters:strip_icc()/pic5529511.png",
+     "image": "https://cf.geekdo-images.com/O2Dsoc2CfpnQXxojyLGB1A__original/img/5ZTE5Hvds-YXdZzskmpZwiRTcX4=/0x0/filters:format(png)/pic5529511.png",
+     "size": null,
+     "pub": [
+      "Atalia",
+      "Game Factory"
+     ]
+    },
+    {
+     "id": "502902",
+     "name": "French/German edition",
+     "year": 2020,
+     "lang": "French・German",
+     "thumb": "https://cf.geekdo-images.com/x-0P8UZEzPEHeuaGTrGAiA__small/img/O6XnOEBJGwHwV_rjKjVZ_8BoPzc=/fit-in/200x150/filters:strip_icc()/pic5378634.jpg",
+     "image": "https://cf.geekdo-images.com/x-0P8UZEzPEHeuaGTrGAiA__original/img/sJ4E_BXngkzEV-rB3ov2tMf5JA0=/0x0/filters:format(jpeg)/pic5378634.jpg",
+     "size": null,
+     "pub": [
+      "Game Factory"
+     ]
+    },
+    {
+     "id": "512116",
+     "name": "Korean edition",
+     "year": 2020,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/dJBUEHeh00B5HY0QzKifYw__small/img/enfobwKKmdrrTKxs5-PQIXKE6vY=/fit-in/200x150/filters:strip_icc()/pic5468682.jpg",
+     "image": "https://cf.geekdo-images.com/dJBUEHeh00B5HY0QzKifYw__original/img/U6VSmhOJwSWHTeoFxQ6P_BctEJo=/0x0/filters:format(jpeg)/pic5468682.jpg",
+     "size": null,
+     "pub": [
+      "Popcorn Games"
+     ]
+    }
+   ],
+   "maker": "Atalia",
+   "at": "2026-12-17T03:53:20.161Z"
+  },
   "307963": {
    "v": 5,
    "id": "307963",
@@ -56055,6 +56172,146 @@
    ],
    "maker": "Hobby Japan",
    "at": "2026-11-30T06:47:41.510Z"
+  },
+  "358682": {
+   "v": 5,
+   "id": "358682",
+   "type": "boardgameexpansion",
+   "best": "1",
+   "rec": "1〜4",
+   "minTime": 30,
+   "maxTime": 45,
+   "age": 14,
+   "rating": 8.04,
+   "weight": 2.17,
+   "rank": null,
+   "mechanics": [
+    "Hexagon Grid",
+    "Hidden Victory Points",
+    "Line Drawing",
+    "Multiple Maps",
+    "Network and Route Building"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Adventure",
+    "Exploration",
+    "Nautical"
+   ],
+   "designers": [
+    "Matthew Dunstan",
+    "Brett J. Gilbert"
+   ],
+   "artists": [
+    "Gerralt Landman"
+   ],
+   "publishers": [
+    "Alderac Entertainment Group",
+    "Delirium Games",
+    "Origames",
+    "Skellig Games",
+    "Tabletop KZ",
+    "YOKA Games"
+   ],
+   "families": [
+    "Game:  The Guild of Merchant Explorers"
+   ],
+   "desc": "The Queen has sent out a call to The Guild of Merchant Explorers, asking brave adventurers to voyage to all corners of the kingdom of Tigom&eacute;. While the kingdom is flourishing, its maps have not been updated in some time and its great cities have lost contact with one another. With your team of explorers, you will journey over rough seas, majestic mountains, vast deserts, and lush grasslands to establish trade routes between cities, visit far-seeing discovery towers, and discover new villages that have emerged.\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "350933",
+     "name": "The Guild of Merchant Explorers"
+    }
+   ],
+   "en": "The Guild of Merchant Explorers: The Queen's Special Orders",
+   "ja": "",
+   "minp": 1,
+   "maxp": 4,
+   "time": 45,
+   "year": 2022,
+   "thumb": "https://cf.geekdo-images.com/iwB8BuYuQ6eaBoQC2LkBgg__small/img/rpWJ1Oa6KDjnwIuddVVT5dZP2dE=/fit-in/200x150/filters:strip_icc()/pic6740005.png",
+   "image": "https://cf.geekdo-images.com/iwB8BuYuQ6eaBoQC2LkBgg__original/img/X84QcJ9MwkQkYYUiVTSTM9KuUrA=/0x0/filters:format(png)/pic6740005.png",
+   "box": [
+    28.6,
+    24.3,
+    1
+   ],
+   "versions": [
+    {
+     "id": "757301",
+     "name": "Chinese ediiton",
+     "year": 2024,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/U7GecchW1v85Z8wAZldCnw__small/img/dX_6HungoTho3X3BZPbAMx6pGuM=/fit-in/200x150/filters:strip_icc()/pic8831212.jpg",
+     "image": "https://cf.geekdo-images.com/U7GecchW1v85Z8wAZldCnw__original/img/qkwZk42mRo61l9_t0jUX0m1zhKM=/0x0/filters:format(jpeg)/pic8831212.jpg",
+     "size": null,
+     "pub": [
+      "YOKA Games"
+     ]
+    },
+    {
+     "id": "695098",
+     "name": "Russian edition",
+     "year": 2024,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/_Laa1bAAL5zALcafD9O3Rw__small/img/icVypGwLPSKkUZxSW2_MSUwM-wY=/fit-in/200x150/filters:strip_icc()/pic8407036.jpg",
+     "image": "https://cf.geekdo-images.com/_Laa1bAAL5zALcafD9O3Rw__original/img/69Qhkhg1ajitB05AEke5Gi585R8=/0x0/filters:format(jpeg)/pic8407036.jpg",
+     "size": null,
+     "pub": [
+      "Alderac Entertainment Group",
+      "Tabletop KZ"
+     ]
+    },
+    {
+     "id": "652691",
+     "name": "German edition",
+     "year": 2023,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/3nm2iU7ctfdmc9ogc_F3WA__small/img/016KBp0GZrK529yb27biAl_taug=/fit-in/200x150/filters:strip_icc()/pic7465123.jpg",
+     "image": "https://cf.geekdo-images.com/3nm2iU7ctfdmc9ogc_F3WA__original/img/zi0sA-SNL9XRBW6b9uXHG7LQpsY=/0x0/filters:format(jpeg)/pic7465123.jpg",
+     "size": [
+      28.7,
+      24.4,
+      1
+     ],
+     "pub": [
+      "Alderac Entertainment Group",
+      "Skellig Games"
+     ]
+    },
+    {
+     "id": "675703",
+     "name": "Spanish edition",
+     "year": 2023,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/HfZChM8lNYYKnlCDIkUXKA__small/img/EyrY7_ahu0DnWfcONM4Ef-ZfgI8=/fit-in/200x150/filters:strip_icc()/pic7665482.png",
+     "image": "https://cf.geekdo-images.com/HfZChM8lNYYKnlCDIkUXKA__original/img/-by5KIASlP9gW7tXvvSmCxTHNpc=/0x0/filters:format(png)/pic7665482.png",
+     "size": null,
+     "pub": [
+      "Alderac Entertainment Group",
+      "Delirium Games"
+     ]
+    },
+    {
+     "id": "603381",
+     "name": "English edition",
+     "year": 2022,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/iwB8BuYuQ6eaBoQC2LkBgg__small/img/rpWJ1Oa6KDjnwIuddVVT5dZP2dE=/fit-in/200x150/filters:strip_icc()/pic6740005.png",
+     "image": "https://cf.geekdo-images.com/iwB8BuYuQ6eaBoQC2LkBgg__original/img/X84QcJ9MwkQkYYUiVTSTM9KuUrA=/0x0/filters:format(png)/pic6740005.png",
+     "size": [
+      28.6,
+      24.3,
+      1
+     ],
+     "pub": [
+      "Alderac Entertainment Group"
+     ]
+    }
+   ],
+   "maker": "Alderac Entertainment Group",
+   "at": "2026-12-17T03:53:17.585Z"
   },
   "359871": {
    "v": 5,
@@ -79374,7 +79631,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-12-17T01:49:40.051Z",
+ "updatedAt": "2026-12-17T03:53:25.901Z",
  "exps": {
   "453": {
    "id": "453",
@@ -95226,6 +95483,10 @@
     }
    ]
   },
+  "306680": {
+   "at": "2026-12-17T03:53:24.400Z",
+   "sets": []
+  },
   "307963": {
    "at": "2026-11-27T05:47:32.669Z",
    "sets": [
@@ -96308,6 +96569,25 @@
        "h": 91,
        "n": 300,
        "note": "Including 27 randomizer cards and one blank card."
+      }
+     ]
+    }
+   ]
+  },
+  "358682": {
+   "at": "2026-12-17T03:53:22.825Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "Goal cards",
+       "w": 63.5,
+       "h": 88,
+       "n": 12,
+       "note": ""
       }
      ]
     }
