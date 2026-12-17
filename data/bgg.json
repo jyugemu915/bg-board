@@ -5503,7 +5503,17 @@
    "label": "フォッシリウム",
    "miss": true,
    "at": "2026-12-17T05:30:44.591Z"
+  },
+  "おばけキャッチたんじょうびパーティー": {
+   "label": "おばけキャッチ たんじょうびパーティー",
+   "id": "83195",
+   "name": "Ghost Blitz",
+   "image": "https://cf.geekdo-images.com/tvZTjFnPvt2LrY6NGSbeuQ__original/img/iYrL_UZ6fhDNi8GdEjdq29yDguw=/0x0/filters:format(jpeg)/pic2034769.jpg",
+   "thumb": "https://cf.geekdo-images.com/tvZTjFnPvt2LrY6NGSbeuQ__small/img/LGtpFjDazqROmznWJaJStSxkIHI=/fit-in/200x150/filters:strip_icc()/pic2034769.jpg",
+   "query": "id:83195",
+   "at": "2026-12-17T07:54:48.714Z",
+   "alias": "83195"
   }
  },
- "updatedAt": "2026-12-17T07:54:02.429Z"
+ "updatedAt": "2026-12-17T07:54:48.716Z"
 }
