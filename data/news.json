@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T13:47:23.353Z",
+ "updatedAt": "2026-12-17T23:56:53.497Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -56,10 +56,25 @@
    "ok": true,
    "error": "",
    "feed": "https://boardgamegeekstore.com",
-   "total": 1122
+   "total": 1123
   }
  ],
  "items": [
+  {
+   "title": "Power Grid: Taxes",
+   "url": "https://boardgamegeekstore.com/products/power-grid-taxes",
+   "image": "https://cdn.shopify.com/s/files/1/0220/1594/products/PowerGrid_003.jpg?v=1384901791",
+   "price": "$3.00",
+   "status": "sale",
+   "firstSeen": "2026-12-17T22:39:04.000Z",
+   "saleAt": null,
+   "restock": false,
+   "date": "2026-12-17T22:39:04.000Z",
+   "source": "BGG Store",
+   "kind": "news",
+   "label": "ショップ",
+   "vendor": "2F Spiele"
+  },
   {
    "title": "化石を発掘して博物館に展示『フォッシリウム』日本語版、12月17日発売",
    "url": "https://tgiw.info/2026/12/fossiliumj.html",
@@ -1385,7 +1400,7 @@
    "url": "https://honugames.thebase.in/items/166807833",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/82a6cf0a0b936a5b41fab31d2f53100e.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "5,720円",
-   "status": "sale",
+   "status": "sold",
    "firstSeen": "2026-11-23T22:10:24.094Z",
    "saleAt": null,
    "date": "2026-11-23T22:10:24.094Z",
@@ -10665,8 +10680,8 @@
   },
   "https://honugames.thebase.in/items/166807833": {
    "firstSeen": "2026-11-23T22:10:24.094Z",
-   "status": "sale",
-   "since": "2026-12-15T15:29:12.333Z",
+   "status": "sold",
+   "since": "2026-12-17T23:56:53.497Z",
    "saleAt": null
   },
   "https://honugames.thebase.in/items/166807599": {
@@ -10968,6 +10983,12 @@
    "status": "sale",
    "since": "2026-12-16T09:31:45.497Z",
    "saleAt": "2026-12-16T09:31:45.497Z"
+  },
+  "https://boardgamegeekstore.com/products/power-grid-taxes": {
+   "firstSeen": "2026-12-17T22:39:04.000Z",
+   "status": "sale",
+   "since": null,
+   "saleAt": null
   }
  },
  "imgCache": {

@@ -73074,6 +73074,88 @@
    "maker": "MARU.",
    "at": "2026-11-30T02:37:06.977Z"
   },
+  "429608": {
+   "v": 5,
+   "id": "429608",
+   "type": "boardgame",
+   "best": "5",
+   "rec": "3〜6",
+   "minTime": 20,
+   "maxTime": 60,
+   "age": 10,
+   "rating": 7.69,
+   "weight": 2.25,
+   "rank": 5902,
+   "mechanics": [
+    "Bids As Wagers",
+    "Team-Based Game",
+    "Trick-taking"
+   ],
+   "categories": [
+    "Card Game",
+    "Game System"
+   ],
+   "designers": [
+    "Doris Matthäus",
+    "Frank Nestel"
+   ],
+   "artists": [
+    "Doris Matthäus"
+   ],
+   "publishers": [
+    "HeidelBÄR Games",
+    "株式会社ケンビル (KenBill)"
+   ],
+   "families": [],
+   "desc": "M&uuml; is regarded by many as one of the best offerings in the trick-taking genre. Players reveal cards to declare their bids: the highest bidder becomes the Crown and the second highest bidder is the Shield. Both the Shield and Crown choose a trump (either number or suit), then players try to capture tricks to score the most points. The Crown chooses a partner and tries to cover the bid to score bonus points, while the Shield and remaining players seek to stop the Crown from reaching their goal.\n\nThe deck contains 60 cards in five colored suits; each suit contains cards numbered from 0 to 9, with two each of the 1 and 7 cards. Cards also have 0, 1, or 2 triangles printed on them to show the point value of that card.\n\nM&uuml; & more: Revised Edition features \"an adjusted rule set that makes it easier to get into the game\". Vintage M&uuml; rules will be available online, along with rules for other games that constitute the \"& more\" part of the title.",
+   "expansions": [],
+   "bases": [],
+   "en": "Mü & more: Revised Edition",
+   "ja": "ミュー＆モア",
+   "minp": 2,
+   "maxp": 6,
+   "time": 60,
+   "year": 2024,
+   "thumb": "https://cf.geekdo-images.com/bt7MoX2dNzh3nR4GQ2JyJw__small/img/pw5ZaVfFJ3Qh-4ovCRr1j-WE7Bo=/fit-in/200x150/filters:strip_icc()/pic8446480.jpg",
+   "image": "https://cf.geekdo-images.com/bt7MoX2dNzh3nR4GQ2JyJw__original/img/x72v9NtXWetw6y9EqlHwVmxCiDE=/0x0/filters:format(jpeg)/pic8446480.jpg",
+   "box": [
+    15,
+    10.4,
+    3.3
+   ],
+   "versions": [
+    {
+     "id": "729383",
+     "name": "English edition",
+     "year": 2025,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/bt7MoX2dNzh3nR4GQ2JyJw__small/img/pw5ZaVfFJ3Qh-4ovCRr1j-WE7Bo=/fit-in/200x150/filters:strip_icc()/pic8446480.jpg",
+     "image": "https://cf.geekdo-images.com/bt7MoX2dNzh3nR4GQ2JyJw__original/img/x72v9NtXWetw6y9EqlHwVmxCiDE=/0x0/filters:format(jpeg)/pic8446480.jpg",
+     "size": null,
+     "pub": [
+      "HeidelBÄR Games"
+     ]
+    },
+    {
+     "id": "729384",
+     "name": "German edition",
+     "year": 2024,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/QWxakyGAOjCvc5h9eNw3xA__small/img/hvl5YyW7532MONqpXPnZUy2tFIQ=/fit-in/200x150/filters:strip_icc()/pic8446482.jpg",
+     "image": "https://cf.geekdo-images.com/QWxakyGAOjCvc5h9eNw3xA__original/img/0uNfd4a6UPE-9GZvu8Bl_KI3w6k=/0x0/filters:format(jpeg)/pic8446482.jpg",
+     "size": [
+      14.9,
+      10.6,
+      3.1
+     ],
+     "pub": [
+      "HeidelBÄR Games"
+     ]
+    }
+   ],
+   "maker": "HeidelBÄR Games",
+   "at": "2026-12-17T23:58:16.963Z"
+  },
   "430533": {
    "v": 5,
    "id": "430533",
@@ -81058,7 +81140,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-12-17T13:48:28.636Z",
+ "updatedAt": "2026-12-17T23:58:21.899Z",
  "exps": {
   "453": {
    "id": "453",
@@ -99862,6 +99944,25 @@
        "h": 88,
        "n": 40,
        "note": "Including four reference cards."
+      }
+     ]
+    }
+   ]
+  },
+  "429608": {
+   "at": "2026-12-17T23:58:19.631Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 56,
+       "h": 86,
+       "n": 60,
+       "note": ""
       }
      ]
     }
