@@ -167,7 +167,22 @@
    "bgg": "https://boardgamegeek.com/boardgameexpansion/451710",
    "parent": "ギルド・オブ・マーチャント・エクスプローラーズ",
    "maker": "Alderac Entertainment Group",
-   "from": "チャット 12/17"
+   "from": "チャット 12/17",
+   "sleeves": [
+    {
+     "name": "財宝カード（推定：基本と同じ 44×68）",
+     "w": 44,
+     "h": 68,
+     "n": 40
+    },
+    {
+     "name": "特別な調査カード（推定：基本と同じ 44×68）",
+     "w": 44,
+     "h": 68,
+     "n": 8
+    }
+   ],
+   "includes": "大判の探索カード9枚はサイズ未確認（BGGにカード情報なし）"
   },
   {
    "name": "ブラフ",
