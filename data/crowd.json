@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T08:10:55.913Z",
+ "updatedAt": "2026-12-17T10:02:19.760Z",
  "status": [
   {
    "name": "ボドファン",
@@ -8,6 +8,20 @@
   }
  ],
  "bodofun": [
+  {
+   "site": "ボドファン",
+   "id": "bodofun:instant-legion",
+   "title": "RPG風ゲーム第4.5弾！『Instant Legion（インスタントレギオン）』復刻プロジェクト",
+   "url": "https://bodofun.hoobby.net/projects/instant-legion",
+   "image": "https://subcdn.en-jine.com/projects/images/9034/0c0a79808c32018fb91a1db2fc62f53b.jpg?r=640x361&c=640x358",
+   "total": null,
+   "goal": null,
+   "rate": null,
+   "currency": "¥",
+   "end": null,
+   "delivery": "2027年4月下旬",
+   "owner": ""
+  },
   {
    "site": "ボドファン",
    "id": "bodofun:winning-ayumis-heart",
@@ -28,9 +42,9 @@
    "title": "対戦カードゲーム「フロントサイドトリプルコークフォーティーンフォーティ」を届けたい",
    "url": "https://bodofun.hoobby.net/projects/frontside-triple-cork-1440",
    "image": "https://subcdn.en-jine.com/projects/images/8950/e507a1aa969dd1407df629b14005ab07.jpg?r=640x361&c=640x358",
-   "total": 6800,
+   "total": 8400,
    "goal": 30000,
-   "rate": 22,
+   "rate": 28,
    "currency": "¥",
    "end": "2027-01-10T15:00:00.000Z",
    "delivery": "2027年2月末",
@@ -42,9 +56,9 @@
    "title": "MOT COIN第三版を出版したい！",
    "url": "https://bodofun.hoobby.net/projects/mot-coin",
    "image": "https://subcdn.en-jine.com/projects/images/9038/a1a820e3cdc2a02e7de5fa82a9a623b8.jpg?r=640x360&c=640x358",
-   "total": 13500,
+   "total": 15000,
    "goal": 150000,
-   "rate": 9,
+   "rate": 10,
    "currency": "¥",
    "end": "2027-01-09T14:00:00.000Z",
    "delivery": "2027年4月",
@@ -328,20 +342,6 @@
    "currency": "¥",
    "end": null,
    "delivery": "８月～9月",
-   "owner": ""
-  },
-  {
-   "site": "ボドファン",
-   "id": "bodofun:wonder-clad",
-   "title": "RPG風ボードゲーム第4弾！『Wonder Clad（ワンダークラッド）』制作プロジェクト",
-   "url": "https://bodofun.hoobby.net/projects/wonder-clad",
-   "image": "https://subcdn.en-jine.com/projects/images/8559/7c88662641e8c2369f93998c8e83b5ea.jpg?r=640x361&c=640x358",
-   "total": 2677500,
-   "goal": 500000,
-   "rate": 535,
-   "currency": "¥",
-   "end": null,
-   "delivery": "2026年10月頃",
    "owner": ""
   }
  ],
