@@ -1,5 +1,5 @@
 // 一時的：BGG の検索（終わったら消す）
-for (const q of ["Pyramido", "Pyramidomino", "Ahoy", "OK Play", "Mü", "Epochs"]) {
+for (const q of ["Mü & More", "Mu & More", "Mü & Lots More"]) {
   const r = await fetch(`https://boardgamegeek.com/xmlapi2/search?type=boardgame&query=${encodeURIComponent(q)}`, { headers: { Authorization: `Bearer ${process.env.BGG_TOKEN}` } });
   const t = await r.text();
   console.log("==", q);
