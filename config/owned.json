@@ -1633,7 +1633,9 @@
    "name": "おばけキャッチ2.0",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/118705",
-   "img": "https://cf.geekdo-images.com/yfk9T_BPasMjy7MoHTYrew__original/img/OboinosLccPa8mLjB9kaFQ_OboE=/0x0/filters:format(jpeg)/pic1230142.jpg"
+   "img": "https://cf.geekdo-images.com/yfk9T_BPasMjy7MoHTYrew__original/img/OboinosLccPa8mLjB9kaFQ_OboE=/0x0/filters:format(jpeg)/pic1230142.jpg",
+   "parent": "おばけキャッチ",
+   "related": true
   },
   {
    "name": "ことば落とし",
