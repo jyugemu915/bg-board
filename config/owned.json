@@ -428,7 +428,9 @@
   {
    "name": "アイスクール2",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/244513"
+   "bgg": "https://boardgamegeek.com/boardgame/244513",
+   "parent": "アイスクール",
+   "related": true
   },
   {
    "name": "ボックストップピンボール：ホーンテッドハウス",
@@ -3313,6 +3315,20 @@
    "from": "チャット 12/17",
    "img": "https://cf.geekdo-images.com/dJBUEHeh00B5HY0QzKifYw__original/img/U6VSmhOJwSWHTeoFxQ6P_BctEJo=/0x0/filters:format(jpeg)/pic5468682.jpg",
    "maker": "Popcorn Games"
+  },
+  {
+   "name": "エルドラドを探して 拡張：ヒーローズ＆ヘクセス",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/246431",
+   "parent": "エルドラドを探して",
+   "includes": "旧版",
+   "from": "チャット 12/17"
+  },
+  {
+   "name": "カートグラファー：勇者たちの門出",
+   "bgg": "https://boardgamegeek.com/boardgame/315767",
+   "parent": "カートグラファー",
+   "bodoge": "cartographers-heroes",
+   "from": "チャット 12/17"
   }
  ],
  "remove": [
