@@ -73895,6 +73895,101 @@
    "maker": "Asobition (アソビション)",
    "at": "2026-11-30T02:37:48.285Z"
   },
+  "436638": {
+   "v": 5,
+   "id": "436638",
+   "type": "boardgame",
+   "best": "2",
+   "rec": "2",
+   "minTime": 5,
+   "maxTime": 20,
+   "age": 8,
+   "rating": 6.74,
+   "weight": 2,
+   "rank": 22965,
+   "mechanics": [
+    "Action / Event",
+    "Mancala",
+    "Programmed Movement",
+    "Worker Placement"
+   ],
+   "categories": [
+    "Abstract Strategy",
+    "Environmental",
+    "Farming"
+   ],
+   "designers": [
+    "きゃし (Ikumo Tasaka)"
+   ],
+   "artists": [
+    "Wanjin Gill"
+   ],
+   "publishers": [
+    "Musoka Studio",
+    "AllGo-Games",
+    "Arrakis Games",
+    "ごみ国際 (Gomi Kokusai)"
+   ],
+   "families": [
+    "Animals: Snakes",
+    "Country: Japan",
+    "Food & Drink: Vegetables",
+    "Occupation: Farmer"
+   ],
+   "desc": "As you wanted to live closer to nature, you have decided to start cultivating rice in Niigata Prefecture, Japan.\n\nSnakes are commonly found in paddies. These reptiles are considered sacred creatures that help the rice to grow.\n\nThe more snakes there are, the greater the harvest will be. However, you will need to control the snake population in order to harvest the rice.\n\nTanbo is a two-player abstract game with a Japanese theme. The primary mechanic resembles Mancala, which have been played since ancient times. However, in this game, the mancala has evolved into something unusual and mysterious, creating elements that feel like worker placement, expanding options, area majority, and set collection.\n\nWinner of the Rakuichi Fresh Dragon Award in 2023\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [],
+   "en": "Tanbo",
+   "ja": "",
+   "minp": 2,
+   "maxp": 2,
+   "time": 20,
+   "year": 2025,
+   "thumb": "https://cf.geekdo-images.com/H5avIuBheMGkY_aFisO6yw__small/img/mD09VNRMo8TzeK_jHsBGiwan6Q8=/fit-in/200x150/filters:strip_icc()/pic8633930.png",
+   "image": "https://cf.geekdo-images.com/H5avIuBheMGkY_aFisO6yw__original/img/d4VipbD5g44gZFFthFtvkLJ8N00=/0x0/filters:format(png)/pic8633930.png",
+   "box": [
+    13,
+    13,
+    3
+   ],
+   "versions": [
+    {
+     "id": "796617",
+     "name": "German/English edition",
+     "year": 2026,
+     "lang": "English・German",
+     "thumb": "https://cf.geekdo-images.com/Kn_bQUjIxx4yaNipo4iOoQ__small/img/EmKJXdRGGRJgCRAaQ1iVR5h6WvA=/fit-in/200x150/filters:strip_icc()/pic9761624.png",
+     "image": "https://cf.geekdo-images.com/Kn_bQUjIxx4yaNipo4iOoQ__original/img/wdxb7rn9eenNcVtvZXO-yt-Yawc=/0x0/filters:format(png)/pic9761624.png",
+     "size": [
+      13,
+      13,
+      3.2
+     ],
+     "pub": [
+      "AllGo-Games"
+     ]
+    },
+    {
+     "id": "741271",
+     "name": "English/French edition",
+     "year": 2025,
+     "lang": "English・French",
+     "thumb": "https://cf.geekdo-images.com/H5avIuBheMGkY_aFisO6yw__small/img/mD09VNRMo8TzeK_jHsBGiwan6Q8=/fit-in/200x150/filters:strip_icc()/pic8633930.png",
+     "image": "https://cf.geekdo-images.com/H5avIuBheMGkY_aFisO6yw__original/img/d4VipbD5g44gZFFthFtvkLJ8N00=/0x0/filters:format(png)/pic8633930.png",
+     "size": [
+      13,
+      13,
+      3
+     ],
+     "pub": [
+      "Musoka Studio",
+      "ごみ国際 (Gomi Kokusai)"
+     ]
+    }
+   ],
+   "maker": "Musoka Studio",
+   "at": "2026-12-17T08:11:01.654Z"
+  },
   "436644": {
    "v": 5,
    "id": "436644",
@@ -80205,7 +80300,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-12-17T07:55:35.395Z",
+ "updatedAt": "2026-12-17T08:11:06.273Z",
  "exps": {
   "453": {
    "id": "453",
@@ -99152,6 +99247,10 @@
      ]
     }
    ]
+  },
+  "436638": {
+   "at": "2026-12-17T08:11:04.315Z",
+   "sets": []
   },
   "436644": {
    "at": "2026-12-06T14:59:16.655Z",

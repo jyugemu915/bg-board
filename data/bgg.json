@@ -5513,7 +5513,16 @@
    "query": "id:83195",
    "at": "2026-12-17T07:54:48.714Z",
    "alias": "83195"
+  },
+  "tanbo": {
+   "label": "Tanbo",
+   "id": "6492",
+   "name": "Tanbo",
+   "image": "https://cf.geekdo-images.com/WlG47dabc3S8S52fnuU1Vw__original/img/TBLuMelZpBiCDEj0L_Jt42XZcTw=/0x0/filters:format(jpeg)/pic59406.jpg",
+   "thumb": "https://cf.geekdo-images.com/WlG47dabc3S8S52fnuU1Vw__small/img/MWxmSQHO2lgTYsB3J1gJzcCb0hg=/fit-in/200x150/filters:strip_icc()/pic59406.jpg",
+   "query": "Tanbo",
+   "at": "2026-12-17T08:11:01.442Z"
   }
  },
- "updatedAt": "2026-12-17T07:55:34.906Z"
+ "updatedAt": "2026-12-17T08:11:01.444Z"
 }
