@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T10:01:49.369Z",
+ "updatedAt": "2026-12-17T13:43:10.358Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -431,19 +431,6 @@
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/b42c54b9b1d181a005d527a8863bf638.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "6,600円",
    "status": "sale",
-   "firstSeen": "2026-12-16T09:31:45.497Z",
-   "saleAt": "2026-12-16T09:31:45.497Z",
-   "date": "2026-12-16T09:31:45.497Z",
-   "source": "ブルーフィンチゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "[１人用]コンセルバス【SALT & PEPPER GAMES】※和訳なし",
-   "url": "https://bluefinch.base.shop/items/159398428",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/9344d9ebdbc2eb7c1a83479b04b56a6a.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "6,600円",
-   "status": "sold",
    "firstSeen": "2026-12-16T09:31:45.497Z",
    "saleAt": "2026-12-16T09:31:45.497Z",
    "date": "2026-12-16T09:31:45.497Z",
@@ -2366,6 +2353,19 @@
    "url": "https://bluefinch.base.shop/items/165129239",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/c09c2aa4f7cf04032ce075af501ed6d9.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "5,500円",
+   "status": "sale",
+   "firstSeen": null,
+   "saleAt": null,
+   "date": null,
+   "source": "ブルーフィンチゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
+   "title": "ジャスト・チリン【Mandoo Games】",
+   "url": "https://bluefinch.base.shop/items/165128546",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/b6180e88bc630bd491e44545786e37fc.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "3,520円",
    "status": "sale",
    "firstSeen": null,
    "saleAt": null,
