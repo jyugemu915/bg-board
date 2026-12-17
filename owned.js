@@ -48,7 +48,8 @@ const aspectOf = (u) => (u && (hqMeta(u)?.a || aspects[u])) || 1;
 // 箱絵が斜め・立体の写真かもしれない（画面で箱絵を選び直したものは除く）
 const skewArt = (g) => !g.edited?.includes?.("img") && !!hqMeta(ownedImg(g))?.s;
 let aspectSave = 0;
-const saveView = () => store.set(LS_OVIEW, { view: OS.view, sort: OS.sort, meta: OS.meta, mv: 1 });
+const saveView = () => store.set(LS_OVIEW, { view: OS.view, sort: OS.sort, meta: OS.meta, icons: OS.icons, mv: 1 });
+if (!OS.icons) OS.icons = "on"; // 箱絵の上の状態アイコン（未開封・未プレイなど）の表示（12/17）
 
 // 箱の大きさ（大中小）：手動（g.box）→ 選んだ版の寸法 → BGGの寸法（日本語版優先）。長い辺で判定（17cm未満＝小：オインク・ボーナンザ級、29cm以上＝大：30cm角級、間は中）、寸法がなければ中箱
 const BOXES = [["L", "大箱"], ["M", "中箱"], ["S", "小箱"]];
@@ -275,6 +276,7 @@ function buildOwnedPage(root) {
       <div class="fhead"><h2>表示の設定</h2><button class="sx" data-a="setx" aria-label="閉じる">✕</button></div>
       <div class="ofilters">
       <div class="frow"><span class="flbl">並べ方</span><div class="seg" id="oView"><button data-v="mosaic" title="すきまなく敷き詰める">▩ モザイク</button><button data-v="pack" title="列ごとに詰めて表示">▦ 詰める</button><button data-v="align" title="箱の大きさごと・同じメーカーを近くに、実際の大きさの比で並べる（形がそろっているか確かめる）">整列</button><button data-v="shelf">棚</button><button data-v="list">☰ リスト</button></div></div>
+      <div class="frow"><span class="flbl">状態アイコン</span><div class="seg" id="oIcons"><button data-v="on" title="箱絵の上に未開封・未プレイなどのアイコンを出す">表示</button><button data-v="off" title="箱絵の上のアイコンを隠す（詳細・絞り込みでは見られます）">隠す</button></div></div>
       <p class="muted setnote">表記・箱の下は、棚・詰める・リストで使います（モザイク・整列は箱絵だけ）</p>
       <div class="frow"><span class="flbl">表記</span><div class="seg" id="oNm">${[["both", "両方"], ["ja", "日本語"], ["en", "English"]].map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
       <div class="frow"><span class="flbl">箱の下</span><div class="seg" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></div>
@@ -298,12 +300,12 @@ function buildOwnedPage(root) {
     <div class="foot"><button type="button" data-a="req" title="BGGの詳細が取れていないゲームを、チャットで登録を頼むための文章にしてコピー">未登録をコピー</button><button type="button" data-a="exp">書き出し</button><label>読み込み<input type="file" accept=".json" hidden></label></div>
 `;
   const $ = (id) => root.querySelector("#" + id);
-  const segs = [["oPl", "players", (v) => +v], ["oTime", "time"], ["oWt", "weight"], ["oFlag", "flag"], ["oRate", "rate"], ["oView", "view"], ["oNm", null], ["oMeta", "meta"]];
+  const segs = [["oPl", "players", (v) => +v], ["oTime", "time"], ["oWt", "weight"], ["oFlag", "flag"], ["oRate", "rate"], ["oView", "view"], ["oNm", null], ["oMeta", "meta"], ["oIcons", "icons"]];
   for (const [id, key, conv] of segs) $(id).onclick = (e) => {
     const btn = e.target.closest("button[data-v]");
     if (!btn) return;
     if (id === "oNm") { nameMode = btn.dataset.v; store.set("bgb.ownedname.v2", nameMode); }
-    else { OS[key] = conv ? conv(btn.dataset.v) : btn.dataset.v; if (["view", "meta", "sort"].includes(key)) saveView(); }
+    else { OS[key] = conv ? conv(btn.dataset.v) : btn.dataset.v; if (["view", "meta", "sort", "icons"].includes(key)) saveView(); }
     OS.n = Infinity; drawOwned();
   };
   $("oQ").oninput = (e) => { OS.q = e.target.value; OS.n = Infinity; drawOwned(); };
@@ -479,7 +481,7 @@ function drawOwned() {
   // 操作部品の状態
   if ($("oQ").value !== OS.q) $("oQ").value = OS.q;
   const on = (id, v) => $(id).querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.v === String(v)));
-  on("oPl", OS.players); on("oTime", OS.time); on("oWt", OS.weight); on("oFlag", OS.flag); on("oRate", OS.rate); on("oView", OS.view); on("oNm", nameMode); on("oMeta", OS.meta);
+  on("oPl", OS.players); on("oTime", OS.time); on("oWt", OS.weight); on("oFlag", OS.flag); on("oRate", OS.rate); on("oView", OS.view); on("oNm", nameMode); on("oMeta", OS.meta); on("oIcons", OS.icons);
   $("oSet").hidden = !OS.set;
   $("oBest").checked = OS.best; $("oBest").disabled = !OS.players; $("oSort").value = OS.sort;
   // カテゴリー・メカニクスの候補（多い順）
@@ -515,7 +517,7 @@ function drawOwned() {
   $("oClear").hidden = !active;
   root.querySelector(".ohits").hidden = !active;
   const list = $("oList");
-  list.className = ({ pack: "opack", shelf: "ogrid", mosaic: "omosaic", align: "oalign" }[OS.view] || "olist") + (OS.meta === "off" && OS.view !== "list" ? " nometa" : "");
+  list.className = ({ pack: "opack", shelf: "ogrid", mosaic: "omosaic", align: "oalign" }[OS.view] || "olist") + (OS.meta === "off" && OS.view !== "list" ? " nometa" : "") + (OS.icons === "off" ? " noicons" : "");
   list.style.gap = ""; list.style.gridTemplateColumns = ""; list.style.gridAutoRows = "";
   list.innerHTML = rows.length ? "" : `<div class="empty">${active ? "条件に合うゲームがありません。" : PLAY ? "まだありません。「＋ 追加」から入れるか、所持ゲームの詳細で「プレイしたい」をタップしてください。" : "まだ登録がありません。「＋ 追加」から登録するか、棚の写真をチャットで送ってください。"}</div>`;
   const shown = rows.slice(0, OS.n);
