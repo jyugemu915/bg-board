@@ -3103,7 +3103,8 @@
     "y": "取引なし",
     "note": "2026年の新作。国内の中古取引なし",
     "at": "2026-12-12"
-   }
+   },
+   "box": "S"
   },
   {
    "name": "ブラックジャッキー",
@@ -3440,22 +3441,35 @@
    "name": "ピラミドミノ",
    "bgg": "https://boardgamegeek.com/boardgame/329484",
    "from": "チャット 12/17",
-   "bodoge": "pyramido"
+   "bodoge": "pyramido",
+   "flags": [
+    "unopened"
+   ]
   },
   {
    "name": "OK PLAY",
    "bgg": "https://boardgamegeek.com/boardgame/208808",
-   "from": "チャット 12/17"
+   "from": "チャット 12/17",
+   "img": "https://cf.geekdo-images.com/Q4h4H15uAVFJq5aoed4aXA__original/img/gmAIpLytD9bvfBrLPyORcAvZqXs=/0x0/filters:format(jpeg)/pic3725961.jpg"
   },
   {
    "name": "Ahoy",
    "bgg": "https://boardgamegeek.com/boardgame/359402",
-   "from": "チャット 12/17"
+   "from": "チャット 12/17",
+   "flags": [
+    "unopened",
+    "untranslated",
+    "unplayed"
+   ]
   },
   {
    "name": "Epochs",
    "bgg": "https://boardgamegeek.com/boardgame/400817",
-   "from": "チャット 12/17"
+   "from": "チャット 12/17",
+   "flags": [
+    "untranslated",
+    "unplayed"
+   ]
   },
   {
    "name": "ミュー＆モア",
@@ -3463,6 +3477,30 @@
    "bodoge": "m-more-revised-edition",
    "includes": "2024年版",
    "from": "チャット 12/17"
+  },
+  {
+   "name": "Epochs: Course of Cultures – Middle East and Latin America Expansion",
+   "from": "拡張一覧から追加",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/456917",
+   "parent": "Epochs"
+  },
+  {
+   "name": "Ahoy: Rivals & Renegades",
+   "from": "拡張一覧から追加",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/403656",
+   "parent": "Ahoy"
+  },
+  {
+   "name": "Ahoy: Fang & Fortune",
+   "from": "拡張一覧から追加",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/437871",
+   "parent": "Ahoy"
+  },
+  {
+   "name": "Ahoy: Treasure Pack",
+   "from": "拡張一覧から追加",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/434314",
+   "parent": "Ahoy"
   }
  ],
  "remove": [
