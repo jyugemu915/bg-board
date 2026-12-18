@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T07:04:23.840Z",
+ "updatedAt": "2026-12-18T08:40:23.845Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -2218,6 +2218,19 @@
    "label": "ショップ"
   },
   {
+   "title": "フリップ7：12デイズ・オブ・フリップマス【THE OP GAMES】",
+   "url": "https://bluefinch.base.shop/items/165733689",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/365a4ee44994b71378169fe7d25c3cc8.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "2,860円",
+   "status": "sale",
+   "firstSeen": null,
+   "saleAt": null,
+   "date": null,
+   "source": "ブルーフィンチゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
    "title": "サンタズワークショップ 2ndエディション【ELF CREEK GAMES】",
    "url": "https://bluefinch.base.shop/items/165742608",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/2fa288a0289843ec123e10f58bacbc70.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
@@ -2378,19 +2391,6 @@
    "url": "https://bluefinch.base.shop/items/165129239",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/c09c2aa4f7cf04032ce075af501ed6d9.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "5,500円",
-   "status": "sale",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ブルーフィンチゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "ジャスト・チリン【Mandoo Games】",
-   "url": "https://bluefinch.base.shop/items/165128546",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/b6180e88bc630bd491e44545786e37fc.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "3,520円",
    "status": "sale",
    "firstSeen": null,
    "saleAt": null,
@@ -3468,8 +3468,8 @@
   },
   "https://bluefinch.base.shop/items/165733689": {
    "firstSeen": null,
-   "status": "sold",
-   "since": "2026-12-16T09:31:45.497Z",
+   "status": "sale",
+   "since": "2026-12-18T08:40:23.845Z",
    "saleAt": null
   },
   "https://bluefinch.base.shop/items/165129706": {
