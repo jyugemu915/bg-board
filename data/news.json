@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T03:09:07.421Z",
+ "updatedAt": "2026-12-18T07:01:38.156Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -60,6 +60,36 @@
   }
  ],
  "items": [
+  {
+   "title": "5分野を研究して知識を競う『ヴォイニッチ・パズル』日本語版、1月25日発売",
+   "url": "https://tgiw.info/2026/12/the-voynich-puzzlej.html",
+   "date": "2026-12-18T04:52:21.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": {
+    "date": "2027-01-25",
+    "label": "1月25日",
+    "exact": true,
+    "kind": "発売"
+   }
+  },
+  {
+   "title": "ランダム生成ダンジョンでミッションに挑戦『ダークダンジョン』日本語版、1月16日発売",
+   "url": "https://tgiw.info/2026/12/dark-dungeonsj.html",
+   "date": "2026-12-18T03:11:32.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": {
+    "date": "2027-01-16",
+    "label": "1月16日",
+    "exact": true,
+    "kind": "発売"
+   }
+  },
   {
    "title": "Power Grid: Taxes",
    "url": "https://boardgamegeekstore.com/products/power-grid-taxes",
@@ -591,26 +621,6 @@
    "title": "神奈川登戸にボードゲームスペース「MARS」12月12日オープン",
    "url": "https://tgiw.info/2026/12/mars-noborito.html",
    "date": "2026-12-12T23:25:57.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
-   "label": "記事",
-   "release": null
-  },
-  {
-   "title": "日本版The One Hundred 2026、1位に『アルナックの失われし遺跡』",
-   "url": "https://tgiw.info/2026/12/the_one_hundred_2026.html",
-   "date": "2026-12-12T03:22:15.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
-   "label": "記事",
-   "release": null
-  },
-  {
-   "title": "アメリカで「インディーゲームズ・ナイトマーケット」開催",
-   "url": "https://tgiw.info/2026/12/indie-games-night-market.html",
-   "date": "2026-12-11T08:25:12.000Z",
    "image": "",
    "source": "Table Games in the World",
    "kind": "news",
@@ -3136,6 +3146,22 @@
    ]
   },
   {
+   "key": "a:ダークダンジョン:2027-01-16",
+   "game": "ダークダンジョン",
+   "date": "2027-01-16",
+   "label": "1月16日",
+   "exact": true,
+   "type": "発売",
+   "image": "",
+   "links": [
+    {
+     "source": "Table Games in the World",
+     "url": "https://tgiw.info/2026/12/dark-dungeonsj.html",
+     "title": "ランダム生成ダンジョンでミッションに挑戦『ダークダンジョン』日本語版、1月16日発売"
+    }
+   ]
+  },
+  {
    "key": "a:エクストリームス・オンリー:2027-01-22",
    "game": "エクストリームス・オンリー",
    "date": "2027-01-22",
@@ -3148,6 +3174,22 @@
      "source": "Table Games in the World",
      "url": "https://tgiw.info/2026/12/extremes-onlyj.html",
      "title": "ベストとワースト回答に得点『エクストリームス・オンリー』日本語版、1月22日発売"
+    }
+   ]
+  },
+  {
+   "key": "a:ヴォイニッチ・パズル:2027-01-25",
+   "game": "ヴォイニッチ・パズル",
+   "date": "2027-01-25",
+   "label": "1月25日",
+   "exact": true,
+   "type": "発売",
+   "image": "",
+   "links": [
+    {
+     "source": "Table Games in the World",
+     "url": "https://tgiw.info/2026/12/the-voynich-puzzlej.html",
+     "title": "5分野を研究して知識を競う『ヴォイニッチ・パズル』日本語版、1月25日発売"
     }
    ]
   },
@@ -11025,12 +11067,6 @@
   "https://boardgamegeekstore.com/blogs/news/march-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.png?v=1683935162",
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
-  "https://tgiw.info/2026/12/indie-games-night-market.html": {
-   "failedAt": "2026-12-17T10:01:49.369Z"
-  },
-  "https://tgiw.info/2026/12/the_one_hundred_2026.html": {
-   "failedAt": "2026-12-17T10:01:49.369Z"
-  },
   "https://tgiw.info/2026/12/mars-noborito.html": {
    "failedAt": "2026-12-17T10:01:49.369Z"
   },
@@ -11050,10 +11086,16 @@
    "failedAt": "2026-12-17T10:01:49.369Z"
   },
   "https://tgiw.info/2026/12/sealed-sanatorium.html": {
-   "failedAt": "2026-12-17T05:22:09.985Z"
+   "failedAt": "2026-12-18T07:01:38.156Z"
   },
   "https://tgiw.info/2026/12/fossiliumj.html": {
-   "failedAt": "2026-12-17T05:30:12.967Z"
+   "failedAt": "2026-12-18T07:01:38.156Z"
+  },
+  "https://tgiw.info/2026/12/the-voynich-puzzlej.html": {
+   "failedAt": "2026-12-18T07:01:38.156Z"
+  },
+  "https://tgiw.info/2026/12/dark-dungeonsj.html": {
+   "failedAt": "2026-12-18T07:01:38.156Z"
   }
  }
 }

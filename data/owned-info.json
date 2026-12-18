@@ -67430,6 +67430,107 @@
    "maker": "Oink Games",
    "at": "2026-11-30T02:45:13.070Z"
   },
+  "403656": {
+   "v": 5,
+   "id": "403656",
+   "type": "boardgameexpansion",
+   "best": "3〜4",
+   "rec": "2〜4",
+   "minTime": 45,
+   "maxTime": 75,
+   "age": 14,
+   "rating": 8.2,
+   "weight": 3,
+   "rank": null,
+   "mechanics": [
+    "Area Majority / Influence",
+    "Modular Board",
+    "Tile Placement",
+    "Variable Player Powers",
+    "Worker Placement with Dice Workers"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Fantasy",
+    "Nautical",
+    "Pirates",
+    "Print & Play"
+   ],
+   "designers": [
+    "Nick Brachmann"
+   ],
+   "artists": [
+    "Kyle Ferrin"
+   ],
+   "publishers": [
+    "Fox in the Box",
+    "Leder Games",
+    "MS Edizioni",
+    "Spielworxx"
+   ],
+   "families": [
+    "Game: Ahoy",
+    "Theme: Pirates"
+   ],
+   "desc": "Ahoy: Rivals & Renegades is an expansion for Ahoy, featuring the Blackfish Brigade and the Shellfire Rebellion.\n\nThis expansion adds two new factions to Ahoy. You can use them in place of the Bluefin Squadron and Mollusk Union in the core game, or add them all together in a two-versus-two team mode!\n\n        Blackfish Brigade: Fierce orcas who menace the seas with their roving whale pod.\n\n        Shellfire Rebellion: Tenacious turtles who use catapults to launch comrades far and wide.",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "359402",
+     "name": "Ahoy"
+    }
+   ],
+   "en": "Ahoy: Rivals & Renegades",
+   "ja": "",
+   "minp": 2,
+   "maxp": 4,
+   "time": 75,
+   "year": 2025,
+   "thumb": "https://cf.geekdo-images.com/T24CF9Shazu4gDVkbU3Fzw__small/img/JSyAdq2IOjLM5PzKXN_5g5uIynw=/fit-in/200x150/filters:strip_icc()/pic8664111.png",
+   "image": "https://cf.geekdo-images.com/T24CF9Shazu4gDVkbU3Fzw__original/img/XXJjIaM1h1SlGJBNDIVDsxaSfWA=/0x0/filters:format(png)/pic8664111.png",
+   "box": null,
+   "versions": [
+    {
+     "id": "812337",
+     "name": "Czech edition",
+     "year": 2026,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/CzxGpFhVm7sFTnWvxarHug__small/img/CmgHfII9KnMLkdUYe87sAz8mnv4=/fit-in/200x150/filters:strip_icc()/pic9748383.jpg",
+     "image": "https://cf.geekdo-images.com/CzxGpFhVm7sFTnWvxarHug__original/img/tozkEHjTlIythFEYJByqZlAaZ00=/0x0/filters:format(jpeg)/pic9748383.jpg",
+     "size": null,
+     "pub": [
+      "Fox in the Box",
+      "Leder Games"
+     ]
+    },
+    {
+     "id": "817768",
+     "name": "Italian edition",
+     "year": 2026,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/sSzGBmMR1HW7emPMh0Yo5w__small/img/b5W71C5ed7iDp99_xsMveqd-CB0=/fit-in/200x150/filters:strip_icc()/pic9872705.png",
+     "image": "https://cf.geekdo-images.com/sSzGBmMR1HW7emPMh0Yo5w__original/img/V2E89oHEflvK7Kuv5E1m0nYNlJ8=/0x0/filters:format(png)/pic9872705.png",
+     "size": null,
+     "pub": [
+      "MS Edizioni"
+     ]
+    },
+    {
+     "id": "685290",
+     "name": "English edition",
+     "year": 2025,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/T24CF9Shazu4gDVkbU3Fzw__small/img/JSyAdq2IOjLM5PzKXN_5g5uIynw=/fit-in/200x150/filters:strip_icc()/pic8664111.png",
+     "image": "https://cf.geekdo-images.com/T24CF9Shazu4gDVkbU3Fzw__original/img/XXJjIaM1h1SlGJBNDIVDsxaSfWA=/0x0/filters:format(png)/pic8664111.png",
+     "size": null,
+     "pub": [
+      "Leder Games"
+     ]
+    }
+   ],
+   "maker": "Leder Games",
+   "at": "2026-12-18T07:02:36.188Z"
+  },
   "404357": {
    "v": 5,
    "id": "404357",
@@ -74319,6 +74420,95 @@
    "maker": "Roxley",
    "at": "2026-11-30T02:45:39.795Z"
   },
+  "434314": {
+   "v": 5,
+   "id": "434314",
+   "type": "boardgameexpansion",
+   "best": "3〜4",
+   "rec": "2〜4",
+   "minTime": 45,
+   "maxTime": 75,
+   "age": 14,
+   "rating": 8.04,
+   "weight": null,
+   "rank": null,
+   "mechanics": [
+    "Area Majority / Influence",
+    "Modular Board",
+    "Pick-up and Deliver",
+    "Tile Placement",
+    "Variable Player Powers",
+    "Worker Placement with Dice Workers"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Fantasy",
+    "Nautical",
+    "Pirates"
+   ],
+   "designers": [
+    "Nick Brachmann"
+   ],
+   "artists": [
+    "Kyle Ferrin"
+   ],
+   "publishers": [
+    "Leder Games",
+    "Fox in the Box",
+    "MS Edizioni",
+    "Spielworxx"
+   ],
+   "families": [
+    "Game: Ahoy",
+    "Theme: Pirates"
+   ],
+   "desc": "This micro-expansion contains a trove of 13 cards that will surprise even the saltiest sea dog. They can be easily folded into any games of Ahoy, whether you're playing with the base faction or expansion content.\n\nAt the start of the game, players are given two cards and asked to pick one. Choose wisely though, as they can radically transform your plans! (Some of it may be cursed. Don't say we didn't warn you.)",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "359402",
+     "name": "Ahoy"
+    }
+   ],
+   "en": "Ahoy: Treasure Pack",
+   "ja": "",
+   "minp": 2,
+   "maxp": 4,
+   "time": 75,
+   "year": 2025,
+   "thumb": "https://cf.geekdo-images.com/d9FRWlyEAixb-9gB8iu2_g__small/img/LyVISJOObSXceMyQOksx9Pb58nc=/fit-in/200x150/filters:strip_icc()/pic9926453.png",
+   "image": "https://cf.geekdo-images.com/d9FRWlyEAixb-9gB8iu2_g__original/img/wk51wsIEb5hvvIDccCVIMNn-XmM=/0x0/filters:format(png)/pic9926453.png",
+   "box": null,
+   "versions": [
+    {
+     "id": "812335",
+     "name": "Czech edition",
+     "year": 2026,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/gf2sggSw1LK6ZNXw6pMcbw__small/img/hGvsB7uXvuy5LlY_UpnJUl5RDFw=/fit-in/200x150/filters:strip_icc()/pic9748384.jpg",
+     "image": "https://cf.geekdo-images.com/gf2sggSw1LK6ZNXw6pMcbw__original/img/i1iA-GjrOsj5InXNvq3G3AareHA=/0x0/filters:format(jpeg)/pic9748384.jpg",
+     "size": null,
+     "pub": [
+      "Fox in the Box",
+      "Leder Games"
+     ]
+    },
+    {
+     "id": "817770",
+     "name": "Italian edition",
+     "year": 2026,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/ftV_MJdNA9jy4KAQzFEfUg__small/img/XlmIjS2CtCMn3XeLOjobW7sjJeA=/fit-in/200x150/filters:strip_icc()/pic9931282.jpg",
+     "image": "https://cf.geekdo-images.com/ftV_MJdNA9jy4KAQzFEfUg__original/img/H0h-ol3MrQRgscPZYC5PEJQXY2A=/0x0/filters:format(jpeg)/pic9931282.jpg",
+     "size": null,
+     "pub": [
+      "MS Edizioni"
+     ]
+    }
+   ],
+   "maker": "Leder Games",
+   "at": "2026-12-18T07:02:41.398Z"
+  },
   "435357": {
    "v": 5,
    "id": "435357",
@@ -74990,6 +75180,115 @@
    ],
    "maker": "GameHead",
    "at": "2026-11-30T02:42:27.186Z"
+  },
+  "437871": {
+   "v": 5,
+   "id": "437871",
+   "type": "boardgameexpansion",
+   "best": "4",
+   "rec": "3〜4",
+   "minTime": 45,
+   "maxTime": 75,
+   "age": 14,
+   "rating": 8.32,
+   "weight": 3.25,
+   "rank": null,
+   "mechanics": [
+    "Area Majority / Influence",
+    "Modular Board",
+    "Tile Placement",
+    "Variable Player Powers",
+    "Worker Placement with Dice Workers"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Fantasy",
+    "Nautical",
+    "Pirates",
+    "Print & Play"
+   ],
+   "designers": [
+    "Nick Brachmann"
+   ],
+   "artists": [
+    "Kyle Ferrin"
+   ],
+   "publishers": [
+    "Leder Games",
+    "Fox in the Box",
+    "MS Edizioni",
+    "Spielworxx"
+   ],
+   "families": [
+    "Game: Ahoy",
+    "Theme: Pirates"
+   ],
+   "desc": "Ahoy: Fang & Fortune is an expansion for Ahoy, featuring the Leviathan and the Coral Cap Pirates.\n\n        The Leviathan: A terrifying beast that consumes all in its path, growing gargantuan.\n\n        Coral Cap Pirates: Jolly rascals who just want to throw a party ... after some light mercenary work.\n\nMix and Match. you can use the Leviathan and Coral Cap Pirates to replace one or both Smugglers from the core game. Play with any combo you want!",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "359402",
+     "name": "Ahoy"
+    }
+   ],
+   "en": "Ahoy: Fang & Fortune",
+   "ja": "",
+   "minp": 3,
+   "maxp": 4,
+   "time": 75,
+   "year": 2025,
+   "thumb": "https://cf.geekdo-images.com/ARZEgvnEk3Sj8kweURqbPQ__small/img/SRzzXQ1djhlD2_9RxhqdGPYyjP4=/fit-in/200x150/filters:strip_icc()/pic8665618.jpg",
+   "image": "https://cf.geekdo-images.com/ARZEgvnEk3Sj8kweURqbPQ__original/img/7LIt8CTEoOZaWCYQWLM7vwgf6lc=/0x0/filters:format(jpeg)/pic8665618.jpg",
+   "box": [
+    31.5,
+    22.6,
+    5.6
+   ],
+   "versions": [
+    {
+     "id": "812336",
+     "name": "Czech edition",
+     "year": 2026,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/uZCyA9GeG8ZMHfnuwrH6rg__small/img/Gl2LaEOf9CV9S_qFolIuDwYvn24=/fit-in/200x150/filters:strip_icc()/pic9748382.jpg",
+     "image": "https://cf.geekdo-images.com/uZCyA9GeG8ZMHfnuwrH6rg__original/img/Jk1U-Vp4MQDtAzkdLVGvTu9DvQs=/0x0/filters:format(jpeg)/pic9748382.jpg",
+     "size": null,
+     "pub": [
+      "Fox in the Box",
+      "Leder Games"
+     ]
+    },
+    {
+     "id": "817766",
+     "name": "Italian edition",
+     "year": 2026,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/5q-mv_FSy7I3BO7sgCheCw__small/img/PYnCqFkkCpYIjBAiVzJtxbo6jgY=/fit-in/200x150/filters:strip_icc()/pic9872710.png",
+     "image": "https://cf.geekdo-images.com/5q-mv_FSy7I3BO7sgCheCw__original/img/gB6XZG0a74ZMFLkLIibo4dgLEFE=/0x0/filters:format(png)/pic9872710.png",
+     "size": null,
+     "pub": [
+      "MS Edizioni"
+     ]
+    },
+    {
+     "id": "743761",
+     "name": "English edition",
+     "year": 2025,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/ARZEgvnEk3Sj8kweURqbPQ__small/img/SRzzXQ1djhlD2_9RxhqdGPYyjP4=/fit-in/200x150/filters:strip_icc()/pic8665618.jpg",
+     "image": "https://cf.geekdo-images.com/ARZEgvnEk3Sj8kweURqbPQ__original/img/7LIt8CTEoOZaWCYQWLM7vwgf6lc=/0x0/filters:format(jpeg)/pic8665618.jpg",
+     "size": [
+      31.5,
+      22.6,
+      5.6
+     ],
+     "pub": [
+      "Leder Games"
+     ]
+    }
+   ],
+   "maker": "Leder Games",
+   "at": "2026-12-18T07:02:38.815Z"
   },
   "439816": {
    "v": 5,
@@ -78407,6 +78706,101 @@
    "maker": "Chris Couch Games",
    "at": "2026-12-14T06:40:11.502Z"
   },
+  "456917": {
+   "v": 5,
+   "id": "456917",
+   "type": "boardgameexpansion",
+   "best": "",
+   "rec": "",
+   "minTime": null,
+   "maxTime": null,
+   "age": null,
+   "rating": 8.24,
+   "weight": null,
+   "rank": null,
+   "mechanics": [],
+   "categories": [
+    "Expansion for Base-game"
+   ],
+   "designers": [],
+   "artists": [],
+   "publishers": [
+    "Ice Makes",
+    "Devir",
+    "GaGa Games",
+    "TLAMA games"
+   ],
+   "families": [],
+   "desc": "Civilization boards for Babylon, Persia, Arabia, Maya, Aztecs and Inca, as well as Powerful Barbarians and new map tiles.",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "400817",
+     "name": "Epochs: Course of Cultures"
+    }
+   ],
+   "en": "Epochs: Course of Cultures – Middle East and Latin America Expansion",
+   "ja": "",
+   "minp": 2,
+   "maxp": 4,
+   "time": null,
+   "year": 2025,
+   "thumb": "https://cf.geekdo-images.com/RUjFypq2yqqePIPNaJGBXg__small/img/eXq4zUcBJXO7wV9LKGhFfAfvZVc=/fit-in/200x150/filters:strip_icc()/pic9231948.jpg",
+   "image": "https://cf.geekdo-images.com/RUjFypq2yqqePIPNaJGBXg__original/img/T6gqY0xYuaXLPy3xfpUBTfqLhIA=/0x0/filters:format(jpeg)/pic9231948.jpg",
+   "box": [
+    30.5,
+    30.5,
+    1
+   ],
+   "versions": [
+    {
+     "id": "792859",
+     "name": "Czech edition",
+     "year": 2026,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/rqTwixvtALjMBj1Re_QzLg__small/img/lSM5O2KwLResS9XLu-Pv_F_2qxk=/fit-in/200x150/filters:strip_icc()/pic9253493.jpg",
+     "image": "https://cf.geekdo-images.com/rqTwixvtALjMBj1Re_QzLg__original/img/HKHk7eZKXK4lwIaf0z_OqONbDiY=/0x0/filters:format(jpeg)/pic9253493.jpg",
+     "size": [
+      30.5,
+      30.5,
+      1
+     ],
+     "pub": [
+      "TLAMA games"
+     ]
+    },
+    {
+     "id": "822310",
+     "name": "Spanish edition",
+     "year": 2026,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/5lqRGpu8mPZzi4rmxWYFCw__small/img/NwqOPsvmpFfdA3Ds-tfUhiJQ6UU=/fit-in/200x150/filters:strip_icc()/pic9808872.jpg",
+     "image": "https://cf.geekdo-images.com/5lqRGpu8mPZzi4rmxWYFCw__original/img/yzzktnVdVkxtNKhzf23WJYsJ-MQ=/0x0/filters:format(jpeg)/pic9808872.jpg",
+     "size": null,
+     "pub": [
+      "Devir"
+     ]
+    },
+    {
+     "id": "777758",
+     "name": "English edition",
+     "year": 2025,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/RUjFypq2yqqePIPNaJGBXg__small/img/eXq4zUcBJXO7wV9LKGhFfAfvZVc=/fit-in/200x150/filters:strip_icc()/pic9231948.jpg",
+     "image": "https://cf.geekdo-images.com/RUjFypq2yqqePIPNaJGBXg__original/img/T6gqY0xYuaXLPy3xfpUBTfqLhIA=/0x0/filters:format(jpeg)/pic9231948.jpg",
+     "size": [
+      30.5,
+      30.5,
+      1
+     ],
+     "pub": [
+      "Ice Makes"
+     ]
+    }
+   ],
+   "maker": "Ice Makes",
+   "at": "2026-12-18T07:02:33.572Z"
+  },
   "457604": {
    "v": 5,
    "id": "457604",
@@ -81140,7 +81534,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-12-18T03:09:38.085Z",
+ "updatedAt": "2026-12-18T07:02:50.197Z",
  "exps": {
   "453": {
    "id": "453",
@@ -99261,6 +99655,25 @@
    "at": "2026-11-27T11:58:24.846Z",
    "sets": []
   },
+  "403656": {
+   "at": "2026-12-18T07:02:45.593Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 63.5,
+       "h": 88,
+       "n": 16,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
   "404357": {
    "at": "2026-12-06T15:00:24.653Z",
    "sets": [
@@ -100132,6 +100545,25 @@
    "at": "2026-11-28T05:16:22.016Z",
    "sets": []
   },
+  "434314": {
+   "at": "2026-12-18T07:02:48.695Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 63.5,
+       "h": 88,
+       "n": 13,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
   "435357": {
    "at": "2026-11-27T05:42:52.244Z",
    "sets": [
@@ -100233,6 +100665,32 @@
        "w": 63,
        "h": 88,
        "n": 50,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "437871": {
+   "at": "2026-12-18T07:02:47.147Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 63.5,
+       "h": 88,
+       "n": 13,
+       "note": ""
+      },
+      {
+       "name": "",
+       "w": 70,
+       "h": 120,
+       "n": 6,
        "note": ""
       }
      ]
@@ -100619,6 +101077,10 @@
   },
   "456351": {
    "at": "2026-12-14T06:41:01.546Z",
+   "sets": []
+  },
+  "456917": {
+   "at": "2026-12-18T07:02:44.025Z",
    "sets": []
   },
   "457604": {
