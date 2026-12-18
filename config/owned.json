@@ -170,7 +170,8 @@
    "name": "キープ・ザ・ヒーローズ・アウト 拡張：アンダーグラウンドマーケット",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgameaccessory/433312",
-   "parent": "キープ・ザ・ヒーローズ・アウト"
+   "parent": "キープ・ザ・ヒーローズ・アウト",
+   "bought": "2025-10"
   },
   {
    "name": "ギルド・オブ・マーチャント・エクスプローラーズ",
@@ -506,7 +507,8 @@
   {
    "name": "リバーバレー・グラスワークス",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/407297"
+   "bgg": "https://boardgamegeek.com/boardgame/407297",
+   "bought": "2025-03"
   },
   {
    "name": "フィンカ",
@@ -2865,7 +2867,8 @@
      "kind": "Engames ハード ブリッジ",
      "done": true
     }
-   ]
+   ],
+   "bought": "2025-10"
   },
   {
    "name": "キープ・ザ・ヒーローズ・アウト 拡張：ダンジョンズ・ビロウ",
@@ -3573,7 +3576,8 @@
    "name": "OK PLAY",
    "bgg": "https://boardgamegeek.com/boardgame/208808",
    "from": "チャット 12/17",
-   "img": "https://cf.geekdo-images.com/Q4h4H15uAVFJq5aoed4aXA__original/img/gmAIpLytD9bvfBrLPyORcAvZqXs=/0x0/filters:format(jpeg)/pic3725961.jpg"
+   "img": "https://cf.geekdo-images.com/Q4h4H15uAVFJq5aoed4aXA__original/img/gmAIpLytD9bvfBrLPyORcAvZqXs=/0x0/filters:format(jpeg)/pic3725961.jpg",
+   "bought": "2026-09"
   },
   {
    "name": "Ahoy",
@@ -3626,6 +3630,79 @@
    "from": "拡張一覧から追加",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/434314",
    "parent": "Ahoy"
+  },
+  {
+   "name": "River Valley Glassworks: River Glass and Other Sundries",
+   "from": "X到着報告 12/18",
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/418124",
+   "parent": "リバーバレー・グラスワークス",
+   "bought": "2025-03"
+  },
+  {
+   "name": "Aurum",
+   "from": "X到着報告 12/18",
+   "bgg": "https://boardgamegeek.com/boardgame/383459",
+   "bought": "2025-04"
+  },
+  {
+   "name": "フィンカ 拡張",
+   "from": "X到着報告 12/18",
+   "parent": "フィンカ",
+   "includes": "2025-04着のPandasaurus版の拡張（BGG未確認）",
+   "bought": "2025-04"
+  },
+  {
+   "name": "オラパスペース",
+   "from": "X到着報告 12/18",
+   "bgg": "https://boardgamegeek.com/boardgame/448740",
+   "maker": "playte",
+   "bought": "2025-10"
+  },
+  {
+   "name": "ペントリーニ",
+   "from": "X到着報告 12/18",
+   "maker": "playte",
+   "includes": "Pentorini（BGG未確認）",
+   "bought": "2025-10"
+  },
+  {
+   "name": "プッシュドロップ",
+   "from": "X到着報告 12/18",
+   "bgg": "https://boardgamegeek.com/boardgame/445145",
+   "includes": "ホリデーバージョン",
+   "bought": "2025-12"
+  },
+  {
+   "name": "コンパニア デラックスアップグレードキット",
+   "from": "X到着報告 12/18",
+   "parent": "コンパニア",
+   "includes": "Compania Deluxe Upgrade Kit（BGG未確認）",
+   "bought": "2026-01"
+  },
+  {
+   "name": "げまじゃん",
+   "from": "X到着報告 12/18",
+   "bgg": "https://boardgamegeek.com/boardgame/471123",
+   "bought": "2026-04"
+  },
+  {
+   "name": "狩歌 イレギュラー",
+   "from": "X到着報告 12/18",
+   "parent": "狩歌",
+   "bought": "2026-07"
+  },
+  {
+   "name": "エターナルセブンス",
+   "from": "X到着報告 12/18",
+   "bgg": "https://boardgamegeek.com/boardgame/467816",
+   "includes": "Eternal Sevens",
+   "bought": "2026-07"
+  },
+  {
+   "name": "ナゼカヨメチャウ",
+   "from": "X到着報告 12/18",
+   "bgg": "https://boardgamegeek.com/boardgame/361393",
+   "bought": "2026-09"
   }
  ],
  "remove": [
