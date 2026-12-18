@@ -1819,12 +1819,6 @@
    "bought": "2026-08"
   },
   {
-   "name": "オラパマイン",
-   "includes": "スペース",
-   "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/424152"
-  },
-  {
    "name": "ローゼンケーニッヒ（playte版）",
    "includes": "Lボード版",
    "from": "写真 11/27",
@@ -2654,7 +2648,8 @@
    "name": "Faraway: Under Starry Skies",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/451708",
    "parent": "ファラウェイ",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2026-05"
   },
   {
    "name": "Snow Planner: New Season",
@@ -3696,13 +3691,23 @@
    "from": "X到着報告 12/18",
    "bgg": "https://boardgamegeek.com/boardgame/467816",
    "includes": "Eternal Sevens",
-   "bought": "2026-07"
+   "bought": "2026-07",
+   "parent": "エターナルデックス",
+   "related": true
   },
   {
    "name": "ナゼカヨメチャウ",
    "from": "X到着報告 12/18",
    "bgg": "https://boardgamegeek.com/boardgame/361393",
    "bought": "2026-09"
+  },
+  {
+   "name": "タウン77",
+   "from": "X到着報告 12/18",
+   "bgg": "https://boardgamegeek.com/boardgame/402310",
+   "maker": "オインクゲームズ",
+   "includes": "Town 77（タウンロクロクとは別物）",
+   "bought": "2025-07"
   }
  ],
  "remove": [
@@ -3713,7 +3718,8 @@
   "ミニミニシヴィライゼーション",
   "フレイム＆フォージ ドラゴンズ・ホード（木製コンポーネント）",
   "Keep the Heroes Out!: Dungeons Below",
-  "テストプレイなんてしてないよ デッキ構築"
+  "テストプレイなんてしてないよ デッキ構築",
+  "オラパマイン"
  ],
  "sleeveCat": [
   {
