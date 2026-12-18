@@ -58234,6 +58234,59 @@
    "maker": "Oink Games",
    "at": "2026-11-30T02:45:02.708Z"
   },
+  "361393": {
+   "v": 5,
+   "id": "361393",
+   "type": "boardgame",
+   "best": "",
+   "rec": "",
+   "minTime": 20,
+   "maxTime": 30,
+   "age": 10,
+   "rating": 7.75,
+   "weight": null,
+   "rank": null,
+   "mechanics": [
+    "Induction",
+    "Pattern Recognition"
+   ],
+   "categories": [
+    "Deduction",
+    "Humor",
+    "Party Game",
+    "Word Game"
+   ],
+   "designers": [
+    "Fukutarou"
+   ],
+   "artists": [
+    "Fukutarou",
+    "Satoshi Takahata (高畑 慧)"
+   ],
+   "publishers": [
+    "梟老堂 (Fukuroudou)"
+   ],
+   "families": [],
+   "desc": "ナゼカヨメチャウ (Nazekayomechau) (Why can you read this?) is a party/action game from Japan. The idea came to the designer whilst editing rules for games and looking for typos. It is based on the internet meme Typoglycemia.\n\nIn the game, players take turns asking the question. They read the answers to two texts and then show the texts to the other players. But certain parts of the text are blocked by round images, so the players must work out what is really being said. When they have solved two sections, they must perform the action being instructed. The player with the answer declares the first and second winners to perform the action required, who get points.\n\nThe first player to reach six points wins the game.\n\nThe illustrated texts show examples such as round ladybirds, fairy lights, koi, lanterns, a baseball, and an owl on the branch (the publisher being an owl).\nuser summary\n\nThis is a new, easy party game that combines \"quiz\" and \"action\".\nPlayers are divided into contestants and respondents.\nThe contestant chooses one question from the list of questions and checks the answer. Afterwards, the answers are published for the respondents to see. Respondents look at the published hole in the text and try to guess what it says.\nAs soon as they have an idea of what it says, they move on to the next question. As soon as they know what it says, they take action.\nIf one of the respondent's actions matches the answer, the contestant points out, \"Correct!\" The first correct answer is…",
+   "expansions": [],
+   "bases": [],
+   "en": "ナゼカヨメチャウ (Why can I read this?)",
+   "ja": "",
+   "minp": 3,
+   "maxp": 6,
+   "time": 30,
+   "year": 2021,
+   "thumb": "https://cf.geekdo-images.com/GzZplJDQLnrlD2iBGe7lYA__small/img/PsLhAgAzsethrXWoWndrS1B8t8M=/fit-in/200x150/filters:strip_icc()/pic6824175.png",
+   "image": "https://cf.geekdo-images.com/GzZplJDQLnrlD2iBGe7lYA__original/img/3cMJL3gNR14Hpmh_r1UwsKTQ8NA=/0x0/filters:format(png)/pic6824175.png",
+   "box": [
+    29.7,
+    21,
+    0
+   ],
+   "versions": [],
+   "maker": "梟老堂 (Fukuroudou)",
+   "at": "2026-12-18T14:17:16.460Z"
+  },
   "362227": {
    "v": 5,
    "id": "362227",
@@ -62782,6 +62835,159 @@
    ],
    "maker": "Czech Games Edition (CGE)",
    "at": "2026-12-14T06:39:48.166Z"
+  },
+  "383459": {
+   "v": 5,
+   "id": "383459",
+   "type": "boardgame",
+   "best": "4",
+   "rec": "3〜4",
+   "minTime": 30,
+   "maxTime": 45,
+   "age": 7,
+   "rating": 6.92,
+   "weight": 2.05,
+   "rank": 3789,
+   "mechanics": [
+    "Auction / Bidding",
+    "Team-Based Game",
+    "Trick-taking"
+   ],
+   "categories": [
+    "Card Game"
+   ],
+   "designers": [
+    "Shreesh Bhat"
+   ],
+   "artists": [
+    "Stevo Torres"
+   ],
+   "publishers": [
+    "Pandasaurus Games",
+    "Broadway Toys LTD",
+    "Evrikus",
+    "Galápagos Jogos",
+    "Gigamic",
+    "Giochi Uniti",
+    "Strohmann Games"
+   ],
+   "families": [
+    "Series: Beveled Boxes (Gigamic)",
+    "Theme: Alchemy",
+    "Theme: Art style – Art Deco"
+   ],
+   "desc": "After years of experimentation in your shared laboratory, you and your fellow alchemists have just successfully transmuted common metals into gold! Now all that's left is to perfect the formula, repeating the experiments to find the perfect combination of metals that produce the purest gold.\n\nAurum is a trick-taking game for three or four players, with two teams of two competing in the four-player game. After all cards for the round have been dealt, you bid on how many tricks you think you/your team will win. (In a four-player game, the higher of the two bids on a team becomes the team's bid.)\n\nDuring the round, you can lead with any non-gold card. On your turn, you must not play a suit that has already been played (unless it is a gold card). The highest number played wins, but gold is the trump suit and always wins. Whoever played the lowest non-gold card adds a gold card of the same number from the supply to their collection if it is available. All gold cards played in a trick are returned to the supply.\n\nThe round ends immediately when a player cannot play a valid base metal card and does not have a gold card to play or chooses not to play a gold card. If you win more tricks than you bid, you earn your bid value as points; if you met your bid exactly, you earn twice your bid value as points. Additionally, you earn points for the number of gold cards in your collection. The player/team with the most points wins a gold nugget, and the first to collect two nuggets wins!",
+   "expansions": [],
+   "bases": [],
+   "en": "Aurum",
+   "ja": "",
+   "minp": 3,
+   "maxp": 4,
+   "time": 45,
+   "year": 2023,
+   "thumb": "https://cf.geekdo-images.com/1MRtI2kpEGUanQQ246p-nw__small/img/s2g-SiVESSnC1qt_GGTgTkf2c5U=/fit-in/200x150/filters:strip_icc()/pic7439092.jpg",
+   "image": "https://cf.geekdo-images.com/1MRtI2kpEGUanQQ246p-nw__original/img/_kFH93aoMHDf8VXpDzfl3kBIW6E=/0x0/filters:format(jpeg)/pic7439092.jpg",
+   "box": [
+    16,
+    10.9,
+    3
+   ],
+   "versions": [
+    {
+     "id": "748166",
+     "name": "Russian edition",
+     "year": 2025,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/w4MdEXMnwQ1MAzo2c-wDuQ__small/img/h_2_K_PCq6W1nUoPg_4ITYV07JE=/fit-in/200x150/filters:strip_icc()/pic8732382.jpg",
+     "image": "https://cf.geekdo-images.com/w4MdEXMnwQ1MAzo2c-wDuQ__original/img/5LQyAo8G1EHHYNPgTibVBVXG27s=/0x0/filters:format(jpeg)/pic8732382.jpg",
+     "size": [
+      21.2,
+      15.4,
+      3.6
+     ],
+     "pub": [
+      "Evrikus",
+      "Pandasaurus Games"
+     ]
+    },
+    {
+     "id": "727229",
+     "name": "Chinese edition",
+     "year": 2024,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/tj9xap6dUdit6Iibd8iTkA__small/img/KfvrHPYVAcJT-tZcKnUeaZMB0IU=/fit-in/200x150/filters:strip_icc()/pic9333210.jpg",
+     "image": "https://cf.geekdo-images.com/tj9xap6dUdit6Iibd8iTkA__original/img/AhhW9vT80ReBWHjpJ7q-za6wxCQ=/0x0/filters:format(jpeg)/pic9333210.jpg",
+     "size": null,
+     "pub": [
+      "Broadway Toys LTD"
+     ]
+    },
+    {
+     "id": "720172",
+     "name": "French edition",
+     "year": 2024,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/yt88UHIx9AK_DGM35rEr4A__small/img/6XKTYdpOD54zOSfm2Mo_EOtM9gw=/fit-in/200x150/filters:strip_icc()/pic8296056.jpg",
+     "image": "https://cf.geekdo-images.com/yt88UHIx9AK_DGM35rEr4A__original/img/4X8_pbFaS3_lR6zd2GmPpKwyWnc=/0x0/filters:format(jpeg)/pic8296056.jpg",
+     "size": null,
+     "pub": [
+      "Gigamic",
+      "Pandasaurus Games"
+     ]
+    },
+    {
+     "id": "721396",
+     "name": "German edition",
+     "year": 2024,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/QWqnyIyHvH-Vn9ZTz2WgSA__small/img/Y743fp8XBeDiJrgvtEpSJKOx1_4=/fit-in/200x150/filters:strip_icc()/pic8395005.jpg",
+     "image": "https://cf.geekdo-images.com/QWqnyIyHvH-Vn9ZTz2WgSA__original/img/RMeDugE1eFqqWT2HNtZ_LC4dppQ=/0x0/filters:format(jpeg)/pic8395005.jpg",
+     "size": [
+      15.9,
+      11,
+      3.1
+     ],
+     "pub": [
+      "Pandasaurus Games",
+      "Strohmann Games"
+     ]
+    },
+    {
+     "id": "749001",
+     "name": "Portuguese edition",
+     "year": 2024,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/-Q_ztWKs9hdiV_P3z5tMWw__small/img/1AM0MW6kc6tuWHi0Tfvh4YbKuLI=/fit-in/200x150/filters:strip_icc()/pic8744015.png",
+     "image": "https://cf.geekdo-images.com/-Q_ztWKs9hdiV_P3z5tMWw__original/img/6z-xn4v87PyXsRU89CWe6bLpZmU=/0x0/filters:format(png)/pic8744015.png",
+     "size": [
+      16,
+      10.9,
+      3
+     ],
+     "pub": [
+      "Galápagos Jogos",
+      "Pandasaurus Games"
+     ]
+    },
+    {
+     "id": "655254",
+     "name": "English edition",
+     "year": 2023,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/1MRtI2kpEGUanQQ246p-nw__small/img/s2g-SiVESSnC1qt_GGTgTkf2c5U=/fit-in/200x150/filters:strip_icc()/pic7439092.jpg",
+     "image": "https://cf.geekdo-images.com/1MRtI2kpEGUanQQ246p-nw__original/img/_kFH93aoMHDf8VXpDzfl3kBIW6E=/0x0/filters:format(jpeg)/pic7439092.jpg",
+     "size": [
+      16,
+      10.9,
+      3
+     ],
+     "pub": [
+      "Pandasaurus Games"
+     ]
+    }
+   ],
+   "maker": "Pandasaurus Games",
+   "at": "2026-12-18T14:17:03.410Z"
   },
   "383981": {
    "v": 5,
@@ -70252,6 +70458,106 @@
    "maker": "Pandasaurus Games",
    "at": "2026-11-30T02:39:13.848Z"
   },
+  "418124": {
+   "v": 5,
+   "id": "418124",
+   "type": "boardgameexpansion",
+   "best": "2, 4",
+   "rec": "1〜5",
+   "minTime": 20,
+   "maxTime": 30,
+   "age": 7,
+   "rating": 7.74,
+   "weight": 2,
+   "rank": null,
+   "mechanics": [
+    "Action Drafting",
+    "Deck, Bag, and Pool Building",
+    "Variable Player Powers"
+   ],
+   "categories": [
+    "Expansion for Base-game",
+    "Animals"
+   ],
+   "designers": [
+    "Adam Hill",
+    "Ben Pinchback",
+    "Matt Riddle"
+   ],
+   "artists": [
+    "Andrew Bosley"
+   ],
+   "publishers": [
+    "Allplay",
+    "Nasza Księgarnia"
+   ],
+   "families": [],
+   "desc": "A good glassworks is always innovating! Add asymmetric player powers and interesting scoring conditions to add extra complexity and replay-ability to River Valley Glassworks. This expansion contains all the stretch goals from the Kickstarter campaign, consisting in 6 modular mini-expansions:\n\n&bull;Assistants: Recruit a friendly assistant for a once-per-game power!\n\n&bull;Equipment: Gain a steam boat, sort-o-matic, pulverizer, and more to gain unique scoring bonuses.\n\n&bull;Lake Diving: Gain a lucky glass shape, making it more effective at drafting.\n\n&bull;Orders From Afar: Orders! With this expansion, intentionally put pieces in your overflow to gain bonus VP.\n\n&bull;River Treasures: Gain bonus VP for every \"Treasured Shape\" piece in your shop!\n\n&bull;Flooded Market: A color of glass has flooded the market! Try to avoid gathering it.",
+   "expansions": [],
+   "bases": [
+    {
+     "id": "407297",
+     "name": "River Valley Glassworks"
+    }
+   ],
+   "en": "River Valley Glassworks: River Glass and Other Sundries",
+   "ja": "リバー・バレー ガラス工房：リバー・グラスとその他の雑貨",
+   "minp": 2,
+   "maxp": 5,
+   "time": 30,
+   "year": 2024,
+   "thumb": "https://cf.geekdo-images.com/RFZc01CRdzYxqT6Vvm38BQ__small/img/qmNn7NPFk2rZfO124Gywbgn4S1A=/fit-in/200x150/filters:strip_icc()/pic9214346.jpg",
+   "image": "https://cf.geekdo-images.com/RFZc01CRdzYxqT6Vvm38BQ__original/img/-FevAVFx0KsG8uoBwHuW4LBZJEY=/0x0/filters:format(jpeg)/pic9214346.jpg",
+   "box": [
+    9.2,
+    6.9,
+    1.5
+   ],
+   "versions": [
+    {
+     "id": "775527",
+     "name": "Japanese edition",
+     "year": 2025,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/RFZc01CRdzYxqT6Vvm38BQ__small/img/qmNn7NPFk2rZfO124Gywbgn4S1A=/fit-in/200x150/filters:strip_icc()/pic9214346.jpg",
+     "image": "https://cf.geekdo-images.com/RFZc01CRdzYxqT6Vvm38BQ__original/img/-FevAVFx0KsG8uoBwHuW4LBZJEY=/0x0/filters:format(jpeg)/pic9214346.jpg",
+     "size": null,
+     "pub": [
+      "Allplay"
+     ]
+    },
+    {
+     "id": "811422",
+     "name": "Polish edition",
+     "year": 2026,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/-ac9OvlSIOqr_5PJugyc2g__small/img/vebiroXtRMbMB-HTTZ9K5yk45Og=/fit-in/200x150/filters:strip_icc()/pic9733392.jpg",
+     "image": "https://cf.geekdo-images.com/-ac9OvlSIOqr_5PJugyc2g__original/img/o51u7thABpv27mZTaaMY7l8Xb4E=/0x0/filters:format(jpeg)/pic9733392.jpg",
+     "size": [
+      9.2,
+      6.9,
+      1.5
+     ],
+     "pub": [
+      "Nasza Księgarnia"
+     ]
+    },
+    {
+     "id": "708398",
+     "name": "English edition",
+     "year": 2024,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/GSxymXLJ8_JD5o00LLZMMg__small/img/iH1Td1vYqowalBwAnK4Mcl7FGn4=/fit-in/200x150/filters:strip_icc()/pic8126760.jpg",
+     "image": "https://cf.geekdo-images.com/GSxymXLJ8_JD5o00LLZMMg__original/img/SsmcNJBn5ovkIx2i0BJfF1PdhNU=/0x0/filters:format(jpeg)/pic8126760.jpg",
+     "size": null,
+     "pub": [
+      "Allplay"
+     ]
+    }
+   ],
+   "maker": "Allplay",
+   "at": "2026-12-18T14:17:00.702Z"
+  },
   "418855": {
    "v": 5,
    "id": "418855",
@@ -76460,6 +76766,52 @@
    "maker": "Eagle-Gryphon Games",
    "at": "2026-12-06T13:51:11.074Z"
   },
+  "445145": {
+   "v": 5,
+   "id": "445145",
+   "type": "boardgame",
+   "best": "",
+   "rec": "",
+   "minTime": 15,
+   "maxTime": 15,
+   "age": 6,
+   "rating": 6.66,
+   "weight": null,
+   "rank": null,
+   "mechanics": [
+    "Slide / Push"
+   ],
+   "categories": [
+    "Action / Dexterity"
+   ],
+   "designers": [
+    "Keiko Inagaki (イナガキケイコ)"
+   ],
+   "artists": [
+    "Keiko Inagaki (イナガキケイコ)"
+   ],
+   "publishers": [
+    "HAHA"
+   ],
+   "families": [
+    "Theme: Arcade Video Games"
+   ],
+   "desc": "Clink, whirl, jingle! The medals look like they're about to fall, but they don't. Get excited about getting lots of them! The excitement of the \"medal drop\" game, the highlight of game arcades, has been made into a board game.\n\nYou're not the only one aiming for the accumulated medals. Moreover, the medals you use will be targeted by other people! When will you use your only 10 medals? How many will you use? Where will you use them? This toy-like board game will have both children and adults excited by the unexpected movement of the medals !",
+   "expansions": [],
+   "bases": [],
+   "en": "PUSHDROP",
+   "ja": "",
+   "minp": 2,
+   "maxp": 4,
+   "time": 15,
+   "year": 2025,
+   "thumb": "https://cf.geekdo-images.com/BoH_ALgqSjKVEn7IKYNJ4Q__small/img/Qv-wfh6SAwS8MW2D2ptW5EXUtWE=/fit-in/200x150/filters:strip_icc()/pic9327694.jpg",
+   "image": "https://cf.geekdo-images.com/BoH_ALgqSjKVEn7IKYNJ4Q__original/img/lucQ93jKFHLayNc89Zizd6GCk-4=/0x0/filters:format(jpeg)/pic9327694.jpg",
+   "box": null,
+   "versions": [],
+   "maker": "HAHA",
+   "at": "2026-12-18T14:17:08.645Z"
+  },
   "446476": {
    "v": 5,
    "id": "446476",
@@ -77060,6 +77412,136 @@
    ],
    "maker": "Playte",
    "at": "2026-11-30T02:42:47.980Z"
+  },
+  "448740": {
+   "v": 5,
+   "id": "448740",
+   "type": "boardgame",
+   "best": "2",
+   "rec": "2",
+   "minTime": 20,
+   "maxTime": 25,
+   "age": 8,
+   "rating": 7.95,
+   "weight": 1.83,
+   "rank": 3013,
+   "mechanics": [
+    "Deduction"
+   ],
+   "categories": [
+    "Deduction",
+    "Puzzle"
+   ],
+   "designers": [
+    "Junghee Choi",
+    "Wanjin Gill"
+   ],
+   "artists": [
+    "Wanjin Gill"
+   ],
+   "publishers": [
+    "Playte",
+    "Nice Game Publishing",
+    "Reflexshop"
+   ],
+   "families": [
+    "Components: Magnets",
+    "Components: Unique Items",
+    "Series: Orapa (Playte)"
+   ],
+   "desc": "A Brilliant Laser-Based Deduction Challenge!\nThe Aerospace Department has sent us a mission: use laser beams to uncover the hidden positions, directions, and colors of mysterious planet-shaped pieces. By carefully analyzing the laser signals that bounce back, players must deduce the exact setup of the planets. But beware—lasers don't always behave predictably!\n\nWith just a few components—2 Space Boards, 2 Planet Sets, and a Solution Sheet—this game delivers a clever, quick-playing deduction puzzle for 2 to 5 players in around 20 minutes. Recommended for ages 8 and up.\n\n     Discover the position and 'color' of the planets using only reflected laser signals.\n     A step up from Orapa Mine, this game offers a deeper level of logical challenge.\n\n—description from the publisher",
+   "expansions": [],
+   "bases": [],
+   "en": "Orapa Space",
+   "ja": "オラパスペース",
+   "minp": 2,
+   "maxp": 5,
+   "time": 25,
+   "year": 2025,
+   "thumb": "https://cf.geekdo-images.com/o6x7F1SQFiBaPkTCzP7_6Q__small/img/4psKLrZHcKHz1ZTRweAaK81Hg-U=/fit-in/200x150/filters:strip_icc()/pic9266636.jpg",
+   "image": "https://cf.geekdo-images.com/o6x7F1SQFiBaPkTCzP7_6Q__original/img/VWOztcY4WXUjN4UW5sIjKuIeSPM=/0x0/filters:format(jpeg)/pic9266636.jpg",
+   "box": [
+    20,
+    14,
+    3.5
+   ],
+   "versions": [
+    {
+     "id": "762884",
+     "name": "Multilingual first edition",
+     "year": 2025,
+     "lang": "English・Japanese・Korean",
+     "thumb": "https://cf.geekdo-images.com/Rs7QiydHk_XHxnAOSYhUig__small/img/xzb4zlQOFZ_ESmfuL_wM5oQth0Y=/fit-in/200x150/filters:strip_icc()/pic8954539.png",
+     "image": "https://cf.geekdo-images.com/Rs7QiydHk_XHxnAOSYhUig__original/img/shvYM-kYHsXAVIw9mTVzIkUknlc=/0x0/filters:format(png)/pic8954539.png",
+     "size": [
+      20,
+      14,
+      3.5
+     ],
+     "pub": [
+      "Playte"
+     ]
+    },
+    {
+     "id": "783026",
+     "name": "Multilingual second edition",
+     "year": 2025,
+     "lang": "English・Japanese・Korean",
+     "thumb": "https://cf.geekdo-images.com/vcup8B9UztZDYl_EQM8ELQ__small/img/MdrsLGEkPy7aoXENj6X-yamiVvY=/fit-in/200x150/filters:strip_icc()/pic9266633.png",
+     "image": "https://cf.geekdo-images.com/vcup8B9UztZDYl_EQM8ELQ__original/img/GVbjXN2tphoSqMEm_troiV5RzLI=/0x0/filters:format(png)/pic9266633.png",
+     "size": null,
+     "pub": [
+      "Playte"
+     ]
+    },
+    {
+     "id": "803680",
+     "name": "Dutch edition",
+     "year": 2026,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/BfB13prRM4N4xtcm0IAv2w__small/img/Ec0INCFc0EhflX5sq-FVx2GS1tE=/fit-in/200x150/filters:strip_icc()/pic9603524.png",
+     "image": "https://cf.geekdo-images.com/BfB13prRM4N4xtcm0IAv2w__original/img/nFpVCbKEeF9wmxtnABlVJQ-r8Dg=/0x0/filters:format(png)/pic9603524.png",
+     "size": [
+      14,
+      10,
+      45
+     ],
+     "pub": [
+      "Playte"
+     ]
+    },
+    {
+     "id": "801380",
+     "name": "German edition",
+     "year": 2026,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/_uO2ePf8Ah6Eoyp8aXxAPg__small/img/1_7fo7S56gLWbQ6cDFh3yqsbu1A=/fit-in/200x150/filters:strip_icc()/pic9576716.png",
+     "image": "https://cf.geekdo-images.com/_uO2ePf8Ah6Eoyp8aXxAPg__original/img/PrdV8XuLWbr5UZ_b_fgOn5k8QrA=/0x0/filters:format(png)/pic9576716.png",
+     "size": [
+      14,
+      10,
+      7
+     ],
+     "pub": [
+      "Nice Game Publishing",
+      "Playte"
+     ]
+    },
+    {
+     "id": "812877",
+     "name": "Hungarian edition",
+     "year": 2026,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/A73MiaFDbCW99FGuNcqqkg__small/img/F73VGJK35Gi_cTmQieMNZ-nb1IA=/fit-in/200x150/filters:strip_icc()/pic9781605.jpg",
+     "image": "https://cf.geekdo-images.com/A73MiaFDbCW99FGuNcqqkg__original/img/bdMro2ulL0_h0f-rkCY4Hulmmwc=/0x0/filters:format(jpeg)/pic9781605.jpg",
+     "size": null,
+     "pub": [
+      "Reflexshop"
+     ]
+    }
+   ],
+   "maker": "Playte",
+   "at": "2026-12-18T14:17:05.977Z"
   },
   "449146": {
    "v": 5,
@@ -80125,6 +80607,91 @@
    "maker": "PlayPunk",
    "at": "2026-12-06T14:57:24.958Z"
   },
+  "467816": {
+   "v": 5,
+   "id": "467816",
+   "type": "boardgame",
+   "best": "4",
+   "rec": "2〜4",
+   "minTime": 15,
+   "maxTime": 40,
+   "age": 10,
+   "rating": 7.6,
+   "weight": 2.08,
+   "rank": 6321,
+   "mechanics": [
+    "Hand Management",
+    "Variable Player Powers"
+   ],
+   "categories": [
+    "Card Game"
+   ],
+   "designers": [
+    "Hiroken"
+   ],
+   "artists": [
+    "MUJUNSHA"
+   ],
+   "publishers": [
+    "Tricktakers Games",
+    "asmodee",
+    "HIT Games",
+    "Pixie Games",
+    "Strohmann Games"
+   ],
+   "families": [
+    "Series: PGC Presents"
+   ],
+   "desc": "Eternal Sevens is a modern reinterpretation of the traditional shedding game Sevens (Fan-Tan).\n\nOn each turn, players have only two choices: play a card or pass. Passing is limited, and if a player exceeds this limit and cannot play a card, they are eliminated from the game. As a result, players must constantly decide whether to play cards to empty their hand or deliberately hold back to force opponents into elimination. This core structure is based on the traditional Japanese rules of Sevens.\n\nIn this game, passing is not just a way to avoid playing, but an action that can trigger effects. In addition, playing cards with the numbers 2 or 9 can activate special effects that influence yourself or all players.\n\nThere are two paths to victory: either discard all cards from your hand or earn stars. Stars are awarded to players who complete a horizontal sequence. Because of this, choosing not to play and waiting for the right moment can become a powerful strategy.\n\nThe game includes both a Casual Mode and a Gamer Mode. In Casual Mode, players can experience a streamlined, modern version of Sevens. In Gamer Mode, after receiving their hands, players choose a character. Each character changes the effects of pass actions, as well as how victory points and stars are earned, creating different strategic approaches while keeping the victory conditions the same.\n\nThe combination of hand management, character abilities, and player decisions creates a dynamic and evolving strategic…",
+   "expansions": [],
+   "bases": [],
+   "en": "Eternal Sevens",
+   "ja": "",
+   "minp": 2,
+   "maxp": 4,
+   "time": 40,
+   "year": 2026,
+   "thumb": "https://cf.geekdo-images.com/70EOXoLHlPPdFiFYIiHdMQ__small/img/4IAHI0ho6JLbTe9leW7m3TtbuGA=/fit-in/200x150/filters:strip_icc()/pic9499392.png",
+   "image": "https://cf.geekdo-images.com/70EOXoLHlPPdFiFYIiHdMQ__original/img/5dCJe69KP_1n5q9cNUnRp_aZf4c=/0x0/filters:format(png)/pic9499392.png",
+   "box": [
+    23,
+    23,
+    6.5
+   ],
+   "versions": [
+    {
+     "id": "796372",
+     "name": "English/Japanese edition",
+     "year": 2026,
+     "lang": "English・Japanese",
+     "thumb": "https://cf.geekdo-images.com/70EOXoLHlPPdFiFYIiHdMQ__small/img/4IAHI0ho6JLbTe9leW7m3TtbuGA=/fit-in/200x150/filters:strip_icc()/pic9499392.png",
+     "image": "https://cf.geekdo-images.com/70EOXoLHlPPdFiFYIiHdMQ__original/img/5dCJe69KP_1n5q9cNUnRp_aZf4c=/0x0/filters:format(png)/pic9499392.png",
+     "size": null,
+     "pub": [
+      "Tricktakers Games"
+     ]
+    },
+    {
+     "id": "823804",
+     "name": "Chinese edition",
+     "year": 2026,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/zAPdyrj9w07oWuHJV6tiOw__small/img/qEQVYj8DI8BrpF5XMLGA_Hb6zQs=/fit-in/200x150/filters:strip_icc()/pic9916832.jpg",
+     "image": "https://cf.geekdo-images.com/zAPdyrj9w07oWuHJV6tiOw__original/img/mo4DtCZ_5iaU2k7ioFx0BzLhxek=/0x0/filters:format(jpeg)/pic9916832.jpg",
+     "size": [
+      23,
+      23,
+      6.5
+     ],
+     "pub": [
+      "asmodee",
+      "Tricktakers Games"
+     ]
+    }
+   ],
+   "maker": "Tricktakers Games",
+   "at": "2026-12-18T14:17:13.823Z"
+  },
   "468034": {
    "v": 5,
    "id": "468034",
@@ -80588,6 +81155,66 @@
    ],
    "maker": "Allplay",
    "at": "2026-12-14T06:40:21.919Z"
+  },
+  "471123": {
+   "v": 5,
+   "id": "471123",
+   "type": "boardgame",
+   "best": "4〜7",
+   "rec": "3〜7",
+   "minTime": 5,
+   "maxTime": 20,
+   "age": 6,
+   "rating": 10,
+   "weight": 1,
+   "rank": null,
+   "mechanics": [
+    "Ladder Climbing",
+    "Rock-Paper-Scissors",
+    "Simultaneous Action Selection",
+    "Trick-taking"
+   ],
+   "categories": [
+    "Card Game"
+   ],
+   "designers": [
+    "Kamomeno Jona (鴎乃汝那)"
+   ],
+   "artists": [
+    "TOM Design (トムデザイン)"
+   ],
+   "publishers": [
+    "HEY!"
+   ],
+   "families": [],
+   "desc": "Players compete to become the ultimate \"Gemajan Champ\" by using rock, paper, and scissors cards in a fast, approachable contest inspired by gamer-style rock-paper-scissors, where being in the minority can be the key to victory. Across several quick modes, players read the table, choose the right hand at the right time, and try to outguess everyone else in a playful battle of timing, psychology, and split-second decisions.\n\nGemajan is a card game based on \"gamer rock-paper-scissors,\" a variant of rock-paper-scissors in which the least-chosen hand wins instead of the majority. Each card shows one of the three hands (rock, paper, or scissors) plus a number. If multiple players reveal the same hand, a distance-check rule is used to determine the winner, and if there is still a tie, the higher number wins.\n\nThe game includes three rule sets: a simultaneous-selection \"batting\" game, a go-out game similar to Daifugō / President where players try to empty their hands, and a trick-taking game where the winning card scores points. Players may play all three modes once as a triathlon or repeat a single mode, with the highest total score becoming the Gemajan Champ.",
+   "expansions": [],
+   "bases": [],
+   "en": "げまじゃん (Gemajan)",
+   "ja": "",
+   "minp": 3,
+   "maxp": 7,
+   "time": 20,
+   "year": 2026,
+   "thumb": "https://cf.geekdo-images.com/FMt92_iIzGJSKschpZnpww__small/img/kRT_5FpS40vx80IAEI9_iDupvkc=/fit-in/200x150/filters:strip_icc()/pic9602068.jpg",
+   "image": "https://cf.geekdo-images.com/FMt92_iIzGJSKschpZnpww__original/img/Wd-Xxx_-pezzcAV6lFIMee3G4rQ=/0x0/filters:format(jpeg)/pic9602068.jpg",
+   "box": null,
+   "versions": [
+    {
+     "id": "801927",
+     "name": "Japanese edition",
+     "year": 2026,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/FMt92_iIzGJSKschpZnpww__small/img/kRT_5FpS40vx80IAEI9_iDupvkc=/fit-in/200x150/filters:strip_icc()/pic9602068.jpg",
+     "image": "https://cf.geekdo-images.com/FMt92_iIzGJSKschpZnpww__original/img/Wd-Xxx_-pezzcAV6lFIMee3G4rQ=/0x0/filters:format(jpeg)/pic9602068.jpg",
+     "size": null,
+     "pub": [
+      "HEY!"
+     ]
+    }
+   ],
+   "maker": "HEY!",
+   "at": "2026-12-18T14:17:11.266Z"
   },
   "471406": {
    "v": 5,
@@ -81534,7 +82161,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-12-18T14:13:28.817Z",
+ "updatedAt": "2026-12-18T14:17:29.929Z",
  "exps": {
   "453": {
    "id": "453",
@@ -98712,6 +99339,10 @@
     }
    ]
   },
+  "361393": {
+   "at": "2026-12-18T14:17:28.428Z",
+   "sets": []
+  },
   "362227": {
    "at": "2026-11-27T05:43:46.287Z",
    "sets": []
@@ -99184,6 +99815,25 @@
        "h": 160,
        "n": 2,
        "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "383459": {
+   "at": "2026-12-18T14:17:20.594Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 56,
+       "h": 100,
+       "n": 69,
+       "note": "Including four reference cards."
       }
      ]
     }
@@ -99924,6 +100574,25 @@
   "417629": {
    "at": "2026-11-27T05:43:09.562Z",
    "sets": []
+  },
+  "418124": {
+   "at": "2026-12-18T14:17:19.052Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 64,
+       "h": 88,
+       "n": 42,
+       "note": ""
+      }
+     ]
+    }
+   ]
   },
   "418855": {
    "at": "2026-11-27T05:47:07.190Z",
@@ -100785,6 +101454,10 @@
    "at": "2026-12-06T13:51:34.592Z",
    "sets": []
   },
+  "445145": {
+   "at": "2026-12-18T14:17:23.705Z",
+   "sets": []
+  },
   "446476": {
    "at": "2026-11-27T05:42:36.270Z",
    "sets": []
@@ -100933,6 +101606,10 @@
   },
   "448136": {
    "at": "2026-11-27T05:46:35.601Z",
+   "sets": []
+  },
+  "448740": {
+   "at": "2026-12-18T14:17:22.148Z",
    "sets": []
   },
   "449146": {
@@ -101285,6 +101962,25 @@
    "at": "2026-12-06T14:59:49.771Z",
    "sets": []
   },
+  "467816": {
+   "at": "2026-12-18T14:17:26.867Z",
+   "sets": [
+    {
+     "name": "Tricktakers Games English/Japanese edition (2026)",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "Eternal, Number, Rare, and Reference cards",
+       "w": 63,
+       "h": 88,
+       "n": 82,
+       "note": "Including eight reference cards, four each in English and Japanese."
+      }
+     ]
+    }
+   ]
+  },
   "468034": {
    "at": "2026-12-14T06:41:14.558Z",
    "sets": []
@@ -101333,6 +102029,10 @@
   },
   "469935": {
    "at": "2026-12-14T06:41:08.179Z",
+   "sets": []
+  },
+  "471123": {
+   "at": "2026-12-18T14:17:25.326Z",
    "sets": []
   },
   "471406": {
