@@ -8,13 +8,18 @@ const COL_BGS = { beige: ["#f1eee6", "#2e2c26", "#8a8578", "#e4dfd3"], white: ["
 const colImgs = new Map(); // URL → Promise<Image|null>
 let colGen = 0, colUrl = "", colBlob = null, colTimer = 0;
 
-function collageItems() {
-  const out = [];
+// 本体ごとのまとまり：[本体, 関連作品・独立拡張…, 拡張…]（「拡張も」のとき。並びは画面のまとまりと同じ）
+function collageGroups() {
+  const ok = (x) => COL.incoming || !isIncoming(x), top = (k) => k.related || isStandalone(k), out = [];
   for (const { g, kids } of lastOwnedRows) {
-    for (const x of [g, ...(COL.exps === "all" ? kids : [])]) if (COL.incoming || !isIncoming(x)) out.push(x);
+    const ks = COL.exps === "all" ? kids.filter(ok) : [];
+    const tops = ks.filter(top), exps = ks.filter((k) => !top(k));
+    if (ok(g)) out.push({ g, tops, exps });
+    else for (const k of [...tops, ...exps]) out.push({ g: k, tops: [], exps: [] }); // 本体が到着予定で外れるときは単体で
   }
   return out;
 }
+function collageItems() { return collageGroups().flatMap(({ g, tops, exps }) => [g, ...tops, ...exps]); }
 
 function colLoad(src) {
   if (!src) return Promise.resolve(null);
@@ -49,7 +54,7 @@ function colRows(as, W, h, gap) {
 async function drawCollage() {
   const gen = ++colGen, box = document.getElementById("colOut");
   if (!box) return;
-  const items = collageItems(), status = document.getElementById("colStat");
+  const groups = collageGroups(), items = groups.flatMap(({ g, tops, exps }) => [g, ...tops, ...exps]), status = document.getElementById("colStat");
   document.getElementById("colN").textContent = `${items.length}件`;
   if (!items.length) { box.innerHTML = `<div class="empty">表示中のゲームがありません。</div>`; colBlob = null; colButtons(); return; }
   let done = 0;
@@ -82,23 +87,43 @@ async function drawCollage() {
       place.push({ i, x: x0 + off + c * (cell + gap), y: y0 + r * (cell + gap), w: cell, h: cell, cover: true });
     }
   } else {
+    // 箱の形のまま：本体と拡張は1つのまとまり（拡張は本体の下か横に小さく。画面のモザイクと同じ配置 groupGeom）。まとまりの形で段に並べて全体を埋める
+    let k0 = 0;
+    const units = groups.map(({ tops, exps }) => {
+      const idx = [k0, ...tops.map((_, j) => k0 + 1 + j), ...exps.map((_, j) => k0 + 1 + tops.length + j)]; k0 += idx.length;
+      if (idx.length === 1) return { idx, a: as[idx[0]], G: null };
+      const hw = (i) => 1 / as[i];
+      const G = groupGeom(hw(idx[0]), idx.slice(1 + tops.length).map(hw), idx.slice(1, 1 + tops.length).map(hw));
+      return { idx, a: Math.min(3, Math.max(0.35, G.W / G.H)), G };
+    });
+    const ua = units.map((u) => u.a);
     let L;
     if (H0) {
       // 決まった大きさに収まる、いちばん大きい段の高さを探す
       const ah = H0 - pad * 2 - th;
       let lo = 8, hi = Math.min(ah, innerW);
-      for (let k = 0; k < 30; k++) { const m = (lo + hi) / 2; if (colRows(as, innerW, m, gap).H <= ah) lo = m; else hi = m; }
-      L = colRows(as, innerW, lo, gap);
+      for (let k = 0; k < 30; k++) { const m = (lo + hi) / 2; if (colRows(ua, innerW, m, gap).H <= ah) lo = m; else hi = m; }
+      L = colRows(ua, innerW, lo, gap);
     } else {
-      const per = items.length <= 6 ? 2 : items.length <= 20 ? 3 : items.length <= 60 ? 5 : 7;
-      L = colRows(as, innerW, innerW / per, gap);
+      const per = units.length <= 6 ? 2 : units.length <= 20 ? 3 : units.length <= 60 ? 5 : 7;
+      L = colRows(ua, innerW, innerW / per, gap);
       H = Math.round(L.H + pad * 2 + th);
     }
     let y = th + pad + Math.max(0, (H - th - pad * 2 - L.H) / 2);
     for (const r of L.rows) {
-      const rw = r.full ? innerW : r.idx.reduce((a, i) => a + r.h * as[i], 0) + gap * (r.idx.length - 1);
+      const rw = r.full ? innerW : r.idx.reduce((a, i) => a + r.h * ua[i], 0) + gap * (r.idx.length - 1);
       let x = pad + (innerW - rw) / 2;
-      for (const i of r.idx) { const w = r.h * as[i]; place.push({ i, x, y, w, h: r.h }); x += w + gap; }
+      for (const ui of r.idx) {
+        const u = units[ui], w = r.h * ua[ui];
+        if (!u.G) place.push({ i: u.idx[0], x, y, w, h: r.h });
+        else {
+          // まとまりの台（トレー）と、その中の本体・拡張。縦横比をはさみ込んだ分は中央に
+          const s = Math.min(w / u.G.W, r.h / u.G.H), ox = x + (w - u.G.W * s) / 2, oy = y + (r.h - u.G.H * s) / 2;
+          place.push({ tray: true, x: ox, y: oy, w: u.G.W * s, h: u.G.H * s });
+          u.G.parts.forEach((q, j) => place.push({ i: u.idx[j], x: ox + q.x * s, y: oy + q.y * s, w: q.w * s, h: q.h * s }));
+        }
+        x += w + gap;
+      }
       y += r.h + gap;
     }
   }
@@ -116,6 +141,7 @@ async function drawCollage() {
     cx.textAlign = "left";
   }
   for (const p of place) {
+    if (p.tray) { cx.fillStyle = ph; cx.beginPath(); cx.roundRect ? cx.roundRect(p.x, p.y, p.w, p.h, Math.min(p.w, p.h) * 0.03) : cx.rect(p.x, p.y, p.w, p.h); cx.fill(); continue; }
     const im = ims[p.i], rad = Math.min(p.w, p.h) * 0.025;
     cx.save();
     cx.beginPath(); cx.roundRect ? cx.roundRect(p.x, p.y, p.w, p.h, rad) : cx.rect(p.x, p.y, p.w, p.h); cx.clip();
