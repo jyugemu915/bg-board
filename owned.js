@@ -270,7 +270,7 @@ function buildOwnedPage(root) {
     <div class="ohead"><h1>所持ゲーム</h1><span id="oCount" class="muted"></span><button type="button" data-a="sync" class="pill syncbtn osync" title="画面で追加・変更・削除した内容を、Claude に反映を頼む文章にしてコピー（箱絵の高画質化・BGGの詳細取得・機種変更でも消えないように）">Claudeに申し送り</button></div>
     <div class="obar otools"><button id="oAddBtn" class="chip tbtn" title="ゲームを追加">＋追加</button><button id="oFindBtn" class="chip tbtn findbtn" title="名前・人数・時間・重さ・状態・評価・カテゴリー・メカニクスで絞り込む"><span class="ic">🔍 </span>詳細検索</button><button id="oColBtn" class="chip tbtn" title="いま表示しているゲームの箱絵を並べた画像を作る（保存・共有）"><span class="ic">🖼 </span>コラージュ</button>
       <select id="oSort" title="並べ替え">${SORTS.map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select><button id="oIconBtn" class="chip tbtn iconbtn" title="箱絵の上の状態アイコン（未開封・未プレイなど）と★を表示／隠す" aria-label="状態アイコンと★の表示">${ICO('<g><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></g>')}<span class="slash"></span></button><button id="oSetBtn" class="chip tbtn setbtn" title="表示の設定（並べ方・名前の表記・箱の下の人数・時間）" aria-label="表示の設定">⚙</button></div>
-    <div class="ohits"><span id="oHits" class="muted"></span><button id="oClear" class="chip ghost" hidden>条件をクリア</button></div>
+    <div class="ohits"><span id="oHits" class="muted"></span><button id="oSaleBtn" class="chip" hidden title="売却候補の相場と合計額の一覧">💴 相場の一覧</button><button id="oClear" class="chip ghost" hidden>条件をクリア</button></div>
     <div id="oAdd"></div>
     <div id="oList"></div>
     <div id="oSet" class="sheetwrap findwrap" hidden><div class="sback" data-a="setx"></div><div class="sheet findsheet setsheet" role="dialog" aria-label="表示の設定">
@@ -298,7 +298,7 @@ function buildOwnedPage(root) {
     </div>
       <div class="ffoot"><button type="button" id="oClear2" class="chip ghost">条件をクリア</button><button type="button" id="oFindGo" class="pill" data-a="findx">表示する</button></div>
     </div></div>
-    <div class="foot"><button type="button" data-a="req" title="BGGの詳細が取れていないゲームを、チャットで登録を頼むための文章にしてコピー">未登録をコピー</button><button type="button" data-a="exp">書き出し</button><label>読み込み<input type="file" accept=".json" hidden></label></div>
+    <div class="foot"><button type="button" data-a="sale" title="売却候補に相場を付けた一覧と合計額">💴 売却候補と相場</button><button type="button" data-a="req" title="BGGの詳細が取れていないゲームを、チャットで登録を頼むための文章にしてコピー">未登録をコピー</button><button type="button" data-a="exp">書き出し</button><label>読み込み<input type="file" accept=".json" hidden></label></div>
 `;
   const $ = (id) => root.querySelector("#" + id);
   const segs = [["oPl", "players", (v) => +v], ["oTime", "time"], ["oWt", "weight"], ["oFlag", "flag"], ["oRate", "rate"], ["oView", "view"], ["oNm", null], ["oMeta", "meta"], ["oOwn", "own"]];
@@ -320,6 +320,8 @@ function buildOwnedPage(root) {
   $("oIconBtn").onclick = () => { OS.icons = OS.icons === "off" ? "on" : "off"; saveView(); drawOwned(); };
   root.querySelectorAll("[data-a=setx]").forEach((b) => b.onclick = () => { OS.set = false; drawOwned(); });
   $("oColBtn").onclick = () => openCollage();
+  $("oSaleBtn").onclick = () => openSale();
+  root.querySelector("[data-a=sale]").onclick = () => openSale();
   root.querySelectorAll("[data-a=findx]").forEach((b) => b.onclick = () => { OS.find = false; drawOwned(); });
   $("oQ").onkeydown = (e) => { if (e.key === "Enter" && !e.isComposing) { e.preventDefault(); e.target.blur(); OS.find = false; drawOwned(); } };
   $("oAddBtn").onclick = () => { OS.adding = !OS.adding; drawAdd(); };
@@ -518,13 +520,14 @@ function drawOwned() {
   const active = conds.length;
   // 詳細検索（ポップアップ）：開閉・件数・条件の数
   $("oFind").hidden = !OS.find;
-  document.body.classList.toggle("noscroll", !!OS.find || !!OS.set || !!OS.sheet || !!OS.col);
+  document.body.classList.toggle("noscroll", !!OS.find || !!OS.set || !!OS.sheet || !!OS.col || !!OS.sale);
   $("oFindGo").textContent = active ? `${rows.length}件を表示` : "閉じる";
   $("oClear2").hidden = !active;
   $("oFindBtn").innerHTML = `<span class="ic">🔍 </span>詳細検索${active ? `（${active}）` : ""}`;
   $("oFindBtn").classList.toggle("on", !!active);
   $("oHits").textContent = active ? `${rows.length} 件：${conds.join("・")}${OS.flag === "sell" ? ((t, n) => n ? `・目安の合計 約${t.toLocaleString()}円（買取 ${rows.reduce((a, { g }) => a + (typeof g.sale?.buy === "number" ? g.sale.buy : 0), 0).toLocaleString()}円）` : "")(rows.reduce((a, { g }) => a + (typeof g.sale?.est === "number" ? g.sale.est : 0), 0), rows.filter(({ g }) => g.sale).length) : ""}` : "";
   $("oClear").hidden = !active;
+  $("oSaleBtn").hidden = OS.flag !== "sell" || page() !== "owned";
   root.querySelector(".ohits").hidden = !active;
   const list = $("oList");
   list.className = ({ pack: "opack", shelf: "ogrid", mosaic: "omosaic", align: "oalign" }[OS.view] || "olist") + (OS.meta === "off" && OS.view !== "list" ? " nometa" : "") + (OS.icons === "off" ? " noicons" : "");
@@ -858,11 +861,12 @@ function listRow({ g, kids, kidHit }) {
 // 詳細シートは所持ゲームとスリーブのページで使う（body 直下に置く）
 const sheetPage = () => location.hash === "#owned" || location.hash === "#play" || location.hash === "#sleeves";
 function drawSheet() {
+  if (OS.sale) drawSale(); // 売却候補の一覧から開いたとき、状態の変更を一覧にも映す
   let w = document.getElementById("oSheet");
   if (!w) { w = document.createElement("div"); w.id = "oSheet"; w.className = "sheetwrap"; w.hidden = true; document.body.appendChild(w); }
   const g = OS.sheet;
   const known = g && (owned.includes(g) || playList.includes(g));
-  if (!known || !sheetPage()) { w.hidden = true; w.innerHTML = ""; document.body.classList.toggle("noscroll", (!!OS.find || !!OS.set || !!OS.col) && (page() === "owned" || page() === "play")); if (g && !known) OS.sheet = null; return; }
+  if (!known || !sheetPage()) { w.hidden = true; w.innerHTML = ""; document.body.classList.toggle("noscroll", (!!OS.find || !!OS.set || !!OS.col || !!OS.sale) && (page() === "owned" || page() === "play")); if (g && !known) OS.sheet = null; return; }
   if (playList.includes(g)) return drawPlaySheet(w, g);
   const keep = w.querySelector(".sheet")?.scrollTop || 0;
   const { kids, rootOf } = ownedGroups();
@@ -884,6 +888,7 @@ function drawSheet() {
   const body = w.querySelector(".sbody");
   w.querySelector(".sback").onclick = closeSheet;
   w.querySelector("[data-a=close]").onclick = closeSheet;
+  w.querySelector("[data-a=salelist]")?.addEventListener("click", () => { closeSheet(); openSale(); });
   w.querySelector("[data-a=memo]")?.addEventListener("click", () => { OS.memo = true; drawSheet(); w.querySelector(".memoform input").focus(); });
   w.querySelector("[data-a=memox]")?.addEventListener("click", () => { OS.memo = false; drawSheet(); });
   const mf = w.querySelector(".memoform");
@@ -946,7 +951,7 @@ function saleBlock(g) {
   const s = g.sale;
   if (!s || !(g.flags || []).includes("sell")) return "";
   const rows = [["目安", yenJa(s.est)], ["メルカリ", s.m], ["ヤフオク", s.y], ["買取", s.buy != null ? (typeof s.buy === "number" ? `駿河屋 ${yenJa(s.buy)}` : s.buy) : ""], ["中古販売", s.shop], ["メモ", s.note]].filter(([, v]) => v);
-  return `<div class="salebox"><div class="salehd">💴 相場${s.at ? `<span>（${esc(s.at)} 調べ）</span>` : ""}</div><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl></div>`;
+  return `<div class="salebox"><div class="salehd">💴 相場${s.at ? `<span>（${esc(s.at)} 調べ）</span>` : ""}${OS.sale ? "" : `<button type="button" class="salego" data-a="salelist">売却候補の一覧 ›</button>`}</div><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl></div>`;
 }
 
 function infoBlock(g, i) {
