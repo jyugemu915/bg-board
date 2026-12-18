@@ -322,7 +322,8 @@
    "name": "クランプス ホリデーハボック",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/446476",
-   "parent": "ホリデーヒルズ"
+   "parent": "ホリデーヒルズ",
+   "bought": "2026-02"
   },
   {
    "name": "プロポリス",
@@ -422,7 +423,8 @@
    "maker": "KOSMOS",
    "includes": "コスモス版",
    "img": "https://cf.geekdo-images.com/nckay6SDuI6iKSAisBgf7w__original/img/fLqMEZlgiV9JtM0foypf0TMmsfk=/0x0/filters:format(jpeg)/pic1210877.jpg",
-   "box": "S"
+   "box": "S",
+   "bought": "2025-06"
   },
   {
    "name": "アグリコラ 牧場の動物たち",
@@ -671,31 +673,36 @@
    "box": "L",
    "flags": [
     "unplayed"
-   ]
+   ],
+   "bought": "2026-07"
   },
   {
    "name": "アクアガーデン 拡張：ニューファシリティ",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/373122",
-   "parent": "アクアガーデン"
+   "parent": "アクアガーデン",
+   "bought": "2026-07"
   },
   {
    "name": "アクアガーデン 拡張：シーミミクリー",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/373123",
-   "parent": "アクアガーデン"
+   "parent": "アクアガーデン",
+   "bought": "2026-07"
   },
   {
    "name": "アクアガーデン 拡張：シーサイドコテージ",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/373124",
-   "parent": "アクアガーデン"
+   "parent": "アクアガーデン",
+   "bought": "2026-07"
   },
   {
    "name": "アクアガーデン 拡張：ビーチコーミング",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/370817",
-   "parent": "アクアガーデン"
+   "parent": "アクアガーデン",
+   "bought": "2026-07"
   },
   {
    "name": "スカイガーデン",
@@ -705,7 +712,8 @@
     "unopened"
    ],
    "parent": "アクアガーデン",
-   "related": true
+   "related": true,
+   "bought": "2026-07"
   },
   {
    "name": "ディノガーデン",
@@ -716,7 +724,8 @@
     "unplayed"
    ],
    "parent": "アクアガーデン",
-   "related": true
+   "related": true,
+   "bought": "2026-07"
   },
   {
    "name": "ディノガーデン 拡張：ブルートハンターズ",
@@ -725,7 +734,8 @@
    "parent": "ディノガーデン",
    "flags": [
     "unopened"
-   ]
+   ],
+   "bought": "2026-07"
   },
   {
    "name": "ディノガーデン 拡張：ジェントルタイタンズ",
@@ -734,7 +744,8 @@
    "parent": "ディノガーデン",
    "flags": [
     "unopened"
-   ]
+   ],
+   "bought": "2026-07"
   },
   {
    "name": "パンダロイヤル",
@@ -808,7 +819,8 @@
    "flags": [
     "unopened"
    ],
-   "box": "L"
+   "box": "L",
+   "bought": "2026-06"
   },
   {
    "name": "アークス 拡張：ブライテッドリーチ",
@@ -2548,19 +2560,22 @@
    "name": "The Game Makers: F Game Deck",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/481123",
    "parent": "ザ・ゲームメーカーズ",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2026-07"
   },
   {
    "name": "The Game Makers: E Game Deck",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/481124",
    "parent": "ザ・ゲームメーカーズ",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2026-07"
   },
   {
    "name": "The Game Makers: D Game Deck",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/481125",
    "parent": "ザ・ゲームメーカーズ",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2026-07"
   },
   {
    "name": "War Chest: Nobility",
@@ -2643,13 +2658,15 @@
    "name": "Snow Planner: New Season",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/426490",
    "parent": "スノープランナー ビッグボックス",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2025-05"
   },
   {
    "name": "Snow Planner: New Challenge",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/443108",
    "parent": "スノープランナー ビッグボックス",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2025-05"
   },
   {
    "name": "Captain Flip: In the Jaws of the Kraken",
@@ -2668,13 +2685,15 @@
    "name": "Captain Flip: Isla Bomba – Message in a Bottle",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/466703",
    "parent": "キャプテンフリップ",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2026-07"
   },
   {
    "name": "Captain Flip: Isla Bomba",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/458424",
    "parent": "キャプテンフリップ",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2026-05"
   },
   {
    "name": "Challengers!: Cruise Ship Promo Cards",
@@ -3381,13 +3400,15 @@
    "name": "Holiday Hills: Let it Snow Promo",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/456350",
    "parent": "ホリデーヒルズ",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2026-02"
   },
   {
    "name": "Holiday Hills: Wreaths and Wonders Expansion",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/446477",
    "parent": "ホリデーヒルズ",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2026-02"
   },
   {
    "name": "Keep the Heroes Out!: Year of the Horse Pack",
@@ -3402,25 +3423,29 @@
    "name": "Holiday Hills: Polar Promo",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/456351",
    "parent": "ホリデーヒルズ",
-   "from": "ほしいものから"
+   "from": "ほしいものから",
+   "bought": "2026-02"
   },
   {
    "name": "Falling: Kickstarter Pack",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/476926",
    "parent": "フォーリング",
-   "from": "ほしいものから"
+   "from": "ほしいものから",
+   "bought": "2026-04"
   },
   {
    "name": "Sky Garden: Bonded Pair",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/461170",
    "parent": "スカイガーデン",
-   "from": "ほしいものから"
+   "from": "ほしいものから",
+   "bought": "2026-07"
   },
   {
    "name": "Sky Garden: Imitation Egg",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/461169",
    "parent": "スカイガーデン",
-   "from": "ほしいものから"
+   "from": "ほしいものから",
+   "bought": "2026-07"
   },
   {
    "name": "River Valley Jewelcraft: Mastercrafts and Other Fineries",
@@ -3587,7 +3612,8 @@
    "name": "Ahoy: Rivals & Renegades",
    "from": "拡張一覧から追加",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/403656",
-   "parent": "Ahoy"
+   "parent": "Ahoy",
+   "bought": "2025-07"
   },
   {
    "name": "Ahoy: Fang & Fortune",
