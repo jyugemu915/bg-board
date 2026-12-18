@@ -6,6 +6,7 @@ on:
     inputs:
       test_notify: { description: "テスト通知を送る", type: boolean, default: false }
   push:
+    branches: [main]   # PR のブランチでは動かさない（data/ の保存先が main 以外になるため）
     paths: ["config/**", "scripts/**"]
 permissions:
   contents: write
