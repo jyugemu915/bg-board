@@ -7,7 +7,8 @@
    "bgg": "https://boardgamegeek.com/boardgame/396749",
    "flags": [
     "unplayed"
-   ]
+   ],
+   "bought": "2025-03"
   },
   {
    "name": "キャプテンフリップ",
@@ -117,7 +118,8 @@
     "play"
    ],
    "img": "https://baseec-img-mng.akamaized.net/images/user/blog/2470787/blog/4309ba40451e518450814e324feec268.png?imformat=generic&q=90&im=Resize,width=2048,type=downsize",
-   "maker": "14games"
+   "maker": "14games",
+   "bought": "2025-05"
   },
   {
    "name": "マーキュリアル：アルケミア",
@@ -128,7 +130,8 @@
     "untranslated",
     "unplayed",
     "play"
-   ]
+   ],
+   "bought": "2026-11"
   },
   {
    "name": "キープ・ザ・ヒーローズ・アウト",
@@ -194,7 +197,8 @@
      "n": 8
     }
    ],
-   "includes": "大判の探索カード9枚はサイズ未確認（BGGにカード情報なし）"
+   "includes": "大判の探索カード9枚はサイズ未確認（BGGにカード情報なし）",
+   "bought": "2026-09"
   },
   {
    "name": "ブラフ",
@@ -220,7 +224,8 @@
     "y": "取引なし",
     "buy": 4200,
     "at": "2026-12-12"
-   }
+   },
+   "bought": "2026-04"
   },
   {
    "name": "ホリデーヒルズ",
@@ -229,23 +234,27 @@
    "flags": [
     "untranslated",
     "unplayed"
-   ]
+   ],
+   "bought": "2026-02"
   },
   {
    "name": "キャンバス ビッグボックス",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/290236",
-   "img": "https://cf.geekdo-images.com/kXJLvPqcDF7Id5KRejhnuQ__original/img/jiORb05QSdRMi-eo1Vi_3wjUSWU=/0x0/filters:format(jpeg)/pic7125372.jpg"
+   "img": "https://cf.geekdo-images.com/kXJLvPqcDF7Id5KRejhnuQ__original/img/jiORb05QSdRMi-eo1Vi_3wjUSWU=/0x0/filters:format(jpeg)/pic7125372.jpg",
+   "bought": "2025-03"
   },
   {
    "name": "コンパニア",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/436511"
+   "bgg": "https://boardgamegeek.com/boardgame/436511",
+   "bought": "2025-11"
   },
   {
    "name": "タペストリー",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/286096"
+   "bgg": "https://boardgamegeek.com/boardgame/286096",
+   "bought": "2025-04"
   },
   {
    "name": "レキシオ",
@@ -264,7 +273,8 @@
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/277700",
    "includes": "拡張入り",
-   "img": "https://cf.geekdo-images.com/n1F53JJR9kjJ8ovfmFNlzg__original/img/xbmW4O-V6aFAhwU8LJUmqNIamBE=/0x0/filters:format(jpeg)/pic8842351.jpg"
+   "img": "https://cf.geekdo-images.com/n1F53JJR9kjJ8ovfmFNlzg__original/img/xbmW4O-V6aFAhwU8LJUmqNIamBE=/0x0/filters:format(jpeg)/pic8842351.jpg",
+   "bought": "2025-03"
   },
   {
    "name": "ファクトリア",
@@ -274,7 +284,8 @@
   {
    "name": "魔法のカギ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/368899"
+   "bgg": "https://boardgamegeek.com/boardgame/368899",
+   "bought": "2026-05"
   },
   {
    "name": "バグハント",
@@ -289,7 +300,8 @@
   {
    "name": "エターナルデックス",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/424981"
+   "bgg": "https://boardgamegeek.com/boardgame/424981",
+   "bought": "2025-01"
   },
   {
    "name": "コリドール",
@@ -303,7 +315,8 @@
    "flags": [
     "untranslated",
     "unplayed"
-   ]
+   ],
+   "bought": "2025-07"
   },
   {
    "name": "クランプス ホリデーハボック",
@@ -314,7 +327,8 @@
   {
    "name": "プロポリス",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/431994"
+   "bgg": "https://boardgamegeek.com/boardgame/431994",
+   "bought": "2025-09"
   },
   {
    "name": "ペイバック",
@@ -357,7 +371,8 @@
     "unopened",
     "unplayed"
    ],
-   "box": "M"
+   "box": "M",
+   "bought": "2026-02"
   },
   {
    "name": "ログ",
@@ -369,7 +384,8 @@
   {
    "name": "ビーコンパトロール",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/362976"
+   "bgg": "https://boardgamegeek.com/boardgame/362976",
+   "bought": "2025-04"
   },
   {
    "name": "ビーコンパトロール 拡張：シップス＆ショアーズ",
@@ -385,7 +401,8 @@
   {
    "name": "スランボー！",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/435357"
+   "bgg": "https://boardgamegeek.com/boardgame/435357",
+   "bought": "2026-02"
   },
   {
    "name": "タルギ",
@@ -430,7 +447,8 @@
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/416232",
    "parent": "プロジェクトL",
-   "related": true
+   "related": true,
+   "bought": "2025-03"
   },
   {
    "name": "プロジェクトL",
@@ -441,7 +459,8 @@
   {
    "name": "スタック・オー・キャッツ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/427942"
+   "bgg": "https://boardgamegeek.com/boardgame/427942",
+   "bought": "2026-01"
   },
   {
    "name": "アイスクール",
@@ -458,7 +477,8 @@
   {
    "name": "ボックストップピンボール：ホーンテッドハウス",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/417629"
+   "bgg": "https://boardgamegeek.com/boardgame/417629",
+   "bought": "2025-04"
   },
   {
    "name": "ナショナルエコノミー",
@@ -472,12 +492,14 @@
     20,
     20,
     5.5
-   ]
+   ],
+   "bought": "2025-10"
   },
   {
    "name": "パークス＆ポーションズ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/414927"
+   "bgg": "https://boardgamegeek.com/boardgame/414927",
+   "bought": "2025-10"
   },
   {
    "name": "リバーバレー・グラスワークス",
@@ -487,7 +509,8 @@
   {
    "name": "フィンカ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/40628"
+   "bgg": "https://boardgamegeek.com/boardgame/40628",
+   "bought": "2025-04"
   },
   {
    "name": "フィット・トゥ・プリント",
@@ -507,14 +530,16 @@
    "flags": [
     "untranslated",
     "unplayed"
-   ]
+   ],
+   "bought": "2025-07"
   },
   {
    "name": "ひらがじゃん",
    "from": "写真 11/26",
    "bgg": "",
    "img": "https://image.yodobashi.com/product/100/000/001/009/173/335/100000001009173335_10205.jpg",
-   "includes": "牌ばーじょん"
+   "includes": "牌ばーじょん",
+   "bought": "2025-07"
   },
   {
    "name": "カリマラ デラックスエディション",
@@ -524,7 +549,8 @@
     "untranslated",
     "unplayed"
    ],
-   "box": "L"
+   "box": "L",
+   "bought": "2025-05"
   },
   {
    "name": "カルカソンヌ",
@@ -736,7 +762,8 @@
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/354886",
    "parent": "クアックス・オブ・クヴェードリンブルク メガボックス",
-   "related": true
+   "related": true,
+   "bought": "2026-11"
   },
   {
    "name": "ワーリング・ウィッチクラフト",
@@ -753,7 +780,8 @@
    "name": "ワンドラス・クリーチャーズ 拡張：ウィンターフォール",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/459138",
-   "parent": "ワンドラス・クリーチャーズ"
+   "parent": "ワンドラス・クリーチャーズ",
+   "bought": "2026-09"
   },
   {
    "name": "ミレニアムブレード",
@@ -803,13 +831,15 @@
    "bgg": "https://boardgamegeek.com/boardgame/91514",
    "img": "https://cf.geekdo-images.com/wTYGeNJBGAdyAQxH5r6Pmg__original/img/RnjF2NsW4Fx34t_Q8eIegsl7z00=/0x0/filters:format(jpeg)/pic4431377.jpg",
    "parent": "ライノヒーロー",
-   "related": true
+   "related": true,
+   "bought": "2025-10"
   },
   {
    "name": "モンツァ",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/4209",
-   "img": "https://cf.geekdo-images.com/CxqszkhB9YfPXL3-MIsikw__original/img/qzUFS5lSaghWT8jFQb5_vmn4w1o=/0x0/filters:format(jpeg)/pic393664.jpg"
+   "img": "https://cf.geekdo-images.com/CxqszkhB9YfPXL3-MIsikw__original/img/qzUFS5lSaghWT8jFQb5_vmn4w1o=/0x0/filters:format(jpeg)/pic393664.jpg",
+   "bought": "2025-05"
   },
   {
    "name": "はじめてのゲーム 果樹園",
@@ -881,7 +911,8 @@
    "img": "https://cf.geekdo-images.com/fx3pkidlYiTETo75jQXG0Q__original/img/IORwz0Lh9UvvO55_wvLx4_j7Peg=/0x0/filters:format(jpeg)/pic8306506.jpg",
    "box": "S",
    "parent": "マヘ",
-   "related": true
+   "related": true,
+   "bought": "2025-10"
   },
   {
    "name": "オルレアン アニバーサリーボックス",
@@ -895,7 +926,8 @@
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/312484",
    "includes": "ビッグボックス（全拡張入り）",
-   "box": "L"
+   "box": "L",
+   "bought": "2025-11"
   },
   {
    "name": "ブロックス",
@@ -975,24 +1007,28 @@
    "name": "コーギーパイルアップ",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/436935",
-   "box": "M"
+   "box": "M",
+   "bought": "2025-07"
   },
   {
    "name": "シングス・イン・リングス",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/408547",
-   "box": "M"
+   "box": "M",
+   "bought": "2026-02"
   },
   {
    "name": "ルアー",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/415780",
-   "box": "M"
+   "box": "M",
+   "bought": "2025-05"
   },
   {
    "name": "フリップ7",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/420087"
+   "bgg": "https://boardgamegeek.com/boardgame/420087",
+   "bought": "2025-07"
   },
   {
    "name": "ザッツ・ノット・ア・ハット",
@@ -1003,7 +1039,8 @@
    "name": "パスト・ニヒト！",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/393888",
-   "img": "https://cf.geekdo-images.com/4TTw6NRhOpk-W6U4_DH7ow__original/img/OqthHKROpfdHwpl8Kq49BQ-k_dU=/0x0/filters:format(jpeg)/pic7600800.jpg"
+   "img": "https://cf.geekdo-images.com/4TTw6NRhOpk-W6U4_DH7ow__original/img/OqthHKROpfdHwpl8Kq49BQ-k_dU=/0x0/filters:format(jpeg)/pic7600800.jpg",
+   "bought": "2025-05"
   },
   {
    "name": "オーディン",
@@ -1024,7 +1061,8 @@
    "flags": [
     "unplayed",
     "play"
-   ]
+   ],
+   "bought": "2026-11"
   },
   {
    "name": "バタム",
@@ -1039,7 +1077,8 @@
    "flags": [
     "unplayed",
     "play"
-   ]
+   ],
+   "bought": "2026-11"
   },
   {
    "name": "ザ・キング・イズ・デッド",
@@ -1051,12 +1090,14 @@
     4
    ],
    "maker": "Playte",
-   "box": "S"
+   "box": "S",
+   "bought": "2026-11"
   },
   {
    "name": "ゴットファイブ！",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/453526"
+   "bgg": "https://boardgamegeek.com/boardgame/453526",
+   "bought": "2026-05"
   },
   {
    "name": "オリジンストーリー",
@@ -1064,7 +1105,8 @@
    "bgg": "https://boardgamegeek.com/boardgame/454909",
    "flags": [
     "unplayed"
-   ]
+   ],
+   "bought": "2026-09"
   },
   {
    "name": "マドリノ",
@@ -1134,7 +1176,8 @@
    "name": "ドメモ",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/14940",
-   "img": "https://cf.geekdo-images.com/TYpNq1vIppzzg7cOko3qMg__original/img/gKZjZaHSmqd7wqQ1hXyiVLsjNrE=/0x0/filters:format(jpeg)/pic9197576.jpg"
+   "img": "https://cf.geekdo-images.com/TYpNq1vIppzzg7cOko3qMg__original/img/gKZjZaHSmqd7wqQ1hXyiVLsjNrE=/0x0/filters:format(jpeg)/pic9197576.jpg",
+   "bought": "2025-04"
   },
   {
    "name": "サーカス・フローカティ",
@@ -1196,7 +1239,8 @@
     11,
     6.5,
     3.7
-   ]
+   ],
+   "bought": "2025-06"
   },
   {
    "name": "ウナギかヘビか",
@@ -1206,7 +1250,8 @@
     11,
     6.5,
     3.7
-   ]
+   ],
+   "bought": "2025-06"
   },
   {
    "name": "ベネチアのおみやげ",
@@ -1216,7 +1261,8 @@
     11,
     6.5,
     3.6
-   ]
+   ],
+   "bought": "2025-06"
   },
   {
    "name": "ゆくカバくるカバ",
@@ -1558,7 +1604,8 @@
     11,
     6.5,
     3
-   ]
+   ],
+   "bought": "2025-06"
   },
   {
    "name": "海底探険",
@@ -1580,7 +1627,8 @@
     11,
     6.5,
     2.1
-   ]
+   ],
+   "bought": "2025-06"
   },
   {
    "name": "ル・アーヴル",
@@ -1603,13 +1651,15 @@
   {
    "name": "デックローグ",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/469351"
+   "bgg": "https://boardgamegeek.com/boardgame/469351",
+   "bought": "2026-01"
   },
   {
    "name": "グミチョコパパイヤレボリューション",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/483679",
-   "bodoge": "gummi-choco-papaya-revolution"
+   "bodoge": "gummi-choco-papaya-revolution",
+   "bought": "2026-08"
   },
   {
    "name": "12王国の玉座",
@@ -1625,7 +1675,8 @@
   {
    "name": "エクスカリバー",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/434172"
+   "bgg": "https://boardgamegeek.com/boardgame/434172",
+   "bought": "2026-04"
   },
   {
    "name": "Kings",
@@ -1667,12 +1718,14 @@
    "name": "ことば落とし",
    "from": "写真 11/27",
    "bgg": "",
-   "bodoge": "https://bodoge.hoobby.net/games/word-drop"
+   "bodoge": "https://bodoge.hoobby.net/games/word-drop",
+   "bought": "2026-09"
   },
   {
    "name": "ゆび感クレーンゲーム",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/459499"
+   "bgg": "https://boardgamegeek.com/boardgame/459499",
+   "bought": "2025-12"
   },
   {
    "name": "ごいた",
@@ -1693,7 +1746,8 @@
   {
    "name": "Kittin",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/302477"
+   "bgg": "https://boardgamegeek.com/boardgame/302477",
+   "bought": "2025-03"
   },
   {
    "name": "アルゴ",
@@ -1741,12 +1795,14 @@
    "flags": [
     "unopened",
     "unplayed"
-   ]
+   ],
+   "bought": "2026-07"
   },
   {
    "name": "いちごりら",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/106935"
+   "bgg": "https://boardgamegeek.com/boardgame/106935",
+   "bought": "2026-08"
   },
   {
    "name": "オラパマイン",
@@ -1813,17 +1869,20 @@
    "from": "チャット 11/30",
    "bgg": "https://boardgamegeek.com/boardgame/468799",
    "parent": "フィッシェン",
-   "related": true
+   "related": true,
+   "bought": "2026-07"
   },
   {
    "name": "ディープダイブ",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/376747"
+   "bgg": "https://boardgamegeek.com/boardgame/376747",
+   "bought": "2025-03"
   },
   {
    "name": "ポイントギャラクシー",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/431998"
+   "bgg": "https://boardgamegeek.com/boardgame/431998",
+   "bought": "2025-09"
   },
   {
    "name": "ガンツ・シェーン・クレバー",
@@ -1833,18 +1892,21 @@
   {
    "name": "ワンラウンド？",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/436046"
+   "bgg": "https://boardgamegeek.com/boardgame/436046",
+   "bought": "2026-05"
   },
   {
    "name": "スーパーメガラッキーボックス",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/341530",
-   "img": "https://cf.geekdo-images.com/AkMrdZm6BdEQbQdxKna6SQ__original/img/D2Bt0lWPVf2pwPq3HNtKi-XIc5s=/0x0/filters:format(jpeg)/pic6993233.jpg"
+   "img": "https://cf.geekdo-images.com/AkMrdZm6BdEQbQdxKna6SQ__original/img/D2Bt0lWPVf2pwPq3HNtKi-XIc5s=/0x0/filters:format(jpeg)/pic6993233.jpg",
+   "bought": "2025-05"
   },
   {
    "name": "お前、もしかしてロケット団？",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/483797"
+   "bgg": "https://boardgamegeek.com/boardgame/483797",
+   "bought": "2026-11"
   },
   {
    "name": "オーディンの祝祭",
@@ -1878,7 +1940,8 @@
    "name": "モルック ミニチュア",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/186279",
-   "img": "https://cf.geekdo-images.com/HgEO9l0D-J6NyzfCY8LDIg__original/img/uPylt5zag0dvwbnZt8ZchHvLIX8=/0x0/filters:format(jpeg)/pic9115301.jpg"
+   "img": "https://cf.geekdo-images.com/HgEO9l0D-J6NyzfCY8LDIg__original/img/uPylt5zag0dvwbnZt8ZchHvLIX8=/0x0/filters:format(jpeg)/pic9115301.jpg",
+   "bought": "2025-07"
   },
   {
    "name": "バイキングシーソー",
@@ -1915,7 +1978,8 @@
     1.9
    ],
    "maker": "Playte",
-   "img": "https://cf.geekdo-images.com/aa9SVLg5fGy8dLrdYs-zLA__original/img/mvuL5xEfZudUcj4UC8nA27Y561A=/0x0/filters:format(png)/pic8482944.png"
+   "img": "https://cf.geekdo-images.com/aa9SVLg5fGy8dLrdYs-zLA__original/img/mvuL5xEfZudUcj4UC8nA27Y561A=/0x0/filters:format(png)/pic8482944.png",
+   "bought": "2025-01"
   },
   {
    "name": "ボーナンザ",
@@ -1932,7 +1996,8 @@
   {
    "name": "ワン・トゥ・ファイブ",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/457604"
+   "bgg": "https://boardgamegeek.com/boardgame/457604",
+   "bought": "2026-07"
   },
   {
    "name": "ザ・クルー 深海に眠る遺跡",
@@ -1950,7 +2015,8 @@
     "play"
    ],
    "maker": "SUNNY BIRD",
-   "includes": ""
+   "includes": "",
+   "bought": "2026-04"
   },
   {
    "name": "マジカルアスリート",
@@ -1960,7 +2026,8 @@
     "hiyoko"
    ],
    "includes": "英語版",
-   "maker": "CMYK"
+   "maker": "CMYK",
+   "bought": "2026-02"
   },
   {
    "name": "ドブル ジャイアント",
@@ -1970,7 +2037,8 @@
     "hiyoko"
    ],
    "parent": "ドブル",
-   "related": true
+   "related": true,
+   "bought": "2025-05"
   },
   {
    "name": "フロマージュ",
@@ -1979,7 +2047,8 @@
    "flags": [
     "hiyoko"
    ],
-   "fav": true
+   "fav": true,
+   "bought": "2025-01"
   },
   {
    "name": "フォルマッジオ",
@@ -1989,7 +2058,8 @@
     "hiyoko",
     "play"
    ],
-   "parent": "フロマージュ"
+   "parent": "フロマージュ",
+   "bought": "2026-01"
   },
   {
    "name": "ドレッドフルサーカス",
@@ -2005,7 +2075,8 @@
    "bgg": "https://boardgamegeek.com/boardgame/447776",
    "flags": [
     "hiyoko"
-   ]
+   ],
+   "bought": "2026-07"
   },
   {
    "name": "スイートランド",
@@ -2013,7 +2084,8 @@
    "bgg": "https://boardgamegeek.com/boardgame/425445",
    "flags": [
     "hiyoko"
-   ]
+   ],
+   "bought": "2025-08"
   },
   {
    "name": "ルドフィール",
@@ -2043,7 +2115,8 @@
    ],
    "includes": "Ravensburger 青い箱",
    "parent": "ザッツ・ノット・ア・ハット",
-   "related": true
+   "related": true,
+   "bought": "2025-05"
   },
   {
    "name": "ドミニオン 拡張：陰謀",
@@ -2284,7 +2357,8 @@
    "box": "M",
    "flags": [
     "play"
-   ]
+   ],
+   "bought": "2026-09"
   },
   {
    "name": "テラフォーミングマーズ 拡張：ヘラス＆エリシウム",
@@ -2400,7 +2474,8 @@
     "play"
    ],
    "from": "クラファン 12/6（12/9 到着）",
-   "eta": "Kickstarter・2026〜27年"
+   "eta": "Kickstarter・2026〜27年",
+   "bought": "2026-12"
   },
   {
    "name": "フレイム＆フォージ 拡張：アンライクリー・アライズ",
@@ -2410,7 +2485,8 @@
     "unopened"
    ],
    "maker": "Brueh Games",
-   "from": "写真 12/9（クラファン到着）"
+   "from": "写真 12/9（クラファン到着）",
+   "bought": "2026-12"
   },
   {
    "name": "蒸気の時代 デラックス版 拡張マップセット vol.V",
@@ -2465,7 +2541,8 @@
    "name": "Lure: Deep Waters",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/419579",
    "parent": "ルアー",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2026-02"
   },
   {
    "name": "The Game Makers: F Game Deck",
@@ -2517,7 +2594,8 @@
    "flags": [
     "untranslated",
     "unplayed"
-   ]
+   ],
+   "bought": "2026-09"
   },
   {
    "name": "Terraforming Mars: Milestones & Awards",
@@ -2583,7 +2661,8 @@
    "name": "Captain Flip: Dolphin",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/442638",
    "parent": "キャプテンフリップ",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2026-07"
   },
   {
    "name": "Captain Flip: Isla Bomba – Message in a Bottle",
@@ -2697,13 +2776,15 @@
    "name": "Panda Royale: Expansion Set",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/423525",
    "parent": "パンダロイヤル",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2025-06"
   },
   {
    "name": "Panda Royale: Mayhem Expansion Set",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/466031",
    "parent": "パンダロイヤル",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2026-07"
   },
   {
    "name": "Sail: Seafarers Expansion",
@@ -2713,7 +2794,8 @@
    "flags": [
     "unopened",
     "untranslated"
-   ]
+   ],
+   "bought": "2026-02"
   },
   {
    "name": "Keep the Heroes Out!: The Great Dreamer Expansion",
@@ -2784,13 +2866,15 @@
      "sid": "eg-h-bridge",
      "kind": "Engames ハード ブリッジ"
     }
-   ]
+   ],
+   "bought": "2026-12"
   },
   {
    "name": "Whirling Witchcraft: Fantastic Familiars",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/449901",
    "parent": "ワーリング・ウィッチクラフト",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2026-09"
   },
   {
    "name": "Sid Meier's Civilization: The Board Game – Fame and Fortune",
@@ -2826,7 +2910,8 @@
    "name": "Root: The Homeland Expansion",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/428335",
    "parent": "ルート",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2026-06"
   },
   {
    "name": "Root: The Clockwork Expansion 2",
@@ -2862,25 +2947,29 @@
    "name": "Tapestry: Plans and Ploys",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/315708",
    "parent": "タペストリー",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2025-05"
   },
   {
    "name": "Tapestry: Arts & Architecture",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/349998",
    "parent": "タペストリー",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2025-05"
   },
   {
    "name": "Tapestry: Fantasies & Futures",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/379578",
    "parent": "タペストリー",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2025-05"
   },
   {
    "name": "Tapestry: Revised, Adjusted, Rebalanced Civilization Pack",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/410207",
    "parent": "タペストリー",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2025-05"
   },
   {
    "name": "ザ・クイーンズ・ニューキャピタル ファウンダーズエディション",
@@ -2985,7 +3074,8 @@
     "y": "取引なし",
     "note": "国内の中古取引が見つからない",
     "at": "2026-12-12"
-   }
+   },
+   "bought": "2025-03"
   },
   {
    "name": "ミッションコンプリート",
@@ -3047,7 +3137,8 @@
     "buy": "駿河屋 日本語版 1,700円・英語版 1,400円",
     "shop": "駿河屋 中古 3,892円",
     "at": "2026-12-12"
-   }
+   },
+   "bought": "2025-04"
   },
   {
    "name": "アウフ・デア・ピルシュ",
@@ -3104,7 +3195,8 @@
     "note": "2026年の新作。国内の中古取引なし",
     "at": "2026-12-12"
    },
-   "box": "S"
+   "box": "S",
+   "bought": "2026-04"
   },
   {
    "name": "ブラックジャッキー",
@@ -3230,21 +3322,24 @@
    "bgg": "https://boardgamegeek.com/boardgameexpansion/439816",
    "parent": "アルナックの失われし遺跡",
    "inbox": true,
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2025-11"
   },
   {
    "name": "Lost Ruins of Arnak: Expedition Leaders",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/341254",
    "parent": "アルナックの失われし遺跡",
    "inbox": true,
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2025-11"
   },
   {
    "name": "Lost Ruins of Arnak: The Missing Expedition",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/382350",
    "parent": "アルナックの失われし遺跡",
    "inbox": true,
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2025-11"
   },
   {
    "name": "Merchants Cove: The Oracle",
@@ -3279,7 +3374,8 @@
    "bgg": "https://boardgamegeek.com/boardgameexpansion/364640",
    "parent": "マーチャンツコーブ ビッグボックス",
    "inbox": true,
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "bought": "2025-04"
   },
   {
    "name": "Holiday Hills: Let it Snow Promo",
@@ -3420,7 +3516,8 @@
    "flags": [
     "unplayed",
     "play"
-   ]
+   ],
+   "bought": "2026-04"
   },
   {
    "name": "おばけキャッチ たんじょうびパーティー",
@@ -3435,7 +3532,8 @@
   {
    "name": "Tanbo",
    "bgg": "https://boardgamegeek.com/boardgame/436638",
-   "from": "チャット 12/17"
+   "from": "チャット 12/17",
+   "bought": "2026-04"
   },
   {
    "name": "ピラミドミノ",
@@ -3469,7 +3567,8 @@
    "flags": [
     "untranslated",
     "unplayed"
-   ]
+   ],
+   "bought": "2025-09"
   },
   {
    "name": "ミュー＆モア",
