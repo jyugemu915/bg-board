@@ -1,4 +1,4 @@
-// ショップの再入荷・販売開始・メーカーの新商品を、GitHub の Issue にしてプッシュ通知する（GitHub アプリで受け取る）
+// ショップの再入荷・販売開始・メーカーの新商品、ほしいものの値下がり（data/wish-price.json）を、GitHub の Issue にしてプッシュ通知する（GitHub アプリで受け取る）
 // fetch.mjs のあとに実行。前回保存した data/news.json（git の HEAD）と今回のものを比べる
 // 環境変数：GITHUB_TOKEN（issues: write）、GITHUB_REPOSITORY、DRY=1 なら送らずに表示だけ、PREV=比べるコミット（既定 HEAD）
 import { readFile } from "node:fs/promises";
@@ -69,9 +69,28 @@ for (const i of cur.items || []) {
   if (nm) out.push({ ...i, kind: i.label === "ショップ" ? "拡張の商品" : "拡張の記事", w: true });
 }
 
+// ほしいものの値段・在庫（scripts/wish-price.mjs → data/wish-price.json。12/18）：値下がり・再入荷・販売開始・目標価格
+let prevWP = null;
+try { prevWP = JSON.parse(execSync(`git show ${process.env.PREV || "HEAD"}:data/wish-price.json`, { maxBuffer: 64 << 20 }).toString()).items; } catch {}
+const curWP = JSON.parse(await readFile("data/wish-price.json", "utf8").catch(() => "{}")).items || {};
+const yen = (n) => `${Number(n).toLocaleString("ja-JP")}円`;
+const where = (m) => `${m.shop}${m.seller ? " " + m.seller : ""}`;
+for (const [q, c] of Object.entries(prevWP ? curWP : {})) {
+  const p = prevWP[q];
+  if (!p || !c.min) continue;   // 前回なし（追加したばかり）・今回在庫なしは知らせない
+  const base = { url: c.min.url, source: where(c.min), price: yen(c.min.price), w: true };
+  if (!p.inStock) out.push({ ...base, title: `${q}（${c.min.title}）`, kind: p.everStock ? "再入荷" : "販売開始" });
+  else if (p.min && c.min.price < p.min.price && (p.min.price - c.min.price >= 100 || c.min.price <= p.min.price * 0.97)) {
+    const best = !p.low || c.min.price < p.low.price;
+    out.push({ ...base, title: `${q}：${yen(p.min.price)} → ${yen(c.min.price)}${best ? "（これまでの最安）" : ""}`, kind: "値下がり" });
+  }
+  if (c.target && c.min.price <= c.target && !(p.min && p.min.price <= c.target) && !out.some((o) => o.url === c.min.url && o.kind === "値下がり"))
+    out.push({ ...base, title: `${q}：${yen(c.min.price)}（目標 ${yen(c.target)} 以下）`, kind: "目標価格" });
+}
+
 if (process.env.TEST) out.push({ title: "テスト通知（届いていれば設定OK）", url: "https://jyugemu915.github.io/bg-board/", source: "bg-board", kind: "販売開始", w: true });
 if (!out.length) { console.log("通知なし"); process.exit(0); }
-const order = { 拡張: 0, 拡張の商品: 1, 拡張の記事: 2, 再入荷: 3, 販売開始: 4, 新商品: 5, 発売日: 6, "発売日の変更": 7 };
+const order = { 目標価格: -3, 値下がり: -2, 販売開始: -1, 拡張: 0, 拡張の商品: 1, 拡張の記事: 2, 再入荷: -1, 新商品: 5, 発売日: 6, "発売日の変更": 7 };
 out.sort((a, b) => (b.w ? 1 : 0) - (a.w ? 1 : 0) || order[a.kind] - order[b.kind]);
 const counts = Object.entries(out.reduce((m, x) => ((m[x.kind] = (m[x.kind] || 0) + 1), m), {})).map(([k, n]) => `${k}${n}`).join("・");
 const jst = new Date(Date.now() + 9 * 3600e3);
