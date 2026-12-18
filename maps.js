@@ -8,6 +8,8 @@ let mapCfg = {};
 fetch("config/maps.json?" + Date.now()).then((r) => r.json()).then((d) => { mapCfg = d || {}; render(); }).catch(() => {});
 let mapLocal = store.get("bgb.maps.v1", {});
 const saveMapLocal = () => { store.set("bgb.maps.v1", mapLocal); render(); };
+// 表示のオプション（12/18 ユーザー「表示のオプションに未所持は除くパターンを追加してほしい」）：未所持＝収録元の拡張を持っていない・到着予定
+let mapOpt = store.get("bgb.mapopt.v1", { hideNot: false });
 const MAP_HOW = ["印刷", "単品購入", "雑誌・同梱", "その他"];
 
 // 人数 "3-6" / "2" → [3, 6]
@@ -39,6 +41,10 @@ function mapBlock(g, base) {
   if (!srcs.some((s) => s.id === "own")) srcs.push({ id: "own", label: "個別" });
   const srcOf = (id) => srcs.find((s) => s.id === id) || { id, label: id };
   const srcGame = (s) => s.game ? owned.find((o) => norm(o.name) === norm(s.game) || okey(o) === norm(s.game)) : null;
+  // 持っているか：個別・収録元のないものは持っている扱い。収録元があれば、所持していて到着予定でないこと
+  const mapHave = (m) => { const s = srcOf(m.src); if (!s.game) return true; const sg = srcGame(s); return !!sg && !isIncoming(sg); };
+  const notHave = all.filter((m) => !mapHave(m)).length;
+  if (mapOpt.hideNot) all = all.filter(mapHave);
   const n = OS.mapP || 0;
   const shown = n ? all.filter((m) => mapFits(m, n)) : all;
   const unknown = n ? all.filter((m) => !mapRange(m.p)).length : 0;
@@ -47,6 +53,7 @@ function mapBlock(g, base) {
   const counts = [1, 2, 3, 4, 5, 6].map((k) => [k, all.filter((m) => mapFits(m, k)).length]);
   let html = `<div class="lbl">🗺 マップ一覧（${all.length}）</div>
     <div class="mapfilter"><button class="chip${n ? "" : " on"}" data-mp="0">すべて</button>${counts.map(([k, c]) => `<button class="chip${n === k ? " on" : ""}" data-mp="${k}" ${c ? "" : "disabled"}>${k}人<small>${c}</small></button>`).join("")}</div>`;
+  if (notHave || mapOpt.hideNot) html += `<label class="mapopt"><input type="checkbox" data-a="hidenot" ${mapOpt.hideNot ? "checked" : ""}>未所持は除く${notHave ? `<span>（到着予定・持っていない拡張の${notHave}件）</span>` : ""}</label>`;
   if (n) html += `<div class="s mapnote">${n}人で遊べるマップ ${shown.length}件${unknown ? `（人数が未確認の${unknown}件は除いています）` : ""}</div>`;
   const order = srcs.map((s) => s.id);
   const groups = new Map();
@@ -69,6 +76,7 @@ function mapBlock(g, base) {
         <div class="s">公式の拡張に入っていないマップ（印刷・単品購入など）を「個別」に足します。申し送りで保存されます。</div></form>`
     : `<button class="chip mapaddbtn" data-a="mapadd">＋ 個別マップを追加</button>`;
   p.innerHTML = html;
+  p.querySelector("[data-a=hidenot]")?.addEventListener("change", (e) => { mapOpt = { ...mapOpt, hideNot: e.target.checked }; store.set("bgb.mapopt.v1", mapOpt); drawSheet(); });
   p.querySelectorAll("[data-mp]").forEach((b) => b.onclick = () => { OS.mapP = +b.dataset.mp; drawSheet(); });
   p.querySelectorAll("[data-sg]").forEach((b) => b.onclick = () => {
     const x = owned.find((o) => norm(o.name) === norm(b.dataset.sg) || okey(o) === norm(b.dataset.sg));

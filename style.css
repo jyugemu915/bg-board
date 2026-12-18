@@ -554,3 +554,5 @@ form.sform select[name=sid]{flex:1;min-width:0;font:inherit;font-size:14px;paddi
 .mapadd{display:flex;flex-direction:column;gap:6px;margin-top:10px;padding:8px;border:1px solid var(--line);border-radius:10px;background:#fff}
 .mapadd .r{display:flex;gap:6px}.mapadd .r>*{flex:1}
 .mapadd input,.mapadd select{font-size:14px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;min-width:0}
+.mapopt{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--ink);padding:0 0 4px}
+.mapopt span{color:var(--muted);font-size:11px}
