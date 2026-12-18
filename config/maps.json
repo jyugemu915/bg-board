@@ -1,0 +1,346 @@
+{
+ "_note": "所持ゲームの中のマップ一覧（12/18 ユーザー「蒸気の時代は、所持しているマップについて収録されている拡張、プレイ人数、特徴という内容で一覧で登録したい」）。キー＝所持ゲームの本体名。sources：収録元（game＝所持ゲームの名前。到着予定などの状態はそちらから）。maps：name（日本語）・en・src（sources の id、公式でないものは \"own\"）・p（人数 \"3-6\"）・pq（人数が要確認）・how（個別のとき：印刷・単品購入など）・note（特徴）。インデント1スペース",
+ "蒸気の時代 デラックス版": {
+  "sources": [
+   {
+    "id": "base",
+    "label": "基本セット",
+    "game": "蒸気の時代 デラックス版"
+   },
+   {
+    "id": "I",
+    "label": "vol.I",
+    "game": "蒸気の時代 デラックス版 拡張マップセット vol.I"
+   },
+   {
+    "id": "II",
+    "label": "vol.II",
+    "game": "蒸気の時代 デラックス版 拡張マップセット vol.II"
+   },
+   {
+    "id": "III",
+    "label": "vol.III",
+    "game": "蒸気の時代 デラックス版 拡張マップセット vol.III"
+   },
+   {
+    "id": "IV",
+    "label": "vol.IV",
+    "game": "蒸気の時代 デラックス版 拡張マップセット vol.IV"
+   },
+   {
+    "id": "V",
+    "label": "vol.V",
+    "game": "蒸気の時代 デラックス版 拡張マップセット vol.V"
+   },
+   {
+    "id": "VI",
+    "label": "vol.VI",
+    "game": "蒸気の時代 デラックス版 拡張マップセット vol.VI"
+   },
+   {
+    "id": "own",
+    "label": "個別"
+   }
+  ],
+  "maps": [
+   {
+    "name": "ラストベルト",
+    "en": "Rust Belt",
+    "src": "base",
+    "p": "3-6",
+    "pq": true,
+    "note": "基本マップ"
+   },
+   {
+    "name": "アメリカ西部",
+    "en": "Western U.S.",
+    "src": "base"
+   },
+   {
+    "name": "アメリカ南部",
+    "en": "Southern U.S.",
+    "src": "base"
+   },
+   {
+    "name": "ドイツ",
+    "en": "Germany",
+    "src": "base",
+    "p": "3-6",
+    "pq": true
+   },
+   {
+    "name": "バルバドス",
+    "en": "Barbados",
+    "src": "base",
+    "p": "1",
+    "pq": true,
+    "note": "ソロ用"
+   },
+   {
+    "name": "セントルシア",
+    "en": "St. Lucia",
+    "src": "base",
+    "p": "2",
+    "pq": true,
+    "note": "2人用"
+   },
+   {
+    "name": "フランス",
+    "en": "France",
+    "src": "I",
+    "p": "3-6"
+   },
+   {
+    "name": "ポーランド",
+    "en": "Poland",
+    "src": "I",
+    "p": "3-6"
+   },
+   {
+    "name": "ハンガリー",
+    "en": "Hungary",
+    "src": "I",
+    "p": "3-5"
+   },
+   {
+    "name": "フィンランド",
+    "en": "Finland",
+    "src": "I",
+    "p": "3-6"
+   },
+   {
+    "name": "ニューイングランド",
+    "en": "New England",
+    "src": "I",
+    "p": "2"
+   },
+   {
+    "name": "スイス",
+    "en": "Switzerland",
+    "src": "I",
+    "p": "3-4"
+   },
+   {
+    "name": "ピッツバーグ",
+    "en": "Pittsburgh",
+    "src": "I",
+    "p": "3"
+   },
+   {
+    "name": "ヘビーカードボード",
+    "en": "Heavy Cardboard",
+    "src": "I",
+    "p": "4-6"
+   },
+   {
+    "name": "デトロイト破産",
+    "en": "Detroit Bankruptcy",
+    "src": "I",
+    "p": "1-5"
+   },
+   {
+    "name": "イタリア",
+    "en": "Italy",
+    "src": "II",
+    "p": "3-6"
+   },
+   {
+    "name": "ポルトガル",
+    "en": "Portugal",
+    "src": "II",
+    "p": "3-6"
+   },
+   {
+    "name": "グレートブリテン",
+    "en": "Great Britain",
+    "src": "II",
+    "p": "3-6"
+   },
+   {
+    "name": "テキサス・オクラホマ・ニューメキシコ",
+    "en": "Texas, Oklahoma, New Mexico",
+    "src": "II",
+    "p": "3-6"
+   },
+   {
+    "name": "1890 ベルリン",
+    "en": "1890 Berlin",
+    "src": "II",
+    "p": "3-6"
+   },
+   {
+    "name": "スコットランド",
+    "en": "Scotland",
+    "src": "II",
+    "p": "2"
+   },
+   {
+    "name": "シアトル・メトロ",
+    "en": "Seattle Metro",
+    "src": "II",
+    "p": "1-3"
+   },
+   {
+    "name": "スウェーデン・リサイクル",
+    "en": "Sweden Recycling",
+    "src": "III",
+    "p": "3-6"
+   },
+   {
+    "name": "パシフィック・エレクトリック",
+    "en": "Pacific Electric",
+    "src": "III",
+    "p": "4-6"
+   },
+   {
+    "name": "ディスコ・インフェルノ",
+    "en": "Disco Inferno",
+    "src": "III",
+    "p": "3-6"
+   },
+   {
+    "name": "南中国",
+    "en": "Southern China",
+    "src": "III",
+    "p": "3-5"
+   },
+   {
+    "name": "大阪",
+    "en": "Osaka",
+    "src": "III",
+    "p": "2-5"
+   },
+   {
+    "name": "リンカーン葬送列車",
+    "en": "Lincoln Funeral Car",
+    "src": "III",
+    "p": "4-6"
+   },
+   {
+    "name": "バルカン",
+    "en": "Balkans",
+    "src": "IV",
+    "p": "3-4"
+   },
+   {
+    "name": "イングランド",
+    "en": "England",
+    "src": "IV",
+    "p": "4-6"
+   },
+   {
+    "name": "ウクライナ",
+    "en": "Ukraine",
+    "src": "IV",
+    "p": "3-5"
+   },
+   {
+    "name": "トライランド",
+    "en": "Trisland",
+    "src": "IV",
+    "p": "3"
+   },
+   {
+    "name": "77年の大雪",
+    "en": "Blizzard of '77",
+    "src": "IV",
+    "p": "3-6"
+   },
+   {
+    "name": "サウスカロライナ",
+    "en": "South Carolina",
+    "src": "IV",
+    "p": "2"
+   },
+   {
+    "name": "デスバレー",
+    "en": "Death Valley",
+    "src": "IV",
+    "p": "2-3"
+   },
+   {
+    "name": "ポルトガル：マデイラ＆アソーレス",
+    "en": "Portugal: Madeira & Açores",
+    "src": "V"
+   },
+   {
+    "name": "スペイン＆ポルトガル",
+    "en": "Spain & Portugal",
+    "src": "V"
+   },
+   {
+    "name": "衛星付きの月",
+    "en": "Moon with Satellite",
+    "src": "V"
+   },
+   {
+    "name": "ギリシャ",
+    "en": "Greece",
+    "src": "V",
+    "p": "3-5",
+    "pq": true
+   },
+   {
+    "name": "モントリオール・メトロ",
+    "en": "Montréal Métro",
+    "src": "V"
+   },
+   {
+    "name": "オーストリア",
+    "en": "Austria",
+    "src": "V",
+    "p": "2",
+    "pq": true
+   },
+   {
+    "name": "ワシントンD.C.メトロ",
+    "en": "D.C. Metro",
+    "src": "V",
+    "p": "1-3",
+    "pq": true
+   },
+   {
+    "name": "アイルランド",
+    "en": "Ireland",
+    "src": "VI"
+   },
+   {
+    "name": "シチリア",
+    "en": "Sicily",
+    "src": "VI"
+   },
+   {
+    "name": "ベルギー",
+    "en": "Belgium",
+    "src": "VI",
+    "p": "2",
+    "pq": true
+   },
+   {
+    "name": "ワルシャワ",
+    "en": "Warsaw",
+    "src": "VI"
+   },
+   {
+    "name": "ラウンドハウス",
+    "en": "Roundhouse",
+    "src": "VI",
+    "note": "スチームパンク（Steampunk）のテーマ替え"
+   },
+   {
+    "name": "1830年代 ペンシルベニア",
+    "en": "1830's Pennsylvania",
+    "src": "VI",
+    "p": "3-6",
+    "pq": true
+   },
+   {
+    "name": "アトランティックシティ",
+    "en": "Atlantic City",
+    "src": "VI",
+    "p": "3-5",
+    "pq": true
+   }
+  ]
+ }
+}

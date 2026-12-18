@@ -398,6 +398,7 @@ function syncRows() {
   for (const x of ownedCfg.play || []) { const k = norm(x.name); if (!mineP.has(k) && playGone.has(k)) rows.push(["プレイ削除", x.name]); }
   const present = new Set(owned.flatMap((g) => [okey(g), norm(g.name)]));
   for (const c of ownedCfg.games || []) { const k = norm(c.name); if (ownedGone.has(k) && !present.has(k) && !rm.has(k)) rows.push(["削除", c.name]); }
+  if (typeof mapSyncRows === "function") rows.push(...mapSyncRows());
   return rows;
 }
 function syncText() {
@@ -405,7 +406,7 @@ function syncText() {
   if (!rows?.length) return "";
   const by = (k) => rows.filter((r) => r[0] === k).map((r) => "・" + r[1]);
   return [`bg-board 申し送り（${rows.length}件）`, "画面で変えた内容を config に反映してください（所持ゲームは config/owned.json、箱絵は持っている版のまま高画質に・BGGの詳細も取得。ほしいものは config/notify.json の wish に入れて通知の対象に）。",
-    ...[["追加", "■ 画面で追加"], ["変更", "■ 画面で変更"], ["削除", "■ 画面で削除"], ["手持ち", "■ 手持ちのスリーブ（sleeveCat に入れる）"], ["ほしい", "■ ほしいもの（wish に追加・通知の対象に）"], ["ほしい変更", "■ ほしいものの変更（wish の prio を直す）"], ["ほしい削除", "■ ほしいものから削除（wish から外す）"], ["プレイ", "■ プレイしたい・持っていない（owned.json の play に追加）"], ["プレイ削除", "■ プレイしたいから削除（play から外す）"]].flatMap(([k, h]) => by(k).length ? [h, ...by(k)] : [])].join("\n");
+    ...[["追加", "■ 画面で追加"], ["変更", "■ 画面で変更"], ["削除", "■ 画面で削除"], ["手持ち", "■ 手持ちのスリーブ（sleeveCat に入れる）"], ["ほしい", "■ ほしいもの（wish に追加・通知の対象に）"], ["ほしい変更", "■ ほしいものの変更（wish の prio を直す）"], ["ほしい削除", "■ ほしいものから削除（wish から外す）"], ["プレイ", "■ プレイしたい・持っていない（owned.json の play に追加）"], ["プレイ削除", "■ プレイしたいから削除（play から外す）"], ["マップ", "■ マップ一覧に個別マップを追加（config/maps.json の maps に src: \"own\" で）"]].flatMap(([k, h]) => by(k).length ? [h, ...by(k)] : [])].join("\n");
 }
 async function copySync(btn) {
   const txt = syncText();
@@ -914,6 +915,7 @@ function drawSheet() {
   w.querySelector("[data-a=base]")?.addEventListener("click", () => { OS.sheet = base; OS.edit = false; OS.sleeveEdit = false; drawSheet(); });
   if (OS.edit) body.appendChild(editPanel(g));
   body.appendChild(infoBlock(g, i));
+  if (typeof mapBlock === "function") { const mb = mapBlock(g, base); if (mb) body.appendChild(mb); }   // マップ一覧（maps.js。12/18）
   body.appendChild(sleeveBlock(g));
   // 所持している拡張
   // 箱の中身（ビッグボックスなどに入っているもの。g.inbox）は「箱の中身」、別の箱は「所持している拡張」

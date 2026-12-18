@@ -531,3 +531,26 @@ form.sform select[name=sid]{flex:1;min-width:0;font:inherit;font-size:14px;paddi
 .otools .iconbtn.off .slash{display:block}
 .otools select{min-width:76px}
 @media (max-width:400px){.otools .tbtn .ic{display:none}.otools .tbtn{padding:5px 8px}.otools .iconbtn,.otools .setbtn{padding:4px 6px}.otools select{padding:5px 4px}}
+/* マップ一覧（maps.js。12/18） */
+.mapblk{margin-top:6px}
+.mapfilter{display:flex;gap:5px;overflow-x:auto;padding:2px 0 6px}
+.mapfilter .chip.on{background:var(--dark);color:#fff;border-color:transparent}
+.mapfilter .chip small{margin-left:3px;font-size:10px;opacity:.7}
+.mapfilter .chip:disabled{opacity:.4}
+.mapnote{padding:2px 0 4px}
+.mapsrc{display:flex;align-items:center;gap:6px;margin-top:8px;padding:3px 0;font-size:12px;font-weight:700;color:#7a6656;border-bottom:1px solid var(--line)}
+.mapsrc .msname.link{cursor:pointer}
+.mapsrc .mscount{margin-left:auto;font-weight:400;color:var(--muted)}
+.maprow{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px dashed var(--line)}
+.maprow.inc{opacity:.6}
+.maprow .mt{flex:1;min-width:0}
+.maprow .t{font-size:13px}
+.maprow .s{font-size:11px}
+.maprow .mn{font-size:11.5px;color:#6d5a4b;margin-top:1px}
+.maprow .mp{flex:none;font-size:11.5px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--ink);white-space:nowrap}
+.maprow .mp.unk{background:none;color:var(--muted);border:1px dashed var(--line)}
+.mapx{flex:none;border:none;background:none;color:var(--muted);font-size:13px;padding:2px 4px}
+.mapaddbtn{margin-top:10px}
+.mapadd{display:flex;flex-direction:column;gap:6px;margin-top:10px;padding:8px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.mapadd .r{display:flex;gap:6px}.mapadd .r>*{flex:1}
+.mapadd input,.mapadd select{font-size:14px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;min-width:0}
