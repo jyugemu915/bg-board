@@ -6,7 +6,7 @@ on:
     inputs:
       test_notify: { description: "テスト通知を送る", type: boolean, default: false }
   push:
-    branches: [main]   # PR のブランチでは動かさない（data/ の保存先が main 以外になるため）
+    branches: [main]   # PR のブランチでは動かさない（data/ の保存先が main のため）
     paths: ["config/**", "scripts/**"]
 permissions:
   contents: write
@@ -27,7 +27,10 @@ jobs:
         run: node scripts/exp-watch.mjs
         env:
           BGG_TOKEN: ${{ secrets.BGG_TOKEN }}
-      - name: 再入荷・販売開始をプッシュ通知（Issue）
+      - name: ほしいものの値段・在庫（楽天・ヨドバシ）
+        continue-on-error: true
+        run: node scripts/wish-price.mjs
+      - name: 再入荷・販売開始・ほしいものの値下がりをプッシュ通知（Issue）
         continue-on-error: true
         run: node scripts/notify.mjs
         env:

@@ -191,6 +191,10 @@ fetch("config/notify.json?" + Date.now()).then((r) => r.json()).then((d) => {
   if (ch) store.set(LS_WATCH, watch);
   render();
 }).catch(() => {});
+// ほしいものの値段・在庫（scripts/wish-price.mjs → data/wish-price.json。楽天・ヨドバシ。12/18）
+let wishPrice = {};
+fetch("data/wish-price.json?" + Date.now()).then((r) => r.json()).then((d) => { wishPrice = d.items || {}; render(); }).catch(() => {});
+const priceOf = (w) => Object.values(wishPrice).find((p) => norm(p.q) === norm(w.q) || (w.bgg && p.bgg === w.bgg));
 let imgMeta = {};
 fetch("data/img.json?" + Date.now()).then((r) => r.json()).then((d) => { hiImg = new Set(d.ok || []); imgMeta = d.meta || {}; render(); }).catch(() => {});
 // キー：BGGは picID、それ以外（ボードゲーマ・ショップの画像など）は "u"＋URLのハッシュ（scripts/img.mjs と同じ計算）
@@ -595,6 +599,12 @@ function watchBox(b) {
     else if (last) bits.push(`${esc(last.label || md(last.date))} 発売済み`);
     for (const sh of shop.slice(0, 2)) bits.push(`${esc(sh.source)} <span class="tag st-${sh.status}">${STATUS[sh.status]}</span>${sh.price ? " " + esc(sh.price) : ""}`);
     if (arts.length) bits.push(`記事 ${arts.length}件`);
+    // 最安値（在庫あり）。7日以内に下がったら「↓前の値段」
+    const wp = priceOf(r.w);
+    if (wp?.min) {
+      const down = wp.chg && wp.chg.to < wp.chg.from && wp.chg.to === wp.min.price && Date.now() - Date.parse(wp.chg.at) < 7 * 864e5;
+      bits.push(`💴 最安 <b>${yen(wp.min.price)}</b>${down ? ` <span class="pdown">↓${yen(wp.chg.from)}</span>` : ""}（${esc(wp.min.shop)}）`);
+    } else if (wp?.n) bits.push(`💴 在庫なし（${wp.n}件）`);
     if (!bits.length) bits.push("まだ情報なし");
     if (r.w.base) bits.unshift(`${esc(r.w.base)} の拡張`);
     const row = document.createElement("div");
@@ -624,7 +634,9 @@ function watchBox(b) {
     if (st.open === r.w.q) {
       const det = document.createElement("div");
       det.className = "wdet";
-      const list = [...r.rels.map((x) => ({ url: x.links[0].url, t: `${x.date ? md(x.date) : "近日"} ${x.type}：${x.game}`, s: x.links.map((l) => l.source).join("・") })),
+      // 値段（楽天・ヨドバシ）：在庫ありの安い順
+      const offers = (wp?.offers || []).map((o) => ({ url: o.url, t: `${o.avail ? "" : "［在庫なし］"}${yen(o.price)}　${o.title}`, s: `💴 ${o.shop}${o.seller ? "・" + o.seller : ""}${wp.low ? `・これまでの最安 ${yen(wp.low.price)}` : ""}` }));
+      const list = [...offers, ...r.rels.map((x) => ({ url: x.links[0].url, t: `${x.date ? md(x.date) : "近日"} ${x.type}：${x.game}`, s: x.links.map((l) => l.source).join("・") })),
         ...r.items.map((i) => ({ url: i.url, t: i.title, s: `${i.source}・${i.label}${i.date ? "・" + md(i.date) : ""}` }))];
       det.innerHTML = list.length ? list.map((x) => `<a class="row${read.has(x.url) ? " read" : ""}" data-u="${esc(x.url)}" href="${esc(x.url)}" target="_blank" rel="noopener"><div class="rt"><div class="t">${esc(x.t)}</div><div class="s">${esc(x.s)}</div></div></a>`).join("")
         : `<div class="empty">今のところ、取得している情報源に該当がありません。情報が出たらここに集まります。</div>`;

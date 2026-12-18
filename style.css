@@ -600,6 +600,7 @@ button.tstile{cursor:pointer}
 .tsumisheet .ffoot .muted{font-size:11px;flex:1}
 .tsumisheet .ffoot .pill{margin-left:0}
 .tsumisheet .flbl{width:auto;white-space:nowrap}
+.pdown{color:#b2452f;font-weight:700;font-size:.92em}
 /* 売却候補と相場の一覧（12/18・sale.js） */
 .salewrap{z-index:19}
 .salego{float:right;font:inherit;font-size:11.5px;font-weight:400;color:#9a5a40;background:none;border:0;padding:0;cursor:pointer}
