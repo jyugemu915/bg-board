@@ -40,6 +40,9 @@ jobs:
       - run: node scripts/owned-info.mjs
         env:
           BGG_TOKEN: ${{ secrets.BGG_TOKEN }}
+      - name: 積みゲー集計の記録
+        continue-on-error: true
+        run: node scripts/tsumi.mjs
       - name: 箱絵の高画質版を作る
         continue-on-error: true
         run: |

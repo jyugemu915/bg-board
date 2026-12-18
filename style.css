@@ -557,3 +557,46 @@ form.sform select[name=sid]{flex:1;min-width:0;font:inherit;font-size:14px;paddi
 .mapadd input,.mapadd select{font-size:14px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;min-width:0}
 .mapopt{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--ink);padding:0 0 4px}
 .mapopt span{color:var(--muted);font-size:11px}
+/* 積みゲー集計（tsumi.js、12/18） */
+.tsmini{display:flex;align-items:center;gap:4px;width:100%;margin:-2px 0 8px;padding:2px 2px;border:0;background:none;font:inherit;font-size:12.5px;color:var(--muted);text-align:left;cursor:pointer}
+.tsmini b{color:var(--ink);font-weight:600}
+.tsmini .tgo{margin-left:4px;font-size:15px}
+.tsmini[hidden]{display:none}
+.tsumiline{display:flex;align-items:center;gap:10px;flex-wrap:wrap;width:calc(100% - 32px);margin:8px 16px 4px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit;font-size:12.5px;color:var(--ink);text-align:left;cursor:pointer}
+.tsumiline .tl{font-weight:600;margin-right:2px}
+.tsumiline .tv{white-space:nowrap;color:#5d594f}.tsumiline .tv b{color:var(--ink);font-size:14px;margin-left:1px}
+.tsumiline i,.tstile i,.tslegend i,.tstip i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:4px;vertical-align:0}
+.tsumiline .tgo{margin-left:auto;color:var(--muted);font-size:16px}
+.tsumisheet .ofilters{margin:8px 0}
+.tstiles{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:6px 0}
+@media(min-width:560px){.tstiles{grid-template-columns:repeat(4,1fr)}}
+.tstile{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit;color:var(--ink);text-align:left}
+button.tstile{cursor:pointer}
+.tstile.any{background:var(--chip)}
+.tstile .tsl{font-size:12px;color:#5d594f;display:flex;align-items:center;gap:2px}
+.tstile .tsl .fi{width:15px;height:15px}
+.tstile b{font-size:26px;font-weight:600;line-height:1.15;font-variant-numeric:tabular-nums}
+.tstile .tsp,.tstile .tdiff{font-size:11px;color:var(--muted)}
+.tsnote{font-size:11.5px;margin:4px 0 2px}
+.tshead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:14px 0 4px}
+.tshead h3{margin:0;font-size:15px}
+.tslegend{display:flex;gap:12px;font-size:12px;color:#5d594f;margin:4px 0}
+.tsplot{position:relative}
+.tschart svg{display:block;max-width:100%;height:auto;touch-action:pan-y}
+.tschart .tg{stroke:var(--line);stroke-width:1}
+.tschart .ta{fill:var(--muted);font-size:10.5px}
+.tschart .tl2{fill:var(--ink);font-size:11.5px}
+.tschart .tx{stroke:var(--muted);stroke-width:1;stroke-dasharray:3 3}
+.tstip{position:absolute;top:-4px;pointer-events:none;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 2px 8px #0000001a;padding:6px 9px;font-size:12px;min-width:110px}
+.tstip[hidden]{display:none}
+.tstip div{display:flex;align-items:center}.tstip div span{margin-left:auto;padding-left:10px;font-weight:600;font-variant-numeric:tabular-nums}
+.tstip .any{border-top:1px solid var(--line);margin-top:3px;padding-top:3px;color:#5d594f}
+.tstable{margin:10px 0 0;font-size:12.5px}
+.tstable summary{cursor:pointer;color:#5d594f}
+.tstable table{border-collapse:collapse;width:100%;margin-top:6px;font-variant-numeric:tabular-nums}
+.tstable th,.tstable td{padding:4px 6px;border-bottom:1px solid var(--line);text-align:right}
+.tstable th:first-child,.tstable td:first-child{text-align:left}
+.tstable th{font-weight:600;color:#5d594f;font-size:11.5px}
+.tsumisheet .ffoot .muted{font-size:11px;flex:1}
+.tsumisheet .ffoot .pill{margin-left:0}
+.tsumisheet .flbl{width:auto;white-space:nowrap}
