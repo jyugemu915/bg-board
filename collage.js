@@ -2,19 +2,41 @@
 // 所持ゲームページで今表示している順・絞り込みのまま、箱絵を1枚の画像に並べる。保存・共有用
 // 箱絵は画面と同じ ownedImg（本人が選んだ版・高画質版）を使う
 const LS_COL = "bgb.collage.v1";
-const COL = Object.assign({ shape: "story", lay: "fit", exps: "base", incoming: false, bg: "beige", title: "", showTitle: true }, store.get(LS_COL, {}));
+const COL = Object.assign({ shape: "story", lay: "fit", exps: "base", incoming: false, bg: "beige", title: "", showTitle: true, theme: "" }, store.get(LS_COL, {}));
 const COL_SHAPES = [["story", "縦長", 1440, 2560], ["square", "正方形", 2048, 2048], ["wide", "横長", 2560, 1440], ["long", "縦に伸ばす", 1440, 0]];
 const COL_BGS = { beige: ["#f1eee6", "#2e2c26", "#8a8578", "#e4dfd3"], white: ["#ffffff", "#2e2c26", "#8a8578", "#ebe8e1"], black: ["#1b1a17", "#f4f1ea", "#a8a294", "#2c2a25"] };
 const colImgs = new Map(); // URL → Promise<Image|null>
 let colGen = 0, colUrl = "", colBlob = null, colTimer = 0;
 
+// テーマ（12/18 ユーザー「今年買ったもの」「未プレイだけ」「好きなメーカー」などで絞って作る）
+// いまの表示（詳細検索の絞り込み）の中からさらに絞る。k は COL.theme に保存する値、test(x, base) は1件ずつの判定
+// 状態・★・評価・買った年は拡張も1件ずつ見る。メーカー・箱の大きさは本体に合わせる（kids: "base"）
+const boughtYear = (x) => /^\d{4}/.exec(String(x.bought || ""))?.[0] || "";
+function colThemes() {
+  const items = lastOwnedRows.flatMap(({ g, kids }) => [g, ...kids]), bases = lastOwnedRows.map((r) => r.g);
+  const y = new Date().getFullYear(), years = new Set([String(y), String(y - 1), ...items.map(boughtYear).filter(Boolean)]);
+  const makers = new Map();
+  for (const g of bases) { const m = makerOf(g); if (m) makers.set(m, (makers.get(m) || 0) + 1); }
+  const flagT = (k) => { const l = FLAGS.find((x) => x[0] === k)[1]; return { k: "f:" + k, label: l, title: k === "incoming" ? "到着予定のゲーム" : k === "sell" ? "売却候補" : k === "play" ? "プレイしたいゲーム" : k === "hiyoko" ? "ひよこの杜に預けているゲーム" : `${l}のゲーム`, test: (x) => (x.flags || []).includes(k) }; };
+  return [
+    ["買った年", [...years].sort().reverse().map((v) => ({ k: "y:" + v, label: `${v}年${+v === y ? "（今年）" : +v === y - 1 ? "（去年）" : ""}`, title: `${v}年に買ったゲーム`, test: (x) => boughtYear(x) === v }))],
+    ["状態", ["unplayed", "unopened", "untranslated", "incoming", "sell", "hiyoko", "play"].map(flagT)],
+    ["お気に入り・評価", [{ k: "fav", label: "★お気に入り", title: "お気に入りのゲーム", test: (x) => !!x.fav }, ...RATES.slice(0, 2).map(([k, l, f]) => ({ k: "r:" + k, label: `評価${l}`, title: `評価${l}のゲーム`, test: (x) => f(+x.rate || 0) }))]],
+    ["メーカー", [...makers].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "ja")).map(([m]) => ({ k: "m:" + m, label: m, title: `${m}のゲーム`, kids: "base", test: (x, b) => makerOf(b) === m }))],
+    ["箱の大きさ", BOXES.map(([k, l]) => ({ k: "b:" + k, label: l, title: `${l}のゲーム`, kids: "base", test: (x, b) => boxSize(b).t === k }))],
+  ];
+}
+const colTheme = () => COL.theme ? colThemes().flatMap((g) => g[1]).find((t) => t.k === COL.theme) || null : null;
+
 // 本体ごとのまとまり：[本体, 関連作品・独立拡張…, 拡張…]（「拡張も」のとき。並びは画面のまとまりと同じ）
-function collageGroups() {
-  const ok = (x) => COL.incoming || !isIncoming(x), top = (k) => k.related || isStandalone(k), out = [];
+function collageGroups(th = colTheme()) {
+  const inc = COL.incoming || th?.k === "f:incoming";
+  const ok = (x) => inc || !isIncoming(x), top = (k) => k.related || isStandalone(k), out = [];
   for (const { g, kids } of lastOwnedRows) {
-    const ks = COL.exps === "all" ? kids.filter(ok) : [];
+    const tk = (x) => !th || th.test(x, g);
+    const ks = COL.exps === "all" ? kids.filter((k) => ok(k) && tk(k)) : [];
     const tops = ks.filter(top), exps = ks.filter((k) => !top(k));
-    if (ok(g)) out.push({ g, tops, exps });
+    if (ok(g) && tk(g)) out.push({ g, tops, exps });
     else for (const k of [...tops, ...exps]) out.push({ g: k, tops: [], exps: [] }); // 本体が到着予定で外れるときは単体で
   }
   return out;
@@ -56,7 +78,7 @@ async function drawCollage() {
   if (!box) return;
   const groups = collageGroups(), items = groups.flatMap(({ g, tops, exps }) => [g, ...tops, ...exps]), status = document.getElementById("colStat");
   document.getElementById("colN").textContent = `${items.length}件`;
-  if (!items.length) { box.innerHTML = `<div class="empty">表示中のゲームがありません。</div>`; colBlob = null; colButtons(); return; }
+  if (!items.length) { box.innerHTML = `<div class="empty">${COL.theme ? "このテーマに当てはまるゲームがありません。" : "表示中のゲームがありません。"}${COL.theme?.startsWith("y:") ? "<br>買った時期は、ゲームの詳細の ✎ 編集で入れられます。" : ""}</div>`; colBlob = null; colButtons(); return; }
   let done = 0;
   status.textContent = `箱絵を読み込み中… 0/${items.length}`;
   const ims = await Promise.all(items.map((g) => colLoad(ownedImg(g)).then((im) => { done++; if (gen === colGen) status.textContent = `箱絵を読み込み中… ${done}/${items.length}`; return im; })));
@@ -64,7 +86,7 @@ async function drawCollage() {
   const [, , W0, H0] = COL_SHAPES.find((s) => s[0] === COL.shape) || COL_SHAPES[0];
   const [bg, ink, sub, ph] = COL_BGS[COL.bg] || COL_BGS.beige;
   const W = W0, pad = Math.round(W * 0.035), gap = Math.max(4, Math.round(W * 0.006));
-  const title = COL.showTitle ? (COL.title.trim() || (page() === "play" ? "プレイしたいゲーム" : "所持ゲーム")) : "";
+  const title = COL.showTitle ? (COL.title.trim() || colDefTitle()) : "";
   const d = new Date(), subt = `${items.length}本・${d.getFullYear()}/${d.getMonth() + 1}/${d.getDate()}`;
   const th = title ? Math.round(W * 0.075) : 0;
   const innerW = W - pad * 2;
@@ -178,6 +200,7 @@ function colLabel(cx, text, p, color, font) {
   sh.forEach((l, k) => cx.fillText(k === 3 && lines.length > 4 ? l.slice(0, -1) + "…" : l, p.x + p.w / 2, y0 + k * lh));
   cx.textAlign = "left"; cx.textBaseline = "alphabetic";
 }
+function colDefTitle() { return colTheme()?.title || (page() === "play" ? "プレイしたいゲーム" : "所持ゲーム"); }
 function colFile() { return new File([colBlob], `boardgames-${new Date().toISOString().slice(0, 10)}.jpg`, { type: "image/jpeg" }); }
 function colButtons() {
   const sh = document.getElementById("colShare"), dl = document.getElementById("colSave");
@@ -198,13 +221,15 @@ function openCollage() {
   const seg = (id, list) => `<div class="seg" id="${id}">${list.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div>`;
   w.innerHTML = `<div class="sback" data-a="colx"></div><div class="sheet findsheet colsheet" role="dialog" aria-label="コラージュ">
     <div class="fhead"><h2>コラージュ <small id="colN" class="muted"></small></h2><button class="sx" data-a="colx" aria-label="閉じる">✕</button></div>
-    <p class="muted colnote">いま表示しているゲーム（詳細検索の絞り込み・並べ替えのまま）の箱絵を1枚の画像にします。</p>
+    <p class="muted colnote">いま表示しているゲーム（詳細検索の絞り込み・並べ替えのまま）の箱絵を1枚の画像にします。テーマを選ぶと、その中からさらに絞れます。</p>
     <div class="ofilters">
+      <div class="frow sel"><span class="flbl">テーマ</span><select id="colTheme"></select></div>
+      <div id="colThemeNote" class="muted colnote" hidden></div>
       <div class="frow"><span class="flbl">形</span>${seg("colShape", COL_SHAPES.map(([k, l]) => [k, l]))}</div>
       <div class="frow"><span class="flbl">並べ方</span>${seg("colLay", [["fit", "箱の形のまま"], ["grid", "正方形にそろえる"]])}</div>
       <div class="frow"><span class="flbl">拡張</span>${seg("colExps", [["base", "本体だけ"], ["all", "拡張も"]])}<label class="ck"><input type="checkbox" id="colInc">到着予定も</label></div>
       <div class="frow"><span class="flbl">背景</span>${seg("colBg", [["beige", "ベージュ"], ["white", "白"], ["black", "黒"]])}</div>
-      <div class="frow"><span class="flbl">見出し</span><label class="ck"><input type="checkbox" id="colShowT">入れる</label><input id="colTitle" type="text" placeholder="${page() === "play" ? "プレイしたいゲーム" : "所持ゲーム"}" autocomplete="off"></div>
+      <div class="frow"><span class="flbl">見出し</span><label class="ck"><input type="checkbox" id="colShowT">入れる</label><input id="colTitle" type="text" placeholder="${esc(colDefTitle())}" autocomplete="off"></div>
     </div>
     <div id="colStat" class="muted colstat"></div>
     <div id="colOut" class="colout"></div>
@@ -213,10 +238,24 @@ function openCollage() {
   const $ = (id) => w.querySelector("#" + id);
   const sync = () => {
     for (const [id, k] of [["colShape", "shape"], ["colLay", "lay"], ["colExps", "exps"], ["colBg", "bg"]]) $(id).querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.v === COL[k]));
+    if (COL.theme && !colTheme()) COL.theme = "";
+    // テーマの候補（件数つき。いまの表示・拡張の設定で数える。0件のものは出さない。選んでいるものは残す）
+    const n = (t) => collageGroups(t).reduce((a, u) => a + 1 + u.tops.length + u.exps.length, 0);
+    $("colTheme").innerHTML = `<option value="">いま表示しているもの（${n(null)}）</option>` + colThemes().map(([gl, ts]) => {
+      let os = ts.map((t) => [t, n(t)]).filter(([t, c]) => c || t.k === COL.theme || t.k.startsWith("y:"));
+      if (gl === "メーカー") os = os.filter(([t, c]) => c >= 2 || t.k === COL.theme).sort((a, b) => b[1] - a[1]); // 1件だけのメーカーは出さない
+      return os.length ? `<optgroup label="${esc(gl)}">${os.map(([t, c]) => `<option value="${esc(t.k)}"${t.k === COL.theme ? " selected" : ""}>${esc(t.label)}（${c}）</option>`).join("")}</optgroup>` : "";
+    }).join("");
+    $("colTheme").value = COL.theme; $("colTheme").classList.toggle("on", !!COL.theme);
+    const yn = lastOwnedRows.flatMap(({ g, kids }) => [g, ...kids]).filter((x) => x.bought).length;
+    $("colThemeNote").hidden = !COL.theme.startsWith("y:");
+    $("colThemeNote").textContent = `買った時期が入っているのは ${yn}件です。ゲームの詳細の ✎ 編集で入れられます（ほしいものの「買った」で移したものは自動で入ります）。`;
+    $("colTitle").placeholder = colDefTitle();
     $("colInc").checked = COL.incoming; $("colShowT").checked = COL.showTitle; $("colTitle").value = COL.title; $("colTitle").disabled = !COL.showTitle;
   };
   const redraw = (now) => { store.set(LS_COL, COL); sync(); clearTimeout(colTimer); colTimer = setTimeout(drawCollage, now ? 0 : 350); };
   for (const [id, k] of [["colShape", "shape"], ["colLay", "lay"], ["colExps", "exps"], ["colBg", "bg"]]) $(id).onclick = (e) => { const b = e.target.closest("button[data-v]"); if (b) { COL[k] = b.dataset.v; redraw(true); } };
+  $("colTheme").onchange = (e) => { COL.theme = e.target.value; redraw(true); };
   $("colInc").onchange = (e) => { COL.incoming = e.target.checked; redraw(true); };
   $("colShowT").onchange = (e) => { COL.showTitle = e.target.checked; redraw(true); };
   $("colTitle").oninput = (e) => { COL.title = e.target.value; redraw(); };

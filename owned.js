@@ -359,7 +359,7 @@ function buildOwnedPage(root) {
 // ===== Claude への申し送り（12/6） =====
 // 画面で追加・変更・削除した内容（config/owned.json との違い）を、チャットに貼る文章にする。Claude が config に反映すると、違いは消える
 const FLAG_JA = (fs) => (fs || []).map((f) => FLAGS.find(([k]) => k === f)?.[1] || f).join("・") || "なし";
-const SYNC_LABEL = { sleeves: "スリーブ", fav: "お気に入り", box: "箱の大きさ", parent: "本体", includes: "メモ", bgg: "BGG", flags: "状態", img: "箱絵", bodoge: "ボードゲーマ", maker: "メーカー", dims: "寸法cm", standalone: "独立拡張", inbox: "箱の中身", related: "関連作品", eta: "届く予定", sale: "相場", rate: "評価" };
+const SYNC_LABEL = { sleeves: "スリーブ", fav: "お気に入り", box: "箱の大きさ", parent: "本体", includes: "メモ", bgg: "BGG", flags: "状態", img: "箱絵", bodoge: "ボードゲーマ", maker: "メーカー", dims: "寸法cm", standalone: "独立拡張", inbox: "箱の中身", related: "関連作品", eta: "届く予定", sale: "相場", rate: "評価", bought: "買った時期" };
 const ALL_SYNC = () => [...SYNC_FIELDS, ...PERSONAL_FIELDS];
 const slvJson = (v) => JSON.stringify((v || []).map(({ name, w, h, n, sid, kind, done }) => ({ name, w, h, n, ...(sid ? { sid } : {}), ...(kind ? { kind } : {}), ...(done ? { done: true } : {}) })));
 const syncShow = (f, v) => f === "rate" ? (v ? `${v}/10` : "なし") : f === "sleeves" ? (v?.length ? slvJson(v) : "なし") : f === "box" ? ({ L: "大", M: "中", S: "小" }[v] || "自動") : f === "flags" ? FLAG_JA(v) : f === "dims" ? (v || []).join("×") || "なし" : typeof v === "boolean" ? (v ? "はい" : "いいえ") : v || "なし";
@@ -1051,6 +1051,7 @@ function editPanel(g) {
     ${g.parent ? `<label><input type="checkbox" name="related"${g.related ? " checked" : ""}>関連作品（同じシリーズの別のゲーム。混ぜては遊ばない。本体と同じ大きさで並べる）</label>` : ""}
     ${g.parent ? `<label><input type="checkbox" name="inbox"${g.inbox ? " checked" : ""}>箱の中身（ビッグボックスなどの中に入っている。整列には出さない）</label>` : ""}
     ${g.parent ? `<label><input type="checkbox" name="standalone"${isStandalone(g) ? " checked" : ""}>独立拡張（単体でも遊べる。まとまりで本体と同じ大きさ）</label>` : ""}
+    <label>買った時期（コラージュの「買った年」に使う。例：2026、2026-03）<input name="bought" value="${esc(g.bought || "")}" placeholder="例：2026-03" inputmode="numeric"></label>
     <label>メモ（名前の後ろに表示）<input name="includes" value="${esc(g.includes || "")}" placeholder="例：拡張入り・スリーブ済み"></label>
     <label>登録元<input name="from" value="${esc(g.from || "")}" placeholder="例：写真 11/26"></label>
     <label>BGGのURL<input name="bgg" value="${esc(g.bgg || "")}" inputmode="url" placeholder="https://boardgamegeek.com/boardgame/…"></label>
@@ -1084,6 +1085,7 @@ function editPanel(g) {
       const v = f[k].trim();
       if (v !== (g[k] || "")) { if (v) g[k] = v; else delete g[k]; if (["parent", "includes", "bgg", "bodoge", "maker", "eta"].includes(k)) edited.add(k); }
     }
+    { const m = /^(\d{4})(?:\D+(\d{1,2}))?/.exec(String(f.bought || "").trim()), v = m ? m[1] + (m[2] ? "-" + m[2].padStart(2, "0") : "") : ""; if (v !== (g.bought || "")) { if (v) g.bought = v; else delete g.bought; } }
     if (f.box !== (g.box || "")) { if (f.box) g.box = f.box; else delete g.box; }
     if (g.parent && !!f.related !== !!g.related) { g.related = !!f.related; edited.add("related"); }
     if (g.parent && !!f.inbox !== !!g.inbox) { if (f.inbox) g.inbox = true; else g.inbox = false; edited.add("inbox"); }
