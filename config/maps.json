@@ -1,5 +1,5 @@
 {
- "_note": "所持ゲームの中のマップ一覧（12/18 ユーザー「蒸気の時代は、所持しているマップについて収録されている拡張、プレイ人数、特徴という内容で一覧で登録したい」）。キー＝所持ゲームの本体名。sources：収録元（game＝所持ゲームの名前。到着予定などの状態はそちらから）。maps：name（日本語）・en・src（sources の id、公式でないものは \"own\"）・p（人数 \"3-6\"）・pq（人数が要確認）・how（個別のとき：印刷・単品購入など）・note（特徴）。インデント1スペース。by（デザイナー）・year（初出の年）・best（向いている人数。有志のスプレッドシートの ++）・bgg（元のマップの BGG ID）は Ryo さんが教えてくれた有志のスプレッドシート（docs.google.com/spreadsheets/d/1zrBKRb3I3SJX2EvinB2U5D_wt0LPWMYAMf1FYeeq9fY）から",
+ "_note": "所持ゲームの中のマップ一覧（12/18 ユーザー「蒸気の時代は、所持しているマップについて収録されている拡張、プレイ人数、特徴という内容で一覧で登録したい」）。キー＝所持ゲームの本体名。sources：収録元（game＝所持ゲームの名前。到着予定などの状態はそちらから）。maps：name（日本語）・en・src（sources の id、公式でないものは \"own\"）・p（人数 \"3-6\"）・pq（人数が要確認）・how（個別のとき：印刷・単品購入など）・note（特徴）。インデント1スペース。by（デザイナー）・year（初出の年）・best（向いている人数。有志のスプレッドシートの ++）・diff（難易度1〜5）・bgg（元のマップの BGG ID）は Ryo さんが教えてくれた有志のスプレッドシート（docs.google.com/spreadsheets/d/1zrBKRb3I3SJX2EvinB2U5D_wt0LPWMYAMf1FYeeq9fY）から",
  "蒸気の時代 デラックス版": {
   "sources": [
    {
@@ -48,18 +48,48 @@
     "en": "Rust Belt",
     "src": "base",
     "p": "3-6",
-    "pq": true,
-    "note": "基本マップ"
+    "note": "基本マップ",
+    "best": [
+     4,
+     5
+    ],
+    "by": "John Bohrer",
+    "year": 2003,
+    "diff": 2
    },
    {
     "name": "アメリカ西部",
     "en": "Western U.S.",
-    "src": "base"
+    "src": "base",
+    "p": "3-7",
+    "best": [
+     4,
+     7
+    ],
+    "by": "John Bohrer",
+    "year": 2003,
+    "diff": 3,
+    "bgg": [
+     8845,
+     153187
+    ],
+    "note": "7人でも遊べる（所持金$15・5ラウンド）"
    },
    {
     "name": "アメリカ南部",
     "en": "Southern U.S.",
-    "src": "base"
+    "src": "base",
+    "p": "3-6",
+    "best": [
+     6
+    ],
+    "by": "John Bohrer",
+    "year": 2007,
+    "bgg": [
+     31544,
+     153187
+    ],
+    "note": "白いキューブを使う"
    },
    {
     "name": "ドイツ",
@@ -75,7 +105,8 @@
     "bgg": [
      8845,
      55209
-    ]
+    ],
+    "diff": 2
    },
    {
     "name": "バルバドス",
@@ -97,8 +128,16 @@
     "en": "St. Lucia",
     "src": "base",
     "p": "2",
-    "pq": true,
-    "note": "2人用"
+    "note": "2人用",
+    "best": [
+     2
+    ],
+    "by": "Ted Alspach",
+    "year": 2007,
+    "diff": 2,
+    "bgg": [
+     30929
+    ]
    },
    {
     "name": "フランス",
@@ -115,19 +154,36 @@
      13925,
      55209,
      297784
-    ]
+    ],
+    "diff": 1
    },
    {
     "name": "ポーランド",
     "en": "Poland",
     "src": "I",
-    "p": "3-6"
+    "p": "3-6",
+    "by": "John Bohrer",
+    "year": 2010,
+    "diff": 2,
+    "bgg": [
+     74681,
+     297784
+    ]
    },
    {
     "name": "ハンガリー",
     "en": "Hungary",
     "src": "I",
-    "p": "3-5"
+    "p": "3-5",
+    "best": [
+     4,
+     5
+    ],
+    "by": "John Bohrer",
+    "year": 2012,
+    "bgg": [
+     294765
+    ]
    },
    {
     "name": "フィンランド",
@@ -145,19 +201,43 @@
     "name": "ニューイングランド",
     "en": "New England",
     "src": "I",
-    "p": "2"
+    "p": "2",
+    "best": [
+     2
+    ],
+    "by": "John Bohrer",
+    "year": 2015,
+    "bgg": [
+     294606
+    ]
    },
    {
     "name": "スイス",
     "en": "Switzerland",
     "src": "I",
-    "p": "3-4"
+    "p": "3-4",
+    "by": "John Bohrer",
+    "year": 2005,
+    "bgg": [
+     19898,
+     294606
+    ]
    },
    {
     "name": "ピッツバーグ",
     "en": "Pittsburgh",
     "src": "I",
-    "p": "3"
+    "p": "3",
+    "best": [
+     3
+    ],
+    "by": "John Bohrer",
+    "year": 2007,
+    "diff": 3,
+    "bgg": [
+     31544,
+     294606
+    ]
    },
    {
     "name": "ヘビーカードボード",
@@ -171,7 +251,8 @@
      6
     ],
     "bgg": [
-     177580
+     177580,
+     303949
     ]
    },
    {
@@ -189,13 +270,28 @@
     "name": "イタリア",
     "en": "Italy",
     "src": "II",
-    "p": "3-6"
+    "p": "3-6",
+    "best": [
+     3
+    ],
+    "by": "John Bohrer",
+    "year": 2004,
+    "diff": 5,
+    "bgg": [
+     13925
+    ],
+    "note": "縦長のマップ・完成済みの線路タイルを使う"
    },
    {
     "name": "ポルトガル",
     "en": "Portugal",
     "src": "II",
-    "p": "3-6"
+    "p": "3-6",
+    "by": "John Bohrer",
+    "year": 2009,
+    "bgg": [
+     43572
+    ]
    },
    {
     "name": "グレートブリテン",
@@ -212,7 +308,14 @@
     "name": "テキサス・オクラホマ・ニューメキシコ",
     "en": "Texas, Oklahoma, New Mexico",
     "src": "II",
-    "p": "3-6"
+    "p": "3-6",
+    "by": "John Bohrer",
+    "year": 2008,
+    "diff": 1,
+    "bgg": [
+     36481
+    ],
+    "note": "茶色のキューブを使う"
    },
    {
     "name": "1890 ベルリン",
@@ -226,31 +329,58 @@
     ],
     "bgg": [
      64119
-    ]
+    ],
+    "diff": 4
    },
    {
     "name": "スコットランド",
     "en": "Scotland",
     "src": "II",
-    "p": "2"
+    "p": "2",
+    "best": [
+     2
+    ],
+    "by": "Maarten D. de Jong",
+    "year": 2006,
+    "diff": 2,
+    "bgg": [
+     36377
+    ]
    },
    {
     "name": "シアトル・メトロ",
     "en": "Seattle Metro",
     "src": "II",
-    "p": "1-3"
+    "p": "1-3",
+    "by": "Ken Kuhn",
+    "year": 2022
    },
    {
     "name": "スウェーデン・リサイクル",
     "en": "Sweden Recycling",
     "src": "III",
-    "p": "3-6"
+    "p": "3-6",
+    "best": [
+     3,
+     4,
+     5
+    ],
+    "by": "Chad Krizan",
+    "year": 2017,
+    "bgg": [
+     241614
+    ]
    },
    {
     "name": "パシフィック・エレクトリック",
     "en": "Pacific Electric",
     "src": "III",
-    "p": "4-6"
+    "p": "4-6",
+    "by": "Rick Byrens",
+    "year": 2021,
+    "bgg": [
+     350243
+    ]
    },
    {
     "name": "ディスコ・インフェルノ",
@@ -265,25 +395,35 @@
     ],
     "bgg": [
      25193
-    ]
+    ],
+    "diff": 3
    },
    {
     "name": "南中国",
     "en": "Southern China",
     "src": "III",
-    "p": "3-5"
+    "p": "3-5",
+    "by": "Vince Alvarez",
+    "year": 2020,
+    "bgg": [
+     300185
+    ]
    },
    {
     "name": "大阪",
     "en": "Osaka",
     "src": "III",
-    "p": "2-5"
+    "p": "2-5",
+    "by": "Hiromi Oikawa",
+    "year": 2021
    },
    {
     "name": "リンカーン葬送列車",
     "en": "Lincoln Funeral Car",
     "src": "III",
-    "p": "4-6"
+    "p": "4-6",
+    "by": "Randal Lloyd",
+    "year": 2022
    },
    {
     "name": "バルカン",
@@ -309,19 +449,36 @@
     "bgg": [
      6356,
      369100
-    ]
+    ],
+    "diff": 2
    },
    {
     "name": "ウクライナ",
     "en": "Ukraine",
     "src": "IV",
-    "p": "3-5"
+    "p": "3-5",
+    "best": [
+     4
+    ],
+    "by": "John Bohrer",
+    "year": 2014,
+    "bgg": [
+     161883
+    ]
    },
    {
     "name": "トライランド",
     "en": "Trisland",
     "src": "IV",
-    "p": "3"
+    "p": "3",
+    "best": [
+     3
+    ],
+    "by": "Ted Alspach",
+    "year": 2010,
+    "bgg": [
+     76727
+    ]
    },
    {
     "name": "77年の大雪",
@@ -335,7 +492,15 @@
     "name": "サウスカロライナ",
     "en": "South Carolina",
     "src": "IV",
-    "p": "2"
+    "p": "2",
+    "best": [
+     2
+    ],
+    "by": "Ted Alspach",
+    "year": 2009,
+    "bgg": [
+     47687
+    ]
    },
    {
     "name": "デスバレー",
@@ -348,17 +513,43 @@
    {
     "name": "ポルトガル：マデイラ＆アソーレス",
     "en": "Portugal: Madeira & Açores",
-    "src": "V"
+    "src": "V",
+    "p": "3-4",
+    "best": [
+     4
+    ],
+    "by": "Vital Lacerta",
+    "year": 2008
    },
    {
     "name": "スペイン＆ポルトガル",
     "en": "Spain & Portugal",
-    "src": "V"
+    "src": "V",
+    "p": "4-6",
+    "best": [
+     4,
+     6
+    ],
+    "by": "Martin Sasseville; Pierre Paquet",
+    "year": 2007,
+    "diff": 3,
+    "bgg": [
+     28806
+    ],
+    "note": "チーム戦のマップ"
    },
    {
     "name": "衛星付きの月",
     "en": "Moon with Satellite",
-    "src": "V"
+    "src": "V",
+    "p": "3-4",
+    "by": "Alban Viard",
+    "year": 2005,
+    "diff": 3,
+    "bgg": [
+     19992,
+     99690
+    ]
    },
    {
     "name": "ギリシャ",
@@ -377,7 +568,17 @@
    {
     "name": "モントリオール・メトロ",
     "en": "Montréal Métro",
-    "src": "V"
+    "src": "V",
+    "p": "3",
+    "best": [
+     3
+    ],
+    "by": "Michael Webb",
+    "year": 2007,
+    "diff": 4,
+    "bgg": [
+     30725
+    ]
    },
    {
     "name": "オーストリア",
@@ -392,7 +593,8 @@
     "bgg": [
      19898,
      28474
-    ]
+    ],
+    "diff": 2
    },
    {
     "name": "ワシントンD.C.メトロ",
@@ -405,12 +607,28 @@
    {
     "name": "アイルランド",
     "en": "Ireland",
-    "src": "VI"
+    "src": "VI",
+    "p": "3-5",
+    "by": "John Bohrer",
+    "year": 2024,
+    "bgg": [
+     426615
+    ]
    },
    {
     "name": "シチリア",
     "en": "Sicily",
-    "src": "VI"
+    "src": "VI",
+    "p": "3",
+    "best": [
+     3
+    ],
+    "by": "John Bohrer",
+    "year": 2017,
+    "diff": 4,
+    "bgg": [
+     215829
+    ]
    },
    {
     "name": "ベルギー",
@@ -424,18 +642,28 @@
     ],
     "bgg": [
      144455
-    ]
+    ],
+    "diff": 1
    },
    {
     "name": "ワルシャワ",
     "en": "Warsaw",
-    "src": "VI"
+    "src": "VI",
+    "p": "1,3-4",
+    "by": "Randal Lloyd",
+    "year": 2025
    },
    {
     "name": "ラウンドハウス",
     "en": "Roundhouse",
     "src": "VI",
-    "note": "スチームパンク（Steampunk）のテーマ替え"
+    "note": "スチームパンク（Steampunk）のテーマ替え",
+    "p": "3",
+    "best": [
+     3
+    ],
+    "by": "Hiro Oikawa",
+    "year": 2025
    },
    {
     "name": "1830年代 ペンシルベニア",
@@ -449,7 +677,8 @@
     ],
     "bgg": [
      23189
-    ]
+    ],
+    "diff": 3
    },
    {
     "name": "アトランティックシティ",

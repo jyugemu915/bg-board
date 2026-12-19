@@ -31,6 +31,8 @@ for (const b of Object.values(info.bodoge || {})) add(b.img);
 for (const w of read("config/notify.json", {}).wish || []) { const id = /boardgame(?:expansion|accessory)?\/(\d+)/.exec(w.bgg || "")?.[1]; add(w.thumb && !/__(small|thumb)|fit-in\/200x150/.test(w.thumb) ? w.thumb : info.exps?.[id]?.image || info.games?.[id]?.image); }
 for (const g of read("config/owned.json", {}).games || []) add(g.img);
 for (const g of read("config/owned.json", {}).play || []) add(g.img);
+// マップ一覧（config/maps.json）の画像（12/19）：img があればそれ、なければ元マップの BGG 画像
+for (const [k, set] of Object.entries(read("config/maps.json", {}))) if (!k.startsWith("_")) for (const m of set?.maps || []) add(m.img || info.exps?.[m.bgg?.[0]]?.image || info.games?.[m.bgg?.[0]]?.image);
 // 別の版の箱絵への自動切り替えはしない（持っている版をあえて選んでいるため）
 
 // まだ作っていないものを先に

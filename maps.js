@@ -13,9 +13,13 @@ let mapOpt = store.get("bgb.mapopt.v1", { hideNot: false });
 const MAP_HOW = ["印刷", "単品購入", "雑誌・同梱", "その他"];
 
 // 人数 "3-6" / "2" → [3, 6]
-const mapRange = (p) => { const m = /^(\d+)(?:\s*[-〜~]\s*(\d+))?$/.exec(String(p || "").trim()); return m ? [+m[1], +(m[2] || m[1])] : null; };
-const mapPlayers = (m) => { const r = mapRange(m.p); return r ? `${r[0] === r[1] ? r[0] : `${r[0]}〜${r[1]}`}人${m.pq ? "?" : ""}` : "人数？"; };
-const mapFits = (m, n) => { const r = mapRange(m.p); return !!r && r[0] <= n && n <= r[1]; };
+// 人数 "3-6" / "2" / "1,3-4"（とびとび）→ [[3, 6]] など
+const mapRange = (p) => { const parts = String(p || "").split(",").map((x) => /^(\d+)(?:\s*[-〜~]\s*(\d+))?$/.exec(x.trim())); return parts.length && parts.every(Boolean) ? parts.map((m) => [+m[1], +(m[2] || m[1])]) : null; };
+const mapPlayers = (m) => { const r = mapRange(m.p); return r ? r.map(([a, b]) => a === b ? a : `${a}〜${b}`).join("・") + `人${m.pq ? "?" : ""}` : "人数？"; };
+const mapFits = (m, n) => { const r = mapRange(m.p); return !!r && r.some(([a, b]) => a <= n && n <= b); };
+const MAP_DIFF = { 1: "初心者向け", 2: "標準", 3: "難しい", 4: "激しい", 5: "極悪" };
+// マップの画像：config の img → 元マップの BGG 画像（data/owned-info.json の exps。高画質版があればそれ）
+const mapImg = (m) => { const u = m.img || expInfo[m.bgg?.[0]]?.image || expInfo[m.bgg?.[0]]?.thumb || ownedInfo[m.bgg?.[0]]?.image; return u ? { s: hq(u), l: u } : null; };
 
 // g の詳細シートに出すマップ一覧の元（本体ならすべて、収録元の拡張ならその分だけ）
 function mapSetFor(g, base) {
@@ -64,7 +68,8 @@ function mapBlock(g, base) {
     html += `<div class="mapsrc">${only ? "" : `<span class="msname${sg ? " link" : ""}" ${sg ? `data-sg="${esc(s.game)}"` : ""}>${esc(s.label)}${sg ? " ›" : ""}</span>`}${inc ? `<span class="tag">到着予定</span>` : ""}<span class="mscount">${maps.length}</span></div>`;
     for (const m of maps) {
       const sub = [m.en, m.by, m.year && `${m.year}年`, m.how, m.local ? "画面で追加" : ""].filter(Boolean).join("・");
-      html += `<div class="maprow${inc ? " inc" : ""}"><div class="mt"><div class="t">${esc(m.name)}</div>${sub ? `<div class="s">${esc(sub)}</div>` : ""}${m.note ? `<div class="mn">${esc(m.note)}</div>` : ""}</div>
+      const im = mapImg(m);
+      html += `<div class="maprow${inc ? " inc" : ""}">${im ? `<a class="mimg" href="${esc(im.l)}" target="_blank" rel="noopener" style="background-image:url('${esc(im.s)}')" aria-label="画像を大きく"></a>` : `<div class="mimg none">🗺</div>`}<div class="mt"><div class="t">${esc(m.name)}</div>${sub ? `<div class="s">${esc(sub)}</div>` : ""}${m.diff ? `<span class="mdiff d${m.diff}">難易度${m.diff}・${MAP_DIFF[m.diff]}</span>` : ""}${m.note ? `<div class="mn">${esc(m.note)}</div>` : ""}</div>
         <span class="mpw"><span class="mp${mapRange(m.p) ? "" : " unk"}">${esc(mapPlayers(m))}</span>${m.best?.length ? `<span class="mbest${n && m.best.includes(n) ? " hit" : ""}">ベスト ${m.best.join("・")}人</span>` : ""}</span>${m.local ? `<button class="mapx" data-rm="${esc(m.name)}" aria-label="外す">✕</button>` : ""}</div>`;
     }
   }
