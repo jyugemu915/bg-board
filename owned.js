@@ -35,7 +35,7 @@ const etaKey = (e) => { const m = String(e || "").normalize("NFKC").match(/(\d{4
 const flagIcons = (g) => (g.flags || []).map((f) => FLAGS.find((x) => x[0] === f)).filter(Boolean).map(([k, l, ic]) => `<span class="tflag f-${k}" title="${l}">${ic}</span>`).join("");
 const flagTags = (g, cls = "tag flag") => (g.flags || []).map((f) => FLAGS.find((x) => x[0] === f)).filter(Boolean).map(([k, l, ic]) => `<span class="${cls} f-${k}">${ic} ${l}</span>`).join("");
 const LS_OVIEW = "bgb.ownedview.v1";
-const OS = { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", rate: "", find: false, set: false, n: Infinity, sheet: null, edit: false, adding: false, bulk: false, expN: 8, link: null,
+const OS = { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", rate: "", ja: "", find: false, set: false, n: Infinity, sheet: null, edit: false, adding: false, bulk: false, expN: 8, link: null,
   sleeveEdit: false, slvTab: "cat", slvQ: "", slvGf: "all", slvOpen: null, slvBgg: false, slvUnopened: false, boxes: "size", meta: "on", exps: "show", ...store.get(LS_OVIEW, { view: "mosaic", sort: "added", mv: 1 }) };
 if (!OS.mv) { OS.view = "mosaic"; OS.mv = 1; } // 2026-11-29：モザイクを既定に（前の保存があっても一度だけ切り替える）
 if (OS.view === "grid") OS.view = "pack";   // 旧設定（棚表示）→ 詰める表示を既定に
@@ -146,7 +146,7 @@ function ownedGroups() {
 // 検索用の文字列（名前・英語名・デザイナー・アーティスト・出版社・メカニクス・カテゴリー）
 function hay(g) {
   const i = oinfo(g) || {};
-  return norm([g.name, enName(g), i.ja, g.includes, ...(g.sleeves || []).map(slvName), ...(i.designers || []), ...(i.artists || []), ...(i.publishers || []), ...(i.families || []),
+  return norm([g.name, enName(g), i.ja, pgOf(g)?.ja, g.includes, ...(g.sleeves || []).map(slvName), ...(i.designers || []), ...(i.artists || []), ...(i.publishers || []), ...(i.families || []),
     ...(i.mechanics || []).flatMap((m) => [m, mechJa(m)]), ...(i.categories || []).flatMap((c) => [c, catJa(c)])].filter(Boolean).join("|"));
 }
 // "3〜4" "2, 4" "5+" → 数の集合
@@ -165,7 +165,7 @@ const TIMES = [["s", "〜30分", (t) => t <= 30], ["m", "〜60分", (t) => t > 3
 const WEIGHTS = [["1", "軽め", (w) => w < 2], ["2", "中量", (w) => w >= 2 && w < 3], ["3", "重め", (w) => w >= 3]];
 // 自分の評価（1〜10。12/14）
 const RATES = [["8", "8以上", (r) => r >= 8], ["6", "6以上", (r) => r >= 6], ["low", "5以下", (r) => r && r <= 5], ["none", "未評価", (r) => !r]];
-const SORTS = [["added", "登録順"], ["name", "名前順"], ["mine", "自分の評価が高い順"], ["rating", "BGG評価が高い順"], ["heavy", "重い順"], ["light", "軽い順"], ["short", "短い順"], ["year", "発売が新しい順"]];
+const SORTS = [["added", "登録順"], ["name", "名前順"], ["mine", "自分の評価が高い順"], ["rating", "BGG評価が高い順"], ["pgdb", "PGDB評価が高い順"], ["heavy", "重い順"], ["light", "軽い順"], ["short", "短い順"], ["year", "発売が新しい順"]];
 
 function passFilters(g) {
   const i = oinfo(g);
@@ -181,6 +181,7 @@ function passFilters(g) {
   if (OS.cat && !(i?.categories || []).includes(OS.cat)) return false;
   if (OS.mech && !(i?.mechanics || []).includes(OS.mech)) return false;
   if (OS.rate && !RATES.find((x) => x[0] === OS.rate)[2](+g.rate || 0)) return false;
+  if (OS.ja && !pgJaPass(g, OS.ja)) return false;   // 和訳（PGDB。12/19）
   return true;
 }
 function sortRows(rows) {
@@ -190,6 +191,7 @@ function sortRows(rows) {
     rating: num((i) => i?.rating, 1), heavy: num((i) => i?.weight, 1), light: num((i) => i?.weight, -1),
     short: num((i) => playTime(i), -1), year: num((i) => i?.year, 1),
     mine: (a, b) => (+b.g.rate || 0) - (+a.g.rate || 0),
+    pgdb: (a, b) => { const x = pgOf(a.g)?.r, y = pgOf(b.g)?.r; return (!x) - (!y) || (x && y ? y - x : 0); },
   }[OS.sort];
   return by ? [...rows].sort(by) : rows;
 }
@@ -296,6 +298,7 @@ function buildOwnedPage(root) {
       <div class="frow"><span class="flbl">重さ</span><div class="seg" id="oWt"><button data-v="">指定なし</button>${WEIGHTS.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
       <div class="frow"><span class="flbl">状態</span><div class="seg" id="oFlag"><button data-v="">指定なし</button><button data-v="fav">★お気に入り</button>${FLAGS.map(([k, l, ic]) => `<button data-v="${k}">${ic}${l}</button>`).join("")}<button data-v="skew" title="箱絵が斜め・立体の写真かもしれないもの（箱の写真をチャットに送って直す）">箱絵が斜め</button></div></div>
       <div class="frow"><span class="flbl">評価</span><div class="seg" id="oRate"><button data-v="">指定なし</button>${RATES.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
+      <div class="frow"><span class="flbl" title="play:game（PGDB）に和訳ルール（ファイル・リンク）があるか。状態の「未訳」と組み合わせると、和訳を探せます">和訳</span><div class="seg" id="oJa"><button data-v="">指定なし</button>${PG_JA.map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
       <div class="frow sel"><select id="oCat"></select><select id="oMech"></select></div>
     </div>
       <div class="ffoot"><button type="button" id="oClear2" class="chip ghost">条件をクリア</button><button type="button" id="oFindGo" class="pill" data-a="findx">表示する</button></div>
@@ -303,7 +306,7 @@ function buildOwnedPage(root) {
     <div class="foot"><button type="button" data-a="sale" title="売却候補に相場を付けた一覧と合計額">💴 売却候補と相場</button><button type="button" data-a="req" title="BGGの詳細が取れていないゲームを、チャットで登録を頼むための文章にしてコピー">未登録をコピー</button><button type="button" data-a="exp">書き出し</button><label>読み込み<input type="file" accept=".json" hidden></label></div>
 `;
   const $ = (id) => root.querySelector("#" + id);
-  const segs = [["oPl", "players", (v) => +v], ["oTime", "time"], ["oWt", "weight"], ["oFlag", "flag"], ["oRate", "rate"], ["oView", "view"], ["oNm", null], ["oMeta", "meta"], ["oOwn", "own"]];
+  const segs = [["oPl", "players", (v) => +v], ["oTime", "time"], ["oWt", "weight"], ["oFlag", "flag"], ["oRate", "rate"], ["oJa", "ja"], ["oView", "view"], ["oNm", null], ["oMeta", "meta"], ["oOwn", "own"]];
   for (const [id, key, conv] of segs) $(id).onclick = (e) => {
     const btn = e.target.closest("button[data-v]");
     if (!btn) return;
@@ -316,7 +319,7 @@ function buildOwnedPage(root) {
   $("oCat").onchange = (e) => { OS.cat = e.target.value; drawOwned(); };
   $("oMech").onchange = (e) => { OS.mech = e.target.value; drawOwned(); };
   $("oSort").onchange = (e) => { OS.sort = e.target.value; saveView(); drawOwned(); };
-  $("oClear").onclick = $("oClear2").onclick = () => { Object.assign(OS, { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", rate: "", n: Infinity }); drawOwned(); };
+  $("oClear").onclick = $("oClear2").onclick = () => { Object.assign(OS, { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", rate: "", ja: "", n: Infinity }); drawOwned(); };
   $("oFindBtn").onclick = () => { OS.find = true; drawOwned(); };
   $("oSetBtn").onclick = () => { OS.set = true; drawOwned(); };
   $("oIconBtn").onclick = () => { OS.icons = OS.icons === "off" ? "on" : "off"; saveView(); drawOwned(); };
@@ -486,7 +489,7 @@ function drawAdd() {
 function findConds() {
   const lbl = (list, k) => list.find((x) => x[0] === k)?.[1];
   return [OS.q.trim() && `「${OS.q.trim()}」`, OS.players && `${OS.players === 6 ? "6人以上" : OS.players + "人"}${OS.best ? "（ベスト）" : ""}`, OS.time && lbl(TIMES, OS.time), OS.weight && lbl(WEIGHTS, OS.weight),
-    OS.flag && (OS.flag === "fav" ? "★お気に入り" : OS.flag === "skew" ? "箱絵が斜め" : lbl(FLAGS, OS.flag)), OS.rate && `評価${lbl(RATES, OS.rate)}`, OS.cat && catJa(OS.cat), OS.mech && mechJa(OS.mech)].filter(Boolean);
+    OS.flag && (OS.flag === "fav" ? "★お気に入り" : OS.flag === "skew" ? "箱絵が斜め" : lbl(FLAGS, OS.flag)), OS.rate && `評価${lbl(RATES, OS.rate)}`, OS.ja && lbl(PG_JA, OS.ja), OS.cat && catJa(OS.cat), OS.mech && mechJa(OS.mech)].filter(Boolean);
 }
 let lastOwnedRows = [];
 function drawOwned() {
@@ -499,7 +502,7 @@ function drawOwned() {
   // 操作部品の状態
   if ($("oQ").value !== OS.q) $("oQ").value = OS.q;
   const on = (id, v) => $(id).querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.v === String(v)));
-  on("oPl", OS.players); on("oTime", OS.time); on("oWt", OS.weight); on("oFlag", OS.flag); on("oRate", OS.rate); on("oView", OS.view); on("oNm", nameMode); on("oMeta", OS.meta); on("oOwn", OS.own);
+  on("oPl", OS.players); on("oTime", OS.time); on("oWt", OS.weight); on("oFlag", OS.flag); on("oRate", OS.rate); on("oJa", OS.ja); on("oView", OS.view); on("oNm", nameMode); on("oMeta", OS.meta); on("oOwn", OS.own);
   $("oIconBtn").classList.toggle("off", OS.icons === "off"); $("oIconBtn").setAttribute("aria-pressed", OS.icons !== "off");
   $("oSet").hidden = !OS.set;
   $("oBest").checked = OS.best; $("oBest").disabled = !OS.players; $("oSort").value = OS.sort;
@@ -867,7 +870,7 @@ function listRow({ g, kids, kidHit }) {
   const img = ownedImg(g), t = ownedTitle(g), i = oinfo(g);
   const meta = [shortPlayers(g) && "👥 " + shortPlayers(g), shortTime(g) && "⏱ " + shortTime(g), i?.weight && "重さ " + i.weight].filter(Boolean).join("　");
   r.innerHTML = `<div class="thumb" ${img ? `style="background-image:url('${esc(img)}')"` : ""}>${img ? "" : "🎲"}</div><div class="rt">
-    <div class="t">${g.fav ? `<span class="favmark">★</span>` : ""}${esc(t.main)}${g.rate ? `<span class="tag rate">評価 ${g.rate}</span>` : ""}${kids.length ? `<span class="tag rel${kidHit ? " hit" : ""}">拡張 ${kids.length}</span>` : ""}${g.includes ? `<span class="tag">${esc(g.includes)}</span>` : ""}${flagTags(g)}</div>
+    <div class="t">${g.fav ? `<span class="favmark">★</span>` : ""}${esc(t.main)}${g.rate ? `<span class="tag rate">評価 ${g.rate}</span>` : ""}${kids.length ? `<span class="tag rel${kidHit ? " hit" : ""}">拡張 ${kids.length}</span>` : ""}${g.includes ? `<span class="tag">${esc(g.includes)}</span>` : ""}${flagTags(g)}${(g.flags || []).includes("untranslated") && pgJa(pgOf(g)).any ? `<span class="tag pgja" title="play:game（PGDB）に和訳ルールがあります">和訳あり</span>` : ""}</div>
     ${t.sub ? `<div class="en">${esc(t.sub)}</div>` : ""}<div class="s">${esc(meta || (g.bgg ? "BGGの情報は自動取得のあとに表示" : "BGG未設定"))}</div></div><div class="rd">›</div>`;
   r.style.cursor = "pointer";
   r.onclick = () => openSheet(g);
@@ -900,7 +903,7 @@ function drawSheet() {
         ${saleBlock(g)}
         <div class="stags">${OS.memo ? "" : `<button class="memobtn" data-a="memo">${g.includes ? `<span class="tag">${esc(g.includes)}</span> ✎` : "＋メモ"}</button>`}</div>
         ${OS.memo ? `<form class="memoform"><input name="m" value="${esc(g.includes || "")}" placeholder="例：拡張入り・スリーブ済み"><button>保存</button><button type="button" data-a="memox">やめる</button></form>` : ""}
-        <div class="sacts"><button data-a="edit" class="${OS.edit ? "on" : ""}">✎ 編集</button>${g.bgg ? `<a href="${esc(g.bgg)}" target="_blank" rel="noopener">BGG ↗</a>` : ""}${bodogeSlug(g) ? `<a href="https://bodoge.hoobby.net/games/${esc(bodogeSlug(g))}" target="_blank" rel="noopener">ボードゲーマ ↗</a>` : ""}</div></div></div>
+        <div class="sacts"><button data-a="edit" class="${OS.edit ? "on" : ""}">✎ 編集</button>${g.bgg ? `<a href="${esc(g.bgg)}" target="_blank" rel="noopener">BGG ↗</a>` : ""}${bodogeSlug(g) ? `<a href="https://bodoge.hoobby.net/games/${esc(bodogeSlug(g))}" target="_blank" rel="noopener">ボードゲーマ ↗</a>` : ""}${pgOf(g) ? `<a href="${esc(pgUrl(pgOf(g)))}" target="_blank" rel="noopener">PGDB ↗</a>` : ""}</div></div></div>
     <div class="sbody"></div></div>`;
   const body = w.querySelector(".sbody");
   w.querySelector(".sback").onclick = closeSheet;
@@ -941,6 +944,7 @@ function drawSheet() {
   w.querySelector("[data-a=base]")?.addEventListener("click", () => { OS.sheet = base; OS.edit = false; OS.sleeveEdit = false; drawSheet(); });
   if (OS.edit) body.appendChild(editPanel(g));
   body.appendChild(infoBlock(g, i));
+  body.appendChild(pgdbBlock(g, t.main));   // play:game（PGDB）の日本語名・評価・和訳（12/19）
   if (typeof mapBlock === "function") { const mb = mapBlock(g, base); if (mb) body.appendChild(mb); }   // マップ一覧（maps.js。12/18）
   body.appendChild(sleeveBlock(g));
   // 所持している拡張
@@ -994,7 +998,7 @@ function infoBlock(g, i) {
       : i.desc ? `<details class="desc"><summary>説明（BGG・英語）</summary><p>${esc(i.desc).replace(/\n/g, "<br>")}</p></details>`
       : i.v < 3 ? `<div class="s">カテゴリー以外の追加情報（出版社・アーティスト・説明）は次の自動取得で入ります。</div>` : ""}`;
   // タップで絞り込み・検索
-  const jump = (patch) => { Object.assign(OS, { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", n: Infinity }, patch); closeSheet(); drawOwned(); window.scrollTo(0, 0); };
+  const jump = (patch) => { Object.assign(OS, { q: "", flag: "", players: 0, best: false, time: "", weight: "", cat: "", mech: "", ja: "", n: Infinity }, patch); closeSheet(); drawOwned(); window.scrollTo(0, 0); };
   p.querySelectorAll("[data-cat]").forEach((b) => b.onclick = () => jump({ cat: b.dataset.cat }));
   p.querySelectorAll("[data-mech]").forEach((b) => b.onclick = () => jump({ mech: b.dataset.mech }));
   p.querySelectorAll("[data-q]").forEach((b) => b.onclick = () => jump({ q: b.dataset.q }));

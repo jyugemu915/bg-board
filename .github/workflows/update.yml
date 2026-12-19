@@ -44,6 +44,11 @@ jobs:
       - run: node scripts/owned-info.mjs
         env:
           BGG_TOKEN: ${{ secrets.BGG_TOKEN }}
+      - name: PGDB（play:game）の日本語名・評価・和訳ルール（サイトに負荷をかけないよう間隔をあけ、1回5分まで）
+        continue-on-error: true
+        run: node scripts/pgdb.mjs
+        env:
+          BUDGET: "300"
       - name: 積みゲー集計の記録
         continue-on-error: true
         run: node scripts/tsumi.mjs

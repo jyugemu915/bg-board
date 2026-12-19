@@ -1,0 +1,1 @@
+{"_note":"PGDB（scripts/pgdb.mjs）の対応を手で直すとき：map に \"BGG ID\": PGDBのゲーム番号（0 ならPGDBにない扱い）","map":{}}
