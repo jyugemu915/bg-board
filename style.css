@@ -662,3 +662,4 @@ button.tstile{cursor:pointer}
 .mapeditf{display:flex;flex-direction:column;gap:6px}.mapeditf label{display:flex;flex-direction:column;gap:2px;font-size:11.5px;color:var(--muted)}
 .mapeditf textarea{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;resize:vertical}
 .mapeditf .r{display:flex;gap:6px}
+.maprow:not(.open) .mn{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
