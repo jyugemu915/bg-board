@@ -5710,7 +5710,16 @@
    "label": "タウン77",
    "miss": true,
    "at": "2026-12-18T14:25:29.288Z"
+  },
+  "レイルウェイポーター新たな旅路": {
+   "label": "レイルウェイ・ポーター：新たな旅路",
+   "id": "470241",
+   "name": "Railway Porters",
+   "image": "https://cf.geekdo-images.com/ZGmCO7QRrie9S1nMm8s83g__original/img/ai572Y1UZrSRzO7GCLLMsHK5WNA=/0x0/filters:format(png)/pic9575321.png",
+   "thumb": "https://cf.geekdo-images.com/ZGmCO7QRrie9S1nMm8s83g__small/img/QCB1slMtX92BPzyvH9sshsz6bHs=/fit-in/200x150/filters:strip_icc()/pic9575321.png",
+   "query": "レイルウェイ・ポーター",
+   "at": "2026-12-19T00:42:42.698Z"
   }
  },
- "updatedAt": "2026-12-18T14:25:29.289Z"
+ "updatedAt": "2026-12-19T00:42:42.703Z"
 }
