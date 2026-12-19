@@ -195,6 +195,46 @@ fetch("config/notify.json?" + Date.now()).then((r) => r.json()).then((d) => {
 let wishPrice = {};
 fetch("data/wish-price.json?" + Date.now()).then((r) => r.json()).then((d) => { wishPrice = d.items || {}; render(); }).catch(() => {});
 const priceOf = (w) => Object.values(wishPrice).find((p) => norm(p.q) === norm(w.q) || (w.bgg && p.bgg === w.bgg));
+// PGDB（play:game・日本語のボードゲームDB。scripts/pgdb.mjs → data/pgdb.json。BGG ID → 日本語名・評価・言語依存・和訳ファイル・ルールのリンク。12/19）
+// 文章・投稿は CC BY-NC-SA 4.0：画面に出典を出し、個人用の参照にとどめる
+let pgdbInfo = {}, pgdbMiss = {}, pgdbLoaded = false;
+fetch("data/pgdb.json?" + Date.now()).then((r) => r.json()).then((d) => { pgdbInfo = d.games || {}; pgdbMiss = d.miss || {}; pgdbLoaded = true; render(); }).catch(() => {});
+const pgOf = (g) => { const id = g && bggId(g); return id ? pgdbInfo[id] || null : null; };
+const pgUrl = (p) => `https://pgdb.org/games/${p.id}`;
+// 和訳：ファイル（種類か題名に「訳」「日本語」）とルールのリンク
+function pgJa(p) {
+  if (!p) return { files: [], links: [], any: false };
+  const files = (p.files || []).filter((f) => /訳|日本語/.test(`${f.k} ${f.t}`)), links = (p.links || []).filter((l) => l.k === "ルール");
+  return { files, links, any: !!(files.length || links.length) };
+}
+// 詳細検索の「和訳」：file＝PGDBに和訳ファイルかルールのリンクがある、none＝PGDBにあるが見当たらない、nopg＝PGDBに見つからない
+const PG_JA = [["file", "和訳あり"], ["none", "和訳なし"], ["nopg", "PGDBに未登録"]];
+const pgJaPass = (g, k) => { const p = pgOf(g); return k === "nopg" ? !p : !!p && (k === "file") === pgJa(p).any; };
+function pgdbBlock(g, name) {
+  const p = pgOf(g), d = document.createElement("div");
+  d.className = "pgbox";
+  const q = (name || g.name || "").replace(/【[^】]*】|（[^）]*）/g, "").trim();
+  const search = `<a href="https://pgdb.org/search?q=${encodeURIComponent(q)}" target="_blank" rel="noopener">PGDBで探す ↗</a>`;
+  if (!p) {
+    const id = bggId(g);
+    d.innerHTML = `<div class="pghd">play:game（PGDB）${search}</div><div class="s">${!pgdbLoaded ? "" : id && pgdbMiss[id] ? "PGDBでは見つかりませんでした（違う名前で載っていることもあります。見つけたらチャットで教えてください）" : id ? "次の自動取得で探します" : "BGGのURLを登録すると、次の自動取得で探します"}</div>`;
+    return d;
+  }
+  const ja = pgJa(p), untr = (g.flags || []).includes("untranslated");
+  const rows = [
+    p.ja && norm(p.ja) !== norm(g.name || "") && ["日本語名", p.ja],
+    ["評価", p.r ? `${p.r} / 10（${p.n}件）` : "評価なし"],
+    p.ld && ["言語依存", p.ld], p.jr && ["日本語ルール", p.jr], p.rl && ["ルール言語", p.rl], p.sale && ["販売状況", p.sale],
+  ].filter(Boolean).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("");
+  const link = (x, sub) => `<a class="pgrow" href="${esc(x.u)}" target="_blank" rel="noopener nofollow"><span>${esc(x.t)}</span><small>${esc(sub)}</small></a>`;
+  const others = (p.files || []).filter((f) => !ja.files.includes(f)), aids = (p.links || []).filter((l) => l.k !== "ルール");
+  d.innerHTML = `<div class="pghd">play:game（PGDB）${ja.any ? `<span class="pgja${untr ? " hot" : ""}">和訳あり</span>` : ""}<a href="${esc(pgUrl(p))}" target="_blank" rel="noopener">PGDBで見る ↗</a></div>
+    <dl>${rows}</dl>
+    ${ja.files.length || ja.links.length ? `<div class="lbl">和訳ルール</div><div class="pglist">${ja.files.map((f) => link(f, `${f.k}・PDF（PGDB）`)).join("")}${ja.links.map((l) => link(l, `ルール・${(l.u.match(/\/\/([^/]+)/) || [])[1] || ""}${l.d ? "・" + l.d : ""}`)).join("")}</div>` : untr ? `<div class="s">PGDBには和訳ファイル・ルールのリンクがまだありません</div>` : ""}
+    ${others.length || aids.length ? `<details class="pgmore"><summary>プレイエイドなど（${others.length + aids.length}）</summary><div class="pglist">${others.map((f) => link(f, `${f.k}（PGDB）`)).join("")}${aids.map((l) => link(l, `${l.k}・${(l.u.match(/\/\/([^/]+)/) || [])[1] || ""}`)).join("")}</div></details>` : ""}
+    <div class="pgsrc">出典：<a href="https://pgdb.org/" target="_blank" rel="noopener">play:game</a>（CC BY-NC-SA 4.0）</div>`;
+  return d;
+}
 let imgMeta = {};
 fetch("data/img.json?" + Date.now()).then((r) => r.json()).then((d) => { hiImg = new Set(d.ok || []); imgMeta = d.meta || {}; render(); }).catch(() => {});
 // キー：BGGは picID、それ以外（ボードゲーマ・ショップの画像など）は "u"＋URLのハッシュ（scripts/img.mjs と同じ計算）
@@ -605,6 +645,9 @@ function watchBox(b) {
       const down = wp.chg && wp.chg.to < wp.chg.from && wp.chg.to === wp.min.price && Date.now() - Date.parse(wp.chg.at) < 7 * 864e5;
       bits.push(`💴 最安 <b>${yen(wp.min.price)}</b>${down ? ` <span class="pdown">↓${yen(wp.chg.from)}</span>` : ""}（${esc(wp.min.shop)}）`);
     } else if (wp?.n) bits.push(`💴 在庫なし（${wp.n}件）`);
+    // PGDB（12/19）：評価と和訳の有無
+    const wpg = pgOf(r.w);
+    if (wpg) bits.push(`PGDB ${wpg.r ? `<b>${wpg.r}</b>（${wpg.n}件）` : "評価なし"}${pgJa(wpg).any ? ` <span class="pgja">和訳あり</span>` : ""}`);
     if (!bits.length) bits.push("まだ情報なし");
     if (r.w.base) bits.unshift(`${esc(r.w.base)} の拡張`);
     const row = document.createElement("div");
@@ -615,7 +658,7 @@ function watchBox(b) {
     row.innerHTML = `<div class="row"><div class="thumb" ${wimg ? `style="background-image:url('${esc(wimg)}')"` : ""}>${wimg ? "" : "⭐"}</div>
       <div class="rt"><div class="t">${esc(r.w.q)}${notified(r.w) ? `<span class="bell" title="新しい情報をプッシュ通知">🔔</span>` : ""}${fresh ? `<span class="tag new">新着 ${fresh}</span>` : ""}</div><div class="s wrap">${bits.join(" ・ ")}</div>
         <div class="prio" title="優先度（タップで付ける・同じところをもう一度で消す）">${[1, 2, 3, 4, 5].map((n) => `<button data-prio="${n}" class="${+r.w.prio >= n ? "on" : ""}" aria-label="優先度${n}">★</button>`).join("")}<span>${PRIO_JA[r.w.prio] || "優先度"}</span></div></div>
-      <div class="vb">${r.w.bgg ? `<a class="bggl" href="${esc(r.w.bgg)}" target="_blank" rel="noopener">BGG</a>` : bggBtn(r.w.q)}<button class="incbtn" data-buy title="購入した（予約・クラファン支援も）：到着予定として所持ゲームへ移す">購入</button></div><button class="x xc" title="削除">✕</button></div>`;
+      <div class="vb">${r.w.bgg ? `<a class="bggl" href="${esc(r.w.bgg)}" target="_blank" rel="noopener">BGG</a>` : bggBtn(r.w.q)}${wpg ? `<a class="bggl pgl" href="${esc(pgUrl(wpg))}" target="_blank" rel="noopener" title="play:game（PGDB）で見る">PGDB</a>` : ""}<button class="incbtn" data-buy title="購入した（予約・クラファン支援も）：到着予定として所持ゲームへ移す">購入</button></div><button class="x xc" title="削除">✕</button></div>`;
     row.querySelectorAll("[data-prio]").forEach((b) => b.onclick = (e) => {
       e.stopPropagation();
       const n = +b.dataset.prio;
