@@ -63,9 +63,9 @@ function mapBlock(g, base) {
     const inc = sg && isIncoming(sg);
     html += `<div class="mapsrc">${only ? "" : `<span class="msname${sg ? " link" : ""}" ${sg ? `data-sg="${esc(s.game)}"` : ""}>${esc(s.label)}${sg ? " ›" : ""}</span>`}${inc ? `<span class="tag">到着予定</span>` : ""}<span class="mscount">${maps.length}</span></div>`;
     for (const m of maps) {
-      const sub = [m.en, m.how, m.local ? "画面で追加" : ""].filter(Boolean).join("・");
+      const sub = [m.en, m.by, m.year && `${m.year}年`, m.how, m.local ? "画面で追加" : ""].filter(Boolean).join("・");
       html += `<div class="maprow${inc ? " inc" : ""}"><div class="mt"><div class="t">${esc(m.name)}</div>${sub ? `<div class="s">${esc(sub)}</div>` : ""}${m.note ? `<div class="mn">${esc(m.note)}</div>` : ""}</div>
-        <span class="mp${mapRange(m.p) ? "" : " unk"}">${esc(mapPlayers(m))}</span>${m.local ? `<button class="mapx" data-rm="${esc(m.name)}" aria-label="外す">✕</button>` : ""}</div>`;
+        <span class="mpw"><span class="mp${mapRange(m.p) ? "" : " unk"}">${esc(mapPlayers(m))}</span>${m.best?.length ? `<span class="mbest${n && m.best.includes(n) ? " hit" : ""}">ベスト ${m.best.join("・")}人</span>` : ""}</span>${m.local ? `<button class="mapx" data-rm="${esc(m.name)}" aria-label="外す">✕</button>` : ""}</div>`;
     }
   }
   if (!shown.length) html += `<div class="s mapnote">該当するマップはありません</div>`;

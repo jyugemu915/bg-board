@@ -1,5 +1,5 @@
 {
- "_note": "所持ゲームの中のマップ一覧（12/18 ユーザー「蒸気の時代は、所持しているマップについて収録されている拡張、プレイ人数、特徴という内容で一覧で登録したい」）。キー＝所持ゲームの本体名。sources：収録元（game＝所持ゲームの名前。到着予定などの状態はそちらから）。maps：name（日本語）・en・src（sources の id、公式でないものは \"own\"）・p（人数 \"3-6\"）・pq（人数が要確認）・how（個別のとき：印刷・単品購入など）・note（特徴）。インデント1スペース",
+ "_note": "所持ゲームの中のマップ一覧（12/18 ユーザー「蒸気の時代は、所持しているマップについて収録されている拡張、プレイ人数、特徴という内容で一覧で登録したい」）。キー＝所持ゲームの本体名。sources：収録元（game＝所持ゲームの名前。到着予定などの状態はそちらから）。maps：name（日本語）・en・src（sources の id、公式でないものは \"own\"）・p（人数 \"3-6\"）・pq（人数が要確認）・how（個別のとき：印刷・単品購入など）・note（特徴）。インデント1スペース。by（デザイナー）・year（初出の年）・best（向いている人数。有志のスプレッドシートの ++）・bgg（元のマップの BGG ID）は Ryo さんが教えてくれた有志のスプレッドシート（docs.google.com/spreadsheets/d/1zrBKRb3I3SJX2EvinB2U5D_wt0LPWMYAMf1FYeeq9fY）から",
  "蒸気の時代 デラックス版": {
   "sources": [
    {
@@ -66,15 +66,31 @@
     "en": "Germany",
     "src": "base",
     "p": "3-6",
-    "pq": true
+    "by": "John Bohrer",
+    "year": 2003,
+    "best": [
+     4,
+     5
+    ],
+    "bgg": [
+     8845,
+     55209
+    ]
    },
    {
     "name": "バルバドス",
     "en": "Barbados",
     "src": "base",
     "p": "1",
-    "pq": true,
-    "note": "ソロ用"
+    "note": "ソロ用",
+    "by": "Ted Alspach",
+    "year": 2007,
+    "best": [
+     1
+    ],
+    "bgg": [
+     30929
+    ]
    },
    {
     "name": "セントルシア",
@@ -88,7 +104,18 @@
     "name": "フランス",
     "en": "France",
     "src": "I",
-    "p": "3-6"
+    "p": "3-6",
+    "by": "John Bohrer",
+    "year": 2004,
+    "best": [
+     3,
+     4
+    ],
+    "bgg": [
+     13925,
+     55209,
+     297784
+    ]
    },
    {
     "name": "ポーランド",
@@ -106,7 +133,13 @@
     "name": "フィンランド",
     "en": "Finland",
     "src": "I",
-    "p": "3-6"
+    "p": "3-6",
+    "by": "John Bohrer",
+    "year": 2009,
+    "bgg": [
+     43572,
+     294765
+    ]
    },
    {
     "name": "ニューイングランド",
@@ -130,13 +163,27 @@
     "name": "ヘビーカードボード",
     "en": "Heavy Cardboard",
     "src": "I",
-    "p": "4-6"
+    "p": "4-6",
+    "by": "Kevin McCurdy",
+    "year": 2016,
+    "best": [
+     5,
+     6
+    ],
+    "bgg": [
+     177580
+    ]
    },
    {
     "name": "デトロイト破産",
     "en": "Detroit Bankruptcy",
     "src": "I",
-    "p": "1-5"
+    "p": "1-5",
+    "by": "Chad DeShon",
+    "year": 2020,
+    "bgg": [
+     277021
+    ]
    },
    {
     "name": "イタリア",
@@ -154,7 +201,12 @@
     "name": "グレートブリテン",
     "en": "Great Britain",
     "src": "II",
-    "p": "3-6"
+    "p": "3-6",
+    "by": "John Bohrer",
+    "year": 2011,
+    "bgg": [
+     102158
+    ]
    },
    {
     "name": "テキサス・オクラホマ・ニューメキシコ",
@@ -166,7 +218,15 @@
     "name": "1890 ベルリン",
     "en": "1890 Berlin",
     "src": "II",
-    "p": "3-6"
+    "p": "3-6",
+    "by": "John Bohrer",
+    "year": 2010,
+    "best": [
+     4
+    ],
+    "bgg": [
+     64119
+    ]
    },
    {
     "name": "スコットランド",
@@ -196,7 +256,16 @@
     "name": "ディスコ・インフェルノ",
     "en": "Disco Inferno",
     "src": "III",
-    "p": "3-6"
+    "p": "3-6",
+    "by": "Ted Alspach",
+    "year": 2006,
+    "best": [
+     4,
+     5
+    ],
+    "bgg": [
+     25193
+    ]
    },
    {
     "name": "南中国",
@@ -220,13 +289,27 @@
     "name": "バルカン",
     "en": "Balkans",
     "src": "IV",
-    "p": "3-4"
+    "p": "3-4",
+    "by": "John Bohrer",
+    "year": 2022,
+    "bgg": [
+     357255
+    ]
    },
    {
     "name": "イングランド",
     "en": "England",
     "src": "IV",
-    "p": "4-6"
+    "p": "4-6",
+    "by": "John Bohrer",
+    "year": 2003,
+    "best": [
+     5
+    ],
+    "bgg": [
+     6356,
+     369100
+    ]
    },
    {
     "name": "ウクライナ",
@@ -244,7 +327,9 @@
     "name": "77年の大雪",
     "en": "Blizzard of '77",
     "src": "IV",
-    "p": "3-6"
+    "p": "3-6",
+    "by": "Dylan D. Phillips",
+    "year": 2023
    },
    {
     "name": "サウスカロライナ",
@@ -256,7 +341,9 @@
     "name": "デスバレー",
     "en": "Death Valley",
     "src": "IV",
-    "p": "2-3"
+    "p": "2-3",
+    "by": "Randal Lloyd",
+    "year": 2023
    },
    {
     "name": "ポルトガル：マデイラ＆アソーレス",
@@ -278,7 +365,14 @@
     "en": "Greece",
     "src": "V",
     "p": "3-5",
-    "pq": true
+    "by": "Alban Viard",
+    "year": 2011,
+    "best": [
+     4
+    ],
+    "bgg": [
+     102527
+    ]
    },
    {
     "name": "モントリオール・メトロ",
@@ -290,14 +384,23 @@
     "en": "Austria",
     "src": "V",
     "p": "2",
-    "pq": true
+    "by": "John Bohrer",
+    "year": 2005,
+    "best": [
+     2
+    ],
+    "bgg": [
+     19898,
+     28474
+    ]
    },
    {
     "name": "ワシントンD.C.メトロ",
     "en": "D.C. Metro",
     "src": "V",
     "p": "1-3",
-    "pq": true
+    "by": "Dylan D. Phillips",
+    "year": 2025
    },
    {
     "name": "アイルランド",
@@ -314,7 +417,14 @@
     "en": "Belgium",
     "src": "VI",
     "p": "2",
-    "pq": true
+    "by": "John Bohrer",
+    "year": 2013,
+    "best": [
+     2
+    ],
+    "bgg": [
+     144455
+    ]
    },
    {
     "name": "ワルシャワ",
@@ -332,14 +442,22 @@
     "en": "1830's Pennsylvania",
     "src": "VI",
     "p": "3-6",
-    "pq": true
+    "by": "Ted Alspach",
+    "year": 2006,
+    "best": [
+     4
+    ],
+    "bgg": [
+     23189
+    ]
    },
    {
     "name": "アトランティックシティ",
     "en": "Atlantic City",
     "src": "VI",
     "p": "3-5",
-    "pq": true
+    "by": "Clef Haworth & Tim Alvarez",
+    "year": 2025
    }
   ]
  }

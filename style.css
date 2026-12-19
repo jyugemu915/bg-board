@@ -643,3 +643,5 @@ button.tstile{cursor:pointer}
 .pgja.hot{background:#2f6fd0;color:#fff}
 .tag.pgja{background:#e3ecfa;color:#2f4a78}
 .pgl{background:#eef3fb}
+.maprow .mpw{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.maprow .mbest{font-size:10.5px;color:var(--muted)}.maprow .mbest.hit{color:var(--accent);font-weight:700}
