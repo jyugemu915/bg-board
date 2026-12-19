@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T00:53:58.797Z",
+ "updatedAt": "2026-12-19T05:37:19.344Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -598,19 +598,6 @@
     "exact": true,
     "kind": "発売"
    }
-  },
-  {
-   "title": "フォレストリー&拡張セット【PINK TROUBADOUR】",
-   "url": "https://bluefinch.base.shop/items/169470183",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/895873959d7ca9d9fd04c8d9db069ee1.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "18,000円",
-   "status": "sold",
-   "firstSeen": "2026-12-15T15:29:12.333Z",
-   "saleAt": null,
-   "date": "2026-12-15T15:29:12.333Z",
-   "source": "ブルーフィンチゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
   },
   {
    "title": "第3回三重ボードゲームフリーマーケット 12月19日開催",
@@ -2396,6 +2383,19 @@
    "url": "https://bluefinch.base.shop/items/165129239",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/c09c2aa4f7cf04032ce075af501ed6d9.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "5,500円",
+   "status": "sale",
+   "firstSeen": null,
+   "saleAt": null,
+   "date": null,
+   "source": "ブルーフィンチゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
+   "title": "ジャスト・チリン【Mandoo Games】",
+   "url": "https://bluefinch.base.shop/items/165128546",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/b6180e88bc630bd491e44545786e37fc.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "3,520円",
    "status": "sale",
    "firstSeen": null,
    "saleAt": null,
