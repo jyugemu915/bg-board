@@ -18,10 +18,18 @@ const hit = (t) => watch.find((w) => norm(t).includes(w));
 const allNewFrom = new Set(cfg.allNewFrom || []);   // 新商品を全部知らせるショップ（メーカー）
 const quiet = new Set(cfg.quietRestockFrom || []);  // 再入荷は気になるゲームだけ知らせるショップ
 
+// 持っているもの（到着予定も）の商品は知らせない（12/19）。商品名からゲーム名だけを取り出して所持ゲームの名前と完全一致したもの。拡張は別の名前なので残る
+const ownedCfg = JSON.parse(await readFile("config/owned.json", "utf8").catch(() => "{}"));
+const oinfoAll = JSON.parse(await readFile("data/owned-info.json", "utf8").catch(() => "{}"));
+const oinfo = oinfoAll.games || {}, einfo = oinfoAll.exps || {};
+const idOf = (url) => String(url || "").match(/boardgame(?:expansion|accessory)?\/(\d+)/)?.[1];
+const shopKey = (t = "") => norm(String(t).replace(/※.*$/, "").replace(/【[^】]*】|\[[^\]]*\]|（[^）]*）|\([^)]*\)/g, "").replace(/完全日本語版|日本語版|和訳ルール付き|和訳付き|新版/g, "").replace(/[「」『』【】()（）\[\]、。,.]/g, ""));
+const ownedKeys = new Set((ownedCfg.games || []).flatMap((g) => { const x = oinfo[idOf(g.bgg)] || einfo[idOf(g.bgg)] || {}; return [g.name, g.nameEn, x.en, x.ja]; }).filter(Boolean).map(shopKey).filter((k) => k.length >= 2));
 const ps = prev.shopState || {}, cs = cur.shopState || {};
 const shopItems = (cur.items || []).filter((i) => i.label === "ショップ");
 const out = [];
 for (const i of shopItems) {
+  if (ownedKeys.has(shopKey(i.title))) continue;
   const p = ps[i.url], c = cs[i.url] || {};
   const w = hit(i.title);
   let kind = "";
@@ -40,9 +48,6 @@ for (const r of cur.releases || []) {
 }
 
 // 所持ゲームの拡張・プロモ（12/6）：exp-watch.mjs が新しく見つけたもの＋記事・商品のタイトルに所持ゲームの名前と「拡張・プロモ」があるもの
-const ownedCfg = JSON.parse(await readFile("config/owned.json", "utf8").catch(() => "{}"));
-const oinfo = JSON.parse(await readFile("data/owned-info.json", "utf8").catch(() => "{}")).games || {};
-const idOf = (url) => String(url || "").match(/boardgame(?:expansion|accessory)?\/(\d+)/)?.[1];
 const baseName = {};
 for (const g of ownedCfg.games || []) if (!g.parent && idOf(g.bgg)) baseName[idOf(g.bgg)] = g.name;
 let prevEW = { items: [] };
@@ -65,6 +70,7 @@ const ownedNames = [...new Set((ownedCfg.games || []).filter((g) => !g.parent).f
 const prevUrls = new Set((prev.items || []).map((i) => i.url));
 for (const i of cur.items || []) {
   if (prevUrls.has(i.url) || !EXP_WORD.test(i.title) || out.some((o) => o.url === i.url)) continue;
+  if (i.label === "ショップ" && ownedKeys.has(shopKey(i.title))) continue;   // 持っている拡張の商品
   const t = norm(i.title), nm = ownedNames.find((n) => t.includes(n));
   if (nm) out.push({ ...i, kind: i.label === "ショップ" ? "拡張の商品" : "拡張の記事", w: true });
 }

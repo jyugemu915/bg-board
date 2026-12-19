@@ -1405,7 +1405,8 @@ function expNewBox(b) {
   const list = (expWatch?.items || []).filter((x) => !x.fan && !FAN_RE.test(x.name) && !mine.has(x.id) && !expHide.has(x.id) && !inWish(x.id) && baseById.has(x.base))
     .sort((a, c) => String(c.seen || "").localeCompare(String(a.seen || "")) || (c.year || 9999) - (a.year || 9999));
   const names = ownedNameList();
-  const arts = (news?.items || []).filter((i) => EXP_WORD.test(i.title) && !expHide.has(i.url) && (!i.date || now - Date.parse(i.date) < 90 * 864e5))
+  const okeys = ownedShopKeys();
+  const arts = (news?.items || []).filter((i) => EXP_WORD.test(i.title) && !expHide.has(i.url) && (!i.date || now - Date.parse(i.date) < 90 * 864e5) && !(i.label === "ショップ" && isOwnedItem(okeys, i.title)))
     .map((i) => { const t = norm(i.title), h = names.find(([k]) => t.includes(k)); return h ? { ...i, base: h[1] } : null; }).filter(Boolean)
     .sort((a, c) => String(c.date || "").localeCompare(String(a.date || "")));
   const fresh = list.filter((x) => x.seen && now - Date.parse(x.seen) < 14 * 864e5).length;

@@ -75,5 +75,5 @@ function drawPlaySheet(w, g) {
     OS.sheet = null; savePlay(); closeSheet();
   };
   w.querySelector(".sbody").appendChild(infoBlock(g, i));
-  w.querySelector(".sbody").appendChild(pgdbBlock(g, t.main));
+  w.querySelector(".sbody").appendChild(pgdbBlock(g, t.main, true));
 }

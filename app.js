@@ -210,7 +210,7 @@ function pgJa(p) {
 // 詳細検索の「和訳」：file＝PGDBに和訳ファイルかルールのリンクがある、none＝PGDBにあるが見当たらない、nopg＝PGDBに見つからない
 const PG_JA = [["file", "和訳あり"], ["none", "和訳なし"], ["nopg", "PGDBに未登録"]];
 const pgJaPass = (g, k) => { const p = pgOf(g); return k === "nopg" ? !p : !!p && (k === "file") === pgJa(p).any; };
-function pgdbBlock(g, name) {
+function pgdbBlock(g, name, notOwned) {
   const p = pgOf(g), d = document.createElement("div");
   d.className = "pgbox";
   const q = (name || g.name || "").replace(/【[^】]*】|（[^）]*）/g, "").trim();
@@ -224,7 +224,7 @@ function pgdbBlock(g, name) {
   const rows = [
     p.ja && norm(p.ja) !== norm(g.name || "") && ["日本語名", p.ja],
     ["評価", p.r ? `${p.r} / 10（${p.n}件）` : "評価なし"],
-    p.ld && ["言語依存", p.ld], p.jr && ["日本語ルール", p.jr], p.rl && ["ルール言語", p.rl], p.sale && ["販売状況", p.sale],
+    p.ld && ["言語依存", p.ld], p.jr && ["日本語ルール", p.jr], p.rl && ["ルール言語", p.rl], notOwned && p.sale && ["販売状況", p.sale],   // 持っているものには販売状況を出さない（12/19）
   ].filter(Boolean).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("");
   const link = (x, sub) => `<a class="pgrow" href="${esc(x.u)}" target="_blank" rel="noopener nofollow"><span>${esc(x.t)}</span><small>${esc(sub)}</small></a>`;
   const others = (p.files || []).filter((f) => !ja.files.includes(f)), aids = (p.links || []).filter((l) => l.k !== "ルール");
@@ -539,10 +539,22 @@ let hiddenShop = new Set(store.get("bgb.hiddenshop.v1", []));
 // 商品名からゲーム名だけを取り出す（気になるゲームに登録するとき用）
 const gameName = (t) => t.replace(/【[^】]*】|\[[^\]]*\]|（[^）]*）|\([^)]*\)/g, "")
   .replace(/完全日本語版|日本語版|和訳ルール付き|和訳付き|新版/g, "").replace(/\s+/g, " ").trim() || t;
+// 持っているもの（到着予定も）の商品か：商品名からゲーム名だけを取り出して、所持ゲームの名前（登録名・BGGの英語名・日本語名）と完全一致したら持っている扱い。
+// 拡張だけ別の名前で売っているものは消さない（「パワーグリッド」を持っていても「Power Grid: Taxes」は出す）。12/19 ユーザー「持っているものの販売情報は表示不要」
+const shopKey = (t) => wnorm(gameName(String(t || "").replace(/※.*$/, "")));
+function ownedShopKeys() {
+  const s = new Set();
+  for (const g of owned) for (const n of [g.name, g.nameEn, oinfo(g)?.en, oinfo(g)?.ja]) { const k = shopKey(n); if (k.length >= 2) s.add(k); }
+  return s;
+}
+const isOwnedItem = (keys, t) => keys.has(shopKey(t));
 function shopBox(b) {
   const st = (ui[b.id] ||= { f: "新入荷", src: "すべて", n: 5 });
   const week = new Date(Date.now() - 7 * 864e5).toISOString();
-  const allShop = (news?.items || []).filter((i) => i.label === "ショップ");
+  const okeys = ownedShopKeys();
+  const shopAll = (news?.items || []).filter((i) => i.label === "ショップ");
+  const allShop = shopAll.filter((i) => !isOwnedItem(okeys, i.title));   // 持っているものは出さない
+  const ownedN = shopAll.length - allShop.length;
   const visible = allShop.filter((i) => !hiddenShop.has(i.url));
   let items = b.unreadOnly ? visible.filter((i) => !read.has(i.url)) : visible;
   const isNew = (i) => (i.saleAt && i.saleAt >= week) || (i.firstSeen && i.firstSeen >= week);
@@ -592,6 +604,7 @@ function shopBox(b) {
     m.onclick = () => { st.n += 10; render(); };
     el.appendChild(m);
   }
+  if (ownedN) el.insertAdjacentHTML("beforeend", `<div class="s oshopnote">持っているゲームの商品 ${ownedN}件は表示していません</div>`);
   const ng = (news?.sources || []).filter((s) => !s.ok && s.channel === "ショップ");
   if (ng.length) el.insertAdjacentHTML("beforeend", `<div class="warn">取得できなかったショップ：${ng.map((s) => esc(s.name)).join("、")}</div>`);
   return el;
