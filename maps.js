@@ -8,6 +8,13 @@ let mapCfg = {};
 fetch("config/maps.json?" + Date.now()).then((r) => r.json()).then((d) => { mapCfg = d || {}; render(); }).catch(() => {});
 let mapLocal = store.get("bgb.maps.v1", {});
 const saveMapLocal = () => { store.set("bgb.maps.v1", mapLocal); render(); };
+// マップごとの詳細（12/19 ユーザー「こういう感じでマップをまとめるのはどうかな？」＋蒸気の時代ファンブック2のマップ紹介ページの写真）
+// 項目：note 特徴（基本ルールからの変更点）・act 特別アクション・get 入手方法・memo 感想・コメント・photo 自分の写真（data/photos/maps/…）
+// 画面で書いたものは localStorage（bgb.mapedit.v1：{ "<本体名>": { "<マップ名>": {note, act, get, memo} } }）→ 申し送りで config へ
+const MAP_TEXT = [["note", "特徴", "基本ルールからの変更点"], ["act", "特別アクション", "そのマップだけの特別アクション"], ["get", "入手方法", "購入場所・印刷データの公開元など"], ["memo", "感想・コメント", "遊んだ感想"]];
+let mapEdits = store.get("bgb.mapedit.v1", {});
+const saveMapEdits = () => { store.set("bgb.mapedit.v1", mapEdits); render(); };
+const mapVal = (key, m, f) => { const e = mapEdits[key]?.[m.name]; return e && f in e ? e[f] : m[f] || ""; };
 // 表示のオプション（12/18 ユーザー「表示のオプションに未所持は除くパターンを追加してほしい」）：未所持＝収録元の拡張を持っていない・到着予定
 let mapOpt = store.get("bgb.mapopt.v1", { hideNot: false });
 const MAP_HOW = ["印刷", "単品購入", "雑誌・同梱", "その他"];
@@ -69,8 +76,10 @@ function mapBlock(g, base) {
     for (const m of maps) {
       const sub = [m.en, m.by, m.year && `${m.year}年`, m.how, m.local ? "画面で追加" : ""].filter(Boolean).join("・");
       const im = mapImg(m);
-      html += `<div class="maprow${inc ? " inc" : ""}">${im ? `<a class="mimg" href="${esc(im.l)}" target="_blank" rel="noopener" style="background-image:url('${esc(im.s)}')" aria-label="画像を大きく"></a>` : `<div class="mimg none">🗺</div>`}<div class="mt"><div class="t">${esc(m.name)}</div>${sub ? `<div class="s">${esc(sub)}</div>` : ""}${m.diff ? `<span class="mdiff d${m.diff}">難易度${m.diff}・${MAP_DIFF[m.diff]}</span>` : ""}${m.note ? `<div class="mn">${esc(m.note)}</div>` : ""}</div>
-        <span class="mpw"><span class="mp${mapRange(m.p) ? "" : " unk"}">${esc(mapPlayers(m))}</span>${m.best?.length ? `<span class="mbest${n && m.best.includes(n) ? " hit" : ""}">ベスト ${m.best.join("・")}人</span>` : ""}</span>${m.local ? `<button class="mapx" data-rm="${esc(m.name)}" aria-label="外す">✕</button>` : ""}</div>`;
+      const open = OS.mapOpen === m.name;
+      html += `<div class="maprow${inc ? " inc" : ""}${open ? " open" : ""}" data-open="${esc(m.name)}">${im ? `<a class="mimg" href="${esc(im.l)}" target="_blank" rel="noopener" style="background-image:url('${esc(im.s)}')" aria-label="画像を大きく"></a>` : `<div class="mimg none">🗺</div>`}<div class="mt"><div class="t">${esc(m.name)}</div>${sub ? `<div class="s">${esc(sub)}</div>` : ""}${m.diff ? `<span class="mdiff d${m.diff}">難易度${m.diff}・${MAP_DIFF[m.diff]}</span>` : ""}${mapVal(key, m, "note") ? `<div class="mn">${esc(mapVal(key, m, "note"))}</div>` : ""}</div>
+        <span class="mpw"><span class="mp${mapRange(m.p) ? "" : " unk"}">${esc(mapPlayers(m))}</span>${m.best?.length ? `<span class="mbest${n && m.best.includes(n) ? " hit" : ""}">ベスト ${m.best.join("・")}人</span>` : ""}</span><span class="mchev">${open ? "▾" : "›"}</span></div>`;
+      if (open) html += mapDetail(key, m, s, im);
     }
   }
   if (!shown.length) html += `<div class="s mapnote">該当するマップはありません</div>`;
@@ -81,6 +90,20 @@ function mapBlock(g, base) {
         <div class="s">公式の拡張に入っていないマップ（印刷・単品購入など）を「個別」に足します。申し送りで保存されます。</div></form>`
     : `<button class="chip mapaddbtn" data-a="mapadd">＋ 個別マップを追加</button>`;
   p.innerHTML = html;
+  p.querySelectorAll("[data-open]").forEach((r) => r.onclick = (e) => { if (e.target.closest("a,button")) return; OS.mapOpen = OS.mapOpen === r.dataset.open ? null : r.dataset.open; OS.mapEdit = false; drawSheet(); });
+  p.querySelector("[data-a=mapedit]")?.addEventListener("click", () => { OS.mapEdit = true; drawSheet(); });
+  p.querySelector("[data-a=mapeditx]")?.addEventListener("click", () => { OS.mapEdit = false; drawSheet(); });
+  const ef = p.querySelector(".mapeditf");
+  if (ef) ef.onsubmit = (e) => {
+    e.preventDefault();
+    const m = all.find((x) => x.name === ef.dataset.map); if (!m) return;
+    const cur = { ...(mapEdits[key]?.[m.name] || {}) };
+    for (const [f] of MAP_TEXT) { const v = ef[f].value.trim(); if (v === (m[f] || "")) delete cur[f]; else cur[f] = v; }
+    mapEdits[key] ||= {};
+    if (Object.keys(cur).length) mapEdits[key][m.name] = cur; else delete mapEdits[key][m.name];
+    if (!Object.keys(mapEdits[key]).length) delete mapEdits[key];
+    OS.mapEdit = false; saveMapEdits();
+  };
   p.querySelector("[data-a=hidenot]")?.addEventListener("change", (e) => { mapOpt = { ...mapOpt, hideNot: e.target.checked }; store.set("bgb.mapopt.v1", mapOpt); drawSheet(); });
   p.querySelectorAll("[data-mp]").forEach((b) => b.onclick = () => { OS.mapP = +b.dataset.mp; drawSheet(); });
   p.querySelectorAll("[data-sg]").forEach((b) => b.onclick = () => {
@@ -109,12 +132,43 @@ function mapBlock(g, base) {
   return p;
 }
 
+// マップを開いたときの詳細（ファンブックのマップ紹介ページの形）
+function mapDetail(key, m, s, im) {
+  const ph = m.photo || null;
+  const big = ph || im?.l;
+  const facts = [["デザイナー", m.by], ["人数", mapRange(m.p) ? mapPlayers(m) : ""], ["ベスト", m.best?.length ? `${m.best.join("・")}人` : ""], ["発表", m.year && `${m.year}年`], ["難易度", m.diff && `${m.diff}・${MAP_DIFF[m.diff]}`], ["収録", s.id === "own" ? `個別${m.how ? `（${m.how}）` : ""}` : `${s.label}${s.game ? `（${s.game}）` : ""}`]].filter(([, v]) => v);
+  const autoGet = s.id === "own" ? "" : `公式の${s.label}に収録`;
+  let h = `<div class="mapdet">`;
+  if (big) h += `<a class="mdimg" href="${esc(ph || im.l)}" target="_blank" rel="noopener"><img src="${esc(ph || im.s)}" alt="" loading="lazy">${ph ? "" : `<span>BGGの画像（旧版の表紙のことがあります）</span>`}</a>`;
+  h += `<dl class="mdfacts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
+  if (OS.mapEdit) {
+    h += `<form class="mapeditf" data-map="${esc(m.name)}">${MAP_TEXT.map(([f, l, ph2]) => `<label>${l}<textarea name="${f}" rows="${f === "memo" ? 4 : 2}" placeholder="${esc(f === "get" && autoGet ? autoGet : ph2)}">${esc(mapVal(key, m, f))}</textarea></label>`).join("")}
+      <div class="r"><button>保存</button><button type="button" data-a="mapeditx">やめる</button></div><div class="s">申し送りで config に残せます。プレイ時の写真はチャットに送ってもらえれば付けます。</div></form>`;
+  } else {
+    for (const [f, l] of MAP_TEXT) {
+      const v = mapVal(key, m, f) || (f === "get" ? autoGet : "");
+      h += `<div class="mdsec"><div class="mdh">${l}</div>${v ? `<p>${esc(v).replace(/\n/g, "<br>")}</p>` : `<p class="empty">未記入</p>`}</div>`;
+    }
+    h += `<div class="mdacts"><button class="chip" data-a="mapedit">✎ 書き込む</button>${m.local ? `<button class="chip" data-rm="${esc(m.name)}">✕ 一覧から外す</button>` : ""}</div>`;
+  }
+  return h + `</div>`;
+}
+
 // 申し送り：画面で足した個別マップで config にないもの
 function mapSyncRows() {
   const rows = [];
   for (const [key, list] of Object.entries(mapLocal)) {
     const have = new Set((mapCfg[key]?.maps || []).map((m) => norm(m.name)));
-    for (const m of list || []) if (!have.has(norm(m.name))) rows.push(["マップ", [`${key}：${m.name}`, m.p ? `人数:${m.p}` : "人数:未記入", m.how, m.note && `特徴:${m.note}`].filter(Boolean).join(" / ")]);
+    for (const m of list || []) if (!have.has(norm(m.name))) rows.push(["マップ", [`${key}：${m.name}`, m.p ? `人数:${m.p}` : "人数:未記入", m.how, ...MAP_TEXT.map(([f, l]) => (mapEdits[key]?.[m.name]?.[f] ?? m[f]) && `${l}:${mapEdits[key]?.[m.name]?.[f] ?? m[f]}`)].filter(Boolean).join(" / ")]);
+  }
+  // 公式・config にあるマップへの書き込み（特徴・特別アクション・入手方法・感想）
+  for (const [key, ed] of Object.entries(mapEdits)) {
+    const cm = new Map((mapCfg[key]?.maps || []).map((m) => [m.name, m]));
+    for (const [name, e] of Object.entries(ed || {})) {
+      const m = cm.get(name); if (!m) continue;
+      const diff = MAP_TEXT.filter(([f]) => f in e && e[f] !== (m[f] || ""));
+      if (diff.length) rows.push(["マップ変更", `${key}：${name} → ` + diff.map(([f, l]) => `${l}:${e[f] || "（消す）"}`).join(" / ")]);
+    }
   }
   return rows;
 }

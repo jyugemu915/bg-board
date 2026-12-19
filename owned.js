@@ -417,7 +417,7 @@ function syncText() {
   if (!rows?.length) return "";
   const by = (k) => rows.filter((r) => r[0] === k).map((r) => "・" + r[1]);
   return [`bg-board 申し送り（${rows.length}件）`, "画面で変えた内容を config に反映してください（所持ゲームは config/owned.json、箱絵は持っている版のまま高画質に・BGGの詳細も取得。ほしいものは config/notify.json の wish に入れて通知の対象に）。",
-    ...[["追加", "■ 画面で追加"], ["変更", "■ 画面で変更"], ["削除", "■ 画面で削除"], ["手持ち", "■ 手持ちのスリーブ（sleeveCat に入れる）"], ["ほしい", "■ ほしいもの（wish に追加・通知の対象に）"], ["ほしい変更", "■ ほしいものの変更（wish の prio を直す）"], ["ほしい削除", "■ ほしいものから削除（wish から外す）"], ["プレイ", "■ プレイしたい・持っていない（owned.json の play に追加）"], ["プレイ削除", "■ プレイしたいから削除（play から外す）"], ["マップ", "■ マップ一覧に個別マップを追加（config/maps.json の maps に src: \"own\" で）"]].flatMap(([k, h]) => by(k).length ? [h, ...by(k)] : [])].join("\n");
+    ...[["追加", "■ 画面で追加"], ["変更", "■ 画面で変更"], ["削除", "■ 画面で削除"], ["手持ち", "■ 手持ちのスリーブ（sleeveCat に入れる）"], ["ほしい", "■ ほしいもの（wish に追加・通知の対象に）"], ["ほしい変更", "■ ほしいものの変更（wish の prio を直す）"], ["ほしい削除", "■ ほしいものから削除（wish から外す）"], ["プレイ", "■ プレイしたい・持っていない（owned.json の play に追加）"], ["プレイ削除", "■ プレイしたいから削除（play から外す）"], ["マップ", "■ マップ一覧に個別マップを追加（config/maps.json の maps に src: \"own\" で）"], ["マップ変更", "■ マップ一覧の書き込み（config/maps.json の該当マップの note・act・get・memo）"]].flatMap(([k, h]) => by(k).length ? [h, ...by(k)] : [])].join("\n");
 }
 // 友人に見せる（12/19）：閲覧専用の share.html のURLを共有シート（LINE など）で送る。共有できない端末はURLをコピー
 // share.html は data/share.json（config/owned.json から自動で作る）を読むので、画面だけで追加したものは申し送りの反映後に出る
