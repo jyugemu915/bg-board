@@ -1,5 +1,5 @@
 {
- "_note": "所持ゲームの中のマップ一覧（12/18 ユーザー「蒸気の時代は、所持しているマップについて収録されている拡張、プレイ人数、特徴という内容で一覧で登録したい」）。キー＝所持ゲームの本体名。sources：収録元（game＝所持ゲームの名前。到着予定などの状態はそちらから）。maps：name（日本語）・en・src（sources の id、公式でないものは \"own\"）・p（人数 \"3-6\"）・pq（人数が要確認）・how（個別のとき：印刷・単品購入など）・note（特徴）。インデント1スペース。by（デザイナー）・year（初出の年）・best（向いている人数。有志のスプレッドシートの ++）・diff（難易度1〜5）・bgg（元のマップの BGG ID）は Ryo さんが教えてくれた有志のスプレッドシート（docs.google.com/spreadsheets/d/1zrBKRb3I3SJX2EvinB2U5D_wt0LPWMYAMf1FYeeq9fY）から。note（特徴）は ageofsteammaps.com の各マップのルールの要点を自分の言葉で短くまとめたもの（12/19）",
+ "_note": "所持ゲームの中のマップ一覧（12/18 ユーザー「蒸気の時代は、所持しているマップについて収録されている拡張、プレイ人数、特徴という内容で一覧で登録したい」）。キー＝所持ゲームの本体名。sources：収録元（game＝所持ゲームの名前。到着予定などの状態はそちらから）。maps：name（日本語）・en・src（sources の id、公式でないものは \"own\"）・p（人数 \"3-6\"）・pq（人数が要確認）・how（個別のとき：印刷・単品購入など）・note（特徴）。インデント1スペース。by（デザイナー）・year（初出の年）・best（向いている人数。有志のスプレッドシートの ++）・diff（難易度1〜5）・bgg（元のマップの BGG ID）は Ryo さんが教えてくれた有志のスプレッドシート（docs.google.com/spreadsheets/d/1zrBKRb3I3SJX2EvinB2U5D_wt0LPWMYAMf1FYeeq9fY）から。note（特徴）は ageofsteammaps.com の各マップのルールの要点を自分の言葉で短くまとめたもの（12/19）。photo（自分で撮った写真 data/photos/maps/）・photo2（2枚目）。個別マップの収録元は sources の av2025 など（12/20）",
  "蒸気の時代 デラックス版": {
   "sources": [
    {
@@ -36,6 +36,26 @@
     "id": "VI",
     "label": "vol.VI",
     "game": "蒸気の時代 デラックス版 拡張マップセット vol.VI"
+   },
+   {
+    "id": "av2025",
+    "label": "個別：Alban Viard 2025 マップセット"
+   },
+   {
+    "id": "av2023",
+    "label": "個別：Alban Viard（2023）"
+   },
+   {
+    "id": "con2021",
+    "label": "個別：蒸気コン 2021 マップセット"
+   },
+   {
+    "id": "con2022",
+    "label": "個別：蒸気コン 2022 マップセット"
+   },
+   {
+    "id": "con2023",
+    "label": "個別：蒸気コン 2023 マップセット"
    },
    {
     "id": "own",
@@ -395,7 +415,9 @@
     "year": 2021,
     "bgg": [
      350243
-    ]
+    ],
+    "photo": "data/photos/maps/pacific-electric.jpg",
+    "get": "公式の vol.III に収録。蒸気コン 2021 マップセット（ダブルベースUSAと一緒）のポスター版も所持"
    },
    {
     "name": "ディスコ・インフェルノ",
@@ -714,6 +736,175 @@
     "p": "3-5",
     "by": "Clef Haworth & Tim Alvarez",
     "year": 2025
+   },
+   {
+    "name": "動物園",
+    "en": "Zoo",
+    "src": "av2025",
+    "how": "単品購入",
+    "p": "1",
+    "best": [
+     1
+    ],
+    "by": "Alban Viard",
+    "year": 2025,
+    "bgg": [
+     460059
+    ],
+    "note": "ソロ用",
+    "photo": "data/photos/maps/zoo.jpg"
+   },
+   {
+    "name": "イースター島",
+    "en": "Easter Island",
+    "src": "av2025",
+    "how": "単品購入",
+    "p": "1",
+    "best": [
+     1
+    ],
+    "by": "Alban Viard",
+    "year": 2025,
+    "bgg": [
+     460059
+    ],
+    "note": "ソロ用",
+    "photo": "data/photos/maps/easter-island.jpg"
+   },
+   {
+    "name": "ニュージーランド",
+    "en": "New Zealand",
+    "src": "av2025",
+    "how": "単品購入",
+    "p": "2-5",
+    "by": "Alban Viard",
+    "year": 2025,
+    "photo": "data/photos/maps/new-zealand.jpg"
+   },
+   {
+    "name": "朝鮮半島（南北）",
+    "en": "Korea (N&S)",
+    "src": "av2025",
+    "how": "単品購入",
+    "p": "2-5",
+    "by": "Alban Viard",
+    "year": 2012,
+    "bgg": [
+     124565
+    ],
+    "note": "2025 マップセットで再版",
+    "photo": "data/photos/maps/korea-ns.jpg"
+   },
+   {
+    "name": "レールロード・スイッチ #1",
+    "en": "Railroad Switches #1",
+    "src": "av2025",
+    "how": "単品購入",
+    "p": "4-6",
+    "by": "Alban Viard",
+    "year": 2013,
+    "bgg": [
+     144897
+    ],
+    "photo": "data/photos/maps/railroad-switches-1.jpg"
+   },
+   {
+    "name": "レールロード・スイッチ #2",
+    "en": "Railroad Switches #2",
+    "src": "av2025",
+    "how": "単品購入",
+    "p": "4-6",
+    "best": [
+     5,
+     6
+    ],
+    "by": "Alban Viard",
+    "year": 2013,
+    "bgg": [
+     144897
+    ],
+    "photo": "data/photos/maps/railroad-switches-2.jpg"
+   },
+   {
+    "name": "デュオ：土星の時代",
+    "en": "Duo Age of Saturn",
+    "src": "av2023",
+    "how": "単品購入",
+    "by": "Alban Viard",
+    "year": 2023,
+    "photo": "data/photos/maps/duo-age-of-saturn.jpg"
+   },
+   {
+    "name": "ダブルベースUSA",
+    "en": "Double Base USA",
+    "src": "con2021",
+    "how": "単品購入",
+    "p": "4-8",
+    "best": [
+     6,
+     7
+    ],
+    "by": "Kevin McCurdy",
+    "year": 2021,
+    "bgg": [
+     350243
+    ],
+    "note": "本体が2セット必要な、2枚つなぎの特大マップ",
+    "photo": "data/photos/maps/double-base-usa-1.jpg",
+    "photo2": "data/photos/maps/double-base-usa-2.jpg"
+   },
+   {
+    "name": "エベレスト",
+    "en": "Everest",
+    "src": "con2022",
+    "how": "単品購入",
+    "p": "2-4",
+    "by": "Jarad Hobbs & Kevin McCurdy",
+    "year": 2022,
+    "bgg": [
+     370716
+    ],
+    "photo": "data/photos/maps/everest.jpg"
+   },
+   {
+    "name": "ジンバブエ",
+    "en": "Zimbabwe",
+    "src": "con2022",
+    "how": "単品購入",
+    "p": "3-4",
+    "by": "supershitakeman & Kevin McCurdy",
+    "year": 2022,
+    "bgg": [
+     370716
+    ],
+    "photo": "data/photos/maps/zimbabwe.jpg",
+    "diff": 4
+   },
+   {
+    "name": "シカゴ・スピークイージー",
+    "en": "Chicago Speakeasy",
+    "src": "con2023",
+    "how": "単品購入",
+    "p": "3-6",
+    "by": "Ashley Miller",
+    "year": 2023,
+    "bgg": [
+     402182
+    ],
+    "photo": "data/photos/maps/chicago-speakeasy.jpg"
+   },
+   {
+    "name": "ラッシュベルト 2112",
+    "en": "Rush Belt 2112",
+    "src": "con2023",
+    "how": "単品購入",
+    "p": "4-6",
+    "by": "Kevin McCurdy",
+    "year": 2023,
+    "bgg": [
+     402182
+    ],
+    "photo": "data/photos/maps/rush-belt-2112.jpg"
    }
   ]
  }

@@ -26,7 +26,7 @@ const mapPlayers = (m) => { const r = mapRange(m.p); return r ? r.map(([a, b]) =
 const mapFits = (m, n) => { const r = mapRange(m.p); return !!r && r.some(([a, b]) => a <= n && n <= b); };
 const MAP_DIFF = { 1: "初心者向け", 2: "標準", 3: "難しい", 4: "激しい", 5: "極悪" };
 // マップの画像：config の img → 元マップの BGG 画像（data/owned-info.json の exps。高画質版があればそれ）
-const mapImg = (m) => { const u = m.img || expInfo[m.bgg?.[0]]?.image || expInfo[m.bgg?.[0]]?.thumb || ownedInfo[m.bgg?.[0]]?.image; return u ? { s: hq(u), l: u } : null; };
+const mapImg = (m) => { if (m.photo) return { s: m.photo.replace(/([^/]+)$/, "t/$1"), l: m.photo, own: true }; const u = m.img || expInfo[m.bgg?.[0]]?.image || expInfo[m.bgg?.[0]]?.thumb || ownedInfo[m.bgg?.[0]]?.image; return u ? { s: hq(u), l: u } : null; };
 
 // g の詳細シートに出すマップ一覧の元（本体ならすべて、収録元の拡張ならその分だけ）
 function mapSetFor(g, base) {
@@ -136,10 +136,12 @@ function mapBlock(g, base) {
 function mapDetail(key, m, s, im) {
   const ph = m.photo || null;
   const big = ph || im?.l;
+  const ph2 = m.photo2 || null;
   const facts = [["デザイナー", m.by], ["人数", mapRange(m.p) ? mapPlayers(m) : ""], ["ベスト", m.best?.length ? `${m.best.join("・")}人` : ""], ["発表", m.year && `${m.year}年`], ["難易度", m.diff && `${m.diff}・${MAP_DIFF[m.diff]}`], ["収録", s.id === "own" ? `個別${m.how ? `（${m.how}）` : ""}` : `${s.label}${s.game ? `（${s.game}）` : ""}`]].filter(([, v]) => v);
-  const autoGet = s.id === "own" ? "" : `公式の${s.label}に収録`;
+  const autoGet = s.id === "own" ? "" : s.game ? `公式の${s.label}に収録` : `${s.label.replace(/^個別：/, "")}${m.how ? `（${m.how}）` : ""}`;
   let h = `<div class="mapdet">`;
   if (big) h += `<a class="mdimg" href="${esc(ph || im.l)}" target="_blank" rel="noopener"><img src="${esc(ph || im.s)}" alt="" loading="lazy">${ph ? "" : `<span>BGGの画像（旧版の表紙のことがあります）</span>`}</a>`;
+  if (ph2) h += `<a class="mdimg" href="${esc(ph2)}" target="_blank" rel="noopener"><img src="${esc(ph2)}" alt="" loading="lazy"></a>`;
   h += `<dl class="mdfacts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
   if (OS.mapEdit) {
     h += `<form class="mapeditf" data-map="${esc(m.name)}">${MAP_TEXT.map(([f, l, ph2]) => `<label>${l}<textarea name="${f}" rows="${f === "memo" ? 4 : 2}" placeholder="${esc(f === "get" && autoGet ? autoGet : ph2)}">${esc(mapVal(key, m, f))}</textarea></label>`).join("")}
