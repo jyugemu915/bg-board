@@ -447,8 +447,9 @@ form.sform select[name=sid]{flex:1;min-width:0;font:inherit;font-size:14px;paddi
 /* 所持ゲーム：申し送りボタンを上部の追加の隣へ（12/7） */
 .ohead .osync{margin-left:auto;font-size:12px;padding:6px 10px;white-space:nowrap}
 .ohead .osync+.pill{margin-left:0}
-.ohead .ofriend{font-size:12px;padding:6px 10px;white-space:nowrap;background:#fff;color:var(--ink);border:1px solid var(--line)}
-.ohead .ofriend[hidden]{display:none}
+.ofriendbox{display:flex;align-items:center;gap:8px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.ofriendbox .ofriend{flex:none;font-size:13px;padding:6px 12px}
+.ofriendbox .muted{font-size:11px;line-height:1.4}
 .ohead{flex-wrap:wrap;row-gap:6px}
 .ssum .buyl{background:#fbf6ea;border:1px solid var(--line);border-radius:10px;padding:2px 10px 6px;margin:6px 0 10px}
 .ssum .buyl .catg{margin-top:6px}

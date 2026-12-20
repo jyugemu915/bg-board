@@ -14,71 +14,71 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
 <!-- 友人に見せる用の所持ゲーム一覧（12/19）。data/share.json（scripts/share.mjs が config/owned.json から作る）だけを読む閲覧専用のページ。
-     状態タグ・相場・メモ・評価などは出さない。所持ゲームページの「友人に見せる」からこのURLを送る -->
+     状態タグ・相場・メモ・評価などは出さない。所持ゲームページの ⚙ 表示の設定 →「友人に見せる」から、そのときの並べ方・並び順・表記を URL に付けて送る
+     URL：?view=mosaic|pack|shelf|list &sort=name|new|rating|heavy|light|short|year &nm=both|ja|en &meta=on|name|off（見る人が ⚙ で変えられる）
+     箱の並べ方（モザイク・詰める・棚）は owned.js の mosaicLayout / packLayout / groupGeom を写したもの。見た目は style.css の所持ゲームのクラスを使う -->
+<link rel="stylesheet" href="style.css?v=20261220c">
 <style>
-:root{--bg:#f1eee6;--card:#fbfaf6;--line:#e4dfd3;--ink:#2e2c26;--muted:#8a8578;--dark:#4a4a3a;--accent:#b5523b}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;font-size:15px;-webkit-text-size-adjust:100%}
-button,input,select{font:inherit}
-a{color:inherit}
-main{max-width:1100px;margin:0 auto;padding:0 12px 60px}
-.head{display:flex;align-items:baseline;gap:10px;margin:18px 2px 10px;flex-wrap:wrap}
-.head h1{font-size:22px;margin:0;font-weight:600}
-.muted{color:var(--muted);font-size:12px}
-.bar{position:sticky;top:0;z-index:3;background:var(--bg);padding:6px 0 8px;margin:0 -2px}
-.q{width:100%;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:15px;outline:none}
-.q:focus{border-color:var(--muted)}
-.chips{display:flex;gap:6px;overflow-x:auto;padding:8px 2px 0;scrollbar-width:none;align-items:center}
-.chips::-webkit-scrollbar{display:none}
-.chips .lbl{flex:none;font-size:12px;color:var(--muted);margin-right:2px}
-.chip{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 11px;font-size:12.5px;white-space:nowrap;cursor:pointer;color:var(--ink)}
-.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-.chips select{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 8px;font-size:12.5px;color:var(--ink);margin-left:auto}
-.hits{font-size:12px;color:var(--muted);margin:4px 2px 8px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:14px 10px}
-@media(min-width:700px){.grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}}
-.tile{display:block;border:0;background:none;padding:0;text-align:left;cursor:pointer;color:inherit;min-width:0}
-.art{position:relative;aspect-ratio:1;display:flex;align-items:flex-end;justify-content:center}
-.art img{max-width:100%;max-height:100%;object-fit:contain;border-radius:4px;box-shadow:0 2px 6px #0000001f;background:#fff}
-.art .ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:8px;border:1px dashed var(--line);border-radius:6px;font-size:12px;color:var(--muted);text-align:center;background:var(--card)}
-.art .aw{position:relative;height:100%;max-width:100%;display:flex;align-items:flex-end}
-.art .xn{position:absolute;right:4px;bottom:4px;background:#2e2c26d9;color:#fff;font-size:10.5px;border-radius:999px;padding:1px 6px}
-.tn{font-size:12.5px;line-height:1.3;margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.tm{font-size:11px;color:var(--muted);margin-top:2px}
-.empty{padding:40px 0;text-align:center;color:var(--muted)}
-.more{display:block;margin:20px auto 0;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 20px;font-size:13px;cursor:pointer}
+main{padding-top:4px}
+.fh{display:flex;align-items:center;gap:10px;margin:16px 2px 10px}
+.fh h1{font-size:22px;margin:0;font-weight:600}
+.fh .muted{flex:1}
+.fset{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;color:var(--ink);white-space:nowrap}
+.fbar{position:sticky;top:0;z-index:4;background:var(--bg);padding:4px 0 8px}
+.fq{width:100%;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:15px;outline:none;color:var(--ink)}
+.fq:focus{border-color:var(--muted)}
+.fchips{display:flex;gap:6px;overflow-x:auto;padding:8px 2px 0;scrollbar-width:none;align-items:center}
+.fchips::-webkit-scrollbar{display:none}
+.fchips .lbl{flex:none;font-size:12px;color:var(--muted);margin-right:2px}
+.fchips .chip{cursor:pointer;color:var(--ink);font-size:12.5px}
+.fchips .chip.on{color:#fff}
+.fhits{font-size:12px;color:var(--muted);margin:2px 2px 8px;min-height:1em}
+#list{margin-top:4px}
+#list .empty{padding:40px 0;text-align:center;color:var(--muted)}
+.more{display:block;width:100%;margin:20px auto 0;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 20px;font-size:13px}
+/* 箱の下に名前（見せる用だけの表示） */
+.tov.tnm{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;font-size:11px;line-height:1.3;text-align:center}
+.tov.tnm small{display:block;color:var(--muted);font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.olist .row{cursor:pointer}
+/* 表示の設定 */
+.fopts{display:flex;flex-direction:column;gap:12px;margin:10px 0 4px}
+.fopts .frow{flex-wrap:wrap;row-gap:4px}
+.fopts .flbl{width:44px}
+.fopts .seg{flex:1 1 auto;flex-wrap:wrap;border-radius:14px}
 /* 詳細 */
-.back{position:fixed;inset:0;background:#0006;z-index:10}
-.sheet{position:fixed;left:0;right:0;bottom:0;z-index:11;max-height:88vh;overflow:auto;background:var(--card);border-radius:18px 18px 0 0;padding:16px 16px calc(20px + env(safe-area-inset-bottom))}
-@media(min-width:700px){.sheet{left:50%;right:auto;bottom:auto;top:50%;transform:translate(-50%,-50%);width:520px;border-radius:18px}}
-.sx{position:sticky;top:0;float:right;border:0;background:#0000000f;border-radius:999px;width:32px;height:32px;font-size:16px;cursor:pointer}
-.sh{display:flex;gap:14px;align-items:flex-start}
-.sh img{width:120px;max-height:150px;object-fit:contain;border-radius:4px;box-shadow:0 2px 6px #0000001f;background:#fff;flex:none}
-.sh h2{font-size:18px;margin:2px 0 4px;font-weight:600}
-.sh .en{font-size:12.5px;color:var(--muted);margin:0 0 8px}
+.dsh{display:flex;gap:14px;align-items:flex-start;padding-top:46px}
+.dsh img{width:120px;max-height:160px;object-fit:contain;border-radius:4px;box-shadow:0 2px 6px #0000001f;background:#fff;flex:none}
+.dsh h2{font-size:18px;margin:2px 0 4px;font-weight:600}
+.dsh .en{font-size:12.5px;color:var(--muted);margin:0 0 8px}
 .facts{display:flex;flex-wrap:wrap;gap:6px}
 .fact{font-size:12px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:3px 8px}
-.sl{display:inline-block;margin-top:10px;font-size:12.5px;color:var(--accent)}
-.xs h3{font-size:14px;margin:18px 0 8px;font-weight:600}
-.xr{text-decoration:none;display:flex;gap:10px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}
+.slink{display:inline-block;margin-top:10px;font-size:12.5px;color:var(--accent)}
+.xs h3{font-size:14px;margin:18px 0 6px;font-weight:600}
+.xr{display:flex;gap:10px;align-items:center;padding:6px 0;border-top:1px solid var(--line);text-decoration:none}
 .xr img{width:44px;height:44px;object-fit:contain;flex:none}
 .xr .xt{font-size:13px;line-height:1.3}
 .xr .xm{font-size:11px;color:var(--muted)}
-.credit{text-align:center;font-size:11px;color:var(--muted);margin-top:30px}
+.dsheet .sx{position:absolute;right:8px;top:10px}
 </style>
 </head>
 <body>
 <main>
-  <div class="head"><h1>所持ゲーム</h1><span id="count" class="muted">読み込み中…</span></div>
-  <div class="bar">
-    <input id="q" class="q" type="search" placeholder="名前・英語名で探す" autocomplete="off">
-    <div class="chips" id="pl"><span class="lbl">人数</span></div>
-    <div class="chips" id="tm"><span class="lbl">時間</span></div>
+  <div class="fh"><h1>所持ゲーム</h1><span id="count" class="muted">読み込み中…</span><button id="setBtn" class="fset" aria-label="表示の設定">⚙ 表示</button></div>
+  <div class="fbar">
+    <input id="q" class="fq" type="search" placeholder="名前・英語名で探す" autocomplete="off" enterkeyhint="search">
+    <div class="fchips" id="pl"><span class="lbl">人数</span></div>
+    <div class="fchips" id="tm"><span class="lbl">時間</span></div>
   </div>
-  <div id="hits" class="hits"></div>
-  <div id="grid" class="grid"></div>
+  <div id="hits" class="fhits"></div>
+  <div id="list"></div>
   <p class="credit">箱絵・人数・時間などの情報：<a href="https://boardgamegeek.com" target="_blank" rel="noopener">BoardGameGeek</a></p>
 </main>
+<div id="setW" class="sheetwrap" hidden><div class="sback" data-x></div><div class="sheet findsheet" role="dialog" aria-label="表示の設定">
+  <div class="fhead"><h2>表示の設定</h2><button class="sx" data-x aria-label="閉じる">✕</button></div>
+  <div class="fopts" id="opts"></div>
+  <div class="ffoot"><button type="button" class="pill" data-x>閉じる</button></div>
+</div></div>
+<div id="detW" class="sheetwrap" hidden></div>
 <script>
 (() => {
   const $ = (id) => document.getElementById(id);
@@ -86,73 +86,328 @@ main{max-width:1100px;margin:0 auto;padding:0 12px 60px}
   const norm = (s) => (s || "").normalize("NFKC").toLowerCase().replace(/[\s・:：\-－〜~!！?？「」『』【】()（）\[\]、。,.]/g, "");
   const PLAYERS = [[0, "指定なし"], [1, "1人"], [2, "2人"], [3, "3人"], [4, "4人"], [5, "5人"], [6, "6人以上"]];
   const TIMES = [["", "指定なし"], ["s", "〜30分", (t) => t <= 30], ["m", "〜60分", (t) => t > 30 && t <= 60], ["l", "〜2時間", (t) => t > 60 && t <= 120], ["xl", "2時間〜", (t) => t > 120]];
-  const SORTS = [["name", "名前順"], ["new", "最近入った順"], ["light", "軽い順"], ["heavy", "重い順"], ["short", "短い順"]];
-  const S = { q: "", pl: 0, tm: "", sort: "name", n: 120 };
+  const OPTS = {
+    view: [["mosaic", "▩ モザイク"], ["pack", "▦ 詰める"], ["shelf", "棚"], ["list", "☰ リスト"]],
+    sort: [["name", "名前順"], ["new", "最近入った順"], ["rating", "BGG評価が高い順"], ["heavy", "重い順"], ["light", "軽い順"], ["short", "短い順"], ["year", "発売が新しい順"]],
+    nm: [["both", "両方"], ["ja", "日本語"], ["en", "English"]],
+    meta: [["on", "人数・時間"], ["name", "名前"], ["off", "なし"]],
+  };
+  const LABELS = { view: "並べ方", sort: "並び順", nm: "表記", meta: "箱の下" };
+  const qs = new URLSearchParams(location.search);
+  const pick = (k, d) => OPTS[k].some(([v]) => v === qs.get(k)) ? qs.get(k) : d;
+  const S = { q: "", pl: 0, tm: "", view: pick("view", "shelf"), sort: pick("sort", "name"), nm: pick("nm", "ja"), meta: pick("meta", "name"), n: 150 };
   let games = [];
 
-  $("pl").insertAdjacentHTML("beforeend", PLAYERS.map(([v, l]) => `<button class="chip" data-v="${v}">${l}</button>`).join(""));
-  $("tm").insertAdjacentHTML("beforeend", TIMES.map(([v, l]) => `<button class="chip" data-v="${v}">${l}</button>`).join("")
-    + `<select id="sort" aria-label="並べ替え">${SORTS.map(([v, l]) => `<option value="${v}">${l}</option>`).join("")}</select>`);
-  $("pl").onclick = (e) => { const b = e.target.closest("button"); if (b) { S.pl = +b.dataset.v; S.n = 120; draw(); } };
-  $("tm").onclick = (e) => { const b = e.target.closest("button"); if (b) { S.tm = b.dataset.v; S.n = 120; draw(); } };
-  $("sort").onchange = (e) => { S.sort = e.target.value; draw(); };
-  $("q").oninput = (e) => { S.q = norm(e.target.value); S.n = 120; draw(); };
-
+  // ---- 名前・人数・時間 ----
+  const title = (g) => {
+    const ja = g.n, en = g.e || "";
+    if (S.nm === "en" && en) return { main: en, sub: "" };
+    if (S.nm === "both" && en) return { main: en, sub: ja };
+    return { main: ja, sub: "" };
+  };
   const pText = (g) => g.p ? (g.p[0] === g.p[1] ? `${g.p[0]}人` : `${g.p[0]}〜${g.p[1]}人`) : "";
-  const meta = (g) => [pText(g), g.t ? `${g.t}分` : ""].filter(Boolean).join("・");
-  const img = (g, cls = "") => g.i ? `<img${cls ? ` class="${cls}"` : ""} src="${esc(g.i)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',textContent:this.dataset.n||''}))" data-n="${esc(g.n)}">` : `<div class="ph">${esc(g.n)}</div>`;
-  // 人数：拡張で増える人数も含める（本体か拡張のどれかで遊べれば出す）
+  const tText = (g) => g.tr ? `${g.tr}分` : g.t ? `${g.t}分` : "";
+  const metaText = (g) => [pText(g), tText(g)].filter(Boolean).join("・");
+
+  // ---- 箱絵の縦横比（データにある比 → 読み込んだ画像から） ----
+  const aspects = {};
+  const aspectOf = (u) => (u && aspects[u]) || 1;
+  let relayT = 0;
+  window.noteAspect = (img) => {
+    const u = img.getAttribute("src");
+    if (!img.naturalWidth || aspects[u]) return;
+    aspects[u] = +(img.naturalHeight / img.naturalWidth).toFixed(3);
+    clearTimeout(relayT); relayT = setTimeout(relayout, 150);
+  };
+  const imgTag = (u, alt = "") => `<img src="${esc(u)}" alt="${esc(alt)}" loading="lazy" referrerpolicy="no-referrer" onload="noteAspect(this)">`;
+
+  // ---- 絞り込み・並べ替え ----
   const fitsPl = (g) => !S.pl || [g, ...(g.x || [])].some((x) => x.p && (S.pl === 6 ? x.p[1] >= 6 : x.p[0] <= S.pl && S.pl <= x.p[1]));
   const fitsTm = (g) => { const f = TIMES.find((x) => x[0] === S.tm)?.[2]; return !f || (g.t && f(g.t)); };
   const fitsQ = (g) => !S.q || (g.h ||= norm([g.n, g.e, ...(g.x || []).flatMap((x) => [x.n, x.e])].join("|"))).includes(S.q);
+  const num = (f, dir) => (a, b) => { const x = f(a), y = f(b); return (!x) - (!y) || (x && y ? dir * (y - x) : 0); };
   const sorters = {
-    name: (a, b) => a.n.localeCompare(b.n, "ja"),
+    name: (a, b) => title(a).main.localeCompare(title(b).main, "ja"),
     new: (a, b) => b.o - a.o,
-    light: (a, b) => (a.w || 9) - (b.w || 9),
-    heavy: (a, b) => (b.w || 0) - (a.w || 0),
-    short: (a, b) => (a.t || 9999) - (b.t || 9999),
+    rating: num((g) => g.r, 1), heavy: num((g) => g.w, 1), light: num((g) => g.w, -1), short: num((g) => g.t, -1), year: num((g) => g.y, 1),
   };
 
+  // ---- 箱（owned.js の tile / groupTile / listRow と同じ形） ----
+  function tile(g) {
+    const t = document.createElement("button");
+    t.className = "tile b" + (g.s || "M");
+    const tt = title(g);
+    const under = S.meta === "name" ? `<div class="tov tnm">${esc(tt.main)}${tt.sub ? `<small>${esc(tt.sub)}</small>` : ""}</div>`
+      : `<div class="tov">${[pText(g), tText(g)].map((m, k) => m ? `<span class="ic">${k ? "⏱" : "👥"}</span>${esc(m.replace(/〜/g, "-"))}` : "").filter(Boolean).join(" ") || "&nbsp;"}</div>`;
+    t.innerHTML = `<div class="tart"><span class="tbox">${g.i ? imgTag(g.i, tt.main) : `<span class="tname">${esc(tt.main)}</span>`}${g.x?.length ? `<span class="tbadge">＋拡張${g.x.length}</span>` : ""}</span></div>${under}`;
+    if (g.i) t.dataset.img = g.i;
+    t.dataset.box = g.s || "M"; if (g.cm) t.dataset.cm = g.cm;
+    t.title = tt.main;
+    t.onclick = () => openDetail(g);
+    return t;
+  }
+  function groupTile(g) {
+    const kids = [...g.x.filter((k) => k.top), ...g.x.filter((k) => !k.top)], nS = g.x.filter((k) => k.top).length;
+    const t = document.createElement("div");
+    t.className = "tile tgroup";
+    const part = (x, cls) => `<button type="button" class="gpart ${cls}" title="${esc(title(x).main)}">${x.i ? imgTag(x.i) : `<span class="tname">${esc(title(x).main)}</span>`}</button>`;
+    t.innerHTML = part(g, "gbase") + kids.map((k) => part(k, "gexp")).join("");
+    const parts = [...t.children];
+    parts.forEach((b) => { b.onclick = () => openDetail(g); });
+    if (g.i) t.dataset.img = g.i;
+    t.dataset.box = g.s || "M"; if (g.cm) t.dataset.cm = g.cm;
+    t.title = title(g).main;
+    t._geo = () => {
+      const as = kids.map((k) => aspectOf(k.i));
+      const G = groupGeom(Math.min(aspectOf(g.i), 2.5), as.slice(nS), as.slice(0, nS));
+      G.parts.forEach((q, i) => Object.assign(parts[i].style, { left: (q.x / G.W * 100).toFixed(2) + "%", top: (q.y / G.H * 100).toFixed(2) + "%", width: (q.w / G.W * 100).toFixed(2) + "%", height: (q.h / G.H * 100).toFixed(2) + "%" }));
+      return G;
+    };
+    return t;
+  }
+  function listRow(g) {
+    const r = document.createElement("div");
+    r.className = "row";
+    const t = title(g), meta = [pText(g) && "👥 " + pText(g), tText(g) && "⏱ " + tText(g), g.w && "重さ " + g.w.toFixed(1)].filter(Boolean).join("　");
+    r.innerHTML = `<div class="thumb" ${g.i ? `style="background-image:url('${esc(g.i)}')"` : ""}>${g.i ? "" : "🎲"}</div><div class="rt">
+      <div class="t">${esc(t.main)}${g.x?.length ? `<span class="tag rel">拡張 ${g.x.length}</span>` : ""}</div>${t.sub ? `<div class="en">${esc(t.sub)}</div>` : ""}<div class="s">${esc(meta)}</div></div><div class="rd">›</div>`;
+    r.onclick = () => openDetail(g);
+    return r;
+  }
+
+  // ---- 詰める（owned.js の packLayout を写したもの。箱の大きさは大中小） ----
+  let packTiles = [];
+  function packLayout(list, tiles) {
+    if (tiles) packTiles = tiles;
+    const meta = S.meta !== "off", w = list.clientWidth || 360, n = Math.max(3, Math.floor((w + 8) / 128));
+    const gap = meta ? 8 : 5, pgap = meta ? 6 : 5, colW = (w - gap * (n - 1)) / n, mh = meta ? (S.meta === "name" ? 30 : 20) : 0;
+    list.style.gap = gap + "px";
+    const cols = Array.from({ length: n }, () => { const c = document.createElement("div"); c.className = "pcol"; c.style.gap = gap + "px"; return c; });
+    const hs = new Array(n).fill(0), last = new Array(n).fill(null);
+    const LONG = { L: colW, M: colW * 0.8, S: (colW - pgap) / 2 };
+    const rowH = (row) => {
+      const ts = row._t;
+      if (ts.length < 2) return ts[0]._w * ts[0]._r;
+      const H = (colW - pgap * (ts.length - 1)) / ts.reduce((a, t) => a + 1 / t._r, 0);
+      return Math.min(H, Math.max(...ts.map((t) => t._w * t._r)) * 1.35);
+    };
+    const fitRow = (row) => { const H = rowH(row); for (const t of row._t) t.style.width = (row._t.length < 2 ? t._w : H / t._r).toFixed(1) + "px"; return H + mh; };
+    for (const t of packTiles) {
+      const r = Math.min(aspectOf(t.dataset.img), 2.5), sz = t.dataset.box || "M";
+      const long = LONG[sz];
+      let tw = r > 1 ? long / r : long;
+      tw = Math.min(colW, Math.max(tw, colW * 0.3));
+      t._r = r; t._w = tw;
+      t.classList.remove("pS", "pM", "pL"); t.classList.add("p" + sz);
+      t.classList.toggle("pnarrow", tw < colW * 0.56);
+      t.style.width = tw.toFixed(1) + "px";
+      if (tw <= colW * 0.72) {
+        const fits = (x) => x && x._t.length < 3 && x._t.reduce((a, y) => a + y._w, 0) + tw <= colW * 1.45;
+        const open = last.map((x, k) => fits(x) ? k : -1).filter((k) => k >= 0).sort((a, b) => hs[a] - hs[b])[0];
+        if (open !== undefined) {
+          const row = last[open], before = +row.dataset.h;
+          row.appendChild(t); row._t.push(t);
+          const h = fitRow(row); row.dataset.h = h; hs[open] += h - before;
+          continue;
+        }
+        const k = hs.indexOf(Math.min(...hs)), row = document.createElement("div");
+        row.className = "prow"; row.style.gap = pgap + "px"; row._t = [t]; row.appendChild(t);
+        const h = fitRow(row); row.dataset.h = h;
+        cols[k].appendChild(row); hs[k] += h + gap; last[k] = row;
+        continue;
+      }
+      const k = hs.indexOf(Math.min(...hs));
+      cols[k].appendChild(t); last[k] = null;
+      hs[k] += tw * r + mh + gap;
+    }
+    list.querySelectorAll(".pcol").forEach((c) => c.remove());
+    list.prepend(...cols);
+  }
+
+  // ---- モザイク（owned.js の mosaicLayout を写したもの） ----
+  let mosTiles = [];
+  function mosaicLayout(list, tiles) {
+    if (tiles) mosTiles = tiles;
+    const w = list.clientWidth || 360, gap = 3, cols = Math.max(40, Math.round(w / 7)), unit = (w - gap * (cols - 1)) / cols, step = unit + gap;
+    list.style.gridTemplateColumns = `repeat(${cols}, minmax(0, 1fr))`;
+    list.style.gridAutoRows = unit.toFixed(2) + "px";
+    list.style.gap = gap + "px";
+    const px = (n) => n * unit + (n - 1) * gap;
+    const occ = [], row = (y) => occ[y] || (occ[y] = new Int16Array(cols).fill(-1));
+    const free = (y, x, cw, ch) => { for (let j = 0; j < ch; j++) { const R = row(y + j); for (let i = 0; i < cw; i++) if (R[x + i] >= 0) return false; } return true; };
+    const fill = (k, y, x, cw, ch) => { for (let j = 0; j < ch; j++) row(y + j).fill(k, x, x + cw); };
+    const distOk = (cw, ch, r, lim) => Math.abs(Math.log(px(ch) / px(cw) / r)) <= (Math.abs(Math.log(r)) < 0.12 ? lim / 2 : lim);
+    const big = w / 3;
+    let top = 0;
+    const rects = [];
+    mosTiles.forEach((t, k) => {
+      const r0 = Math.min(aspectOf(t.dataset.img), 2.5), sz = t.dataset.box || "M";
+      const long = big * { L: 1, M: 0.78, S: 0.55 }[sz];
+      let r = r0, W = r0 > 1 ? long / r0 : long, H = r0 > 1 ? long : long * r0;
+      if (t._geo) { const G = t._geo(); r = G.H / G.W; const s = Math.min(1, (w * 0.98) / (W * G.W)); H = W * G.H * s; W = W * G.W * s; }
+      const cands = new Map();
+      for (const s of [1, 0.96, 0.92, 0.88, 0.85, 1.04, 1.08]) {
+        const cw0 = Math.max(2, Math.round((W * s + gap) / step)), ch0 = Math.max(2, Math.round((H * s + gap) / step));
+        for (const [cw, ch] of [[cw0, ch0], [cw0 + 1, ch0], [cw0 - 1, ch0], [cw0, ch0 + 1], [cw0, ch0 - 1]])
+          if (cw >= 2 && ch >= 2 && cw <= cols && distOk(cw, ch, r, 0.06)) cands.set(cw + "x" + ch, [cw, ch, s]);
+      }
+      if (!cands.size) { const cw = Math.min(cols, Math.max(2, Math.round((W + gap) / step))); cands.set("f", [cw, Math.max(2, Math.round((cw * step * r + gap) / step)), 1]); }
+      const area0 = W * H;
+      let best = null;
+      for (const [cw, ch] of cands.values()) {
+        let pos = null;
+        for (let y = top; !pos && y < top + 4000; y++) for (let x = 0; x + cw <= cols; x++) if (free(y, x, cw, ch)) { pos = [y, x]; break; }
+        const score = pos[0] + 8 * Math.abs(1 - px(cw) * px(ch) / area0) + 10 * Math.abs(Math.log(px(ch) / px(cw) / r)) + pos[1] / cols * 0.1;
+        if (!best || score < best.score) best = { score, y: pos[0], x: pos[1], cw, ch };
+      }
+      fill(k, best.y, best.x, best.cw, best.ch);
+      rects[k] = { y: best.y, x: best.x, cw: best.cw, ch: best.ch, r };
+      while (occ[top] && occ[top].every((v) => v >= 0)) top++;
+    });
+    const colBottom = Array.from({ length: cols }, (_, x) => { let y = occ.length - 1; while (y >= 0 && row(y)[x] < 0) y--; return y; });
+    const limit = Math.min(...colBottom);
+    const ext = (q, dir) => {
+      let { y, x, cw, ch } = q;
+      if (dir === "R") { if (x + cw >= cols) return null; for (let j = 0; j < ch; j++) if (row(y + j)[x + cw] >= 0) return null; cw++; }
+      if (dir === "L") { if (x <= 0) return null; for (let j = 0; j < ch; j++) if (row(y + j)[x - 1] >= 0) return null; x--; cw++; }
+      if (dir === "D") { for (let i = 0; i < cw; i++) if (row(y + ch)[x + i] >= 0) return null; ch++; }
+      if (dir === "U") { if (y <= 0) return null; for (let i = 0; i < cw; i++) if (row(y - 1)[x + i] >= 0) return null; y--; ch++; }
+      return { y, x, cw, ch, r: q.r };
+    };
+    const grow = (k, dir) => {
+      const q = rects[k], a = ext(q, dir);
+      if (!a) return false;
+      let n = distOk(a.cw, a.ch, q.r, 0.08) ? a : null;
+      if (!n) for (const d2 of /[RL]/.test(dir) ? ["D", "U"] : ["R", "L"]) { const b = ext(a, d2); if (b && distOk(b.cw, b.ch, q.r, 0.08)) { n = b; break; } }
+      if (!n) return false;
+      Object.assign(q, n); fill(k, n.y, n.x, n.cw, n.ch); return true;
+    };
+    for (let pass = 0, changed = true; changed && pass < 10; pass++) {
+      changed = false;
+      for (let y = 0; y < limit; y++) for (let x = 0; x < cols; x++) {
+        if (row(y)[x] >= 0) continue;
+        const nb = [[row(y)[x - 1], "R"], [y > 0 ? row(y - 1)[x] : -1, "D"], [row(y)[x + 1], "L"], [row(y + 1)[x], "U"]];
+        for (const [k, dir] of nb) if (k >= 0 && grow(k, dir)) { changed = true; break; }
+      }
+    }
+    mosTiles.forEach((t, k) => {
+      const q = rects[k];
+      t.style.width = ""; t.style.gridColumn = `${q.x + 1} / span ${q.cw}`; t.style.gridRow = `${q.y + 1} / span ${q.ch}`;
+      t.classList.toggle("pnarrow", px(q.cw) < 62);
+      if (t.parentNode !== list) list.appendChild(t);
+    });
+  }
+  // 本体＋拡張のまとまり（owned.js の groupGeom と同じ）
+  function groupGeom(r0, rs, ss = []) {
+    const g = 0.035, p = 0.03, side = r0 >= 1.15 && !ss.length;
+    const clamp = (a) => Math.min(2.5, Math.max(0.4, a));
+    const below = (A, as, tops = []) => {
+      const Wb = 1 + tops.reduce((s, a) => s + g + A / a, 0);
+      const hT = A * 0.42 * Math.min(1, Math.sqrt(6 / Math.max(1, as.length))), rows = [];
+      let cur = [], sw = 0;
+      for (const a of as) { const w = hT / a; if (cur.length && sw + g + w > Wb) { rows.push(cur); cur = []; sw = 0; } sw += (cur.length ? g : 0) + w; cur.push(a); }
+      if (cur.length) rows.push(cur);
+      const parts = [{ x: 0, y: 0, w: 1, h: A }];
+      { let x = 1; for (const a of tops) { x += g; parts.push({ x, y: 0, w: A / a, h: A }); x += A / a; } }
+      let y = A;
+      for (const row of rows) {
+        const inv = row.reduce((s, a) => s + 1 / a, 0), gs = g * (row.length - 1);
+        const fillH = (Wb - gs) / inv, nat = hT * inv + gs;
+        const h = nat >= 0.7 * Wb ? Math.min(fillH, hT * 1.35) : Math.min(rows.length === 1 ? A * 0.5 : hT, fillH);
+        const rw = h * inv + gs;
+        let x = nat >= 0.7 * Wb ? (Wb - rw) / 2 : 0; y += g;
+        for (const a of row) { parts.push({ x, y, w: h / a, h }); x += h / a + g; }
+        y += h;
+      }
+      return { W: Wb, H: y, parts };
+    };
+    let G;
+    if (!side) G = below(r0, rs.map(clamp), ss.map(clamp));
+    else {
+      const T = below(1 / r0, rs.map((a) => 1 / clamp(a)));
+      G = { W: T.H * r0, H: T.W * r0, parts: T.parts.map((q) => ({ x: q.y * r0, y: q.x * r0, w: q.h * r0, h: q.w * r0 })) };
+    }
+    return { W: G.W + 2 * p, H: G.H + 2 * p, parts: G.parts.map((q) => ({ ...q, x: q.x + p, y: q.y + p })) };
+  }
+  function relayout() {
+    const l = $("list");
+    if (S.view === "pack" && packTiles.length) packLayout(l);
+    if (S.view === "mosaic" && mosTiles.length) mosaicLayout(l);
+  }
+  let rsT = 0;
+  window.addEventListener("resize", () => { clearTimeout(rsT); rsT = setTimeout(relayout, 120); });
+
+  // ---- 描く ----
   function draw() {
     for (const b of $("pl").querySelectorAll("button")) b.classList.toggle("on", +b.dataset.v === S.pl);
     for (const b of $("tm").querySelectorAll("button")) b.classList.toggle("on", b.dataset.v === S.tm);
     const rows = games.filter((g) => fitsPl(g) && fitsTm(g) && fitsQ(g)).sort(sorters[S.sort]);
-    const active = S.q || S.pl || S.tm;
-    $("hits").textContent = active ? `${rows.length}件` : "";
-    $("grid").innerHTML = rows.length ? rows.slice(0, S.n).map((g) => `<button class="tile" data-o="${g.o}"><div class="art"><span class="aw">${img(g)}${g.x?.length ? `<span class="xn">+拡張${g.x.length}</span>` : ""}</span></div><div class="tn">${esc(g.n)}</div><div class="tm">${esc(meta(g))}</div></button>`).join("")
-      + (rows.length > S.n ? `<button class="more" id="more" style="grid-column:1/-1">もっと見る（残り${rows.length - S.n}件）</button>` : "")
-      : `<div class="empty" style="grid-column:1/-1">当てはまるゲームはありません</div>`;
+    $("hits").textContent = S.q || S.pl || S.tm ? `${rows.length}件` : "";
+    const list = $("list");
+    list.className = ({ pack: "opack", shelf: "ogrid", mosaic: "omosaic" }[S.view] || "olist") + (S.meta === "off" && S.view !== "list" ? " nometa" : "");
+    list.style.gap = ""; list.style.gridTemplateColumns = ""; list.style.gridAutoRows = "";
+    list.innerHTML = rows.length ? "" : `<div class="empty">当てはまるゲームはありません</div>`;
+    packTiles = []; mosTiles = [];
+    const shown = rows.slice(0, S.n);
+    if (S.view === "pack" && shown.length) packLayout(list, shown.map(tile));
+    else if (S.view === "mosaic" && shown.length) mosaicLayout(list, shown.map((g) => g.x?.length ? groupTile(g) : tile(g)));
+    else for (const g of shown) list.appendChild(S.view === "list" ? listRow(g) : tile(g));
+    if (rows.length > S.n) {
+      const m = document.createElement("button");
+      m.className = "more"; m.textContent = `さらに表示（全 ${rows.length} 件）`;
+      if (S.view === "mosaic") m.style.gridColumn = "1 / -1";
+      m.onclick = () => { S.n += 150; draw(); };
+      list.appendChild(m);
+    }
   }
-  $("grid").onclick = (e) => {
-    if (e.target.id === "more") { S.n += 200; draw(); return; }
-    const t = e.target.closest(".tile");
-    if (t) openSheet(games.find((g) => g.o === +t.dataset.o));
-  };
 
-  function openSheet(g) {
-    if (!g) return;
-    closeSheet();
-    const facts = [pText(g) && `👥 ${pText(g)}${g.best ? `（ベスト${g.best}人）` : ""}`, g.t && `⏱ ${g.t}分`, g.w && `重さ ${g.w.toFixed(1)} / 5`, g.y && `${g.y}年`].filter(Boolean);
-    const el = document.createElement("div");
-    el.id = "sheetWrap";
-    el.innerHTML = `<div class="back" data-x></div><div class="sheet" role="dialog" aria-label="${esc(g.n)}"><button class="sx" data-x aria-label="閉じる">✕</button>
-      <div class="sh">${g.i ? `<img src="${esc(g.i)}" alt="" referrerpolicy="no-referrer">` : ""}<div><h2>${esc(g.n)}</h2>${g.e ? `<p class="en">${esc(g.e)}</p>` : ""}
-        <div class="facts">${facts.map((f) => `<span class="fact">${esc(f)}</span>`).join("")}</div>
-        ${g.b ? `<a class="sl" href="${esc(g.b)}" target="_blank" rel="noopener">BoardGameGeek で見る ↗</a>` : ""}</div></div>
-      ${g.x?.length ? `<div class="xs"><h3>持っている拡張（${g.x.length}）</h3>${g.x.map((x) => `<a class="xr" ${x.b ? `href="${esc(x.b)}" target="_blank" rel="noopener"` : ""}>${x.i ? `<img src="${esc(x.i)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}<div><div class="xt">${esc(x.n)}</div>${meta(x) ? `<div class="xm">${esc(meta(x))}</div>` : ""}</div></a>`).join("")}</div>` : ""}
-    </div>`;
-    el.onclick = (e) => { if (e.target.closest("[data-x]")) closeSheet(); };
-    document.body.append(el);
-    document.body.style.overflow = "hidden";
+  // ---- 人数・時間・検索 ----
+  $("pl").insertAdjacentHTML("beforeend", PLAYERS.map(([v, l]) => `<button class="chip" data-v="${v}">${l}</button>`).join(""));
+  $("tm").insertAdjacentHTML("beforeend", TIMES.map(([v, l]) => `<button class="chip" data-v="${v}">${l}</button>`).join(""));
+  $("pl").onclick = (e) => { const b = e.target.closest("button"); if (b) { S.pl = +b.dataset.v; S.n = 150; draw(); } };
+  $("tm").onclick = (e) => { const b = e.target.closest("button"); if (b) { S.tm = b.dataset.v; S.n = 150; draw(); } };
+  $("q").oninput = (e) => { S.q = norm(e.target.value); S.n = 150; draw(); };
+
+  // ---- 表示の設定（並べ方・並び順・表記・箱の下）。選んだものは URL に残す（開き直しても同じ） ----
+  function drawOpts() {
+    $("opts").innerHTML = Object.keys(OPTS).map((k) => `<div class="frow"><span class="flbl">${LABELS[k]}</span><div class="seg" data-k="${k}">${OPTS[k].map(([v, l]) => `<button data-v="${v}" class="${S[k] === v ? "on" : ""}">${l}</button>`).join("")}</div></div>`).join("")
+      + `<p class="muted">表記は名前を出すところ（箱の下の名前・リスト・詳細）で使います。モザイクは箱絵だけです</p>`;
   }
-  function closeSheet() { $("sheetWrap")?.remove(); document.body.style.overflow = ""; }
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeSheet(); });
+  $("opts").onclick = (e) => {
+    const b = e.target.closest("button[data-v]"), k = b?.closest("[data-k]")?.dataset.k;
+    if (!k) return;
+    S[k] = b.dataset.v;
+    const u = new URLSearchParams(location.search); u.set(k, S[k]);
+    history.replaceState(null, "", "?" + u + location.hash);
+    drawOpts(); draw();
+  };
+  $("setBtn").onclick = () => { drawOpts(); $("setW").hidden = false; };
+  $("setW").onclick = (e) => { if (e.target.closest("[data-x]")) $("setW").hidden = true; };
+
+  // ---- 詳細 ----
+  function openDetail(g) {
+    const t = title(g);
+    const facts = [pText(g) && `👥 ${pText(g)}${g.best ? `（ベスト${g.best}人）` : ""}`, tText(g) && `⏱ ${tText(g)}`, g.w && `重さ ${g.w.toFixed(1)} / 5`, g.y && `${g.y}年`].filter(Boolean);
+    const w = $("detW");
+    w.innerHTML = `<div class="sback" data-x></div><div class="sheet dsheet" role="dialog" aria-label="${esc(t.main)}"><button class="sx" data-x aria-label="閉じる">✕</button>
+      <div class="dsh">${g.i ? `<img src="${esc(g.i)}" alt="" referrerpolicy="no-referrer">` : ""}<div><h2>${esc(g.n)}</h2>${g.e ? `<p class="en">${esc(g.e)}</p>` : ""}
+        <div class="facts">${facts.map((f) => `<span class="fact">${esc(f)}</span>`).join("")}</div>
+        ${g.b ? `<a class="slink" href="${esc(g.b)}" target="_blank" rel="noopener">BoardGameGeek で見る ↗</a>` : ""}</div></div>
+      ${g.x?.length ? `<div class="xs"><h3>いっしょに持っているもの（${g.x.length}）</h3>${g.x.map((x) => `<a class="xr" ${x.b ? `href="${esc(x.b)}" target="_blank" rel="noopener"` : ""}>${x.i ? `<img src="${esc(x.i)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}<div><div class="xt">${esc(title(x).main)}</div>${metaText(x) ? `<div class="xm">${esc(metaText(x))}</div>` : ""}</div></a>`).join("")}</div>` : ""}
+    </div>`;
+    w.hidden = false;
+    document.body.classList.add("noscroll");
+  }
+  const closeDetail = () => { $("detW").hidden = true; $("detW").innerHTML = ""; document.body.classList.remove("noscroll"); };
+  $("detW").onclick = (e) => { if (e.target.closest("[data-x]")) closeDetail(); };
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closeDetail(); $("setW").hidden = true; } });
 
   fetch("data/share.json?" + Date.now()).then((r) => r.json()).then((d) => {
     games = d.games || [];
-    $("count").textContent = `${d.count}本${d.expCount ? `（ほかに拡張${d.expCount}）` : ""}`;
+    for (const g of games) for (const x of [g, ...(g.x || [])]) if (x.i && x.a) aspects[x.i] = x.a;
+    $("count").textContent = `${d.count}本${d.expCount ? `・拡張など${d.expCount}` : ""}`;
     draw();
-    const m = /^#o=(\d+)$/.exec(location.hash); if (m) openSheet(games.find((g) => g.o === +m[1]));
+    const m = /^#o=(\d+)$/.exec(location.hash); if (m) { const g = games.find((x) => x.o === +m[1]); if (g) openDetail(g); }
   }).catch(() => { $("count").textContent = "読み込めませんでした。少しして開き直してください"; });
 })();
 </script>

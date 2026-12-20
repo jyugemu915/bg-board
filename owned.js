@@ -272,7 +272,7 @@ function renderOwnedPage() {
 
 function buildOwnedPage(root) {
   root.innerHTML = `
-    <div class="ohead"><h1>所持ゲーム</h1><span id="oCount" class="muted"></span><button type="button" data-a="sync" class="pill syncbtn osync" title="画面で追加・変更・削除した内容を、Claude に反映を頼む文章にしてコピー（箱絵の高画質化・BGGの詳細取得・機種変更でも消えないように）">Claudeに申し送り</button><button type="button" data-a="friend" class="pill ofriend" title="友人に見せる用の一覧（閲覧専用。状態・相場・メモは出ません）のURLを、LINEなどで送る">友人に見せる</button></div>
+    <div class="ohead"><h1>所持ゲーム</h1><span id="oCount" class="muted"></span><button type="button" data-a="sync" class="pill syncbtn osync" title="画面で追加・変更・削除した内容を、Claude に反映を頼む文章にしてコピー（箱絵の高画質化・BGGの詳細取得・機種変更でも消えないように）">Claudeに申し送り</button></div>
     <div class="obar otools"><button id="oAddBtn" class="chip tbtn" title="ゲームを追加">＋追加</button><button id="oFindBtn" class="chip tbtn findbtn" title="名前・人数・時間・重さ・状態・評価・カテゴリー・メカニクスで絞り込む"><span class="ic">🔍 </span>詳細検索</button><button id="oColBtn" class="chip tbtn" title="いま表示しているゲームの箱絵を並べた画像を作る（保存・共有）"><span class="ic">🖼 </span>コラージュ</button>
       <select id="oSort" title="並べ替え">${SORTS.map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select><button id="oIconBtn" class="chip tbtn iconbtn" title="箱絵の上の状態アイコン（未開封・未プレイなど）と★を表示／隠す" aria-label="状態アイコンと★の表示">${ICO('<g><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></g>')}<span class="slash"></span></button><button id="oSetBtn" class="chip tbtn setbtn" title="表示の設定（並べ方・名前の表記・箱の下の人数・時間）" aria-label="表示の設定">⚙</button></div>
     <button type="button" id="oTsumiBtn" class="tsmini" title="積みゲー集計：未開封・未訳・未プレイの件数と推移"></button>
@@ -288,6 +288,7 @@ function buildOwnedPage(root) {
       <div class="frow"><span class="flbl">表記</span><div class="seg" id="oNm">${[["both", "両方"], ["ja", "日本語"], ["en", "English"]].map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
       <div class="frow"><span class="flbl">箱の下</span><div class="seg" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></div>
       </div>
+      <div class="ofriendbox"><button type="button" data-a="friend" class="chip ofriend" title="友人に見せる用の一覧（閲覧専用。状態・相場・メモは出ません）のURLを、LINEなどで送る">💬 友人に見せる</button><span class="muted">いまの並べ方・並び順・表記で開く一覧のURLを送ります（状態・相場・メモは出ません）</span></div>
       <div class="ffoot"><button type="button" class="pill" data-a="setx">閉じる</button></div>
     </div></div>
     <div id="oFind" class="sheetwrap findwrap" hidden><div class="sback" data-a="findx"></div><div class="sheet findsheet" role="dialog" aria-label="詳細検索">
@@ -421,10 +422,14 @@ function syncText() {
   return [`bg-board 申し送り（${rows.length}件）`, "画面で変えた内容を config に反映してください（所持ゲームは config/owned.json、箱絵は持っている版のまま高画質に・BGGの詳細も取得。ほしいものは config/notify.json の wish に入れて通知の対象に）。",
     ...[["追加", "■ 画面で追加"], ["変更", "■ 画面で変更"], ["削除", "■ 画面で削除"], ["手持ち", "■ 手持ちのスリーブ（sleeveCat に入れる）"], ["ほしい", "■ ほしいもの（wish に追加・通知の対象に）"], ["ほしい変更", "■ ほしいものの変更（wish の prio を直す）"], ["ほしい削除", "■ ほしいものから削除（wish から外す）"], ["プレイ", "■ プレイしたい・持っていない（owned.json の play に追加）"], ["プレイ削除", "■ プレイしたいから削除（play から外す）"], ["マップ", "■ マップ一覧に個別マップを追加（config/maps.json の maps に src: \"own\" で）"], ["マップ変更", "■ マップ一覧の書き込み（config/maps.json の該当マップの note・act・get・memo）"]].flatMap(([k, h]) => by(k).length ? [h, ...by(k)] : [])].join("\n");
 }
-// 友人に見せる（12/19）：閲覧専用の share.html のURLを共有シート（LINE など）で送る。共有できない端末はURLをコピー
+// 友人に見せる（12/19。12/20 見出しの行から ⚙ 表示の設定の中へ・いまの表示を URL に）：閲覧専用の share.html のURLを共有シート（LINE など）で送る。共有できない端末はURLをコピー
 // share.html は data/share.json（config/owned.json から自動で作る）を読むので、画面だけで追加したものは申し送りの反映後に出る
 async function shareFriend(btn) {
-  const url = new URL("share.html", location.href.split(/[?#]/)[0]).href;
+  // 所持ゲームのいまの表示（並べ方・並び順・表記・箱の下）を share.html の URL に付ける。share.html にないもの（整列・自分の評価順など）は近いものに
+  const view = { mosaic: "mosaic", pack: "pack", shelf: "shelf", list: "list" }[OS.view] || "mosaic";
+  const sort = { added: "new", name: "name", rating: "rating", heavy: "heavy", light: "light", short: "short", year: "year" }[OS.sort] || "name";
+  const q = new URLSearchParams({ view, sort, nm: nameMode, meta: OS.meta === "off" ? "off" : "on" });
+  const url = new URL("share.html", location.href.split(/[?#]/)[0]).href + "?" + q;
   if (navigator.share) { try { await navigator.share({ title: "所持ゲーム一覧", text: "持っているボードゲームの一覧です", url }); return; } catch (e) { if (e?.name === "AbortError") return; } }
   try { await navigator.clipboard.writeText(url); }
   catch { const ta = Object.assign(document.createElement("textarea"), { value: url }); document.body.append(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
@@ -550,7 +555,6 @@ function drawOwned() {
   root.querySelector(".ohits").hidden = !active;
   // 積みゲー集計への入口（絞り込み中は件数の行を出すので隠す。tsumi.js）
   $("oTsumiBtn").hidden = PLAY || active;
-  { const fb = document.querySelector("#ownedPage [data-a=friend]"); if (fb) fb.hidden = PLAY; }
   if (!$("oTsumiBtn").hidden && typeof tsumiCount === "function") { const c = tsumiCount("b"); $("oTsumiBtn").innerHTML = `📊 積みゲー　${TSUMI_KEYS.map(([, l], i) => `${l} <b>${c[i]}</b>`).join("・")}<span class="tgo">›</span>`; }
   const list = $("oList");
   list.className = ({ pack: "opack", shelf: "ogrid", mosaic: "omosaic", align: "oalign" }[OS.view] || "olist") + (OS.meta === "off" && OS.view !== "list" ? " nometa" : "") + (OS.icons === "off" ? " noicons" : "");
