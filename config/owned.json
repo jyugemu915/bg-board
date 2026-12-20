@@ -246,8 +246,10 @@
    "name": "キャンバス ビッグボックス",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/290236",
-   "img": "https://cf.geekdo-images.com/kXJLvPqcDF7Id5KRejhnuQ__original/img/jiORb05QSdRMi-eo1Vi_3wjUSWU=/0x0/filters:format(jpeg)/pic7125372.jpg",
-   "bought": "2025-03"
+   "img": "https://www.boardgamebliss.com/cdn/shop/files/BigBox.jpg?v=1754533580&width=1500",
+   "bought": "2025-03",
+   "box": "L",
+   "includes": "ビッグボックス（R2i の収納箱。本体と拡張をまとめて収納）"
   },
   {
    "name": "コンパニア",
@@ -2862,25 +2864,29 @@
    "name": "Canvas: Trilogy Booster Pack",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/420425",
    "parent": "キャンバス ビッグボックス",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "inbox": true
   },
   {
    "name": "Canvas: Reflections – Deluxe Upgrade Pack",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/379804",
    "parent": "キャンバス ビッグボックス",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "inbox": true
   },
   {
    "name": "Canvas: Finishing Touches",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/371924",
    "parent": "キャンバス ビッグボックス",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "inbox": true
   },
   {
    "name": "Canvas: Embellishments",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/480070",
    "parent": "キャンバス ビッグボックス",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "inbox": true
   },
   {
    "name": "Build War: Invasion of Doretnote",
