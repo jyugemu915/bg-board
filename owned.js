@@ -169,7 +169,7 @@ const WEIGHTS = [["1", "軽め", (w) => w < 2], ["2", "中量", (w) => w >= 2 &&
 const RATES = [["8", "8以上", (r) => r >= 8], ["6", "6以上", (r) => r >= 6], ["low", "5以下", (r) => r && r <= 5], ["none", "未評価", (r) => !r]];
 const SORTS = [["added", "登録順"], ["name", "名前順"], ["mine", "自分の評価が高い順"], ["rating", "BGG評価が高い順"], ["pgdb", "PGDB評価が高い順"], ["heavy", "重い順"], ["light", "軽い順"], ["short", "短い順"], ["year", "発売が新しい順"]];
 
-function passFilters(g) {
+function passFilters(g, noFlag) {
   const i = oinfo(g);
   if (OS.players) {
     if (!i?.minp) return false;
@@ -179,7 +179,7 @@ function passFilters(g) {
   }
   if (OS.time) { const t = playTime(i); if (!t || !TIMES.find((x) => x[0] === OS.time)[2](t)) return false; }
   if (OS.weight) { const w = i?.weight; if (!w || !WEIGHTS.find((x) => x[0] === OS.weight)[2](w)) return false; }
-  if (OS.flag && !(OS.flag === "fav" ? g.fav : OS.flag === "skew" ? skewArt(g) : (g.flags || []).includes(OS.flag))) return false;
+  if (OS.flag && !noFlag && !(OS.flag === "fav" ? g.fav : OS.flag === "skew" ? skewArt(g) : (g.flags || []).includes(OS.flag))) return false;
   if (OS.cat && !(i?.categories || []).includes(OS.cat)) return false;
   if (OS.mech && !(i?.mechanics || []).includes(OS.mech)) return false;
   if (OS.rate && !RATES.find((x) => x[0] === OS.rate)[2](+g.rate || 0)) return false;
@@ -530,7 +530,8 @@ function drawOwned() {
   if (PLAY) $("oCount").textContent = `${rows.length}件${playList.length ? `（持っていない ${playList.length}）` : ""}`;
   // 未所持は除く（12/18）：到着予定と、プレイしたいの持っていないもの
   if (OS.own === "owned") rows = rows.filter((r) => !isIncoming(r.g) && !playList.includes(r.g)).map((r) => ({ ...r, kids: r.kids.filter((k) => !isIncoming(k)) }));
-  rows = rows.filter((r) => passFilters(r.g));
+  // 箱絵が斜め：拡張だけが斜めのものも本体ごと出して、その拡張を強調（12/20）
+  rows = rows.flatMap((r) => passFilters(r.g) ? [r] : OS.flag === "skew" && r.kids.some(skewArt) && passFilters(r.g, true) ? [{ ...r, skewKid: true }] : []);
   if (terms.length) rows = rows.map((r) => ({ ...r, kidHit: !hit(r.g) && r.kids.some(hit) })).filter((r) => hit(r.g) || r.kidHit);
   rows = sortRows(rows);
   lastOwnedRows = rows; // コラージュ（collage.js）が今の表示の順・絞り込みで使う
@@ -778,7 +779,7 @@ function openSheet(g) {
 }
 function closeSheet() { if (history.state?.sheet) history.back(); else { OS.sheet = null; drawSheet(); } }
 
-function tile({ g, kids, kidHit }) {
+function tile({ g, kids, kidHit, skewKid }) {
   const t = document.createElement("button");
   const notOwn = playList.includes(g);
   t.className = "tile" + (isIncoming(g) ? " incoming" : "") + (notOwn ? " notown" : "");
@@ -786,7 +787,7 @@ function tile({ g, kids, kidHit }) {
   t.innerHTML = `<div class="tart"><span class="tbox">${img ? `<img src="${esc(img)}" alt="" loading="lazy" onload="noteAspect(this)">` : `<span class="tname">${esc(tt.main)}</span>`}
       ${g.flags?.length ? `<div class="tflags">${flagIcons(g)}</div>` : ""}
       ${g.fav ? `<span class="tfav" title="お気に入り">★</span>` : ""}
-      ${kids.length ? `<span class="tbadge${kidHit ? " hit" : ""}">＋拡張${kids.length}</span>` : ""}${notOwn ? `<span class="tnotown">持っていない</span>` : ""}</span></div>
+      ${kids.length ? `<span class="tbadge${kidHit || skewKid ? " hit" : ""}">＋拡張${kids.length}</span>` : ""}${notOwn ? `<span class="tnotown">持っていない</span>` : ""}</span></div>
     <div class="tov">${meta.length ? meta.map((m, k) => `<span class="ic">${k ? "⏱" : "👥"}</span>${esc(m.replace(/〜/g, "-"))}`).join(" ") : "&nbsp;"}</div>`;
   if (img) t.dataset.img = img;
   const bs = boxSize(g);
@@ -835,13 +836,13 @@ function groupGeom(r0, rs, ss = []) {
   }
   return { W: G.W + 2 * p, H: G.H + 2 * p, parts: G.parts.map((q) => ({ ...q, x: q.x + p, y: q.y + p })) };
 }
-function groupTile({ g, kids: kids0, kidHit }) {
+function groupTile({ g, kids: kids0, kidHit, skewKid }) {
   const top = (k) => k.related || isStandalone(k); // 関連作品・独立拡張は本体と同じ大きさで横に
   const kids = [...kids0.filter(top), ...kids0.filter((k) => !top(k))], nS = kids0.filter(top).length;
   const t = document.createElement("div");
   t.className = "tile tgroup" + (isIncoming(g) ? " incoming" : "");
   const terms = OS.q.split(/[\s　]+/).map(norm).filter(Boolean);
-  const hitK = (k) => kidHit && terms.every((x) => hay(k).includes(x));
+  const hitK = (k) => (kidHit && terms.every((x) => hay(k).includes(x))) || (skewKid && skewArt(k));
   const art = (x, cls) => { const img = ownedImg(x), tt = ownedTitle(x); return `<button type="button" class="gpart ${cls}" title="${esc(tt.main)}">${img ? `<img src="${esc(img)}" alt="" loading="lazy" onload="noteAspect(this)">` : `<span class="tname">${esc(tt.main)}</span>`}</button>`; };
   t.innerHTML = art(g, "gbase") + kids.map((k) => art(k, "gexp" + (k.inbox ? " inbox" : "") + (isIncoming(k) ? " incoming" : "") + (hitK(k) ? " hit" : ""))).join("");
   const base = t.firstElementChild;
@@ -866,13 +867,13 @@ function groupTile({ g, kids: kids0, kidHit }) {
   };
   return t;
 }
-function listRow({ g, kids, kidHit }) {
+function listRow({ g, kids, kidHit, skewKid }) {
   const r = document.createElement("div");
   r.className = "row";
   const img = ownedImg(g), t = ownedTitle(g), i = oinfo(g);
   const meta = [shortPlayers(g) && "👥 " + shortPlayers(g), shortTime(g) && "⏱ " + shortTime(g), i?.weight && "重さ " + i.weight].filter(Boolean).join("　");
   r.innerHTML = `<div class="thumb" ${img ? `style="background-image:url('${esc(img)}')"` : ""}>${img ? "" : "🎲"}</div><div class="rt">
-    <div class="t">${g.fav ? `<span class="favmark">★</span>` : ""}${esc(t.main)}${g.rate ? `<span class="tag rate">評価 ${g.rate}</span>` : ""}${kids.length ? `<span class="tag rel${kidHit ? " hit" : ""}">拡張 ${kids.length}</span>` : ""}${g.includes ? `<span class="tag">${esc(g.includes)}</span>` : ""}${flagTags(g)}${(g.flags || []).includes("untranslated") && pgJa(pgOf(g)).any ? `<span class="tag pgja" title="play:game（PGDB）に和訳ルールがあります">和訳あり</span>` : ""}</div>
+    <div class="t">${g.fav ? `<span class="favmark">★</span>` : ""}${esc(t.main)}${g.rate ? `<span class="tag rate">評価 ${g.rate}</span>` : ""}${kids.length ? `<span class="tag rel${kidHit || skewKid ? " hit" : ""}">拡張 ${kids.length}</span>` : ""}${g.includes ? `<span class="tag">${esc(g.includes)}</span>` : ""}${flagTags(g)}${(g.flags || []).includes("untranslated") && pgJa(pgOf(g)).any ? `<span class="tag pgja" title="play:game（PGDB）に和訳ルールがあります">和訳あり</span>` : ""}</div>
     ${t.sub ? `<div class="en">${esc(t.sub)}</div>` : ""}<div class="s">${esc(meta || (g.bgg ? "BGGの情報は自動取得のあとに表示" : "BGG未設定"))}</div></div><div class="rd">›</div>`;
   r.style.cursor = "pointer";
   r.onclick = () => openSheet(g);
@@ -966,7 +967,7 @@ function drawSheet() {
       const r = document.createElement("div");
       r.className = "xrow"; r.style.cursor = "pointer";
       const xi = ownedImg(x), xt = ownedTitle(x, g);
-      r.innerHTML = `<div class="thumb" ${xi ? `style="background-image:url('${esc(xi)}')"` : ""}>${xi ? "" : "🧩"}</div><div class="rt"><div class="t">${esc(xt.main)}${flagTags(x)}</div>${xt.sub ? `<div class="s">${esc(xt.sub)}</div>` : ""}</div><div class="rd">›</div>`;
+      r.innerHTML = `<div class="thumb" ${xi ? `style="background-image:url('${esc(xi)}')"` : ""}>${xi ? "" : "🧩"}</div><div class="rt"><div class="t">${esc(xt.main)}${flagTags(x)}${skewArt(x) ? `<span class="tag">箱絵が斜め</span>` : ""}</div>${xt.sub ? `<div class="s">${esc(xt.sub)}</div>` : ""}</div><div class="rd">›</div>`;
       r.onclick = () => { OS.sheet = x; OS.edit = false; OS.sleeveEdit = false; drawSheet(); };
       body.appendChild(r);
     }

@@ -15,7 +15,8 @@
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/393325",
    "includes": "拡張入り",
-   "fav": true
+   "fav": true,
+   "skew": "n"
   },
   {
    "name": "ハンザ・テウトニカ ビッグボックス",
@@ -54,12 +55,14 @@
   {
    "name": "ブルームサービス",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/172308"
+   "bgg": "https://boardgamegeek.com/boardgame/172308",
+   "skew": "n"
   },
   {
    "name": "ゴールデンチケット",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/342010"
+   "bgg": "https://boardgamegeek.com/boardgame/342010",
+   "skew": "n"
   },
   {
    "name": "キャメルアップ",
@@ -131,7 +134,8 @@
     "unplayed",
     "play"
    ],
-   "bought": "2026-11"
+   "bought": "2026-11",
+   "skew": "n"
   },
   {
    "name": "キープ・ザ・ヒーローズ・アウト",
@@ -291,23 +295,27 @@
   {
    "name": "バグハント",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/338425"
+   "bgg": "https://boardgamegeek.com/boardgame/338425",
+   "skew": "n"
   },
   {
    "name": "地獄の釜",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/137154"
+   "bgg": "https://boardgamegeek.com/boardgame/137154",
+   "skew": "n"
   },
   {
    "name": "エターナルデックス",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/424981",
-   "bought": "2025-01"
+   "bought": "2025-01",
+   "skew": "n"
   },
   {
    "name": "コリドール",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/624"
+   "bgg": "https://boardgamegeek.com/boardgame/624",
+   "skew": "n"
   },
   {
    "name": "HIT! エクストリーム",
@@ -335,7 +343,8 @@
   {
    "name": "ペイバック",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/443601"
+   "bgg": "https://boardgamegeek.com/boardgame/443601",
+   "skew": "y"
   },
   {
    "name": "ブリュー",
@@ -352,12 +361,14 @@
    "bgg": "https://boardgamegeek.com/boardgame/443697",
    "flags": [
     "unplayed"
-   ]
+   ],
+   "skew": "n"
   },
   {
    "name": "ペーパーテイルズ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/217861"
+   "bgg": "https://boardgamegeek.com/boardgame/217861",
+   "skew": "n"
   },
   {
    "name": "ファクトリーファンナー",
@@ -404,7 +415,8 @@
    "name": "スランボー！",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/435357",
-   "bought": "2026-02"
+   "bought": "2026-02",
+   "skew": "n"
   },
   {
    "name": "タルギ",
@@ -436,7 +448,8 @@
    "name": "パッチワーク ウィンターエディション",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/163412",
-   "img": "https://cf.geekdo-images.com/XI8dFBHtWI_fmWWJboisDw__original/img/2RYfxUOsmQwVXnbj3RHg1Mbntuk=/0x0/filters:format(jpeg)/pic5817756.jpg"
+   "img": "https://cf.geekdo-images.com/XI8dFBHtWI_fmWWJboisDw__original/img/2RYfxUOsmQwVXnbj3RHg1Mbntuk=/0x0/filters:format(jpeg)/pic5817756.jpg",
+   "skew": "n"
   },
   {
    "name": "スプレンダー・デュエル",
@@ -451,13 +464,15 @@
    "bgg": "https://boardgamegeek.com/boardgame/416232",
    "parent": "プロジェクトL",
    "related": true,
-   "bought": "2025-03"
+   "bought": "2025-03",
+   "skew": "y"
   },
   {
    "name": "プロジェクトL",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/260180",
-   "img": "https://cf.geekdo-images.com/WgvYQlEgbuEoOFxg4GGbMA__original/img/6WdXSys4nYb3AwMD7Nlwnp3ar9c=/0x0/filters:format(jpeg)/pic5630012.jpg"
+   "img": "https://cf.geekdo-images.com/WgvYQlEgbuEoOFxg4GGbMA__original/img/6WdXSys4nYb3AwMD7Nlwnp3ar9c=/0x0/filters:format(jpeg)/pic5630012.jpg",
+   "skew": "n"
   },
   {
    "name": "スタック・オー・キャッツ",
@@ -468,7 +483,8 @@
   {
    "name": "アイスクール",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/177524"
+   "bgg": "https://boardgamegeek.com/boardgame/177524",
+   "skew": "n"
   },
   {
    "name": "アイスクール2",
@@ -519,13 +535,15 @@
   {
    "name": "フィット・トゥ・プリント",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/352574"
+   "bgg": "https://boardgamegeek.com/boardgame/352574",
+   "skew": "n"
   },
   {
    "name": "テイク・イット・イージー",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/128",
-   "img": "https://cf.geekdo-images.com/JCdMJ2P5zW-nQ4_VqGCp6Q__original/img/u9HhQv98GKGr-vFsqOA2Ub-l75o=/0x0/filters:format(jpeg)/pic3137307.jpg"
+   "img": "https://cf.geekdo-images.com/JCdMJ2P5zW-nQ4_VqGCp6Q__original/img/u9HhQv98GKGr-vFsqOA2Ub-l75o=/0x0/filters:format(jpeg)/pic3137307.jpg",
+   "skew": "n"
   },
   {
    "name": "ハッピーフォックス",
@@ -575,7 +593,8 @@
   {
    "name": "ウォーチェスト",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/249259"
+   "bgg": "https://boardgamegeek.com/boardgame/249259",
+   "skew": "n"
   },
   {
    "name": "トリックテイカーズ",
@@ -753,7 +772,8 @@
    "name": "パンダロイヤル",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/398996",
-   "fav": true
+   "fav": true,
+   "skew": "n"
   },
   {
    "name": "オスティア",
@@ -799,7 +819,8 @@
   {
    "name": "ミレニアムブレード",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/151347"
+   "bgg": "https://boardgamegeek.com/boardgame/151347",
+   "skew": "n"
   },
   {
    "name": "エスケーププラン",
@@ -837,7 +858,8 @@
    "name": "ライノヒーロー",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/91514",
-   "img": "https://cf.geekdo-images.com/nDnZqZ5-o_wBoZ3YdsvlDw__original/img/3XogquSymdrmhs_FE11H_6Bsgi8=/0x0/filters:format(jpeg)/pic6628221.jpg"
+   "img": "https://cf.geekdo-images.com/nDnZqZ5-o_wBoZ3YdsvlDw__original/img/3XogquSymdrmhs_FE11H_6Bsgi8=/0x0/filters:format(jpeg)/pic6628221.jpg",
+   "skew": "y"
   },
   {
    "name": "ライノヒーロー XXL",
@@ -846,7 +868,8 @@
    "img": "https://cf.geekdo-images.com/wTYGeNJBGAdyAQxH5r6Pmg__original/img/RnjF2NsW4Fx34t_Q8eIegsl7z00=/0x0/filters:format(jpeg)/pic4431377.jpg",
    "parent": "ライノヒーロー",
    "related": true,
-   "bought": "2025-10"
+   "bought": "2025-10",
+   "skew": "y"
   },
   {
    "name": "モンツァ",
@@ -858,7 +881,8 @@
   {
    "name": "はじめてのゲーム 果樹園",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/41302"
+   "bgg": "https://boardgamegeek.com/boardgame/41302",
+   "skew": "y"
   },
   {
    "name": "ジャストワン",
@@ -881,7 +905,8 @@
    "name": "ペアーズ",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/152237",
-   "img": "https://cf.geekdo-images.com/h47DTwttDLk54wmsD2kLEQ__original/img/MCUNO_m9ud_FgVBLFbblPnLpkQ4=/0x0/filters:format(jpeg)/pic4213809.jpg"
+   "img": "https://cf.geekdo-images.com/h47DTwttDLk54wmsD2kLEQ__original/img/MCUNO_m9ud_FgVBLFbblPnLpkQ4=/0x0/filters:format(jpeg)/pic4213809.jpg",
+   "skew": "n"
   },
   {
    "name": "スシゴー",
@@ -933,7 +958,8 @@
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/164928",
    "img": "https://cf.geekdo-images.com/n4J3nzGBxWPwnTuPo8_m5g__original/img/xv1q34pwHgyRT4s0L77jJoUFB4M=/0x0/filters:format(jpeg)/pic8170584.jpg",
-   "fav": true
+   "fav": true,
+   "skew": "n"
   },
   {
    "name": "アルナックの失われし遺跡",
@@ -983,7 +1009,8 @@
    "name": "お邪魔者",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/9220",
-   "img": "https://cf.geekdo-images.com/kvlyaU39-8I5gXhMYU9r2w__original/img/DmGP6NjVqFX7xeFlkqjWkfyzsmw=/0x0/filters:format(jpeg)/pic2438999.jpg"
+   "img": "https://cf.geekdo-images.com/kvlyaU39-8I5gXhMYU9r2w__original/img/DmGP6NjVqFX7xeFlkqjWkfyzsmw=/0x0/filters:format(jpeg)/pic2438999.jpg",
+   "skew": "n"
   },
   {
    "name": "お邪魔者2",
@@ -997,7 +1024,10 @@
    "bgg": "https://boardgamegeek.com/boardgame/236217",
    "includes": "オリジナル版（同人初版）",
    "img": "https://image-bodoge.cdn-hoobby.net/small_light(dw=500,dh=500,da=l,ds=s)/picture_9de2e2f5-70a8-42fe-a966-e19a09873d4f.jpeg",
-   "bodoge": "timebomb"
+   "bodoge": "timebomb",
+   "fav": true,
+   "rate": 8,
+   "skew": "n"
   },
   {
    "name": "ザ・ゲーム",
@@ -1042,7 +1072,8 @@
    "name": "フリップ7",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/420087",
-   "bought": "2025-07"
+   "bought": "2025-07",
+   "skew": "n"
   },
   {
    "name": "ザッツ・ノット・ア・ハット",
@@ -1092,7 +1123,8 @@
     "unplayed",
     "play"
    ],
-   "bought": "2026-11"
+   "bought": "2026-11",
+   "skew": "n"
   },
   {
    "name": "ザ・キング・イズ・デッド",
@@ -1105,7 +1137,8 @@
    ],
    "maker": "Playte",
    "box": "S",
-   "bought": "2026-11"
+   "bought": "2026-11",
+   "skew": "n"
   },
   {
    "name": "ゴットファイブ！",
@@ -1120,17 +1153,20 @@
    "flags": [
     "unplayed"
    ],
-   "bought": "2026-09"
+   "bought": "2026-09",
+   "skew": "n"
   },
   {
    "name": "マドリノ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/279477"
+   "bgg": "https://boardgamegeek.com/boardgame/279477",
+   "skew": "n"
   },
   {
    "name": "ゴーン・ウィズ・ザ・ビーンズ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/351718"
+   "bgg": "https://boardgamegeek.com/boardgame/351718",
+   "skew": "n"
   },
   {
    "name": "ラッキーナンバー",
@@ -1140,7 +1176,8 @@
   {
    "name": "ヒットスター",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/318243"
+   "bgg": "https://boardgamegeek.com/boardgame/318243",
+   "skew": "n"
   },
   {
    "name": "ライアーズダイス（playte）",
@@ -1178,7 +1215,8 @@
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/148531",
    "img": "https://cf.geekdo-images.com/CcRO6F2uY1I8aurRmBFEkQ__original/img/jNilMw0EDrYU-8i5MZo3RDw2gkE=/0x0/filters:format(jpeg)/pic7594788.jpg",
-   "box": "S"
+   "box": "S",
+   "skew": "n"
   },
   {
    "name": "キャントストップ",
@@ -1196,20 +1234,23 @@
   {
    "name": "サーカス・フローカティ",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/337"
+   "bgg": "https://boardgamegeek.com/boardgame/337",
+   "skew": "n"
   },
   {
    "name": "ハイソサエティ",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/220",
    "img": "https://cf.geekdo-images.com/3r9pR57ZhdCwz2086cMawg__original/img/3w-AWLTjT6jxeOFAuG9zlD-ODbg=/0x0/filters:format(jpeg)/pic5730007.jpg",
-   "box": "S"
+   "box": "S",
+   "skew": "n"
   },
   {
    "name": "ペンギンパーティ",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/56933",
-   "img": "https://cf.geekdo-images.com/1gcdZOiRHvC4I-gXd5DMNw__original/img/5cCZ6gusMt3pCdXmfZ5eLPd04jo=/0x0/filters:format(png)/pic6547211.png"
+   "img": "https://cf.geekdo-images.com/1gcdZOiRHvC4I-gXd5DMNw__original/img/5cCZ6gusMt3pCdXmfZ5eLPd04jo=/0x0/filters:format(png)/pic6547211.png",
+   "skew": "n"
   },
   {
    "name": "ポテトマン",
@@ -1232,7 +1273,8 @@
   {
    "name": "ラスベガス",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/117959"
+   "bgg": "https://boardgamegeek.com/boardgame/117959",
+   "skew": "n"
   },
   {
    "name": "ビッグショット",
@@ -1296,7 +1338,8 @@
     11,
     6.5,
     4
-   ]
+   ],
+   "skew": "n"
   },
   {
    "name": "いかだの５人",
@@ -1317,7 +1360,8 @@
     6.5,
     3.8
    ],
-   "img": "https://cf.geekdo-images.com/98NMoMXstAbj6d78MSpbsw__original/img/dVXyBQCZw3C4xYuOMH-bMdtUqSA=/0x0/filters:format(jpeg)/pic7523207.jpg"
+   "img": "https://cf.geekdo-images.com/98NMoMXstAbj6d78MSpbsw__original/img/dVXyBQCZw3C4xYuOMH-bMdtUqSA=/0x0/filters:format(jpeg)/pic7523207.jpg",
+   "skew": "n"
   },
   {
    "name": "テキパキもぎもぎ",
@@ -1385,7 +1429,8 @@
     11,
     6.5,
     2
-   ]
+   ],
+   "skew": "n"
   },
   {
    "name": "ヘイヨー",
@@ -1429,7 +1474,8 @@
    ],
    "box": "S",
    "parent": "インサイダーゲーム",
-   "related": true
+   "related": true,
+   "rate": 5
   },
   {
    "name": "ファフニル",
@@ -1546,7 +1592,8 @@
     6.5,
     3.5
    ],
-   "box": "S"
+   "box": "S",
+   "skew": "n"
   },
   {
    "name": "マスクメン",
@@ -1556,7 +1603,8 @@
     11,
     6.5,
     4
-   ]
+   ],
+   "skew": "n"
   },
   {
    "name": "注文の多すぎるゲーム カフェ",
@@ -1576,7 +1624,9 @@
     11,
     6.5,
     3.4
-   ]
+   ],
+   "rate": 6,
+   "skew": "n"
   },
   {
    "name": "死ぬまでにピラミッド",
@@ -1586,7 +1636,8 @@
     11,
     6.5,
     2.5
-   ]
+   ],
+   "rate": 5
   },
   {
    "name": "インサイダーゲーム",
@@ -1596,7 +1647,8 @@
     11,
     6.5,
     3.5
-   ]
+   ],
+   "rate": 5
   },
   {
    "name": "カブラン",
@@ -1629,7 +1681,9 @@
     11,
     6.5,
     3.5
-   ]
+   ],
+   "rate": 6,
+   "skew": "n"
   },
   {
    "name": "海底探険 拡張ダイス",
@@ -1649,7 +1703,8 @@
    "includes": "拡張セット込み（コンプリートパック）",
    "from": "写真 11/26（11/27 ユーザー確認）",
    "bgg": "https://boardgamegeek.com/boardgame/35677",
-   "img": "https://cf.geekdo-images.com/dfS1BiabB8507NZDHRGl9A__original/img/g-OUBg-eHvDgmsbXcJA8Y7OUtb8=/0x0/filters:format(jpeg)/pic7222414.jpg"
+   "img": "https://cf.geekdo-images.com/dfS1BiabB8507NZDHRGl9A__original/img/g-OUBg-eHvDgmsbXcJA8Y7OUtb8=/0x0/filters:format(jpeg)/pic7222414.jpg",
+   "rate": 6
   },
   {
    "name": "アークス 拡張：ブライテッドリーチ（英語版）",
@@ -1660,7 +1715,8 @@
   {
    "name": "ビルドウォー",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/400772"
+   "bgg": "https://boardgamegeek.com/boardgame/400772",
+   "rate": 6
   },
   {
    "name": "デックローグ",
@@ -1678,19 +1734,24 @@
   {
    "name": "12王国の玉座",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/302917"
+   "bgg": "https://boardgamegeek.com/boardgame/302917",
+   "rate": 7,
+   "skew": "n"
   },
   {
    "name": "あいうえバトル",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/386896",
-   "box": "M"
+   "box": "M",
+   "fav": true,
+   "rate": 10
   },
   {
    "name": "エクスカリバー",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/434172",
-   "bought": "2026-04"
+   "bought": "2026-04",
+   "rate": 8
   },
   {
    "name": "Kings",
@@ -1698,7 +1759,11 @@
    "bgg": "",
    "img": "https://img.gamemarket.jp/20240810_082733_kings_stbox1000.jpg",
    "link": "https://gamemarket.jp/game/181351",
-   "includes": "トリックテイカーズ KINGs（Joyple Games）"
+   "includes": "トリックテイカーズ KINGs（Joyple Games）",
+   "flags": [
+    "unplayed"
+   ],
+   "skew": "y"
   },
   {
    "name": "私の世界の見方",
@@ -1706,7 +1771,8 @@
    "bgg": "https://boardgamegeek.com/boardgame/13089",
    "bodoge": "wie-ich-die-welt-sehe",
    "img": "https://image-bodoge.cdn-hoobby.net/small_light(dw=500,dh=500,da=l,ds=s)/picture_2e2bb23f-4c46-42b3-860e-0cc779a9229f.jpg",
-   "includes": "日本語版（テンデイズゲームズ）"
+   "includes": "日本語版（テンデイズゲームズ）",
+   "rate": 9
   },
   {
    "name": "テラフォーミングマーズ",
@@ -1733,18 +1799,24 @@
    "from": "写真 11/27",
    "bgg": "",
    "bodoge": "https://bodoge.hoobby.net/games/word-drop",
-   "bought": "2026-09"
+   "bought": "2026-09",
+   "flags": [
+    "unplayed"
+   ],
+   "rate": 7
   },
   {
    "name": "ゆび感クレーンゲーム",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/459499",
-   "bought": "2025-12"
+   "bought": "2025-12",
+   "skew": "n"
   },
   {
    "name": "ごいた",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/31821"
+   "bgg": "https://boardgamegeek.com/boardgame/31821",
+   "rate": 6
   },
   {
    "name": "ミレニアムブレード 拡張：セットローテーション",
@@ -1761,18 +1833,22 @@
    "name": "Kittin",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/302477",
-   "bought": "2025-03"
+   "bought": "2025-03",
+   "skew": "n"
   },
   {
    "name": "アルゴ",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/8946",
-   "img": "https://cf.geekdo-images.com/NoALnYMJiNIKVYebAzyCfQ__original/img/Vuz4_2KQ_bTydiu0C_mphfmBWdE=/0x0/filters:format(jpeg)/pic1861193.jpg"
+   "img": "https://cf.geekdo-images.com/NoALnYMJiNIKVYebAzyCfQ__original/img/Vuz4_2KQ_bTydiu0C_mphfmBWdE=/0x0/filters:format(jpeg)/pic1861193.jpg",
+   "rate": 6,
+   "skew": "n"
   },
   {
    "name": "クク21",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/145765"
+   "bgg": "https://boardgamegeek.com/boardgame/145765",
+   "skew": "n"
   },
   {
    "name": "犯人は踊る",
@@ -1782,7 +1858,8 @@
   {
    "name": "ドブル",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/63268"
+   "bgg": "https://boardgamegeek.com/boardgame/63268",
+   "skew": "n"
   },
   {
    "name": "音速飯店",
@@ -1799,7 +1876,8 @@
   {
    "name": "イリュージョン",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/244995"
+   "bgg": "https://boardgamegeek.com/boardgame/244995",
+   "skew": "n"
   },
   {
    "name": "宝石の煌き：デュエル 拡張：偽造者",
@@ -1816,7 +1894,8 @@
    "name": "いちごりら",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/106935",
-   "bought": "2026-08"
+   "bought": "2026-08",
+   "skew": "n"
   },
   {
    "name": "ローゼンケーニッヒ（playte版）",
@@ -1843,7 +1922,8 @@
     4
    ],
    "maker": "Playte",
-   "box": "S"
+   "box": "S",
+   "skew": "n"
   },
   {
    "name": "チェスレース",
@@ -1870,7 +1950,8 @@
   {
    "name": "フィッシェン",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/419195"
+   "bgg": "https://boardgamegeek.com/boardgame/419195",
+   "skew": "n"
   },
   {
    "name": "フィッシェン2",
@@ -1914,7 +1995,8 @@
    "name": "お前、もしかしてロケット団？",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/483797",
-   "bought": "2026-11"
+   "bought": "2026-11",
+   "skew": "n"
   },
   {
    "name": "オーディンの祝祭",
@@ -1960,7 +2042,8 @@
    "name": "テストプレイなんてしてないよ",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/31016",
-   "img": "https://cf.geekdo-images.com/gubbSc4UUK2jE43du0m6aA__original/img/fXWsDHqd_khrGZXTLrd4H2hyVRA=/0x0/filters:format(jpeg)/pic6385851.jpg"
+   "img": "https://cf.geekdo-images.com/gubbSc4UUK2jE43du0m6aA__original/img/fXWsDHqd_khrGZXTLrd4H2hyVRA=/0x0/filters:format(jpeg)/pic6385851.jpg",
+   "skew": "n"
   },
   {
    "name": "デック構築なんてしてないよ",
@@ -1974,7 +2057,8 @@
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/5155",
    "includes": "日本語版（新版）",
-   "img": "https://cf.geekdo-images.com/rQuNGt64jeM7ehePv0NOhg__original/img/IHuXHjyYATYljlFothyMG7u-kLM=/0x0/filters:format(jpeg)/pic8694697.jpg"
+   "img": "https://cf.geekdo-images.com/rQuNGt64jeM7ehePv0NOhg__original/img/IHuXHjyYATYljlFothyMG7u-kLM=/0x0/filters:format(jpeg)/pic8694697.jpg",
+   "skew": "n"
   },
   {
    "name": "ガチャポントリック",
@@ -1999,7 +2083,8 @@
    "name": "おさかなこいし",
    "from": "写真 11/27",
    "bgg": "https://boardgamegeek.com/boardgame/166475",
-   "includes": "LOGIS"
+   "includes": "LOGIS",
+   "rate": 7
   },
   {
    "name": "ワン・トゥ・ファイブ",
@@ -2024,7 +2109,8 @@
    ],
    "maker": "SUNNY BIRD",
    "includes": "",
-   "bought": "2026-04"
+   "bought": "2026-04",
+   "skew": "n"
   },
   {
    "name": "マジカルアスリート",
@@ -2035,7 +2121,9 @@
    ],
    "includes": "英語版",
    "maker": "CMYK",
-   "bought": "2026-02"
+   "bought": "2026-02",
+   "rate": 7,
+   "skew": "n"
   },
   {
    "name": "ドブル ジャイアント",
@@ -2056,7 +2144,8 @@
     "hiyoko"
    ],
    "fav": true,
-   "bought": "2025-01"
+   "bought": "2025-01",
+   "rate": 9
   },
   {
    "name": "フォルマッジオ",
@@ -2075,7 +2164,8 @@
    "bgg": "https://boardgamegeek.com/boardgame/329714",
    "flags": [
     "hiyoko"
-   ]
+   ],
+   "rate": 8
   },
   {
    "name": "ザ・ゲームメーカーズ",
@@ -2084,7 +2174,8 @@
    "flags": [
     "hiyoko"
    ],
-   "bought": "2026-07"
+   "bought": "2026-07",
+   "rate": 7
   },
   {
    "name": "スイートランド",
@@ -2093,7 +2184,8 @@
    "flags": [
     "hiyoko"
    ],
-   "bought": "2025-08"
+   "bought": "2025-08",
+   "rate": 8
   },
   {
    "name": "ルドフィール",
@@ -2102,7 +2194,8 @@
    "flags": [
     "hiyoko"
    ],
-   "img": "https://cf.geekdo-images.com/-KDr0MumaSKbqn5NzqIasQ__original/img/XZbVHZWLRMjOJPvljm4MZF34-9g=/0x0/filters:format(png)/pic8484026.png"
+   "img": "https://cf.geekdo-images.com/-KDr0MumaSKbqn5NzqIasQ__original/img/XZbVHZWLRMjOJPvljm4MZF34-9g=/0x0/filters:format(png)/pic8484026.png",
+   "skew": "n"
   },
   {
    "name": "ドミニオン",
@@ -2112,7 +2205,9 @@
     "hiyoko"
    ],
    "img": "https://cf.geekdo-images.com/669rYRlMOgDonnr32azdyQ__original/img/W9Bp-DmGM5-YrN8OArEDFEseouE=/0x0/filters:format(jpeg)/pic7155655.jpg",
-   "includes": "日本語版"
+   "includes": "日本語版",
+   "fav": true,
+   "rate": 9
   },
   {
    "name": "ザッツ・ノット・ア・ハット インコグニート",
@@ -2366,7 +2461,8 @@
    "flags": [
     "play"
    ],
-   "bought": "2026-09"
+   "bought": "2026-09",
+   "rate": 8
   },
   {
    "name": "テラフォーミングマーズ 拡張：ヘラス＆エリシウム",
@@ -2407,7 +2503,8 @@
    "name": "ビヨンド・ザ・サン",
    "from": "チャット 12/1",
    "bgg": "https://boardgamegeek.com/boardgame/317985",
-   "fav": true
+   "fav": true,
+   "rate": 10
   },
   {
    "name": "ファラウェイ",
@@ -2415,7 +2512,8 @@
    "bgg": "https://boardgamegeek.com/boardgame/385761",
    "includes": "限定 青の箱",
    "img": "https://cf.geekdo-images.com/Z-JYHpkqCmTqhUILwXy4SQ__original/img/TM7ycBCOuMpJLFSTlyUVarUezGw=/0x0/filters:format(png)/pic7570099.png",
-   "rate": 9
+   "rate": 9,
+   "skew": "n"
   },
   {
    "name": "チャレンジャーズ！ ビーチカップ",
@@ -2441,7 +2539,8 @@
    "flags": [
     "incoming"
    ],
-   "from": "クラファン 12/6"
+   "from": "クラファン 12/6",
+   "skew": "n"
   },
   {
    "name": "アイル・オブ・ペンギン",
@@ -2450,7 +2549,8 @@
    "flags": [
     "incoming"
    ],
-   "from": "クラファン 12/6"
+   "from": "クラファン 12/6",
+   "skew": "n"
   },
   {
    "name": "アークス 拡張：ビヨンド・ザ・リーチ",
@@ -3001,7 +3101,8 @@
     "y": "ほかのゲームとまとめたジャンク品が6,050円で1件",
     "note": "ファウンダーズ版の国内取引は見つからず。目安は推測",
     "at": "2026-12-12"
-   }
+   },
+   "rate": 5
   },
   {
    "name": "はらぺこバハムート",
@@ -3017,7 +3118,9 @@
     "at": "2026-12-12",
     "buy": "駿河屋 要見積"
    },
-   "img": "https://cf.geekdo-images.com/m88Hy34uQyDUceCHiq8VcA__original/img/ufOYdWf2B8vnaVwx1cmTTc_u18c=/0x0/filters:format(png)/pic6357987.png"
+   "img": "https://cf.geekdo-images.com/m88Hy34uQyDUceCHiq8VcA__original/img/ufOYdWf2B8vnaVwx1cmTTc_u18c=/0x0/filters:format(png)/pic6357987.png",
+   "rate": 6,
+   "skew": "y"
   },
   {
    "name": "12王国の女王",
@@ -3092,7 +3195,8 @@
     "note": "国内の中古取引が見つからない",
     "at": "2026-12-12"
    },
-   "bought": "2025-03"
+   "bought": "2025-03",
+   "rate": 3
   },
   {
    "name": "ミッションコンプリート",
@@ -3106,7 +3210,8 @@
     "y": "取引なし",
     "note": "国内の中古取引が見つからない",
     "at": "2026-12-12"
-   }
+   },
+   "skew": "n"
   },
   {
    "name": "スパイシー",
@@ -3122,7 +3227,8 @@
     "buy": 800,
     "shop": "駿河屋 中古 2,240円",
     "at": "2026-12-12"
-   }
+   },
+   "skew": "n"
   },
   {
    "name": "マインドアップ！",
@@ -3183,7 +3289,8 @@
     "m": "取引なし",
     "shop": "駿河屋 中古 1,863円（ドイツ語版・訳付き）",
     "at": "2026-12-12"
-   }
+   },
+   "skew": "n"
   },
   {
    "name": "ボンバーダム！",
@@ -3258,7 +3365,8 @@
     "buy": "駿河屋 デラックス 800円（参考）",
     "note": "目安は推測",
     "at": "2026-12-12"
-   }
+   },
+   "skew": "n"
   },
   {
    "name": "8282",
@@ -3288,7 +3396,8 @@
     "y": "取引なし",
     "buy": 2400,
     "at": "2026-12-12"
-   }
+   },
+   "skew": "n"
   },
   {
    "name": "ミニシヴィライゼーション",
@@ -3304,7 +3413,8 @@
     "at": "2026-12-12"
    },
    "maker": "四等星",
-   "bodoge": "mini-civilization"
+   "bodoge": "mini-civilization",
+   "rate": 3
   },
   {
    "name": "Orléans: The Plague",
@@ -3512,7 +3622,10 @@
    "from": "チャット 12/17",
    "img": "https://cf.geekdo-images.com/dJBUEHeh00B5HY0QzKifYw__original/img/U6VSmhOJwSWHTeoFxQ6P_BctEJo=/0x0/filters:format(jpeg)/pic5468682.jpg",
    "maker": "Popcorn Games",
-   "box": "S"
+   "box": "S",
+   "fav": true,
+   "rate": 9,
+   "skew": "y"
   },
   {
    "name": "エルドラドを探して 拡張：ヒーローズ＆ヘクセス",
@@ -3556,7 +3669,11 @@
    "name": "Tanbo",
    "bgg": "https://boardgamegeek.com/boardgame/436638",
    "from": "チャット 12/17",
-   "bought": "2026-04"
+   "bought": "2026-04",
+   "flags": [
+    "unplayed",
+    "play"
+   ]
   },
   {
    "name": "ピラミドミノ",
@@ -3564,7 +3681,8 @@
    "from": "チャット 12/17",
    "bodoge": "pyramido",
    "flags": [
-    "unopened"
+    "unopened",
+    "unplayed"
    ]
   },
   {
@@ -3572,7 +3690,10 @@
    "bgg": "https://boardgamegeek.com/boardgame/208808",
    "from": "チャット 12/17",
    "img": "https://cf.geekdo-images.com/Q4h4H15uAVFJq5aoed4aXA__original/img/gmAIpLytD9bvfBrLPyORcAvZqXs=/0x0/filters:format(jpeg)/pic3725961.jpg",
-   "bought": "2026-09"
+   "bought": "2026-09",
+   "flags": [
+    "unplayed"
+   ]
   },
   {
    "name": "Ahoy",
@@ -3581,7 +3702,8 @@
    "flags": [
     "unopened",
     "untranslated",
-    "unplayed"
+    "unplayed",
+    "sell"
    ]
   },
   {
@@ -3599,7 +3721,12 @@
    "bgg": "https://boardgamegeek.com/boardgame/429608",
    "bodoge": "m-more-revised-edition",
    "includes": "2024年版",
-   "from": "チャット 12/17"
+   "from": "チャット 12/17",
+   "flags": [
+    "unopened",
+    "unplayed"
+   ],
+   "skew": "n"
   },
   {
    "name": "Epochs: Course of Cultures – Middle East and Latin America Expansion",
@@ -3612,19 +3739,37 @@
    "from": "拡張一覧から追加",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/403656",
    "parent": "Ahoy",
-   "bought": "2025-07"
+   "bought": "2025-07",
+   "flags": [
+    "unopened",
+    "untranslated",
+    "unplayed",
+    "sell"
+   ]
   },
   {
    "name": "Ahoy: Fang & Fortune",
    "from": "拡張一覧から追加",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/437871",
-   "parent": "Ahoy"
+   "parent": "Ahoy",
+   "flags": [
+    "unopened",
+    "untranslated",
+    "unplayed",
+    "sell"
+   ]
   },
   {
    "name": "Ahoy: Treasure Pack",
    "from": "拡張一覧から追加",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/434314",
-   "parent": "Ahoy"
+   "parent": "Ahoy",
+   "flags": [
+    "unopened",
+    "untranslated",
+    "unplayed",
+    "sell"
+   ]
   },
   {
    "name": "River Valley Glassworks: River Glass and Other Sundries",
@@ -3637,7 +3782,8 @@
    "name": "Aurum",
    "from": "X到着報告 12/18",
    "bgg": "https://boardgamegeek.com/boardgame/383459",
-   "bought": "2025-04"
+   "bought": "2025-04",
+   "skew": "n"
   },
   {
    "name": "フィンカ 拡張",
@@ -3651,13 +3797,6 @@
    "from": "X到着報告 12/18",
    "bgg": "https://boardgamegeek.com/boardgame/448740",
    "maker": "Playte",
-   "bought": "2025-10"
-  },
-  {
-   "name": "ペントリーニ",
-   "from": "X到着報告 12/18",
-   "maker": "Playte",
-   "includes": "Pentorini（BGG未確認）",
    "bought": "2025-10"
   },
   {
@@ -3678,7 +3817,8 @@
    "name": "げまじゃん",
    "from": "X到着報告 12/18",
    "bgg": "https://boardgamegeek.com/boardgame/471123",
-   "bought": "2026-04"
+   "bought": "2026-04",
+   "box": "S"
   },
   {
    "name": "狩歌 イレギュラー",
@@ -3699,7 +3839,8 @@
    "name": "ナゼカヨメチャウ",
    "from": "X到着報告 12/18",
    "bgg": "https://boardgamegeek.com/boardgame/361393",
-   "bought": "2026-09"
+   "bought": "2026-09",
+   "skew": "y"
   },
   {
    "name": "タウン77",
@@ -3719,7 +3860,8 @@
   "フレイム＆フォージ ドラゴンズ・ホード（木製コンポーネント）",
   "Keep the Heroes Out!: Dungeons Below",
   "テストプレイなんてしてないよ デッキ構築",
-  "オラパマイン"
+  "オラパマイン",
+  "ペントリーニ"
  ],
  "sleeveCat": [
   {
