@@ -415,9 +415,7 @@
     "year": 2021,
     "bgg": [
      350243
-    ],
-    "photo": "data/photos/maps/pacific-electric.jpg",
-    "get": "公式の vol.III に収録。蒸気コン 2021 マップセット（ダブルベースUSAと一緒）のポスター版も所持"
+    ]
    },
    {
     "name": "ディスコ・インフェルノ",
@@ -832,7 +830,9 @@
     "how": "単品購入",
     "by": "Alban Viard",
     "year": 2023,
-    "photo": "data/photos/maps/duo-age-of-saturn.jpg"
+    "photo": "data/photos/maps/duo-age-of-saturn.jpg",
+    "p": "1-2",
+    "note": "表は2人用、裏面はソロ用"
    },
    {
     "name": "ダブルベースUSA",
@@ -852,6 +852,20 @@
     "note": "本体が2セット必要な、2枚つなぎの特大マップ",
     "photo": "data/photos/maps/double-base-usa-1.jpg",
     "photo2": "data/photos/maps/double-base-usa-2.jpg"
+   },
+   {
+    "name": "パシフィック・エレクトリック（ポスター版）",
+    "en": "Pacific Electric",
+    "src": "con2021",
+    "how": "単品購入",
+    "p": "3-6",
+    "by": "Rick Byrens",
+    "year": 2021,
+    "bgg": [
+     350243
+    ],
+    "note": "vol.III に入っているものと同じマップのポスター版",
+    "photo": "data/photos/maps/pacific-electric.jpg"
    },
    {
     "name": "エベレスト",
