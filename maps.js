@@ -78,7 +78,7 @@ function mapBlock(g, base) {
       const im = mapImg(m);
       const open = OS.mapOpen === m.name;
       html += `<div class="maprow${inc ? " inc" : ""}${open ? " open" : ""}" data-open="${esc(m.name)}">${im ? `<a class="mimg" href="${esc(im.l)}" target="_blank" rel="noopener" style="background-image:url('${esc(im.s)}')" aria-label="画像を大きく"></a>` : `<div class="mimg none">🗺</div>`}<div class="mt"><div class="t">${esc(m.name)}</div>${sub ? `<div class="s">${esc(sub)}</div>` : ""}${m.diff ? `<span class="mdiff d${m.diff}">難易度${m.diff}・${MAP_DIFF[m.diff]}</span>` : ""}${mapVal(key, m, "note") ? `<div class="mn">${esc(mapVal(key, m, "note"))}</div>` : ""}</div>
-        <span class="mpw"><span class="mp${mapRange(m.p) ? "" : " unk"}">${esc(mapPlayers(m))}</span>${m.best?.length ? `<span class="mbest${n && m.best.includes(n) ? " hit" : ""}">ベスト ${m.best.join("・")}人</span>` : ""}</span><span class="mchev">${open ? "▾" : "›"}</span></div>`;
+        <span class="mpw">${mapMini(m, n)}</span><span class="mchev">${open ? "▾" : "›"}</span></div>`;
       if (open) html += mapDetail(key, m, s, im);
     }
   }
@@ -133,24 +133,42 @@ function mapBlock(g, base) {
 }
 
 // マップを開いたときの詳細（ファンブックのマップ紹介ページの形）
+// 人数の帯：1〜6人（必要なら7・8人も）のマスで、遊べる人数を塗り、ベストは★（12/20 ユーザー「人数表示をわかりやすくしたい」）
+function mapPlayerStrip(m) {
+  const r = mapRange(m.p);
+  if (!r) return `<div class="mpstrip unk">人数：未確認</div>`;
+  const max = Math.max(6, ...r.map(([, b]) => b));
+  const cells = Array.from({ length: max }, (_, k) => k + 1).map((n) => {
+    const ok = mapFits(m, n), best = m.best?.includes(n);
+    return `<span class="mpc${ok ? " ok" : ""}${best ? " best" : ""}">${n}${best ? "<i>★</i>" : ""}</span>`;
+  }).join("");
+  return `<div class="mpstrip">${cells}<span class="mpleg">${m.best?.length ? "★＝ベスト" : ""}${m.pq ? " ・要確認" : ""}</span></div>`;
+}
+
+// 一覧の行の小さい人数の帯（1〜6人。遊べる人数を塗り、ベストは赤。絞り込み中の人数は枠）
+function mapMini(m, n) {
+  const r = mapRange(m.p);
+  if (!r) return `<span class="mp unk">人数？</span>`;
+  const max = Math.max(6, ...r.map(([, b]) => b));
+  return `<span class="mpmini" title="${esc(mapPlayers(m))}">${Array.from({ length: max }, (_, k) => k + 1).map((k) => `<b class="${mapFits(m, k) ? "ok" : ""}${m.best?.includes(k) ? " best" : ""}${n === k ? " cur" : ""}">${k}</b>`).join("")}</span>`;
+}
+
+// マップを開いたときの詳細（簡潔に：写真、人数の帯、1行の基本情報、書いてある項目だけ。12/20）
 function mapDetail(key, m, s, im) {
-  const ph = m.photo || null;
-  const big = ph || im?.l;
-  const ph2 = m.photo2 || null;
-  const facts = [["デザイナー", m.by], ["人数", mapRange(m.p) ? mapPlayers(m) : ""], ["ベスト", m.best?.length ? `${m.best.join("・")}人` : ""], ["発表", m.year && `${m.year}年`], ["難易度", m.diff && `${m.diff}・${MAP_DIFF[m.diff]}`], ["収録", s.id === "own" ? `個別${m.how ? `（${m.how}）` : ""}` : `${s.label}${s.game ? `（${s.game}）` : ""}`]].filter(([, v]) => v);
-  const autoGet = s.id === "own" ? "" : s.game ? `公式の${s.label}に収録` : `${s.label.replace(/^個別：/, "")}${m.how ? `（${m.how}）` : ""}`;
+  const ph = m.photo || null, ph2 = m.photo2 || null;
+  const autoGet = s.id === "own" ? "" : s.game ? "" : `${s.label.replace(/^個別：/, "")}${m.how ? `（${m.how}）` : ""}`;
+  const meta = [m.by, m.year && `${m.year}年`, m.diff && `難易度${m.diff}（${MAP_DIFF[m.diff]}）`].filter(Boolean).join("・");
   let h = `<div class="mapdet">`;
-  if (big) h += `<a class="mdimg" href="${esc(ph || im.l)}" target="_blank" rel="noopener"><img src="${esc(ph || im.s)}" alt="" loading="lazy">${ph ? "" : `<span>BGGの画像（旧版の表紙のことがあります）</span>`}</a>`;
-  if (ph2) h += `<a class="mdimg" href="${esc(ph2)}" target="_blank" rel="noopener"><img src="${esc(ph2)}" alt="" loading="lazy"></a>`;
-  h += `<dl class="mdfacts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
+  const imgs = [ph ? [ph, ph] : im ? [im.l, im.s] : null, ph2 ? [ph2, ph2] : null].filter(Boolean);
+  if (imgs.length) h += `<div class="mdimgs">${imgs.map(([l, sm]) => `<a class="mdimg" href="${esc(l)}" target="_blank" rel="noopener"><img src="${esc(sm)}" alt="" loading="lazy">${ph ? "" : `<span>BGGの画像（旧版の表紙）</span>`}</a>`).join("")}</div>`;
+  h += mapPlayerStrip(m);
+  if (meta) h += `<div class="mdmeta">${esc(meta)}</div>`;
   if (OS.mapEdit) {
-    h += `<form class="mapeditf" data-map="${esc(m.name)}">${MAP_TEXT.map(([f, l, ph2]) => `<label>${l}<textarea name="${f}" rows="${f === "memo" ? 4 : 2}" placeholder="${esc(f === "get" && autoGet ? autoGet : ph2)}">${esc(mapVal(key, m, f))}</textarea></label>`).join("")}
-      <div class="r"><button>保存</button><button type="button" data-a="mapeditx">やめる</button></div><div class="s">申し送りで config に残せます。プレイ時の写真はチャットに送ってもらえれば付けます。</div></form>`;
+    h += `<form class="mapeditf" data-map="${esc(m.name)}">${MAP_TEXT.map(([f, l, hint]) => `<label>${l}<textarea name="${f}" rows="${f === "memo" ? 3 : 2}" placeholder="${esc(f === "get" && autoGet ? autoGet : hint)}">${esc(mapVal(key, m, f))}</textarea></label>`).join("")}
+      <div class="r"><button>保存</button><button type="button" data-a="mapeditx">やめる</button></div><div class="s">申し送りで config に残せます。写真はチャットに送ってもらえれば付けます。</div></form>`;
   } else {
-    for (const [f, l] of MAP_TEXT) {
-      const v = mapVal(key, m, f) || (f === "get" ? autoGet : "");
-      h += `<div class="mdsec"><div class="mdh">${l}</div>${v ? `<p>${esc(v).replace(/\n/g, "<br>")}</p>` : `<p class="empty">未記入</p>`}</div>`;
-    }
+    const secs = MAP_TEXT.map(([f, l]) => [l, mapVal(key, m, f) || (f === "get" ? autoGet : "")]).filter(([, v]) => v);
+    if (secs.length) h += `<dl class="mdtext">${secs.map(([l, v]) => `<dt>${l}</dt><dd>${esc(v).replace(/\n/g, "<br>")}</dd>`).join("")}</dl>`;
     h += `<div class="mdacts"><button class="chip" data-a="mapedit">✎ 書き込む</button>${m.local ? `<button class="chip" data-rm="${esc(m.name)}">✕ 一覧から外す</button>` : ""}</div>`;
   }
   return h + `</div>`;
