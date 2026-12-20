@@ -123,7 +123,8 @@ let ownedCfg = null;   // config/owned.json（申し送りで画面との違い�
 const SYNC_FIELDS = ["parent", "includes", "bgg", "flags", "img", "bodoge", "maker", "dims", "standalone", "inbox", "related", "eta", "sale"];
 // スリーブ・お気に入り・箱の大きさの手動設定（12/6）：config はスマホ側が空のときだけ写す（機種変更・別の端末用。スマホ側の変更は上書きしない）
 const ymNow = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`; };
-const PERSONAL_FIELDS = ["sleeves", "fav", "box", "rate", "bought"];   // rate：自分の評価 1〜10（12/14）、bought：買った時期 "2026" / "2026-03"（12/18。コラージュのテーマ用）
+const PERSONAL_FIELDS = ["sleeves", "fav", "box", "rate", "bought", "skew"];   // skew：箱絵の斜めを手動で "y"（斜め）/ "n"（まっすぐ）。なし＝自動判定（12/20）
+//   // rate：自分の評価 1〜10（12/14）、bought：買った時期 "2026" / "2026-03"（12/18。コラージュのテーマ用）
 const cfgVal = (v) => (v == null || v === "" || v === false || (Array.isArray(v) && !v.length) ? null : JSON.stringify(v));
 // 箱絵は同じ絵（BGG の pic 番号・高画質版 data/img/<key>.webp）なら同じとみなす（画面は小さいサムネイル、config は原寸のため。12/14）
 const imgSame = (a, b) => { const k = (u) => /(?:^|\/)data\/img\/([^./?]+)\.webp/.exec(u || "")?.[1] || imgKey(u) || u || null; return k(a) === k(b); };
@@ -146,7 +147,7 @@ fetch("config/owned.json?" + Date.now()).then((r) => r.json()).then((d) => {
   // 画面の「＋所持」で先に登録した拡張（同じBGG ID）は、もう一度取り込まない
   const uiIds = new Set(owned.filter((g) => g.from === "拡張一覧から追加").map(bggId).filter(Boolean));
   const add = (d.games || []).filter((g) => g?.name && !have.has(norm(g.name)) && !ownedGone.has(norm(g.name)) && !uiIds.has(bggId(g)))
-    .map((g) => ({ name: g.name, key: norm(g.name), bgg: g.bgg || "", ...(g.parent ? { parent: g.parent } : {}), ...(g.includes ? { includes: g.includes } : {}), ...(g.flags ? { flags: g.flags } : {}), ...(g.sale ? { sale: g.sale } : {}), ...(g.img ? { img: g.img } : {}), ...(g.bodoge ? { bodoge: g.bodoge } : {}), ...(g.maker ? { maker: g.maker } : {}), ...(g.dims ? { dims: g.dims } : {}), ...(g.standalone != null ? { standalone: g.standalone } : {}), ...(g.inbox ? { inbox: true } : {}), ...(g.related ? { related: true } : {}), ...(g.eta ? { eta: g.eta } : {}), ...(g.sleeves ? { sleeves: g.sleeves } : {}), ...(g.fav ? { fav: true } : {}), ...(g.box ? { box: g.box } : {}), ...(g.rate ? { rate: g.rate } : {}), ...(g.bought ? { bought: g.bought } : {}),
+    .map((g) => ({ name: g.name, key: norm(g.name), bgg: g.bgg || "", ...(g.parent ? { parent: g.parent } : {}), ...(g.includes ? { includes: g.includes } : {}), ...(g.flags ? { flags: g.flags } : {}), ...(g.sale ? { sale: g.sale } : {}), ...(g.img ? { img: g.img } : {}), ...(g.bodoge ? { bodoge: g.bodoge } : {}), ...(g.maker ? { maker: g.maker } : {}), ...(g.dims ? { dims: g.dims } : {}), ...(g.standalone != null ? { standalone: g.standalone } : {}), ...(g.inbox ? { inbox: true } : {}), ...(g.related ? { related: true } : {}), ...(g.eta ? { eta: g.eta } : {}), ...(g.sleeves ? { sleeves: g.sleeves } : {}), ...(g.fav ? { fav: true } : {}), ...(g.box ? { box: g.box } : {}), ...(g.rate ? { rate: g.rate } : {}), ...(g.bought ? { bought: g.bought } : {}), ...(g.skew ? { skew: g.skew } : {}),
       from: g.from || "写真から登録", added: new Date().toISOString() }));
   if (add.length) { owned = [...add, ...owned]; changed = true; }
   // config の remove：間違えて登録したものをスマホからも消す（11/30）

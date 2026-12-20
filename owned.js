@@ -46,7 +46,9 @@ const aspects = store.get("bgb.aspect.v1", {});
 // 箱絵の縦横比：高画質版の情報（余白を切ったあとの比）→ 読み込んだ画像から覚えた比 → 正方形
 const aspectOf = (u) => (u && (hqMeta(u)?.a || aspects[u])) || 1;
 // 箱絵が斜め・立体の写真かもしれない（画面で箱絵を選び直したものは除く）
-const skewArt = (g) => !g.edited?.includes?.("img") && !!hqMeta(ownedImg(g))?.s;
+const skewAuto = (g) => !g.edited?.includes?.("img") && !!hqMeta(ownedImg(g))?.s;
+// 手動の指定（g.skew："y" 斜め／"n" まっすぐ。12/20 ユーザー「画像を確認しながらオンオフしたい」）があればそちらを優先
+const skewArt = (g) => g.skew === "y" ? true : g.skew === "n" ? false : skewAuto(g);
 let aspectSave = 0;
 const saveView = () => store.set(LS_OVIEW, { view: OS.view, sort: OS.sort, meta: OS.meta, icons: OS.icons, own: OS.own, mv: 1 });
 if (!OS.own) OS.own = "all"; // 未所持（到着予定・プレイしたいの持っていないもの）を出すか（12/18。"owned"＝除く。コラージュにも効く）
@@ -368,10 +370,10 @@ function buildOwnedPage(root) {
 // ===== Claude への申し送り（12/6） =====
 // 画面で追加・変更・削除した内容（config/owned.json との違い）を、チャットに貼る文章にする。Claude が config に反映すると、違いは消える
 const FLAG_JA = (fs) => (fs || []).map((f) => FLAGS.find(([k]) => k === f)?.[1] || f).join("・") || "なし";
-const SYNC_LABEL = { sleeves: "スリーブ", fav: "お気に入り", box: "箱の大きさ", parent: "本体", includes: "メモ", bgg: "BGG", flags: "状態", img: "箱絵", bodoge: "ボードゲーマ", maker: "メーカー", dims: "寸法cm", standalone: "独立拡張", inbox: "箱の中身", related: "関連作品", eta: "届く予定", sale: "相場", rate: "評価", bought: "買った時期" };
+const SYNC_LABEL = { sleeves: "スリーブ", fav: "お気に入り", box: "箱の大きさ", parent: "本体", includes: "メモ", bgg: "BGG", flags: "状態", img: "箱絵", bodoge: "ボードゲーマ", maker: "メーカー", dims: "寸法cm", standalone: "独立拡張", inbox: "箱の中身", related: "関連作品", eta: "届く予定", sale: "相場", rate: "評価", bought: "買った時期", skew: "箱絵の斜め" };
 const ALL_SYNC = () => [...SYNC_FIELDS, ...PERSONAL_FIELDS];
 const slvJson = (v) => JSON.stringify((v || []).map(({ name, w, h, n, sid, kind, done }) => ({ name, w, h, n, ...(sid ? { sid } : {}), ...(kind ? { kind } : {}), ...(done ? { done: true } : {}) })));
-const syncShow = (f, v) => f === "rate" ? (v ? `${v}/10` : "なし") : f === "sleeves" ? (v?.length ? slvJson(v) : "なし") : f === "box" ? ({ L: "大", M: "中", S: "小" }[v] || "自動") : f === "flags" ? FLAG_JA(v) : f === "dims" ? (v || []).join("×") || "なし" : typeof v === "boolean" ? (v ? "はい" : "いいえ") : v || "なし";
+const syncShow = (f, v) => f === "skew" ? ({ y: "斜め", n: "まっすぐ" }[v] || "自動") : f === "rate" ? (v ? `${v}/10` : "なし") : f === "sleeves" ? (v?.length ? slvJson(v) : "なし") : f === "box" ? ({ L: "大", M: "中", S: "小" }[v] || "自動") : f === "flags" ? FLAG_JA(v) : f === "dims" ? (v || []).join("×") || "なし" : typeof v === "boolean" ? (v ? "はい" : "いいえ") : v || "なし";
 function syncRows() {
   if (!ownedCfg) return null;
   const cfg = new Map((ownedCfg.games || []).map((c) => [norm(c.name), c]));
@@ -900,6 +902,7 @@ function drawSheet() {
         ${isIncoming(g) ? `<div class="etarow">${FLAGS.find((x) => x[0] === "incoming")[2]} 到着予定${g.eta ? `：${esc(g.eta)}` : ""}<button data-a="arrived">届いた</button></div>` : ""}
         <div class="sflags">${FLAGS.map(([k, l, ic]) => `<button class="sflag f-${k}${(g.flags || []).includes(k) ? " on" : ""}" data-flag="${k}" aria-pressed="${(g.flags || []).includes(k)}">${ic}${l}</button>`).join("")}</div>
         <div class="srate" title="自分の評価（タップで付ける・同じ数をもう一度で消す）"><span class="flbl">評価</span><div class="rbtns">${Array.from({ length: 10 }, (_, k) => k + 1).map((n) => `<button data-rate="${n}" class="${+g.rate >= n ? "on" : ""}${+g.rate === n ? " cur" : ""}" aria-label="${n}点">${n}</button>`).join("")}</div><span class="rv">${g.rate ? `${g.rate}<small>/10</small>` : "未評価"}</span></div>
+        ${img ? `<div class="srate sskew" title="箱絵が斜め・立体の写真か（自動の判定を手で切り替える）"><span class="flbl">箱絵の斜め</span><div class="seg sm">${[["", `自動（${skewAuto(g) ? "斜め" : "まっすぐ"}）`], ["y", "斜め"], ["n", "まっすぐ"]].map(([v, l]) => `<button type="button" data-skew="${v}" class="${(g.skew || "") === v ? "on" : ""}">${l}</button>`).join("")}</div></div>` : ""}
         ${saleBlock(g)}
         <div class="stags">${OS.memo ? "" : `<button class="memobtn" data-a="memo">${g.includes ? `<span class="tag">${esc(g.includes)}</span> ✎` : "＋メモ"}</button>`}</div>
         ${OS.memo ? `<form class="memoform"><input name="m" value="${esc(g.includes || "")}" placeholder="例：拡張入り・スリーブ済み"><button>保存</button><button type="button" data-a="memox">やめる</button></form>` : ""}
@@ -938,6 +941,12 @@ function drawSheet() {
     g.flags = [...new Set([...(g.flags || []).filter((f) => f !== "incoming"), "unopened"])];
     delete g.eta; g.arrived = new Date().toISOString();
     g.edited = [...new Set([...(g.edited || []), "flags", "eta"])]; saveOwned();
+  });
+  // 箱絵の斜め：自動／斜め／まっすぐ（12/20）
+  w.querySelectorAll("[data-skew]").forEach((btn) => btn.onclick = () => {
+    const v = btn.dataset.skew;
+    if (v) g.skew = v; else delete g.skew;
+    saveOwned();
   });
   w.querySelector("[data-a=fav]").onclick = () => { g.fav = !g.fav; if (!g.fav) delete g.fav; saveOwned(); };
   w.querySelector("[data-a=edit]").onclick = () => { OS.edit = !OS.edit; drawSheet(); };
@@ -986,7 +995,7 @@ function infoBlock(g, i) {
     i.age && ["対象年齢", `${i.age}歳〜`], i.year && ["発売年", `${i.year}年`],
     i.weight && ["重さ", `${i.weight} / 5`], i.rating && ["BGG評価", `${i.rating}${i.rank ? `（${i.rank}位）` : ""}`],
     ((b) => (b.cm || b.manual) && ["箱", [boxLabel(b.t), cmText(b.cm)].filter(Boolean).join("・")])(boxSize(g)),
-    skewArt(g) && ["箱絵", "斜め・立体の写真かもしれません（気になるなら箱の写真をチャットに送って直す）"],
+    skewArt(g) && ["箱絵", g.skew === "y" ? "斜め・立体の写真（手動で指定。箱の写真をチャットに送れば直せます）" : "斜め・立体の写真かもしれません（気になるなら箱の写真をチャットに送って直す）"],
   ].filter(Boolean).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`);
   for (const [k, arr] of [["デザイナー", i.designers], ["アーティスト", i.artists], ["出版社", i.publishers]]) if (arr?.length) facts.push(`<dt>${k}</dt><dd class="pchips">${who(arr)}</dd>`);
   const chips = (arr, kind, tr) => (arr || []).map((x) => `<button class="${kind === "cat" ? "cchip" : "mchip"}" data-${kind}="${esc(x)}">${esc(tr(x))}</button>`).join("");
