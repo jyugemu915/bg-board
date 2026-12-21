@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T01:12:21.163Z",
+ "updatedAt": "2026-12-21T10:53:21.193Z",
  "status": [
   {
    "name": "ボドファン",
@@ -20,6 +20,20 @@
    "currency": "¥",
    "end": null,
    "delivery": "2027年4月下旬",
+   "owner": ""
+  },
+  {
+   "site": "ボドファン",
+   "id": "bodofun:amata-biishiki",
+   "title": "『あまた美意識』【新装改訂版】日本の美意識と豊かな色彩が織りなす美意識心得カードゲーム!",
+   "url": "https://bodofun.hoobby.net/projects/amata-biishiki",
+   "image": "https://subcdn.en-jine.com/projects/images/9048/da17b4ceb10b065908f7c5fb159e6405.jpg?r=640x360&c=640x358",
+   "total": null,
+   "goal": null,
+   "rate": null,
+   "currency": "¥",
+   "end": null,
+   "delivery": "2027年4月頃より順次発送予定",
    "owner": ""
   },
   {
@@ -56,9 +70,9 @@
    "title": "MOT COIN第三版を出版したい！",
    "url": "https://bodofun.hoobby.net/projects/mot-coin",
    "image": "https://subcdn.en-jine.com/projects/images/9038/a1a820e3cdc2a02e7de5fa82a9a623b8.jpg?r=640x360&c=640x358",
-   "total": 39500,
+   "total": 46500,
    "goal": 150000,
-   "rate": 26,
+   "rate": 31,
    "currency": "¥",
    "end": "2027-01-09T14:00:00.000Z",
    "delivery": "2027年4月",
@@ -70,9 +84,9 @@
    "title": "財宝か使命か……【第3弾　火脈の奔流】FOREST＆FORTUNE　ダイス系ダンジョン探索",
    "url": "https://bodofun.hoobby.net/projects/forest-fortune-3rd",
    "image": "https://subcdn.en-jine.com/projects/images/8819/a54e422691552cd92b8601c3b8823c58.jpg?r=640x396&c=640x358",
-   "total": 344500,
+   "total": 350700,
    "goal": 500000,
-   "rate": 68,
+   "rate": 70,
    "currency": "¥",
    "end": "2026-12-31T14:00:00.000Z",
    "delivery": "2027年5月頃",
@@ -328,20 +342,6 @@
    "currency": "¥",
    "end": null,
    "delivery": "2026-10-30 12:00:00",
-   "owner": ""
-  },
-  {
-   "site": "ボドファン",
-   "id": "bodofun:echoes-of-breath-re-release-project",
-   "title": "ボードゲーム「息の証」を多くの方に届けたい！",
-   "url": "https://bodofun.hoobby.net/projects/echoes-of-breath-re-release-project",
-   "image": "https://subcdn.en-jine.com/projects/images/8617/81f3620c5741d682dcc5f2c38c239ca9.png?r=640x361&c=640x358",
-   "total": 209000,
-   "goal": 100000,
-   "rate": 209,
-   "currency": "¥",
-   "end": null,
-   "delivery": "８月～9月",
    "owner": ""
   }
  ],
