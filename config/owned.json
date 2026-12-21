@@ -3884,6 +3884,34 @@
    "maker": "Oink Games",
    "includes": "Town 77（タウンロクロクとは別物）",
    "bought": "2025-07"
+  },
+  {
+   "name": "コードネーム：デュエット",
+   "from": "写真 12/21",
+   "bgg": "https://boardgamegeek.com/boardgame/224037",
+   "maker": "ホビージャパン",
+   "flags": [
+    "unopened"
+   ],
+   "bought": "2026-12"
+  },
+  {
+   "name": "Mucks Mäuschen Still",
+   "from": "写真 12/21",
+   "bgg": "https://boardgamegeek.com/boardgame/59310",
+   "maker": "HABA",
+   "flags": [
+    "unopened"
+   ],
+   "bought": "2026-12"
+  },
+  {
+   "name": "Silent Planet",
+   "from": "写真 12/21",
+   "bgg": "https://boardgamegeek.com/boardgame/325841",
+   "maker": "AMIGO",
+   "box": "S",
+   "bought": "2026-12"
   }
  ],
  "remove": [
