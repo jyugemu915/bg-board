@@ -458,7 +458,8 @@
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/364073",
    "parent": "宝石の煌き",
-   "related": true
+   "related": true,
+   "skew": "n"
   },
   {
    "name": "スクエアワン",
@@ -493,7 +494,8 @@
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/244513",
    "parent": "アイスクール",
-   "related": true
+   "related": true,
+   "skew": "n"
   },
   {
    "name": "ボックストップピンボール：ホーンテッドハウス",
@@ -652,13 +654,15 @@
    "name": "蒸気の時代 デラックス版 拡張マップセット vol.I",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/362228",
-   "parent": "蒸気の時代 デラックス版"
+   "parent": "蒸気の時代 デラックス版",
+   "skew": "n"
   },
   {
    "name": "蒸気の時代 デラックス版 拡張マップセット vol.II",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/362227",
-   "parent": "蒸気の時代 デラックス版"
+   "parent": "蒸気の時代 デラックス版",
+   "skew": "n"
   },
   {
    "name": "蒸気の時代 デラックス版 拡張マップセット vol.III",
@@ -670,7 +674,8 @@
    "name": "蒸気の時代 デラックス版 拡張マップセット vol.IV",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/396948",
-   "parent": "蒸気の時代 デラックス版"
+   "parent": "蒸気の時代 デラックス版",
+   "skew": "n"
   },
   {
    "name": "エクスプローラーズ・オブ・ナヴォリア",
@@ -835,7 +840,10 @@
   {
    "name": "ウェザーマシン",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/237179"
+   "bgg": "https://boardgamegeek.com/boardgame/237179",
+   "flags": [
+    "unplayed"
+   ]
   },
   {
    "name": "アークス",
@@ -854,7 +862,8 @@
    "parent": "アークス",
    "flags": [
     "unopened"
-   ]
+   ],
+   "skew": "n"
   },
   {
    "name": "ライノヒーロー",
@@ -913,7 +922,8 @@
   {
    "name": "スシゴー",
    "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/133473"
+   "bgg": "https://boardgamegeek.com/boardgame/133473",
+   "skew": "n"
   },
   {
    "name": "ワードバスケット",
@@ -1194,7 +1204,8 @@
    "img": "https://cf.geekdo-images.com/asA8kd9kLpkA4Q_TF8TjUA__original/img/6nC83nGPPCP0xC9hZ_GWjTG6MHo=/0x0/filters:format(png)/pic8249159.png",
    "box": "S",
    "parent": "ブラフ",
-   "related": true
+   "related": true,
+   "skew": "n"
   },
   {
    "name": "バッファローチェス",
@@ -1477,7 +1488,8 @@
    "box": "S",
    "parent": "インサイダーゲーム",
    "related": true,
-   "rate": 5
+   "rate": 5,
+   "skew": "n"
   },
   {
    "name": "ファフニル",
@@ -1712,7 +1724,8 @@
    "name": "アークス 拡張：ブライテッドリーチ（英語版）",
    "parent": "アークス",
    "from": "写真 11/26（11/27 ユーザー確認）",
-   "bgg": "https://boardgamegeek.com/boardgameexpansion/363757"
+   "bgg": "https://boardgamegeek.com/boardgameexpansion/363757",
+   "skew": "n"
   },
   {
    "name": "ビルドウォー",
@@ -2038,7 +2051,8 @@
   {
    "name": "バイキングシーソー",
    "from": "写真 11/27",
-   "bgg": "https://boardgamegeek.com/boardgame/351810"
+   "bgg": "https://boardgamegeek.com/boardgame/351810",
+   "skew": "n"
   },
   {
    "name": "テストプレイなんてしてないよ",
@@ -2254,7 +2268,8 @@
    ],
    "parent": "ドミニオン",
    "img": "https://cf.geekdo-images.com/YYNhkDaarxsHE1wnadXCJw__original/img/l-50YdednVgOOgj5jOm2dLdgH7o=/0x0/filters:format(jpeg)/pic755185.jpg",
-   "includes": "日本語版"
+   "includes": "日本語版",
+   "skew": "y"
   },
   {
    "name": "ドミニオン 拡張：繁栄",
@@ -2309,7 +2324,8 @@
    ],
    "parent": "ドミニオン",
    "img": "https://cf.geekdo-images.com/ysrkd-IuAdudPmqJC_vW3g__original/img/dvf_sMcnDgSEkInmmUTDgimBh9k=/0x0/filters:format(jpeg)/pic7222568.jpg",
-   "includes": "日本語版"
+   "includes": "日本語版",
+   "skew": "n"
   },
   {
    "name": "ドミニオン 拡張：冒険",
@@ -2386,7 +2402,8 @@
    ],
    "parent": "ドミニオン",
    "img": "https://cf.geekdo-images.com/mP-y5hdX2zqUA9xTKn9KUA__original/img/VUNXoKFrsJDA2ZjvI8mUXuRCk40=/0x0/filters:format(jpeg)/pic7374986.jpg",
-   "includes": "日本語版"
+   "includes": "日本語版",
+   "skew": "n"
   },
   {
    "name": "ドミニオン 拡張：旭日",
@@ -2397,7 +2414,8 @@
    ],
    "parent": "ドミニオン",
    "img": "https://cf.geekdo-images.com/rx2CNR0VUosUJ0ldzitFdg__original/img/s5QFoPifl9Z4w2nofleIPPu-E6o=/0x0/filters:format(jpeg)/pic8481603.jpg",
-   "includes": "日本語版"
+   "includes": "日本語版",
+   "skew": "n"
   },
   {
    "name": "ドミニオン 第二版",
@@ -2645,7 +2663,8 @@
     "untranslated",
     "unplayed"
    ],
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "skew": "n"
   },
   {
    "name": "Lure: Deep Waters",
@@ -2685,7 +2704,8 @@
    "name": "War Chest: Siege",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/324656",
    "parent": "ウォーチェスト",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "skew": "n"
   },
   {
    "name": "War Chest: Tournament Kit",
@@ -2744,7 +2764,8 @@
    "name": "Faraway: People From Below",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/425029",
    "parent": "ファラウェイ",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "skew": "n"
   },
   {
    "name": "Faraway: Under Starry Skies",
@@ -2798,7 +2819,8 @@
    "name": "Challengers!: Cruise Ship Promo Cards",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/432654",
    "parent": "チャレンジャーズ！",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "skew": "n"
   },
   {
    "name": "Challengers!: Winter Park Playmat + Blue Token",
@@ -2886,7 +2908,8 @@
    "bgg": "https://boardgamegeek.com/boardgameexpansion/480070",
    "parent": "キャンバス ビッグボックス",
    "from": "拡張一覧から追加",
-   "inbox": true
+   "inbox": true,
+   "skew": "y"
   },
   {
    "name": "Build War: Invasion of Doretnote",
@@ -3058,13 +3081,15 @@
    "name": "Paper Tales: Beyond the Gates",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/245473",
    "parent": "ペーパーテイルズ",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "skew": "n"
   },
   {
    "name": "Paper Tales: Ce qui forge les légendes",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/365468",
    "parent": "ペーパーテイルズ",
-   "from": "拡張一覧から追加"
+   "from": "拡張一覧から追加",
+   "skew": "n"
   },
   {
    "name": "Tapestry: Plans and Ploys",
@@ -3142,7 +3167,8 @@
     "at": "2026-12-12"
    },
    "parent": "12王国の玉座",
-   "related": true
+   "related": true,
+   "skew": "n"
   },
   {
    "name": "ミリメモリー",
@@ -3522,7 +3548,8 @@
    "bgg": "https://boardgamegeek.com/boardgameexpansion/446477",
    "parent": "ホリデーヒルズ",
    "from": "拡張一覧から追加",
-   "bought": "2026-02"
+   "bought": "2026-02",
+   "skew": "n"
   },
   {
    "name": "Keep the Heroes Out!: Year of the Horse Pack",
@@ -3619,7 +3646,8 @@
    "name": "The Guild of Merchant Explorers: The Queen's Special Orders",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/358682",
    "parent": "ギルド・オブ・マーチャント・エクスプローラーズ",
-   "from": "拡張一覧から追加 12/17"
+   "from": "拡張一覧から追加 12/17",
+   "skew": "n"
   },
   {
    "name": "GOLD（韓国語版）",
@@ -3839,7 +3867,8 @@
    "includes": "Eternal Sevens",
    "bought": "2026-07",
    "parent": "エターナルデックス",
-   "related": true
+   "related": true,
+   "skew": "n"
   },
   {
    "name": "ナゼカヨメチャウ",
