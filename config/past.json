@@ -488,12 +488,6 @@
    "how": "ひよ杜フリマ"
   },
   {
-   "name": "トランプ・トリックス・ゲーム！",
-   "when": "2025-04",
-   "how": "ひよ杜フリマ",
-   "bgg": "https://boardgamegeek.com/boardgame/15261"
-  },
-  {
    "name": "ナンジャモンジャ（緑）",
    "when": "2025-04",
    "how": "ひよ杜フリマ",
@@ -511,18 +505,6 @@
    "when": "2025-04",
    "how": "ひよ杜フリマ",
    "bgg": "https://boardgamegeek.com/boardgame/11971"
-  },
-  {
-   "name": "ワンナイト人狼（ミニチュア版）",
-   "when": "2025-04",
-   "how": "ひよ杜フリマ",
-   "bgg": "https://boardgamegeek.com/boardgame/142503"
-  },
-  {
-   "name": "ito（ミニチュア版）",
-   "when": "2025-04",
-   "how": "ひよ杜フリマ",
-   "bgg": "https://boardgamegeek.com/boardgame/327778"
   },
   {
    "name": "水曜どうでしょうボードゲーム",
@@ -689,24 +671,9 @@
    "bgg": "https://boardgamegeek.com/boardgame/280062"
   },
   {
-   "name": "小早川",
-   "how": "2019年の所持リスト",
-   "bgg": "https://boardgamegeek.com/boardgame/142325"
-  },
-  {
-   "name": "ダンジョンオブマンダム",
-   "note": "エイトではない方",
-   "how": "2019年の所持リスト",
-   "bgg": "https://boardgamegeek.com/boardgame/150312"
-  },
-  {
    "name": "Rocca",
    "how": "2019年の所持リスト",
    "bodoge": "rocca"
-  },
-  {
-   "name": "NONO playing cards",
-   "how": "2019年の所持リスト"
   },
   {
    "name": "Janken Plus",
@@ -732,11 +699,6 @@
    "name": "Button Up!",
    "how": "2019年の所持リスト",
    "bgg": "https://boardgamegeek.com/boardgame/119856"
-  },
-  {
-   "name": "ニムト",
-   "how": "2019年の所持リスト",
-   "bgg": "https://boardgamegeek.com/boardgame/432"
   },
   {
    "name": "フラックス",
@@ -781,20 +743,6 @@
    "about": true,
    "how": "2019年1月の所持リスト",
    "bodoge": "um-krone-und-kragen"
-  },
-  {
-   "name": "人狼バトルロワイヤル2",
-   "when": "2019",
-   "about": true,
-   "how": "2019年1月の所持リスト",
-   "bodoge": "jinro-battle-royal-2"
-  },
-  {
-   "name": "リベリウム",
-   "when": "2019",
-   "about": true,
-   "how": "2019年1月の所持リスト",
-   "bodoge": "librium"
   },
   {
    "name": "パンデミック・レガシー：シーズン1",
