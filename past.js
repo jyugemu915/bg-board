@@ -11,7 +11,7 @@ const pastWhen = (g) => {
   const [y, m] = String(g.when || "").split("-");
   return y ? `${y}年${m ? `${+m}月` : ""}${g.about ? "ごろ" : ""}` : "時期不明";
 };
-const pastImg = (g) => g.img || (g.bgg && oinfo(g)?.image) || "";
+const pastImg = (g) => { const o = g.bgg && oinfo(g); return g.img || o?.thumb || o?.image || ""; };   // 小さく出すだけなので軽い thumb を先に
 function pastRows() {
   const q = norm(PAST.q), byName = (a, b) => a.name.localeCompare(b.name, "ja");
   return pastCfg.filter((g) => !q || norm(`${g.name} ${g.en || ""}`).includes(q))
