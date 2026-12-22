@@ -340,7 +340,8 @@
    "name": "Vienna",
    "when": "2023-10",
    "about": true,
-   "how": "売却リスト"
+   "how": "売却リスト",
+   "bgg": "https://boardgamegeek.com/boardgame/171492"
   },
   {
    "name": "ドラスレ",
@@ -616,8 +617,10 @@
   {
    "name": "ディクシット",
    "note": "拡張5",
-   "how": "2019年の所持リスト",
-   "bgg": "https://boardgamegeek.com/boardgame/39856"
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/39856",
+   "when": "2023",
+   "about": true
   },
   {
    "name": "ラミィキューブ",
@@ -631,8 +634,10 @@
   },
   {
    "name": "禁断の島",
-   "how": "2019年の所持リスト",
-   "bgg": "https://boardgamegeek.com/boardgame/65244"
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/65244",
+   "when": "2023",
+   "about": true
   },
   {
    "name": "チケット・トゥ・ライド ヨーロッパ",
@@ -646,8 +651,10 @@
   },
   {
    "name": "キングドミノ",
-   "how": "2019年の所持リスト",
-   "bgg": "https://boardgamegeek.com/boardgame/204583"
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/204583",
+   "when": "2023",
+   "about": true
   },
   {
    "name": "フルーツジュース",
@@ -656,8 +663,10 @@
   },
   {
    "name": "八十日間世界一周",
-   "how": "2019年の所持リスト",
-   "bgg": "https://boardgamegeek.com/boardgame/204599"
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/204599",
+   "when": "2023",
+   "about": true
   },
   {
    "name": "ピット デラックス",
@@ -670,7 +679,9 @@
   },
   {
    "name": "校正ガール",
-   "how": "2019年の所持リスト"
+   "how": "売却前の写真",
+   "when": "2023",
+   "about": true
   },
   {
    "name": "ボブジテン その３",
@@ -734,16 +745,22 @@
   },
   {
    "name": "ピクトレイル",
-   "how": "2019年の所持リスト"
+   "how": "売却前の写真",
+   "when": "2023",
+   "about": true
   },
   {
    "name": "タブーコード 赤",
-   "how": "2019年の所持リスト",
-   "bgg": "https://boardgamegeek.com/boardgame/307583"
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/307583",
+   "when": "2023",
+   "about": true
   },
   {
    "name": "横暴編集長 〜映画三昧〜",
-   "how": "2019年の所持リスト"
+   "how": "売却前の写真",
+   "when": "2023",
+   "about": true
   },
   {
    "name": "ボーンハンザ",
@@ -785,6 +802,165 @@
    "about": true,
    "how": "2019年1月の所持リスト",
    "bodoge": "pandemic-legacy"
+  },
+  {
+   "name": "オブスクリオ",
+   "when": "2023-10",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/273477"
+  },
+  {
+   "name": "アルハンブラ",
+   "when": "2023-10",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/6249"
+  },
+  {
+   "name": "ロールプレイヤー",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/169426"
+  },
+  {
+   "name": "アズール：シントラのステンドグラス",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/256226"
+  },
+  {
+   "name": "クアックサルバー",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/244521"
+  },
+  {
+   "name": "ディスカバー：未知なる大地へ",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/258244"
+  },
+  {
+   "name": "コンドッティエーレ",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/112"
+  },
+  {
+   "name": "キュリオス",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/275973"
+  },
+  {
+   "name": "ナワバリ",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/325013"
+  },
+  {
+   "name": "ストーリーキューブス：アクションズ",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/89415"
+  },
+  {
+   "name": "ゾン噛まPARTY!!",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真"
+  },
+  {
+   "name": "ito",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/327778"
+  },
+  {
+   "name": "スマッシュアップ",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/122522"
+  },
+  {
+   "name": "ミクロマクロ：クライムシティ",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/318977"
+  },
+  {
+   "name": "サンドキャッスル",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/257733"
+  },
+  {
+   "name": "レクト・ベルソ",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/351155"
+  },
+  {
+   "name": "ニュースの時間ですゴールデン",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真"
+  },
+  {
+   "name": "マスカレイド",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/139030"
+  },
+  {
+   "name": "フォート",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/296912"
+  },
+  {
+   "name": "ヒドゥン・リーダーズ",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/320718"
+  },
+  {
+   "name": "セット＆マッチ",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/270847"
+  },
+  {
+   "name": "エスケープ：ロール＆ライト",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/310198"
+  },
+  {
+   "name": "アークライト：カードゲーム",
+   "when": "2023",
+   "about": true,
+   "how": "売却前の写真",
+   "bgg": "https://boardgamegeek.com/boardgame/300664"
   }
  ]
 }
