@@ -1,6 +1,6 @@
 // ===== 手放したゲーム（12/22） =====
 // 過去に持っていて手放したゲームの一覧。所持ゲームの件数・コラージュ・友人用の一覧には入れない
-// config/past.json：{ games: [{ name, en?, bgg?, img?, when?（"2019-12" か "2019"）, about?（true＝時期は推定）, how?, note? }] }
+// config/past.json：{ games: [{ name, en?, bgg?, bodoge?（ボードゲーマの slug。BGGにないとき）, img?, when?（"2019-12" か "2019"）, about?（true＝時期は推定）, how?, note? }] }
 const LS_PAST = "bgb.past.v1";
 const PAST = Object.assign({ sort: "when" }, store.get(LS_PAST, {}), { open: false, q: "" });
 const PAST_SORTS = [["when", "時期の新しい順"], ["name", "名前順"]];
@@ -11,7 +11,7 @@ const pastWhen = (g) => {
   const [y, m] = String(g.when || "").split("-");
   return y ? `${y}年${m ? `${+m}月` : ""}${g.about ? "ごろ" : ""}` : "時期不明";
 };
-const pastImg = (g) => { const o = g.bgg && oinfo(g); return g.img || o?.thumb || o?.image || ""; };   // 小さく出すだけなので軽い thumb を先に
+const pastImg = (g) => { const o = g.bgg && oinfo(g); return g.img || o?.thumb || o?.image || bodogeInfo[bodogeSlug(g)]?.img || ""; };   // 小さく出すだけなので軽い thumb を先に
 function pastRows() {
   const q = norm(PAST.q), byName = (a, b) => a.name.localeCompare(b.name, "ja");
   return pastCfg.filter((g) => !q || norm(`${g.name} ${g.en || ""}`).includes(q))

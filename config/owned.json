@@ -1284,12 +1284,6 @@
    "box": "S"
   },
   {
-   "name": "ラスベガス",
-   "from": "写真 11/26",
-   "bgg": "https://boardgamegeek.com/boardgame/117959",
-   "skew": "n"
-  },
-  {
    "name": "ビッグショット",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/1125"
@@ -3932,7 +3926,8 @@
   "Keep the Heroes Out!: Dungeons Below",
   "テストプレイなんてしてないよ デッキ構築",
   "オラパマイン",
-  "ペントリーニ"
+  "ペントリーニ",
+  "ラスベガス"
  ],
  "sleeveCat": [
   {

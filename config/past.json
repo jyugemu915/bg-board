@@ -10,7 +10,8 @@
   {
    "name": "ひよこどりっぷ",
    "when": "2019-12",
-   "how": "仙南ボドゲフリマ"
+   "how": "仙南ボドゲフリマ",
+   "bodoge": "chickpea-drip"
   },
   {
    "name": "HAISAI！魔除けシーサー",
@@ -138,7 +139,9 @@
   {
    "name": "モンスターメーカー",
    "when": "2019-12",
-   "how": "仙南ボドゲフリマ"
+   "how": "仙南ボドゲフリマ",
+   "bodoge": "monster-maker-new-edition",
+   "note": "新版（2018年）"
   },
   {
    "name": "キャット＆チョコレート ビジネス編",
@@ -160,7 +163,8 @@
   {
    "name": "タイムボム２",
    "when": "2019-12",
-   "how": "仙南ボドゲフリマ"
+   "how": "仙南ボドゲフリマ",
+   "bodoge": "timebomb-ii"
   },
   {
    "name": "赤ずきんは眠らない",
@@ -206,7 +210,8 @@
   {
    "name": "ブラックマーケット",
    "when": "2019-12",
-   "how": "仙南ボドゲフリマ"
+   "how": "仙南ボドゲフリマ",
+   "bodoge": "black-market"
   },
   {
    "name": "緑のカジノロワイアル",
@@ -223,12 +228,14 @@
   {
    "name": "ファイナルバーガー",
    "when": "2019-12",
-   "how": "仙南ボドゲフリマ"
+   "how": "仙南ボドゲフリマ",
+   "bodoge": "final-burger-last-order"
   },
   {
    "name": "たのしいアウトロー",
    "when": "2019-12",
-   "how": "仙南ボドゲフリマ"
+   "how": "仙南ボドゲフリマ",
+   "bodoge": "tanoshii-outlaw"
   },
   {
    "name": "シンデレラが多すぎる",
@@ -239,7 +246,8 @@
   {
    "name": "そっとおやすみ",
    "when": "2019-12",
-   "how": "仙南ボドゲフリマ"
+   "how": "仙南ボドゲフリマ",
+   "bodoge": "schlafmuetze"
   },
   {
    "name": "ワンナイト人狼 超人ver.",
@@ -632,9 +640,9 @@
    "bgg": "https://boardgamegeek.com/boardgame/14996"
   },
   {
-   "name": "ダンジョンクエスト",
+   "name": "ダンジョンクエスト クラシック",
    "how": "2019年の所持リスト",
-   "bgg": "https://boardgamegeek.com/boardgame/71061"
+   "bgg": "https://boardgamegeek.com/boardgame/157958"
   },
   {
    "name": "キングドミノ",
@@ -682,7 +690,8 @@
   },
   {
    "name": "Rocca",
-   "how": "2019年の所持リスト"
+   "how": "2019年の所持リスト",
+   "bodoge": "rocca"
   },
   {
    "name": "NONO playing cards",
@@ -735,6 +744,47 @@
   {
    "name": "横暴編集長 〜映画三昧〜",
    "how": "2019年の所持リスト"
+  },
+  {
+   "name": "ボーンハンザ",
+   "when": "2019-12",
+   "how": "仙南ボドゲフリマ",
+   "bodoge": "bohn-hansa"
+  },
+  {
+   "name": "ガイスター",
+   "when": "2019",
+   "about": true,
+   "how": "2019年1月の所持リスト",
+   "bodoge": "geister"
+  },
+  {
+   "name": "王への請願",
+   "when": "2019",
+   "about": true,
+   "how": "2019年1月の所持リスト",
+   "bodoge": "um-krone-und-kragen"
+  },
+  {
+   "name": "人狼バトルロワイヤル2",
+   "when": "2019",
+   "about": true,
+   "how": "2019年1月の所持リスト",
+   "bodoge": "jinro-battle-royal-2"
+  },
+  {
+   "name": "リベリウム",
+   "when": "2019",
+   "about": true,
+   "how": "2019年1月の所持リスト",
+   "bodoge": "librium"
+  },
+  {
+   "name": "パンデミック・レガシー：シーズン1",
+   "when": "2019",
+   "about": true,
+   "how": "2019年1月の所持リスト",
+   "bodoge": "pandemic-legacy"
   }
  ]
 }

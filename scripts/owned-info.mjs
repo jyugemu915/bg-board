@@ -152,7 +152,9 @@ console.log(`sleeves: ${ns}件取得（スリーブ情報あり ${Object.values(
 // ボードゲーマ（BGGにないゲームの箱絵）：config の bodoge（URL か slug）→ db.bodoge[slug] = { at, img, title }
 // 画像はページの og:image（1200×630 の余白付き）から、縦横比そのままの 500px 版に変える
 db.bodoge ||= {};
-const slugs = [...new Set((owned.games || []).map((g) => String(g.bodoge || "").match(/(?:games\/)?([a-z0-9][a-z0-9-]*)\/?$/)?.[1]).filter(Boolean))];
+// 手放したゲーム（config/past.json）の bodoge も取る（12/22）
+const pastGames = (await read("../config/past.json", {})).games || [];
+const slugs = [...new Set([...(owned.games || []), ...pastGames].map((g) => String(g.bodoge || "").match(/(?:games\/)?([a-z0-9][a-z0-9-]*)\/?$/)?.[1]).filter(Boolean))];
 let nb2 = 0;
 for (const slug of slugs.filter((s) => !db.bodoge[s] || Date.now() - Date.parse(db.bodoge[s].at) > REFRESH_DAYS * 864e5).slice(0, 30)) {
   try {
