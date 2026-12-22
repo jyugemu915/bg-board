@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T04:38:34.408Z",
+ "updatedAt": "2026-12-22T08:36:02.103Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -60,6 +60,21 @@
   }
  ],
  "items": [
+  {
+   "title": "『momo』マガジンでボードゲーム＆カードゲーム特集",
+   "url": "https://tgiw.info/2026/12/momo34.html",
+   "date": "2026-12-22T04:49:48.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": {
+    "date": "2026-12-07",
+    "label": "12月7日",
+    "exact": true,
+    "kind": "発売"
+   }
+  },
   {
    "title": "ストーリープレイング『ハッピーバースデーグローリア』1月22日発売",
    "url": "https://tgiw.info/2026/12/happy-birthday-gloria.html",
@@ -144,7 +159,7 @@
    "label": "ショップ"
   },
   {
-   "title": "カエルたちのすむ池を作ろう！15枚で組み上げる『ポンドスケープ』",
+   "title": "カエルたちのすむ池を作ろう！『ポンドスケープ』",
    "url": "https://note.com/bluefinchgames/n/n02eb881a0836",
    "date": "2026-12-18T05:09:11.000Z",
    "image": "https://assets.st-note.com/img/1797587425-zIPSonKGc4YQAZj7wrMs1iBO.jpg",
@@ -615,16 +630,6 @@
    "kind": "news",
    "label": "ショップ",
    "vendor": "PlayPunk"
-  },
-  {
-   "title": "TBSテレビ『マツコの知らない世界』にボードゲーム",
-   "url": "https://tgiw.info/2026/12/matsuko-bg.html",
-   "date": "2026-12-16T00:38:53.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
-   "label": "記事",
-   "release": null
   },
   {
    "title": "Clank!: Traveler's Hat",
@@ -2803,6 +2808,22 @@
      "source": "Table Games in the World",
      "url": "https://tgiw.info/2026/11/greenwoodj.html",
      "title": "偽の楽園から生き物たちを救出『グリーンウッド』日本語版、12月5日発売"
+    }
+   ]
+  },
+  {
+   "key": "a:momo:2026-12-07",
+   "game": "momo",
+   "date": "2026-12-07",
+   "label": "12月7日",
+   "exact": true,
+   "type": "発売",
+   "image": "",
+   "links": [
+    {
+     "source": "Table Games in the World",
+     "url": "https://tgiw.info/2026/12/momo34.html",
+     "title": "『momo』マガジンでボードゲーム＆カードゲーム特集"
     }
    ]
   },
@@ -11159,9 +11180,6 @@
   "https://boardgamegeekstore.com/blogs/news/march-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.png?v=1683935162",
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
-  "https://tgiw.info/2026/12/matsuko-bg.html": {
-   "failedAt": "2026-12-22T02:43:57.385Z"
-  },
   "https://tgiw.info/2026/12/sealed-sanatorium.html": {
    "failedAt": "2026-12-21T10:50:23.521Z"
   },
@@ -11188,6 +11206,9 @@
   },
   "https://tgiw.info/2026/12/happy-birthday-gloria.html": {
    "failedAt": "2026-12-22T02:43:57.385Z"
+  },
+  "https://tgiw.info/2026/12/momo34.html": {
+   "failedAt": "2026-12-22T08:36:02.103Z"
   }
  }
 }
