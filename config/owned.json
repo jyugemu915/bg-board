@@ -584,6 +584,12 @@
    "bgg": "https://boardgamegeek.com/boardgame/822"
   },
   {
+   "name": "カルカソンヌ 拡張：王女とドラゴン",
+   "parent": "カルカソンヌ",
+   "from": "チャット 12/22",
+   "bodoge": "carcassonne-burfraulen-und-drache"
+  },
+  {
    "name": "カートグラファー",
    "from": "写真 11/26",
    "bgg": "https://boardgamegeek.com/boardgame/263918"
@@ -1782,6 +1788,13 @@
    "img": "https://image-bodoge.cdn-hoobby.net/small_light(dw=500,dh=500,da=l,ds=s)/picture_2e2bb23f-4c46-42b3-860e-0cc779a9229f.jpg",
    "includes": "日本語版（テンデイズゲームズ）",
    "rate": 9
+  },
+  {
+   "name": "もっと私の世界の見方",
+   "parent": "私の世界の見方",
+   "from": "チャット 12/22",
+   "bodoge": "wie-ich-die-welt-sehe-motto",
+   "includes": "日本語版（テンデイズゲームズ）"
   },
   {
    "name": "テラフォーミングマーズ",
