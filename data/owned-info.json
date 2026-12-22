@@ -3423,6 +3423,474 @@
    "maker": "New Games Order, LLC",
    "at": "2026-11-30T02:43:21.571Z"
   },
+  "432": {
+   "v": 5,
+   "id": "432",
+   "type": "boardgame",
+   "best": "5〜6",
+   "rec": "3〜10",
+   "minTime": 45,
+   "maxTime": 45,
+   "age": 8,
+   "rating": 6.99,
+   "weight": 1.19,
+   "rank": 672,
+   "mechanics": [
+    "Hand Management",
+    "Ordering",
+    "Push Your Luck",
+    "Score-and-Reset Game",
+    "Simultaneous Action Selection"
+   ],
+   "categories": [
+    "Card Game",
+    "Number",
+    "Party Game"
+   ],
+   "designers": [
+    "Wolfgang Kramer"
+   ],
+   "artists": [
+    "Timur Baskakov",
+    "Design Edge",
+    "Oliver Freudenreich",
+    "Bill Herrin",
+    "Gatis Sluka",
+    "Franz Vohwinkel"
+   ],
+   "publishers": [
+    "AMIGO",
+    "999 Games",
+    "Albi",
+    "asmodee",
+    "Brain Games",
+    "Broadway Toys LTD",
+    "Bureau de Juegos",
+    "Buró",
+    "Carletto",
+    "Chokolhá games",
+    "Copag Cards (Copag)",
+    "Dal Negro"
+   ],
+   "families": [
+    "Animals: Cattle / Cows",
+    "Containers: Tin/Metal Box",
+    "Game: 6 nimmt!",
+    "Series: Beveled Boxes (Gigamic)"
+   ],
+   "desc": "In Take 5, a.k.a. 6 nimmt!, Category 5 and many other names, you want to score as few points as possible.\n\nTo play the game, you shuffle the 104 number cards, lay out four cards face-up to start the four rows, then deal ten cards to each player. Each turn, players simultaneously choose and reveal a card from their hand, then add the cards to the rows, with cards being placed in ascending order based on their number; specifically, each card is placed in the row that ends with the highest number that's below the card's number. When the sixth card is placed in a row, the owner of that card claims the other five cards and the sixth card becomes the first card in its row.\n\nIn addition to a number from 1 to 104, each card has a point value. After finishing ten rounds, players tally their score and see whether the game ends. (Category 5 ends when a player has a score greater than 74, for example, while 6 nimmt! ends when someone tops 66.) When this happens, the player with the fewest points wins!\n\n6 nimmt! works with 2-10 players, and the dynamics of gameplay change the more players that you have. One variant for the game has you use only the lowest 34 cards, 44 cards, 54 cards, etc. (instead of all 104 cards) when you have three, four, five, etc. players. This change allows you to know exactly which cards are in play, thereby allowing you to track which cards have been played and know what to expect so that you can (theoretically) make better choices as to which card to play when.",
+   "expansions": [
+    {
+     "id": "20030",
+     "name": "6 nimmt! Plus"
+    },
+    {
+     "id": "315750",
+     "name": "6 nimmt!: Even/Odd"
+    },
+    {
+     "id": "163187",
+     "name": "6 nimmt!: Luggage Promo Card"
+    },
+    {
+     "id": "228784",
+     "name": "6 qui prend!: L'extension vachement bien"
+    },
+    {
+     "id": "416325",
+     "name": "Take 5: The Jumping Cow"
+    }
+   ],
+   "bases": [],
+   "en": "Take 5",
+   "ja": "ニムト",
+   "minp": 2,
+   "maxp": 10,
+   "time": 45,
+   "year": 1994,
+   "thumb": "https://cf.geekdo-images.com/WuOY1XAIJQ-RGAmT_apW_w__small/img/dhNHd8Ztln_lUFAdti6WkPnGTGg=/fit-in/200x150/filters:strip_icc()/pic8632998.jpg",
+   "image": "https://cf.geekdo-images.com/WuOY1XAIJQ-RGAmT_apW_w__original/img/06TSBC2s-cwbxfPmy_pf7n5p-jM=/0x0/filters:format(jpeg)/pic8632998.jpg",
+   "box": [
+    11.9,
+    9.4,
+    2
+   ],
+   "versions": [
+    {
+     "id": "101063",
+     "name": "Mobius Japanese edition",
+     "year": 2007,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/hXSP1LrFfrRT5Tr27lv0Eg__small/img/cWFWNxVPmxlwQH79FBObtQ6oqjU=/fit-in/200x150/filters:strip_icc()/pic1008023.jpg",
+     "image": "https://cf.geekdo-images.com/hXSP1LrFfrRT5Tr27lv0Eg__original/img/5zcvasmxE_lJ3q_GmodPfArvByY=/0x0/filters:format(jpeg)/pic1008023.jpg",
+     "size": [
+      11.9,
+      9.4,
+      2
+     ],
+     "pub": [
+      "AMIGO",
+      "Möbius Games"
+     ]
+    },
+    {
+     "id": "765510",
+     "name": "Hasbro English edition 2025",
+     "year": 2025,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/fpZaCk7c8tvAyQqNbOVPGg__small/img/PaZTcEn0JiuJ_Ul2B3zX_tGd4ko=/fit-in/200x150/filters:strip_icc()/pic8987281.png",
+     "image": "https://cf.geekdo-images.com/fpZaCk7c8tvAyQqNbOVPGg__original/img/_Hq0hcZ3apft7p1HwZ9wnIQAHcU=/0x0/filters:format(png)/pic8987281.png",
+     "size": null,
+     "pub": [
+      "Hasbro",
+      "AMIGO"
+     ]
+    },
+    {
+     "id": "759514",
+     "name": "Thai edition",
+     "year": 2025,
+     "lang": "Thai",
+     "thumb": "https://cf.geekdo-images.com/XsXrPlQw4eK5rRpg9mfoIw__small/img/qlcFGxdu-hQ52U9BqXDnSMFGXxg=/fit-in/200x150/filters:strip_icc()/pic8873461.png",
+     "image": "https://cf.geekdo-images.com/XsXrPlQw4eK5rRpg9mfoIw__original/img/5B2cd_8BbzHsqVjoGFKMOmEAPc4=/0x0/filters:format(png)/pic8873461.png",
+     "size": null,
+     "pub": [
+      "AMIGO",
+      "Lanlalen"
+     ]
+    },
+    {
+     "id": "719465",
+     "name": "Serbian edition",
+     "year": 2024,
+     "lang": "Serbian",
+     "thumb": "https://cf.geekdo-images.com/rtRi-Y_Rl5ezu0Dr_Cue0A__small/img/jJ9PAdua9W0kaNgPvZhNKlanCok=/fit-in/200x150/filters:strip_icc()/pic8282250.jpg",
+     "image": "https://cf.geekdo-images.com/rtRi-Y_Rl5ezu0Dr_Cue0A__original/img/_jJ0IeYdUNuj4oqaVir2INuHGXk=/0x0/filters:format(jpeg)/pic8282250.jpg",
+     "size": null,
+     "pub": [
+      "MIPL"
+     ]
+    },
+    {
+     "id": "661058",
+     "name": "English edition 2023",
+     "year": 2023,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/WuOY1XAIJQ-RGAmT_apW_w__small/img/dhNHd8Ztln_lUFAdti6WkPnGTGg=/fit-in/200x150/filters:strip_icc()/pic8632998.jpg",
+     "image": "https://cf.geekdo-images.com/WuOY1XAIJQ-RGAmT_apW_w__original/img/06TSBC2s-cwbxfPmy_pf7n5p-jM=/0x0/filters:format(jpeg)/pic8632998.jpg",
+     "size": null,
+     "pub": [
+      "AMIGO"
+     ]
+    },
+    {
+     "id": "711214",
+     "name": "Mar Lúdico Spanish edition",
+     "year": 2023,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/Hz3OL2kw5L0iGf0WJmCfIA__small/img/rRvV2lHQiCk_LpnN2SX_R3z73CQ=/fit-in/200x150/filters:strip_icc()/pic8155808.jpg",
+     "image": "https://cf.geekdo-images.com/Hz3OL2kw5L0iGf0WJmCfIA__original/img/vgG8L-5LygnbUabgESmj4y_oAUc=/0x0/filters:format(jpeg)/pic8155808.jpg",
+     "size": [
+      12.2,
+      9.7,
+      2.2
+     ],
+     "pub": [
+      "AMIGO",
+      "Mar Lúdico"
+     ]
+    },
+    {
+     "id": "677787",
+     "name": "Polish fourth edition",
+     "year": 2023,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/0-LVddDq06p_49s_1NpV7w__small/img/NUg47I-5jOLP7JRpGrN4fKPe3xk=/fit-in/200x150/filters:strip_icc()/pic7687406.jpg",
+     "image": "https://cf.geekdo-images.com/0-LVddDq06p_49s_1NpV7w__original/img/kuhvrBxz-sIfS5Tk3mwt1YoLWHE=/0x0/filters:format(jpeg)/pic7687406.jpg",
+     "size": [
+      11.9,
+      9.4,
+      2
+     ],
+     "pub": [
+      "AMIGO",
+      "Rebel Sp. z o.o."
+     ]
+    },
+    {
+     "id": "580786",
+     "name": "Buró Spanish edition",
+     "year": 2020,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/a39uy8peA3NIQFdmvMgkGQ__small/img/cDEVacQki1EBJm8Nt-G1qwW_jAk=/fit-in/200x150/filters:strip_icc()/pic6403816.png",
+     "image": "https://cf.geekdo-images.com/a39uy8peA3NIQFdmvMgkGQ__original/img/mfnjgSiId-_k74PJs9CIPYB3Guc=/0x0/filters:format(png)/pic6403816.png",
+     "size": [
+      15,
+      10,
+      4
+     ],
+     "pub": [
+      "AMIGO",
+      "Buró"
+     ]
+    },
+    {
+     "id": "462021",
+     "name": "Bureau de Juegos Spanish edition",
+     "year": 2019,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/wE5jCeWtVGE9hkNg6Z1uIg__small/img/6S1OLlklv1fpCTZ4OJKGiDL7C2o=/fit-in/200x150/filters:strip_icc()/pic4860328.png",
+     "image": "https://cf.geekdo-images.com/wE5jCeWtVGE9hkNg6Z1uIg__original/img/D4QguTuhNVgey2BoLBGSuIs0MnA=/0x0/filters:format(png)/pic4860328.png",
+     "size": [
+      15,
+      10,
+      4
+     ],
+     "pub": [
+      "AMIGO",
+      "Bureau de Juegos"
+     ]
+    },
+    {
+     "id": "492685",
+     "name": "English edition 2019",
+     "year": 2019,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/qG6LdKgaNtT1oitTWsQN3Q__small/img/07oXvMk_yAuDw16_Ki4LpWPe1_s=/fit-in/200x150/filters:strip_icc()/pic5210798.jpg",
+     "image": "https://cf.geekdo-images.com/qG6LdKgaNtT1oitTWsQN3Q__original/img/rugJZpr2-6aWTtOm1a52D_iyP5o=/0x0/filters:format(jpeg)/pic5210798.jpg",
+     "size": [
+      12.3,
+      9.5,
+      2
+     ],
+     "pub": [
+      "VR Distribution"
+     ]
+    },
+    {
+     "id": "458548",
+     "name": "Fractal Spanish edition",
+     "year": 2019,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/_j4X2Lgxt_NN4l6TGlCJCg__small/img/dHqUjxEAkbZ6R39xeU183HKcQLE=/fit-in/200x150/filters:strip_icc()/pic8563120.jpg",
+     "image": "https://cf.geekdo-images.com/_j4X2Lgxt_NN4l6TGlCJCg__original/img/NpI5Kpi0V0t2gYdtLXk2IgsKYhc=/0x0/filters:format(jpeg)/pic8563120.jpg",
+     "size": [
+      11.9,
+      9.4,
+      2
+     ],
+     "pub": [
+      "Fractal Juegos"
+     ]
+    },
+    {
+     "id": "543461",
+     "name": "Persian/Iranian edition",
+     "year": 2019,
+     "lang": "Persian",
+     "thumb": "https://cf.geekdo-images.com/6UkZVY4Og70xmGVGsGmALw__small/img/FRa8zHjOTcC3fobNRIGrOCkVl8M=/fit-in/200x150/filters:strip_icc()/pic5862313.jpg",
+     "image": "https://cf.geekdo-images.com/6UkZVY4Og70xmGVGsGmALw__original/img/Ma2dXHoACZI8ui_OkCnhrtDPhVM=/0x0/filters:format(jpeg)/pic5862313.jpg",
+     "size": null,
+     "pub": [
+      "AMIGO",
+      "Land of Beautiful Mind (سرزمین ذهن زیبا)"
+     ]
+    },
+    {
+     "id": "348112",
+     "name": "Gigamic French edition",
+     "year": 2017,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/XIxaa5-U24jzdTK3wYnocg__small/img/FMBaHAw_fTJpCusA5feAiLh49lA=/fit-in/200x150/filters:strip_icc()/pic3469189.jpg",
+     "image": "https://cf.geekdo-images.com/XIxaa5-U24jzdTK3wYnocg__original/img/Z29GSwtQVCQ5OYyr-Z5zTrQh0sE=/0x0/filters:format(jpeg)/pic3469189.jpg",
+     "size": [
+      14.5,
+      10.7,
+      2
+     ],
+     "pub": [
+      "Gigamic"
+     ]
+    },
+    {
+     "id": "390930",
+     "name": "999 Games Dutch edition 2016",
+     "year": 2016,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/n1TPSEhD7PIGPpfWsEcVuQ__small/img/GCAVjs_NnjzU6LsIzBqYU5-J3gE=/fit-in/200x150/filters:strip_icc()/pic3738823.png",
+     "image": "https://cf.geekdo-images.com/n1TPSEhD7PIGPpfWsEcVuQ__original/img/Lcx6FZrRsfGUTv545rzHzptXvtk=/0x0/filters:format(png)/pic3738823.png",
+     "size": null,
+     "pub": [
+      "999 Games"
+     ]
+    },
+    {
+     "id": "334447",
+     "name": "Mercurio Spanish second edition",
+     "year": 2016,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/q8PGnftriKGI811_pbzsqA__small/img/ot17q7Ca9Q1wSMabBLrGnt1NSIQ=/fit-in/200x150/filters:strip_icc()/pic3271416.jpg",
+     "image": "https://cf.geekdo-images.com/q8PGnftriKGI811_pbzsqA__original/img/5bn5M3WUotzAEHd_3IZrpSQcyRA=/0x0/filters:format(jpeg)/pic3271416.jpg",
+     "size": [
+      11.9,
+      9.4,
+      2
+     ],
+     "pub": [
+      "Last Level",
+      "Mercurio"
+     ]
+    },
+    {
+     "id": "280068",
+     "name": "English edition 2015",
+     "year": 2015,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/JFhLVSRFQ2mtWRNHgbZ3Wg__small/img/jqJgikalfbCRPAMpjq4bWH0sj08=/fit-in/200x150/filters:strip_icc()/pic2602138.jpg",
+     "image": "https://cf.geekdo-images.com/JFhLVSRFQ2mtWRNHgbZ3Wg__original/img/9fIiXGmstIfL7rLvn9pNXM1Bw6Q=/0x0/filters:format(jpeg)/pic2602138.jpg",
+     "size": [
+      12.4,
+      9.5,
+      2.5
+     ],
+     "pub": [
+      "Mayfair Games"
+     ]
+    },
+    {
+     "id": "329342",
+     "name": "Lautapelit Nordic edition 2015",
+     "year": 2015,
+     "lang": "Danish・Finnish・Norwegian・Swedish",
+     "thumb": "https://cf.geekdo-images.com/G402OlKwMw0Yu9_L2skamA__small/img/NV2Je28nXhQFzvDH-_pigm4gKCc=/fit-in/200x150/filters:strip_icc()/pic3244055.jpg",
+     "image": "https://cf.geekdo-images.com/G402OlKwMw0Yu9_L2skamA__original/img/LQIEeY3iM-4NXSJNU1QrsuWBEnQ=/0x0/filters:format(jpeg)/pic3244055.jpg",
+     "size": [
+      18,
+      13,
+      4
+     ],
+     "pub": [
+      "Lautapelit.fi"
+     ]
+    },
+    {
+     "id": "228965",
+     "name": "AMIGO German 20th-anniversary edition",
+     "year": 2014,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/fj1ijlH_NiYhcG4aoUbTiQ__small/img/T57GLriKiszQfSWgifFvm-njIZ4=/fit-in/200x150/filters:strip_icc()/pic1881496.jpg",
+     "image": "https://cf.geekdo-images.com/fj1ijlH_NiYhcG4aoUbTiQ__original/img/w2is1delim8m89dKABsFXYHt6KQ=/0x0/filters:format(jpeg)/pic1881496.jpg",
+     "size": [
+      11.9,
+      9.4,
+      2
+     ],
+     "pub": [
+      "AMIGO"
+     ]
+    },
+    {
+     "id": "256018",
+     "name": "Mercurio Spanish 20 Aniversario edition",
+     "year": 2014,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/wUa8pFqqX1eSRUFgFcAMeA__small/img/AQ63ajtcx2OShfxHvnwt7QpdjBU=/fit-in/200x150/filters:strip_icc()/pic2267596.jpg",
+     "image": "https://cf.geekdo-images.com/wUa8pFqqX1eSRUFgFcAMeA__original/img/MQIGxRAi547MwTwn5koXawmlOOo=/0x0/filters:format(jpeg)/pic2267596.jpg",
+     "size": [
+      11.9,
+      9.4,
+      2
+     ],
+     "pub": [
+      "Mercurio"
+     ]
+    },
+    {
+     "id": "253387",
+     "name": "Piatnik Hungarian Jubilee edition",
+     "year": 2014,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/1iLZVtKa8HfIHL8_kfVR_g__small/img/mpSqomIcJ69fhqrBA6IbKFJl_Ho=/fit-in/200x150/filters:strip_icc()/pic2246090.jpg",
+     "image": "https://cf.geekdo-images.com/1iLZVtKa8HfIHL8_kfVR_g__original/img/9nAUeZiMz81mazzmh_k8H6Y6dlY=/0x0/filters:format(jpeg)/pic2246090.jpg",
+     "size": [
+      11.9,
+      9.4,
+      2
+     ],
+     "pub": [
+      "AMIGO",
+      "Piatnik Distribution"
+     ]
+    },
+    {
+     "id": "212028",
+     "name": "Copag Portuguese edition",
+     "year": 2013,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/sx_qqAjkHnoS_ZVq1UklDQ__small/img/uo93CSSkIHC5R_KaqmyZqhO85QY=/fit-in/200x150/filters:strip_icc()/pic1695147.jpg",
+     "image": "https://cf.geekdo-images.com/sx_qqAjkHnoS_ZVq1UklDQ__original/img/_RRu_iMa1-5uwpxhXuJdZVAYWGE=/0x0/filters:format(jpeg)/pic1695147.jpg",
+     "size": [
+      11.9,
+      9.4,
+      2
+     ],
+     "pub": [
+      "Copag Cards (Copag)"
+     ]
+    },
+    {
+     "id": "517533",
+     "name": "Korean second edition",
+     "year": 2013,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/PdCcDFh4ZO0irkg3DRpkrA__small/img/4_7pi_n6n1xQxo1zJAEobOiH1h4=/fit-in/200x150/filters:strip_icc()/pic5527751.png",
+     "image": "https://cf.geekdo-images.com/PdCcDFh4ZO0irkg3DRpkrA__original/img/t8yYP8b85R-1i641sHUgyAjp7os=/0x0/filters:format(png)/pic5527751.png",
+     "size": [
+      12.1,
+      9.4,
+      17
+     ],
+     "pub": [
+      "AMIGO",
+      "Korea Boardgames"
+     ]
+    },
+    {
+     "id": "281556",
+     "name": "Polish third edition",
+     "year": 2013,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/bf3Arvu6o6nYZpzY9Y6DjA__small/img/EuR0Zq_2cmjzTHqCxmdGMHagluE=/fit-in/200x150/filters:strip_icc()/pic2620412.png",
+     "image": "https://cf.geekdo-images.com/bf3Arvu6o6nYZpzY9Y6DjA__original/img/ifAjRKMfIIL8Cr7FQ_0T7QB9zaY=/0x0/filters:format(png)/pic2620412.png",
+     "size": [
+      11.9,
+      9.4,
+      2
+     ],
+     "pub": [
+      "G3"
+     ]
+    },
+    {
+     "id": "159594",
+     "name": "Gigamic French Tin Box edition",
+     "year": 2012,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/GxRvE89UP0R7snqik5blDQ__small/img/WgZq01D2SffJ2XJFLJYYVYM-Vc8=/fit-in/200x150/filters:strip_icc()/pic1263414.jpg",
+     "image": "https://cf.geekdo-images.com/GxRvE89UP0R7snqik5blDQ__original/img/3elHRaNot0xwys15J6tpzNi9OsM=/0x0/filters:format(jpeg)/pic1263414.jpg",
+     "size": [
+      14.5,
+      11,
+      2
+     ],
+     "pub": [
+      "Gigamic"
+     ]
+    }
+   ],
+   "maker": "AMIGO",
+   "at": "2026-12-22T14:11:36.575Z"
+  },
   "624": {
    "v": 5,
    "id": "624",
@@ -23704,6 +24172,183 @@
    "maker": "Hobby Japan",
    "at": "2026-11-30T06:39:09.815Z"
   },
+  "142325": {
+   "v": 5,
+   "id": "142325",
+   "type": "boardgame",
+   "best": "5",
+   "rec": "3〜6",
+   "minTime": 15,
+   "maxTime": 15,
+   "age": 9,
+   "rating": 6.34,
+   "weight": 1.17,
+   "rank": 3830,
+   "mechanics": [
+    "Betting and Bluffing"
+   ],
+   "categories": [
+    "Card Game",
+    "Deduction",
+    "Number"
+   ],
+   "designers": [
+    "Jun Sasaki"
+   ],
+   "artists": [
+    "Biboun",
+    "Jun Sasaki"
+   ],
+   "publishers": [
+    "Oink Games",
+    "El Dragón Azul",
+    "GoKids 玩樂小子",
+    "Hachette Boardgames UK",
+    "Heidelberger Spieleverlag",
+    "IELLO",
+    "Pensamento Coletivo",
+    "Superlude Éditions"
+   ],
+   "families": [],
+   "desc": "Kobayakawa is a game of bluffing and deduction. In this stylish new game from Jun Sasaki, components are kept at a minimum - there are only 15 cards, 32 tokens and the start player marker.\n\nThe rules are simple:\n\nAt the start each player is given 4 tokens. In addition 8 tokens are placed in the middle of the table. Spare tokens are set aside.\n\nThe deck is shuffled and each player is dealt one card face down, an additional card is dealt face up next to the deck (this card is called the Kobayakawa).\n\nEach player takes a turn and either:\n\n- Draws a card to their hand and discards one of their 2 hand cards face up in front of them.\nOr\n- Turns over the top card of the deck to replace the current Kobayakawa.\n\nAfter all players have taken their turns, each must decide if they want to stay in and 'fight' by betting a token.\n\nAll players that decided to fight reveal their card. The player that has the lowest value card adds the value of the current Kobayakawa to their own card. The player with the highest number (their own card; or their own card + the Kobayakawa) wins the round and they take all the tokens that players bet, plus a bonus token from the middle, they take the start player token for the next round.\n\nOn the 7th round (when only 2 tokens remain in the middle) the stakes and the bonus are doubled to 2 tokens.\n\nAfter this 7th round the game ends and the player with the most tokens wins the game.\n\nExample Round:\nKobayakawa: 8\nPlayer A: 9\nPlayer B: Pass\nPlayer C: 15\nPlayer D:…",
+   "expansions": [],
+   "bases": [],
+   "en": "Kobayakawa",
+   "ja": "",
+   "minp": 3,
+   "maxp": 6,
+   "time": 15,
+   "year": 2013,
+   "thumb": "https://cf.geekdo-images.com/M4gS6U8lUTFgXH9to6c7LA__small/img/hPYT5rrMpYjYrGjOvb3r59LB-y8=/fit-in/200x150/filters:strip_icc()/pic9194670.png",
+   "image": "https://cf.geekdo-images.com/M4gS6U8lUTFgXH9to6c7LA__original/img/p6rzyoaCbAZsgk9T3yso5Db3mKU=/0x0/filters:format(png)/pic9194670.png",
+   "box": [
+    11.2,
+    6.6,
+    1.9
+   ],
+   "versions": [
+    {
+     "id": "778669",
+     "name": "English/Japanese edition 2025",
+     "year": 2025,
+     "lang": "English・Japanese",
+     "thumb": "https://cf.geekdo-images.com/M4gS6U8lUTFgXH9to6c7LA__small/img/hPYT5rrMpYjYrGjOvb3r59LB-y8=/fit-in/200x150/filters:strip_icc()/pic9194670.png",
+     "image": "https://cf.geekdo-images.com/M4gS6U8lUTFgXH9to6c7LA__original/img/p6rzyoaCbAZsgk9T3yso5Db3mKU=/0x0/filters:format(png)/pic9194670.png",
+     "size": [
+      11,
+      6,
+      3.5
+     ],
+     "pub": [
+      "Hachette Boardgames UK",
+      "Oink Games"
+     ]
+    },
+    {
+     "id": "431570",
+     "name": "English/Japanese edition 2018",
+     "year": 2018,
+     "lang": "English・Japanese",
+     "thumb": "https://cf.geekdo-images.com/lZ7PKOmJQzOJQaX8Ms3UYA__small/img/jFMv-ihkzg8kG_6Dilbp8yCdbHk=/fit-in/200x150/filters:strip_icc()/pic4418770.jpg",
+     "image": "https://cf.geekdo-images.com/lZ7PKOmJQzOJQaX8Ms3UYA__original/img/MJFTXlBIOo3YmTo8UvOcN9Hf-n0=/0x0/filters:format(jpeg)/pic4418770.jpg",
+     "size": [
+      11,
+      6,
+      3.5
+     ],
+     "pub": [
+      "Oink Games"
+     ]
+    },
+    {
+     "id": "478653",
+     "name": "English/Japanese edition 2015",
+     "year": 2015,
+     "lang": "English・Japanese",
+     "thumb": "https://cf.geekdo-images.com/bJvFwood_uqxmZpSARMfYw__small/img/47aHz0hulnZ8uq8lBRQFwwjLXoE=/fit-in/200x150/filters:strip_icc()/pic2260704.jpg",
+     "image": "https://cf.geekdo-images.com/bJvFwood_uqxmZpSARMfYw__original/img/9NnyBBw6jIJILR8AILjm_TJKvUQ=/0x0/filters:format(jpeg)/pic2260704.jpg",
+     "size": [
+      11.2,
+      6.6,
+      1.9
+     ],
+     "pub": [
+      "Oink Games"
+     ]
+    },
+    {
+     "id": "322972",
+     "name": "Spanish edition",
+     "year": 2016,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/mxXR0Wj167e8rZyz6y0Nhw__small/img/KKfBPVaFF3iuXNSBma_4HKvwJto=/fit-in/200x150/filters:strip_icc()/pic3151466.jpg",
+     "image": "https://cf.geekdo-images.com/mxXR0Wj167e8rZyz6y0Nhw__original/img/Tlm7uFXiSEfj6_lenc7VErYltrw=/0x0/filters:format(jpeg)/pic3151466.jpg",
+     "size": null,
+     "pub": [
+      "El Dragón Azul"
+     ]
+    },
+    {
+     "id": "278570",
+     "name": "Chinese edition",
+     "year": 2015,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/AZ1fuaSc9n2hLHRnHKU7JQ__small/img/w1aez42wbSy8w-VMH3crX_05YA0=/fit-in/200x150/filters:strip_icc()/pic3008889.jpg",
+     "image": "https://cf.geekdo-images.com/AZ1fuaSc9n2hLHRnHKU7JQ__original/img/uMqe_VQuZ7-RaMWdcw98fYyBfiE=/0x0/filters:format(jpeg)/pic3008889.jpg",
+     "size": [
+      14,
+      9.9,
+      4.1
+     ],
+     "pub": [
+      "GoKids 玩樂小子"
+     ]
+    },
+    {
+     "id": "278160",
+     "name": "German edition",
+     "year": 2015,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/X3UgeDXli7k6Ld3v92RLeg__small/img/02qhBR4G5DWYp1fwF9QVYluKS4Q=/fit-in/200x150/filters:strip_icc()/pic2575798.jpg",
+     "image": "https://cf.geekdo-images.com/X3UgeDXli7k6Ld3v92RLeg__original/img/PgXGV6-okISzfdFYQ-IyXx0cP3M=/0x0/filters:format(jpeg)/pic2575798.jpg",
+     "size": null,
+     "pub": [
+      "Heidelberger Spieleverlag"
+     ]
+    },
+    {
+     "id": "252653",
+     "name": "English edition",
+     "year": 2014,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/bmkZSLcuR4G0tPYI9pob-g__small/img/1b07YbvcARssryCkp_NpMMkBknk=/fit-in/200x150/filters:strip_icc()/pic2299549.jpg",
+     "image": "https://cf.geekdo-images.com/bmkZSLcuR4G0tPYI9pob-g__original/img/pYJor6QleC3upSUo5bVNVaZ7nGY=/0x0/filters:format(jpeg)/pic2299549.jpg",
+     "size": null,
+     "pub": [
+      "IELLO",
+      "Superlude Éditions"
+     ]
+    },
+    {
+     "id": "252636",
+     "name": "French edition",
+     "year": 2014,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/Ys1mhVskTG4cGEAGrQHZlg__small/img/tjNe-RNKPF50YBtm-66MvfxdQJs=/fit-in/200x150/filters:strip_icc()/pic3947293.jpg",
+     "image": "https://cf.geekdo-images.com/Ys1mhVskTG4cGEAGrQHZlg__original/img/cEVpwOHDRq8kVhJwjnZMgGYLJTo=/0x0/filters:format(jpeg)/pic3947293.jpg",
+     "size": [
+      14,
+      10,
+      4
+     ],
+     "pub": [
+      "Superlude Éditions"
+     ]
+    }
+   ],
+   "maker": "Oink Games",
+   "at": "2026-12-22T14:11:31.291Z"
+  },
   "142379": {
    "v": 5,
    "id": "142379",
@@ -23834,6 +24479,164 @@
    ],
    "maker": "Eagle-Gryphon Games",
    "at": "2026-11-30T02:41:11.708Z"
+  },
+  "142503": {
+   "v": 5,
+   "id": "142503",
+   "type": "boardgame",
+   "best": "5",
+   "rec": "4〜6",
+   "minTime": 10,
+   "maxTime": 10,
+   "age": 10,
+   "rating": 6.11,
+   "weight": 1.22,
+   "rank": 8916,
+   "mechanics": [
+    "Hidden Roles",
+    "Team-Based Game",
+    "Traitor Game",
+    "Variable Player Powers",
+    "Voting"
+   ],
+   "categories": [
+    "Bluffing",
+    "Card Game",
+    "Deduction",
+    "Negotiation",
+    "Party Game"
+   ],
+   "designers": [
+    "Akihisa Okui"
+   ],
+   "artists": [
+    "Luis Francisco",
+    "Emiko Hayashi",
+    "MonsterOctopus"
+   ],
+   "publishers": [
+    "1nite werewolf",
+    "FunBox Jogos",
+    "Hobby World",
+    "Japon Brand",
+    "Moaideas Game Design"
+   ],
+   "families": [
+    "Game: Werewolf / Mafia"
+   ],
+   "desc": "In One Night Werewolf, a simplified version of Werewolf, there is a single night phase and a single day phase. As in werewolf, players are dealt roles which are kept hidden for the duration of the game. During the night phase, players who have the Sorcerer, the Werewolves, and the Phantom Thief each wake up and perform their special action for 10 seconds. During the day phase, players discuss who the werewolves are (or if there even are werewolves). Then all players vote simultaneously for a player. The player with the most votes is killed. If at least one werewolf is killed, the Human team wins. If no werewolf is killed, the Werewolf team wins.",
+   "expansions": [],
+   "bases": [],
+   "en": "One Night Werewolf",
+   "ja": "ワンナイト人狼",
+   "minp": 3,
+   "maxp": 7,
+   "time": 10,
+   "year": 2012,
+   "thumb": "https://cf.geekdo-images.com/teCePgeoQI1onAJuGLwkfg__small/img/gNYsDN8880tkob-p5vjILTQmz6E=/fit-in/200x150/filters:strip_icc()/pic1772885.jpg",
+   "image": "https://cf.geekdo-images.com/teCePgeoQI1onAJuGLwkfg__original/img/3UISk9iA86kWh06iLYYn8VVmAZw=/0x0/filters:format(jpeg)/pic1772885.jpg",
+   "box": [
+    11.9,
+    9.4,
+    2
+   ],
+   "versions": [
+    {
+     "id": "225555",
+     "name": "Japanese edition 2013",
+     "year": 2013,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/XlBwppaCBPNxw8tkd_8wSw__small/img/Gy7TVznEmc2TTptkfzJGDdn4C74=/fit-in/200x150/filters:strip_icc()/pic1834988.png",
+     "image": "https://cf.geekdo-images.com/XlBwppaCBPNxw8tkd_8wSw__original/img/hveB8lglgvyfx8mHaqAWYnJD4E8=/0x0/filters:format(png)/pic1834988.png",
+     "size": null,
+     "pub": [
+      "1nite werewolf"
+     ]
+    },
+    {
+     "id": "208780",
+     "name": "Japanese first edition",
+     "year": 2012,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/XtLQUcpWLyKx4q7DE3WVIg__small/img/TayyfQzK5kKPOxygjN-h8XQ3buU=/fit-in/200x150/filters:strip_icc()/pic1656967.jpg",
+     "image": "https://cf.geekdo-images.com/XtLQUcpWLyKx4q7DE3WVIg__original/img/L6n01rtmgrj1YIo5frwP-4RNw-M=/0x0/filters:format(jpeg)/pic1656967.jpg",
+     "size": [
+      11.9,
+      9.4,
+      2
+     ],
+     "pub": [
+      "1nite werewolf"
+     ]
+    },
+    {
+     "id": "341948",
+     "name": "Russian edition",
+     "year": 2016,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/bOmkh88WdDrlPm-bQpL5Xg__small/img/FtlzWELqBGvtKKJqkkeeuRL7ThY=/fit-in/200x150/filters:strip_icc()/pic3528054.jpg",
+     "image": "https://cf.geekdo-images.com/bOmkh88WdDrlPm-bQpL5Xg__original/img/m56vA2TssJnwhxIKSwIHAzRSucE=/0x0/filters:format(jpeg)/pic3528054.jpg",
+     "size": [
+      15.5,
+      9.3,
+      2.5
+     ],
+     "pub": [
+      "Hobby World"
+     ]
+    },
+    {
+     "id": "231238",
+     "name": "Moaideas Chinese edition",
+     "year": 2014,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/yU1Ty0112xdsb7KRxFvhbw__small/img/IGVMibsd1P1BExRbgLVQI791It8=/fit-in/200x150/filters:strip_icc()/pic1913184.jpg",
+     "image": "https://cf.geekdo-images.com/yU1Ty0112xdsb7KRxFvhbw__original/img/7rTrGKLu5QxF3R-3aI1U_Uohpb0=/0x0/filters:format(jpeg)/pic1913184.jpg",
+     "size": [
+      11.9,
+      9.4,
+      2
+     ],
+     "pub": [
+      "Moaideas Game Design"
+     ]
+    },
+    {
+     "id": "259457",
+     "name": "Portuguese edition",
+     "year": 2014,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/SwV5D02ta_JjHnqVvLxa1A__small/img/5u0oPNxDiDcHTw9XdysoTb357a0=/fit-in/200x150/filters:strip_icc()/pic2314549.png",
+     "image": "https://cf.geekdo-images.com/SwV5D02ta_JjHnqVvLxa1A__original/img/8oGKyBA1Ea80Og6UmfwEk3gBK_U=/0x0/filters:format(png)/pic2314549.png",
+     "size": [
+      9.5,
+      7,
+      2
+     ],
+     "pub": [
+      "FunBox Jogos"
+     ]
+    },
+    {
+     "id": "219062",
+     "name": "English edition for Essen Spiel 2013",
+     "year": 2013,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/teCePgeoQI1onAJuGLwkfg__small/img/gNYsDN8880tkob-p5vjILTQmz6E=/fit-in/200x150/filters:strip_icc()/pic1772885.jpg",
+     "image": "https://cf.geekdo-images.com/teCePgeoQI1onAJuGLwkfg__original/img/3UISk9iA86kWh06iLYYn8VVmAZw=/0x0/filters:format(jpeg)/pic1772885.jpg",
+     "size": [
+      11.9,
+      9.4,
+      2
+     ],
+     "pub": [
+      "1nite werewolf",
+      "Japon Brand"
+     ]
+    }
+   ],
+   "maker": "1nite werewolf",
+   "at": "2026-12-22T14:11:25.884Z"
   },
   "142708": {
    "v": 5,
@@ -25514,6 +26317,413 @@
    ],
    "maker": "Rio Grande Games",
    "at": "2026-11-30T02:37:04.405Z"
+  },
+  "150312": {
+   "v": 5,
+   "id": "150312",
+   "type": "boardgame",
+   "best": "3",
+   "rec": "2〜4",
+   "minTime": 30,
+   "maxTime": 30,
+   "age": 10,
+   "rating": 6.52,
+   "weight": 1.23,
+   "rank": 1709,
+   "mechanics": [
+    "Betting and Bluffing",
+    "Memory",
+    "Player Elimination",
+    "Push Your Luck"
+   ],
+   "categories": [
+    "Bluffing",
+    "Card Game",
+    "Fantasy",
+    "Fighting"
+   ],
+   "designers": [
+    "Hisanori Hiraoka",
+    "Masato Uesugi"
+   ],
+   "artists": [
+    "Dimitri Chappuis",
+    "Bastien Grivet",
+    "Paul Mafayon",
+    "Igor Polouchine",
+    "Masato Uesugi"
+   ],
+   "publishers": [
+    "IELLO",
+    "Oink Games",
+    "2 Pionki",
+    "BoardM Factory",
+    "Bureau de Juegos",
+    "CoolPlay",
+    "Devir",
+    "Geekach LLC",
+    "GoKids 玩樂小子",
+    "Heidelberger Spieleverlag",
+    "Hobby World",
+    "I Was Game"
+   ],
+   "families": [
+    "Series: Mini Games (IELLO)",
+    "Series: Welcome to the Dungeon"
+   ],
+   "desc": "Welcome to the Dungeon — first released as Dungeon of Mandom — is a push-your-luck dungeon delve in which 2-4 players take turns essentially daring each other to go into a dungeon with less equipment than they start off with while filling the dungeon with monsters. Players can win the game by winning 2 rounds or get eliminated from the game by losing 2 rounds. Each player has a 2-sided players card that has a white side and a red side. The first win taps the player card and the 1st loss flips the card over to the red side. A 2nd loss will have the player turn the card back into the box.\n\nThe game is played in rounds. The player sets up the base character and all the equipment equipped. This represents every player as a fully equipped dungeon delver.\n\nEach round, the start player (the person who challenged the dungeon last or the last player to be in a dungeon) can choose to draw a card from the monster deck or pass their turn.\n\nIf they choose to draw, they can do one of two things: (1) keep it and de-equip an equipment or (2) place it face down in the dungeon. Placing it face down in the dungeon creates the dungeon deck and fills the dungeon with monsters that the challenger will have to face later. If they choose to pass their turn, they cannot participate in the rest of the round. Once only one person is left after all the other players have passed their turn, that player then becomes the challenger and must go into the dungeon with only the equipment he has equipped.\n\nThe…",
+   "expansions": [
+    {
+     "id": "211083",
+     "name": "Welcome Back to the Dungeon: Easter Egg"
+    },
+    {
+     "id": "193533",
+     "name": "Welcome to the Dungeon: Toad Promo"
+    }
+   ],
+   "bases": [],
+   "en": "Welcome to the Dungeon",
+   "ja": "ダンジョンオブマンダム",
+   "minp": 2,
+   "maxp": 4,
+   "time": 30,
+   "year": 2013,
+   "thumb": "https://cf.geekdo-images.com/6eQXDEMIWldaut9w7jXihg__small/img/CpRGL9nRUlwYERQzds6WyXRvJ4Y=/fit-in/200x150/filters:strip_icc()/pic6771265.jpg",
+   "image": "https://cf.geekdo-images.com/6eQXDEMIWldaut9w7jXihg__original/img/E_d5wpS2jEaH7mdO6humOGULycA=/0x0/filters:format(jpeg)/pic6771265.jpg",
+   "box": [
+    11.3,
+    6.8,
+    2.1
+   ],
+   "versions": [
+    {
+     "id": "225680",
+     "name": "Japanese first edition (500yen games)",
+     "year": 2013,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/khMfGt4DbrNG7EBKBr5MGA__small/img/JmyX3ZAAtbXhVl7HKwD3EjdtCM8=/fit-in/200x150/filters:strip_icc()/pic1835871.jpg",
+     "image": "https://cf.geekdo-images.com/khMfGt4DbrNG7EBKBr5MGA__original/img/YJvk5BDcO-Pi7M9cTaQso1scx8c=/0x0/filters:format(jpeg)/pic1835871.jpg",
+     "size": null,
+     "pub": [
+      "I Was Game"
+     ]
+    },
+    {
+     "id": "224445",
+     "name": "Japanese second edition",
+     "year": 2013,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/KaQ2VlemFXAdkGXggITNVQ__small/img/5RcIkChm1MCyqoAHEy9WzvZ5Bj8=/fit-in/200x150/filters:strip_icc()/pic5797160.png",
+     "image": "https://cf.geekdo-images.com/KaQ2VlemFXAdkGXggITNVQ__original/img/jDkGdglFCQ4-yGiAxK149IKQTuA=/0x0/filters:format(png)/pic5797160.png",
+     "size": [
+      11.3,
+      6.8,
+      2.1
+     ],
+     "pub": [
+      "Oink Games"
+     ]
+    },
+    {
+     "id": "823012",
+     "name": "Serbian edition",
+     "year": 2026,
+     "lang": "Serbian",
+     "thumb": "https://cf.geekdo-images.com/TMuoO3FTSUqUIiN2XxTJbg__small/img/ZQ81eRcFXi7mmU6ES2HyfVprmaM=/fit-in/200x150/filters:strip_icc()/pic9905030.jpg",
+     "image": "https://cf.geekdo-images.com/TMuoO3FTSUqUIiN2XxTJbg__original/img/DZ-fegFzepDwbNTq4Yn6CVXKVLo=/0x0/filters:format(jpeg)/pic9905030.jpg",
+     "size": null,
+     "pub": [
+      "CoolPlay",
+      "IELLO"
+     ]
+    },
+    {
+     "id": "586859",
+     "name": "Ukrainian edition",
+     "year": 2021,
+     "lang": "Ukrainian",
+     "thumb": "https://cf.geekdo-images.com/9VbmWlPLyZorPSJ1gHukbQ__small/img/GZzY4GTDQU-vRkeny8yJ-5-Pe3Q=/fit-in/200x150/filters:strip_icc()/pic6495957.png",
+     "image": "https://cf.geekdo-images.com/9VbmWlPLyZorPSJ1gHukbQ__original/img/6OXL04gmD3obs5srAEro7Ykm2GI=/0x0/filters:format(png)/pic6495957.png",
+     "size": null,
+     "pub": [
+      "Geekach LLC",
+      "IELLO"
+     ]
+    },
+    {
+     "id": "374093",
+     "name": "Bureau de Juegos Spanish edition",
+     "year": 2018,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/yoDx0VJsvkzRa2kslReZzQ__small/img/9q6SCnCTH8QAtbzZ9WeuZvBVf6s=/fit-in/200x150/filters:strip_icc()/pic3822212.jpg",
+     "image": "https://cf.geekdo-images.com/yoDx0VJsvkzRa2kslReZzQ__original/img/rffE3JYB1Bu1Pra7sD6VPJLR1BQ=/0x0/filters:format(jpeg)/pic3822212.jpg",
+     "size": [
+      15,
+      10,
+      4
+     ],
+     "pub": [
+      "Bureau de Juegos"
+     ]
+    },
+    {
+     "id": "767116",
+     "name": "English edition 2017 with one award",
+     "year": 2017,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/6eQXDEMIWldaut9w7jXihg__small/img/CpRGL9nRUlwYERQzds6WyXRvJ4Y=/fit-in/200x150/filters:strip_icc()/pic6771265.jpg",
+     "image": "https://cf.geekdo-images.com/6eQXDEMIWldaut9w7jXihg__original/img/E_d5wpS2jEaH7mdO6humOGULycA=/0x0/filters:format(jpeg)/pic6771265.jpg",
+     "size": [
+      15.2,
+      10.2,
+      3.8
+     ],
+     "pub": [
+      "IELLO",
+      "Oink Games"
+     ]
+    },
+    {
+     "id": "411502",
+     "name": "English edition 2017 with two awards",
+     "year": 2017,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/TrDOoHvg3OT881FNDgJEtg__small/img/NNvR251N_Xio4iAh84OSy-t4SiY=/fit-in/200x150/filters:strip_icc()/pic4202437.jpg",
+     "image": "https://cf.geekdo-images.com/TrDOoHvg3OT881FNDgJEtg__original/img/WV0G0JzhuYQ73U0DsdUzihmDWHc=/0x0/filters:format(jpeg)/pic4202437.jpg",
+     "size": [
+      14.9,
+      10,
+      4
+     ],
+     "pub": [
+      "IELLO",
+      "Oink Games"
+     ]
+    },
+    {
+     "id": "369687",
+     "name": "Hungarian edition",
+     "year": 2017,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/kq2kgbC7KLs3bzMvKgYLiQ__small/img/feJzdAqnWXl06qTNd7oZLTZRz1k=/fit-in/200x150/filters:strip_icc()/pic3740692.jpg",
+     "image": "https://cf.geekdo-images.com/kq2kgbC7KLs3bzMvKgYLiQ__original/img/Wu4kMUgckl46Y97zPeoG8KbeY84=/0x0/filters:format(jpeg)/pic3740692.jpg",
+     "size": [
+      15,
+      10,
+      4
+     ],
+     "pub": [
+      "Reflexshop"
+     ]
+    },
+    {
+     "id": "565968",
+     "name": "Portuguese edition",
+     "year": 2017,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/IrvMO4Ld9DOiH5_EpInPCg__small/img/tSQM9ZSQKXEyVHzq_w1eaT8NaGg=/fit-in/200x150/filters:strip_icc()/pic6203744.png",
+     "image": "https://cf.geekdo-images.com/IrvMO4Ld9DOiH5_EpInPCg__original/img/Lvk7_wHciS1uyRtSum3dIKUav84=/0x0/filters:format(png)/pic6203744.png",
+     "size": null,
+     "pub": [
+      "IELLO",
+      "Redbox Editora (Redbox)"
+     ]
+    },
+    {
+     "id": "311019",
+     "name": "Chinese edition",
+     "year": 2016,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/TYLa5DamfsW8qrFz42G1lQ__small/img/OU4H9TkYbsG-Secp48AgqoLHYrA=/fit-in/200x150/filters:strip_icc()/pic3010049.jpg",
+     "image": "https://cf.geekdo-images.com/TYLa5DamfsW8qrFz42G1lQ__original/img/-7ZEBJRN56ubI1c_MR0BNBEvTC4=/0x0/filters:format(jpeg)/pic3010049.jpg",
+     "size": [
+      14,
+      10,
+      4
+     ],
+     "pub": [
+      "GoKids 玩樂小子"
+     ]
+    },
+    {
+     "id": "305215",
+     "name": "Devir Spanish edition",
+     "year": 2016,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/g4cQ94755aOi1tbzAYlLFg__small/img/kTRq-Ac2CpqP56gRX5ups2blf6E=/fit-in/200x150/filters:strip_icc()/pic2987515.jpg",
+     "image": "https://cf.geekdo-images.com/g4cQ94755aOi1tbzAYlLFg__original/img/xunW7XtUaqpWMNS2YFPiQSFcjiM=/0x0/filters:format(jpeg)/pic2987515.jpg",
+     "size": [
+      9.8,
+      4,
+      14.6
+     ],
+     "pub": [
+      "Devir"
+     ]
+    },
+    {
+     "id": "343194",
+     "name": "English edition 2016",
+     "year": 2016,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/_p1niLlUCKU4nCs140jrsw__small/img/otM42TsV505FNiG3cg8ae1HeRpU=/fit-in/200x150/filters:strip_icc()/pic3407933.jpg",
+     "image": "https://cf.geekdo-images.com/_p1niLlUCKU4nCs140jrsw__original/img/s6sKwtymbrZZf4HFN0yvC1mNmSQ=/0x0/filters:format(jpeg)/pic3407933.jpg",
+     "size": [
+      15,
+      10,
+      4
+     ],
+     "pub": [
+      "IELLO",
+      "Oink Games"
+     ]
+    },
+    {
+     "id": "308301",
+     "name": "Greek edition",
+     "year": 2016,
+     "lang": "Greek",
+     "thumb": "https://cf.geekdo-images.com/NOgiodgeDbEx2iHj9YCUDg__small/img/fptc5cezOd5tEhBy1JsHYTDE-sg=/fit-in/200x150/filters:strip_icc()/pic2979356.jpg",
+     "image": "https://cf.geekdo-images.com/NOgiodgeDbEx2iHj9YCUDg__original/img/siOzTfN1_H4b_3V8eHh3uuE7YuU=/0x0/filters:format(jpeg)/pic2979356.jpg",
+     "size": null,
+     "pub": [
+      "Kaissa Chess & Games"
+     ]
+    },
+    {
+     "id": "392585",
+     "name": "Romanian edition",
+     "year": 2016,
+     "lang": "Romanian",
+     "thumb": "https://cf.geekdo-images.com/cvc9QugbBp5HZRSxcAboTQ__small/img/TRnqANq2grdjqjV8TI8DcIdvHqY=/fit-in/200x150/filters:strip_icc()/pic4289901.jpg",
+     "image": "https://cf.geekdo-images.com/cvc9QugbBp5HZRSxcAboTQ__original/img/pCNpyVcuFF2-n28alNKXkDcUHF0=/0x0/filters:format(jpeg)/pic4289901.jpg",
+     "size": [
+      14,
+      10,
+      4
+     ],
+     "pub": [
+      "Lex Games"
+     ]
+    },
+    {
+     "id": "316817",
+     "name": "Russian edition",
+     "year": 2016,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/O7ROHFzQOJmnQGi27KvqvA__small/img/VXL2LNku3swHatTD7T1fcFWgtrE=/fit-in/200x150/filters:strip_icc()/pic3534264.png",
+     "image": "https://cf.geekdo-images.com/O7ROHFzQOJmnQGi27KvqvA__original/img/sVVLLQYKq5bidI9r_IApzcFWyVI=/0x0/filters:format(png)/pic3534264.png",
+     "size": null,
+     "pub": [
+      "Hobby World"
+     ]
+    },
+    {
+     "id": "277766",
+     "name": "Dutch edition",
+     "year": 2015,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/l4FXLAy65jEPTd1g4SGjQw__small/img/alDjS1bB8ZXXuzGDMiFIt4J9-hc=/fit-in/200x150/filters:strip_icc()/pic4973871.jpg",
+     "image": "https://cf.geekdo-images.com/l4FXLAy65jEPTd1g4SGjQw__original/img/8I3-SvG4zGWTlU0jZowDFvELM5c=/0x0/filters:format(jpeg)/pic4973871.jpg",
+     "size": null,
+     "pub": [
+      "IELLO"
+     ]
+    },
+    {
+     "id": "264750",
+     "name": "English first edition",
+     "year": 2015,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/2w4G4Ltx0FFwW1XgkXg7Hw__small/img/eSMZGeOZLy66Iqw66Kyd4Qfd7nI=/fit-in/200x150/filters:strip_icc()/pic2436689.jpg",
+     "image": "https://cf.geekdo-images.com/2w4G4Ltx0FFwW1XgkXg7Hw__original/img/3Lopg5JaWBkfqBTPNWmb0AndhKY=/0x0/filters:format(jpeg)/pic2436689.jpg",
+     "size": [
+      14,
+      10,
+      4
+     ],
+     "pub": [
+      "IELLO"
+     ]
+    },
+    {
+     "id": "261121",
+     "name": "French edition",
+     "year": 2015,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/V3ycoJ-0auAXx1h_3CYrzw__small/img/91YBKhpB-vQFPTsdzk2LnE8fQDM=/fit-in/200x150/filters:strip_icc()/pic2430582.jpg",
+     "image": "https://cf.geekdo-images.com/V3ycoJ-0auAXx1h_3CYrzw__original/img/evEkljQJnQ5PBirFwku0b6rvJSk=/0x0/filters:format(jpeg)/pic2430582.jpg",
+     "size": [
+      14,
+      10,
+      4
+     ],
+     "pub": [
+      "IELLO"
+     ]
+    },
+    {
+     "id": "276826",
+     "name": "German edition",
+     "year": 2015,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/MN3qah41wHGMtqNg6OAEIw__small/img/iEPBLGeypGjUbYvy-4PbT7mpQ9s=/fit-in/200x150/filters:strip_icc()/pic2715811.jpg",
+     "image": "https://cf.geekdo-images.com/MN3qah41wHGMtqNg6OAEIw__original/img/TPljY0dxMb143He78vtfIj87KYU=/0x0/filters:format(jpeg)/pic2715811.jpg",
+     "size": [
+      15,
+      10,
+      4.2
+     ],
+     "pub": [
+      "Heidelberger Spieleverlag"
+     ]
+    },
+    {
+     "id": "276360",
+     "name": "Polish edition",
+     "year": 2015,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/zGjbtYArgyOey1x-U-JHBg__small/img/u2YZM87a9WyF3PRFIP-aP3N6sEc=/fit-in/200x150/filters:strip_icc()/pic2859052.jpg",
+     "image": "https://cf.geekdo-images.com/zGjbtYArgyOey1x-U-JHBg__original/img/Y2TqS4HIyLG8ooOPLNd08zPsdZ4=/0x0/filters:format(jpeg)/pic2859052.jpg",
+     "size": null,
+     "pub": [
+      "2 Pionki",
+      "IELLO",
+      "Portal Games"
+     ]
+    },
+    {
+     "id": "312839",
+     "name": "Italian edition",
+     "year": 2014,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/4kQ1vfIVRiX0fMxJAqkehQ__small/img/WW1SAAQAjR5fR7mTdD6kDI64_O8=/fit-in/200x150/filters:strip_icc()/pic3191698.jpg",
+     "image": "https://cf.geekdo-images.com/4kQ1vfIVRiX0fMxJAqkehQ__original/img/d_NReWAPs6vbapq_4jxe0VAnZFs=/0x0/filters:format(jpeg)/pic3191698.jpg",
+     "size": null,
+     "pub": [
+      "uplay.it edizioni"
+     ]
+    },
+    {
+     "id": "243181",
+     "name": "Korean edition",
+     "year": 2014,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/gEWssZomeDCo-Fnxgda9Lw__small/img/OBhRDBlFVlUe8YT422jQUlMJr5U=/fit-in/200x150/filters:strip_icc()/pic2044328.png",
+     "image": "https://cf.geekdo-images.com/gEWssZomeDCo-Fnxgda9Lw__original/img/cWblDRUcBNLUrDNLWVtaV2ba5oU=/0x0/filters:format(png)/pic2044328.png",
+     "size": [
+      11,
+      6.5,
+      1.5
+     ],
+     "pub": [
+      "BoardM Factory"
+     ]
+    }
+   ],
+   "maker": "I Was Game",
+   "at": "2026-12-22T14:11:33.852Z"
   },
   "151347": {
    "v": 5,
@@ -51264,6 +52474,250 @@
    ],
    "maker": "AMIGO",
    "at": "2026-12-21T21:38:58.635Z"
+  },
+  "327778": {
+   "v": 5,
+   "id": "327778",
+   "type": "boardgame",
+   "best": "5〜6",
+   "rec": "3〜9",
+   "minTime": 10,
+   "maxTime": 10,
+   "age": 8,
+   "rating": 7.32,
+   "weight": 1.01,
+   "rank": 985,
+   "mechanics": [
+    "Communication Limits",
+    "Cooperative Game",
+    "Deduction",
+    "Ordering"
+   ],
+   "categories": [
+    "Card Game",
+    "Number"
+   ],
+   "designers": [
+    "326"
+   ],
+   "artists": [
+    "326",
+    "Arclight",
+    "Nadia Carrim"
+   ],
+   "publishers": [
+    "Arclight Games",
+    "Switch Games",
+    "Arcane Wonders",
+    "Don't Panic Games",
+    "HeidelBÄR Games",
+    "A Jogar é que a gente se entende",
+    "Korea Boardgames",
+    "Maldito Games",
+    "Meanbook Games",
+    "MeepleBR",
+    "Studio Supernova",
+    "TWOPLUS Games"
+   ],
+   "families": [],
+   "desc": "ito is a cooperative game where you and your friends will each get your own secret number you then have to try to put in order as a group based on the clues you give related to the chosen theme.\n\nAt the start of the game, each player gets a secret number card that can have a value between 1 and 100. Remember, it's a SECRET, so of course the other players can't tell you directly what number they have, and neither can you!\n\nThe trick is for everyone to understand their intentions just by hearing theme-based clues. Do you and your friends see eye to eye in how you view the world? Have fun finding out in this exciting party game!",
+   "expansions": [
+    {
+     "id": "459141",
+     "name": "ito: Dice Tower 2025 Promo Cards"
+    },
+    {
+     "id": "485065",
+     "name": "ito: Dice Tower 2026 Promo Cards"
+    }
+   ],
+   "bases": [],
+   "en": "ito",
+   "ja": "ito クラシック",
+   "minp": 2,
+   "maxp": 10,
+   "time": 10,
+   "year": 2019,
+   "thumb": "https://cf.geekdo-images.com/CaGsrg17dVTXSP_7sjbm9w__small/img/8ETGKUTLt4EU-wmmPZwoIcNmPxk=/fit-in/200x150/filters:strip_icc()/pic8381709.png",
+   "image": "https://cf.geekdo-images.com/CaGsrg17dVTXSP_7sjbm9w__original/img/ihUpUOGP4Pms1ukM5GitbCeFni8=/0x0/filters:format(png)/pic8381709.png",
+   "box": [
+    15,
+    10,
+    4.4
+   ],
+   "versions": [
+    {
+     "id": "756371",
+     "name": "Japanese second edition",
+     "year": 2025,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/hpmgwDibbn-8rnsPTIC-hQ__small/img/irVQdk3vYoNnOU5wophG1innhhs=/fit-in/200x150/filters:strip_icc()/pic8842072.png",
+     "image": "https://cf.geekdo-images.com/hpmgwDibbn-8rnsPTIC-hQ__original/img/PDnrNrwzNQGglxGw01-r0YCPLmA=/0x0/filters:format(png)/pic8842072.png",
+     "size": null,
+     "pub": [
+      "Arclight Games"
+     ]
+    },
+    {
+     "id": "544519",
+     "name": "Japanese edition",
+     "year": 2019,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/Jz0dykYa1D0ptyCt5wP-fA__small/img/80CXnNlR5Pepl268O7TMkYpaA9U=/fit-in/200x150/filters:strip_icc()/pic6012984.jpg",
+     "image": "https://cf.geekdo-images.com/Jz0dykYa1D0ptyCt5wP-fA__original/img/NbeQBCw--Xc2S3YeLfMqwQsuZBY=/0x0/filters:format(jpeg)/pic6012984.jpg",
+     "size": null,
+     "pub": [
+      "Arclight Games",
+      "Switch Games"
+     ]
+    },
+    {
+     "id": "803975",
+     "name": "Spanish edition",
+     "year": 2026,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/PZm_YeSEOlBU3E64MgdPbg__small/img/gU1-ZcgOKjeoKnoTWzJ1suRmrhg=/fit-in/200x150/filters:strip_icc()/pic9676838.jpg",
+     "image": "https://cf.geekdo-images.com/PZm_YeSEOlBU3E64MgdPbg__original/img/MOGvwEee2pJjCq1mDfkyzz6-gTQ=/0x0/filters:format(jpeg)/pic9676838.jpg",
+     "size": null,
+     "pub": [
+      "Maldito Games"
+     ]
+    },
+    {
+     "id": "713041",
+     "name": "English edition",
+     "year": 2025,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/CaGsrg17dVTXSP_7sjbm9w__small/img/8ETGKUTLt4EU-wmmPZwoIcNmPxk=/fit-in/200x150/filters:strip_icc()/pic8381709.png",
+     "image": "https://cf.geekdo-images.com/CaGsrg17dVTXSP_7sjbm9w__original/img/ihUpUOGP4Pms1ukM5GitbCeFni8=/0x0/filters:format(png)/pic8381709.png",
+     "size": null,
+     "pub": [
+      "Arcane Wonders"
+     ]
+    },
+    {
+     "id": "746067",
+     "name": "French edition",
+     "year": 2025,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/PtVgQxf9Qcicl81uo515Dg__small/img/ogAqFTIfrmvWu84Lk_aVua9DEGU=/fit-in/200x150/filters:strip_icc()/pic8695531.jpg",
+     "image": "https://cf.geekdo-images.com/PtVgQxf9Qcicl81uo515Dg__original/img/mkLu_KgXscApZAcMMXMzau7zyvI=/0x0/filters:format(jpeg)/pic8695531.jpg",
+     "size": [
+      15,
+      10,
+      4.4
+     ],
+     "pub": [
+      "Arclight Games",
+      "Don't Panic Games"
+     ]
+    },
+    {
+     "id": "749591",
+     "name": "Korean edition",
+     "year": 2025,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/qKc63LKtXiKnD7HQKOZQVA__small/img/ykoMj33eNAVWiwJp85Irxu-v7RQ=/fit-in/200x150/filters:strip_icc()/pic8752073.jpg",
+     "image": "https://cf.geekdo-images.com/qKc63LKtXiKnD7HQKOZQVA__original/img/mLhnUnqOQlm8qPH5BNIuTXkHJDA=/0x0/filters:format(jpeg)/pic8752073.jpg",
+     "size": [
+      15,
+      10,
+      3
+     ],
+     "pub": [
+      "Korea Boardgames"
+     ]
+    },
+    {
+     "id": "720354",
+     "name": "German edition",
+     "year": 2024,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/KvwG-AFQjY8kbPwTntAjxQ__small/img/GnzIl1N-sdE92-RGdlr7_f8V-xI=/fit-in/200x150/filters:strip_icc()/pic8410430.jpg",
+     "image": "https://cf.geekdo-images.com/KvwG-AFQjY8kbPwTntAjxQ__original/img/7jjZ9llq5nGiUAZNZ--Wn0TnI-Y=/0x0/filters:format(jpeg)/pic8410430.jpg",
+     "size": [
+      15,
+      10.7,
+      3.2
+     ],
+     "pub": [
+      "Arclight Games",
+      "HeidelBÄR Games"
+     ]
+    },
+    {
+     "id": "706735",
+     "name": "Italian edition",
+     "year": 2024,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/-lMsGD_aHqbTPjDgM5zW_w__small/img/8S92fiCXP6gvON2BjhlF0vzBB-w=/fit-in/200x150/filters:strip_icc()/pic8093566.png",
+     "image": "https://cf.geekdo-images.com/-lMsGD_aHqbTPjDgM5zW_w__original/img/zSHklEL3y1BfolLw7vdbGpUyteA=/0x0/filters:format(png)/pic8093566.png",
+     "size": null,
+     "pub": [
+      "Studio Supernova"
+     ]
+    },
+    {
+     "id": "741475",
+     "name": "MeepleBR Portuguese edition",
+     "year": 2024,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/hMixvnuTqeublMj2oKVpUw__small/img/h7GaMx744rUQqfmhhOnxeQ9OWmU=/fit-in/200x150/filters:strip_icc()/pic8636349.png",
+     "image": "https://cf.geekdo-images.com/hMixvnuTqeublMj2oKVpUw__original/img/pB0yrj22DSFeG4wVSlDlnXaVNfY=/0x0/filters:format(png)/pic8636349.png",
+     "size": [
+      16,
+      11,
+      4.5
+     ],
+     "pub": [
+      "MeepleBR"
+     ]
+    },
+    {
+     "id": "722880",
+     "name": "Thai edition",
+     "year": 2024,
+     "lang": "Thai",
+     "thumb": "https://cf.geekdo-images.com/zok6mAiA1B86Kv3xPaoeHw__small/img/_cHGD_UAkmQ4aelhNsfeeTIvezI=/fit-in/200x150/filters:strip_icc()/pic8140316.png",
+     "image": "https://cf.geekdo-images.com/zok6mAiA1B86Kv3xPaoeHw__original/img/vz32vE701ZyiVZGa-HLWhHqTBhY=/0x0/filters:format(png)/pic8140316.png",
+     "size": [
+      14.4,
+      10.4,
+      4.7
+     ],
+     "pub": [
+      "Arclight Games",
+      "Meanbook Games"
+     ]
+    },
+    {
+     "id": "680227",
+     "name": "English/German edition",
+     "year": 2023,
+     "lang": "English・German",
+     "thumb": "https://cf.geekdo-images.com/k2J1CDOfDB3IQb6ZwEbcqA__small/img/zlZg251oSoYNFOHivcHIX8gg4nU=/fit-in/200x150/filters:strip_icc()/pic7736470.png",
+     "image": "https://cf.geekdo-images.com/k2J1CDOfDB3IQb6ZwEbcqA__original/img/AO5LwCJ2FboRXX2dITAQ4NxtX-A=/0x0/filters:format(png)/pic7736470.png",
+     "size": null,
+     "pub": [
+      "Arclight Games"
+     ]
+    },
+    {
+     "id": "786475",
+     "name": "AJogar Portuguese edition",
+     "year": null,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/ojq6acoG0WDsM6FLku7yfw__small/img/zbwKM7lxiToFwfB9_lW1UJexmiw=/fit-in/200x150/filters:strip_icc()/pic9325565.jpg",
+     "image": "https://cf.geekdo-images.com/ojq6acoG0WDsM6FLku7yfw__original/img/UZcR2asdYIQe4l4OuaOeccOELb4=/0x0/filters:format(jpeg)/pic9325565.jpg",
+     "size": null,
+     "pub": [
+      "Arclight Games",
+      "A Jogar é que a gente se entende"
+     ]
+    }
+   ],
+   "maker": "Arclight Games",
+   "at": "2026-12-22T14:11:28.447Z"
   },
   "329484": {
    "v": 5,
@@ -82884,7 +84338,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-12-22T13:38:16.526Z",
+ "updatedAt": "2026-12-22T14:11:49.822Z",
  "exps": {
   "5": {
    "id": "5",
@@ -83490,6 +84944,17 @@
    "maxp": 2,
    "time": 150,
    "at": "2026-11-27T04:56:32.887Z"
+  },
+  "20030": {
+   "id": "20030",
+   "en": "6 nimmt! Plus",
+   "thumb": "https://cf.geekdo-images.com/bL2pU2XuB2bSi0oWhlFrIg__small/img/auY-oWSi2jfBgfA_Tsonehkb5x8=/fit-in/200x150/filters:strip_icc()/pic510735.jpg",
+   "image": "https://cf.geekdo-images.com/bL2pU2XuB2bSi0oWhlFrIg__original/img/nr0faGcf_RVSLMt_Yhsf0G7h710=/0x0/filters:format(jpeg)/pic510735.jpg",
+   "year": 2005,
+   "minp": 2,
+   "maxp": 7,
+   "time": 45,
+   "at": "2026-12-22T14:11:39.387Z"
   },
   "20660": {
    "id": "20660",
@@ -86662,6 +88127,17 @@
    "time": 30,
    "at": "2026-12-22T13:38:14.021Z"
   },
+  "163187": {
+   "id": "163187",
+   "en": "6 nimmt!: Luggage Promo Card",
+   "thumb": "https://cf.geekdo-images.com/1hq11iE_VmpKWShBBNZQMw__small/img/5AJdI9dbPyJ-Rf79zKPYejd11R0=/fit-in/200x150/filters:strip_icc()/pic2103212.jpg",
+   "image": "https://cf.geekdo-images.com/1hq11iE_VmpKWShBBNZQMw__original/img/Nz9IUHooBWwLHsjn64ClCSwOvfs=/0x0/filters:format(jpeg)/pic2103212.jpg",
+   "year": 2014,
+   "minp": 2,
+   "maxp": 10,
+   "time": 45,
+   "at": "2026-12-22T14:11:39.387Z"
+  },
   "164592": {
    "id": "164592",
    "en": "Can't Stop: Rollin' Down the Highway",
@@ -87618,6 +89094,17 @@
    "time": 90,
    "at": "2026-12-12T04:28:55.887Z"
   },
+  "193533": {
+   "id": "193533",
+   "en": "Welcome to the Dungeon: Toad Promo",
+   "thumb": "https://cf.geekdo-images.com/TfjugfcVmqXYGJ7DkNxYGQ__small/img/XJXik1-4NWy9lRcNmhwprs9x3lI=/fit-in/200x150/filters:strip_icc()/pic2962943.jpg",
+   "image": "https://cf.geekdo-images.com/TfjugfcVmqXYGJ7DkNxYGQ__original/img/Lpk4_eEJt8FLO74SiioxYxU5zWQ=/0x0/filters:format(jpeg)/pic2962943.jpg",
+   "year": 2015,
+   "minp": 2,
+   "maxp": 4,
+   "time": 30,
+   "at": "2026-12-22T14:11:39.387Z"
+  },
   "194488": {
    "id": "194488",
    "en": "Munchkin Knights",
@@ -88082,6 +89569,17 @@
    "time": 90,
    "at": "2026-11-26T14:06:12.361Z"
   },
+  "211083": {
+   "id": "211083",
+   "en": "Welcome Back to the Dungeon: Easter Egg",
+   "thumb": "https://cf.geekdo-images.com/ZmL2wjLtqDoyxvh1krJ3IA__small/img/TNyPA5Piw6E7IsKAsb91R5dhjE4=/fit-in/200x150/filters:strip_icc()/pic3218176.jpg",
+   "image": "https://cf.geekdo-images.com/ZmL2wjLtqDoyxvh1krJ3IA__original/img/dmgehdeQzCIw3bbtFc1ClblEsPw=/0x0/filters:format(jpeg)/pic3218176.jpg",
+   "year": 2016,
+   "minp": 2,
+   "maxp": 4,
+   "time": 30,
+   "at": "2026-12-22T14:11:39.387Z"
+  },
   "211103": {
    "id": "211103",
    "en": "King of Tokyo: Fish Market promo card",
@@ -88447,6 +89945,17 @@
    "maxp": 4,
    "time": null,
    "at": "2026-11-30T05:13:19.597Z"
+  },
+  "228784": {
+   "id": "228784",
+   "en": "6 qui prend!: L'extension vachement bien",
+   "thumb": "https://cf.geekdo-images.com/uQwm6cKfyQeDC7sXP4Ak2A__small/img/QEz42XtEsniAId1YHUdriKsQ-Mc=/fit-in/200x150/filters:strip_icc()/pic3615688.jpg",
+   "image": "https://cf.geekdo-images.com/uQwm6cKfyQeDC7sXP4Ak2A__original/img/fOZnbIwQTPvDrGwvuC_8uqq-lcA=/0x0/filters:format(jpeg)/pic3615688.jpg",
+   "year": 2016,
+   "minp": 2,
+   "maxp": 10,
+   "time": 30,
+   "at": "2026-12-22T14:11:39.387Z"
   },
   "230123": {
    "id": "230123",
@@ -90784,6 +92293,17 @@
    "maxp": 5,
    "time": 120,
    "at": "2026-11-26T02:47:00.141Z"
+  },
+  "315750": {
+   "id": "315750",
+   "en": "6 nimmt!: Even/Odd",
+   "thumb": "https://cf.geekdo-images.com/DqpjI_tZbPvSx3dQeeP82w__small/img/IPvxuMFSxXe4A504_Y3PMFZR_ag=/fit-in/200x150/filters:strip_icc()/pic5558325.jpg",
+   "image": "https://cf.geekdo-images.com/DqpjI_tZbPvSx3dQeeP82w__original/img/oTE8Jfi21wwZ_4xxjxnjltqavT4=/0x0/filters:format(jpeg)/pic5558325.jpg",
+   "year": 2020,
+   "minp": 2,
+   "maxp": 10,
+   "time": 45,
+   "at": "2026-12-22T14:11:39.387Z"
   },
   "316394": {
    "id": "316394",
@@ -94237,6 +95757,17 @@
    "time": 120,
    "at": "2026-11-27T04:56:46.453Z"
   },
+  "416325": {
+   "id": "416325",
+   "en": "Take 5: The Jumping Cow",
+   "thumb": "https://cf.geekdo-images.com/pUKAzPifdiUQ4TuqqyfGZw__small/img/P7PxTAdBhUTxMsQv5-R2BqBDx_Q=/fit-in/200x150/filters:strip_icc()/pic8091981.jpg",
+   "image": "https://cf.geekdo-images.com/pUKAzPifdiUQ4TuqqyfGZw__original/img/BihhKKwaDV_ttFF1fTWmRDADNqU=/0x0/filters:format(jpeg)/pic8091981.jpg",
+   "year": 2024,
+   "minp": 2,
+   "maxp": 10,
+   "time": 45,
+   "at": "2026-12-22T14:11:39.387Z"
+  },
   "416685": {
    "id": "416685",
    "en": "Millennium Blades: Elena Guerrero Character",
@@ -95963,6 +97494,17 @@
    "time": null,
    "at": "2026-12-14T06:59:38.279Z"
   },
+  "459141": {
+   "id": "459141",
+   "en": "ito: Dice Tower 2025 Promo Cards",
+   "thumb": "https://cf.geekdo-images.com/oLIAWCsp2SgxlLXIQZCTnQ__small/img/5lBUL2gog-hsHrHAKPogKFK8Q5k=/fit-in/200x150/filters:strip_icc()/pic9254302.jpg",
+   "image": "https://cf.geekdo-images.com/oLIAWCsp2SgxlLXIQZCTnQ__original/img/rv_277IzlMh2BNZFifgan3BRFmU=/0x0/filters:format(jpeg)/pic9254302.jpg",
+   "year": 2025,
+   "minp": 2,
+   "maxp": 10,
+   "time": null,
+   "at": "2026-12-22T14:11:39.387Z"
+  },
   "459193": {
    "id": "459193",
    "en": "Carcassonne: The Wonders of Humanity Set III",
@@ -96787,6 +98329,17 @@
    "time": 15,
    "at": "2026-12-21T21:39:01.302Z"
   },
+  "485065": {
+   "id": "485065",
+   "en": "ito: Dice Tower 2026 Promo Cards",
+   "thumb": "https://cf.geekdo-images.com/W7bRzEhSzX0vR1kGhk8V0A__small/img/hBycydACEIexeR0TgZp4spIoigI=/fit-in/200x150/filters:strip_icc()/pic9964427.png",
+   "image": "https://cf.geekdo-images.com/W7bRzEhSzX0vR1kGhk8V0A__original/img/56mUQw8KII7t2IFt_hahBk2Wm5o=/0x0/filters:format(png)/pic9964427.png",
+   "year": 2026,
+   "minp": 2,
+   "maxp": 10,
+   "time": null,
+   "at": "2026-12-22T14:11:39.387Z"
+  },
   "485200": {
    "id": "485200",
    "en": "Castle Combo: Sacrés Bestiaux",
@@ -97266,6 +98819,53 @@
        "w": 57,
        "h": 87,
        "n": 89,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "432": {
+   "at": "2026-12-22T14:11:48.320Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 56,
+       "h": 87,
+       "n": 104,
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "AMIGO anniversary (2014) and Lautapelit.fi Nordic (2015) editions",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 56,
+       "h": 87,
+       "n": 114,
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Hasbro/AMIGO 'Beat the Heat' English edition (2025)",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 57.5,
+       "h": 90,
+       "n": 104,
        "note": ""
       }
      ]
@@ -98461,6 +100061,39 @@
     }
    ]
   },
+  "142325": {
+   "at": "2026-12-22T14:11:45.199Z",
+   "sets": [
+    {
+     "name": "IELLO/Superlude Éditions English 1st ed (2014)",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 59,
+       "h": 92,
+       "n": 15,
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Hachette Boardgames UK/Oink Games English edition (2025)",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 57.5,
+       "h": 89.5,
+       "n": 28,
+       "note": "Including one reference card."
+      }
+     ]
+    }
+   ]
+  },
   "142379": {
    "at": "2026-11-27T05:45:38.518Z",
    "sets": [
@@ -98486,6 +100119,10 @@
      ]
     }
    ]
+  },
+  "142503": {
+   "at": "2026-12-22T14:11:41.996Z",
+   "sets": []
   },
   "142708": {
    "at": "2026-12-06T15:00:31.181Z",
@@ -98649,6 +100286,39 @@
        "h": 109,
        "n": 12,
        "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "150312": {
+   "at": "2026-12-22T14:11:46.773Z",
+   "sets": [
+    {
+     "name": "BoardM Factory 'Dungeon of Mandom' Korean 1st ed (2014)",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 60,
+       "h": 92,
+       "n": 17,
+       "note": "Including 4 reference/player cards."
+      }
+     ]
+    },
+    {
+     "name": "IELLO 'Welcome to the Dungeon' English 1st ed (2015)",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 63,
+       "h": 88,
+       "n": 26,
+       "note": "Including 4 reference/player cards and one artwork card."
       }
      ]
     }
@@ -100875,6 +102545,81 @@
   "325841": {
    "at": "2026-12-21T21:39:07.134Z",
    "sets": []
+  },
+  "327778": {
+   "at": "2026-12-22T14:11:43.613Z",
+   "sets": [
+    {
+     "name": "Arclight Games English/German edition (2023)",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "2019 Japanese Edition Art Deck",
+       "w": 44,
+       "h": 63,
+       "n": 101,
+       "note": ""
+      },
+      {
+       "name": "2023 Edition Art Deck",
+       "w": 56,
+       "h": 87,
+       "n": 102,
+       "note": "Including one non-gameplay Mitsuru Nakamura art card."
+      }
+     ]
+    },
+    {
+     "name": "Arclight Games Japanese edition (2019)",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 63,
+       "h": 88,
+       "n": 108,
+       "note": "Including six blank cards."
+      },
+      {
+       "name": "",
+       "w": 44,
+       "h": 63,
+       "n": 50,
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Arclight Games English edition (2025)",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "Category, Illustrated Number, Player, and Zero cards",
+       "w": 63.5,
+       "h": 89,
+       "n": 181,
+       "note": "The category cards are double sided, and will require clear backed sleeves."
+      }
+     ]
+    },
+    {
+     "name": "AJogar/Arclight Games Portuguese edition",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "",
+       "w": 56,
+       "h": 87,
+       "n": 101,
+       "note": "One of these cards is not shuffled."
+      }
+     ]
+    }
+   ]
   },
   "329484": {
    "at": "2026-12-17T13:48:22.016Z",

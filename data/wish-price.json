@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T13:35:01.578Z",
+ "updatedAt": "2026-12-22T14:07:50.751Z",
  "shops": {
   "楽天": {
    "ok": 25,
@@ -16,7 +16,7 @@
   "エクスプローラーズ・オブ・ナヴォリア 拡張：ワールズエッジ": {
    "q": "エクスプローラーズ・オブ・ナヴォリア 拡張：ワールズエッジ",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/471406",
-   "at": "2026-12-22T13:35:01.578Z",
+   "at": "2026-12-22T14:07:50.751Z",
    "offers": [],
    "n": 0,
    "inStock": 0,
@@ -28,7 +28,7 @@
   "My Very First Games – Animal Upon Animal Junior": {
    "q": "My Very First Games – Animal Upon Animal Junior",
    "bgg": "https://boardgamegeek.com/boardgame/334694",
-   "at": "2026-12-22T13:35:01.578Z",
+   "at": "2026-12-22T14:07:50.751Z",
    "offers": [],
    "n": 0,
    "inStock": 0,
@@ -40,7 +40,7 @@
   "はじめてのゲーム・フィッシング": {
    "q": "はじめてのゲーム・フィッシング",
    "bgg": "https://boardgamegeek.com/boardgame/132532",
-   "at": "2026-12-22T13:35:01.578Z",
+   "at": "2026-12-22T14:07:50.751Z",
    "offers": [
     {
      "shop": "楽天",
@@ -78,7 +78,7 @@
   "アズールキッズ": {
    "q": "アズールキッズ",
    "bgg": "https://boardgamegeek.com/boardgame/473359",
-   "at": "2026-12-22T13:35:01.578Z",
+   "at": "2026-12-22T14:07:50.751Z",
    "offers": [],
    "n": 0,
    "inStock": 0,
@@ -90,7 +90,7 @@
   "Capy Cabana": {
    "q": "Capy Cabana",
    "bgg": "https://boardgamegeek.com/boardgame/479444",
-   "at": "2026-12-22T13:35:01.578Z",
+   "at": "2026-12-22T14:07:50.751Z",
    "offers": [],
    "n": 0,
    "inStock": 0,
@@ -102,7 +102,7 @@
   "Pock（IELLO 屋外ダイスゲーム）": {
    "q": "Pock（IELLO 屋外ダイスゲーム）",
    "bgg": "",
-   "at": "2026-12-22T13:35:01.578Z",
+   "at": "2026-12-22T14:07:50.751Z",
    "offers": [],
    "n": 0,
    "inStock": 0,
@@ -114,7 +114,7 @@
   "ピニャコラダイス バーマンズエディション": {
    "q": "ピニャコラダイス バーマンズエディション",
    "bgg": "https://boardgamegeek.com/boardgame/415054",
-   "at": "2026-12-22T13:35:01.578Z",
+   "at": "2026-12-22T14:07:50.751Z",
    "offers": [],
    "n": 0,
    "inStock": 0,
@@ -126,32 +126,8 @@
   "コーヒーラッシュ：ウィンター": {
    "q": "コーヒーラッシュ：ウィンター",
    "bgg": "https://boardgamegeek.com/boardgame/462564",
-   "at": "2026-12-22T13:35:01.578Z",
+   "at": "2026-12-22T14:07:50.751Z",
    "offers": [
-    {
-     "shop": "楽天",
-     "seller": "バトンストア 楽天市場店",
-     "title": "【ポイント2倍】コーヒーラッシュ：ウィンター 日本語版",
-     "url": "https://item.rakuten.co.jp/baton-store/sbga-09527/",
-     "price": 5500,
-     "avail": true
-    },
-    {
-     "shop": "楽天",
-     "seller": "イエローサブマリン楽天市場店",
-     "title": "コーヒーラッシュ：ウィンター日本語版",
-     "url": "https://item.rakuten.co.jp/yellowsubmarine/4580071971066/",
-     "price": 5500,
-     "avail": true
-    },
-    {
-     "shop": "楽天",
-     "seller": "TORAYAMA",
-     "title": "送料無料　【Engames】コーヒーラッシュ：ウィンター 日本語版",
-     "url": "https://item.rakuten.co.jp/torayama/4580071971066/",
-     "price": 5500,
-     "avail": true
-    },
     {
      "shop": "ヨドバシ",
      "seller": "",
@@ -162,14 +138,14 @@
      "stock": "在庫残少 ご注文はお早めに！"
     }
    ],
-   "n": 4,
-   "inStock": 4,
+   "n": 1,
+   "inStock": 1,
    "min": {
     "price": 5500,
-    "shop": "楽天",
-    "seller": "バトンストア 楽天市場店",
-    "url": "https://item.rakuten.co.jp/baton-store/sbga-09527/",
-    "title": "【ポイント2倍】コーヒーラッシュ：ウィンター 日本語版"
+    "shop": "ヨドバシ",
+    "seller": "",
+    "url": "https://www.yodobashi.com/product/100000001010324645/",
+    "title": "エンゲームズ コーヒーラッシュ：ウィンター 日本語版 [ボードゲーム]"
    },
    "low": {
     "price": 5500,
@@ -181,7 +157,7 @@
   "Terraforming Mars: 2vs2": {
    "q": "Terraforming Mars: 2vs2",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/473099",
-   "at": "2026-12-22T13:35:01.578Z",
+   "at": "2026-12-22T14:07:50.751Z",
    "offers": [],
    "n": 0,
    "inStock": 0,
@@ -193,7 +169,7 @@
   "Can't Stop: 5-6 Player Expansion": {
    "q": "Can't Stop: 5-6 Player Expansion",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/460001",
-   "at": "2026-12-22T13:35:01.578Z",
+   "at": "2026-12-22T14:07:50.751Z",
    "offers": [],
    "n": 0,
    "inStock": 0,
@@ -205,7 +181,7 @@
   "Origin Story: Heroes & Villains": {
    "q": "Origin Story: Heroes & Villains",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/473503",
-   "at": "2026-12-22T13:35:01.578Z",
+   "at": "2026-12-22T14:07:50.751Z",
    "offers": [],
    "n": 0,
    "inStock": 0,
@@ -217,7 +193,7 @@
   "Lost Ruins of Arnak: Surprise Shipment": {
    "q": "Lost Ruins of Arnak: Surprise Shipment",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/475207",
-   "at": "2026-12-22T13:35:01.578Z",
+   "at": "2026-12-22T14:07:50.751Z",
    "offers": [],
    "n": 0,
    "inStock": 0,
@@ -229,7 +205,7 @@
   "Dominion: Arcana": {
    "q": "Dominion: Arcana",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/471101",
-   "at": "2026-12-22T13:35:01.578Z",
+   "at": "2026-12-22T14:07:50.751Z",
    "offers": [],
    "n": 0,
    "inStock": 0,
@@ -241,7 +217,7 @@
   "Rats of Wistar: Mechanical Otter Promo Card": {
    "q": "Rats of Wistar: Mechanical Otter Promo Card",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/458844",
-   "at": "2026-12-22T13:35:01.578Z",
+   "at": "2026-12-22T14:07:50.751Z",
    "offers": [],
    "n": 0,
    "inStock": 0,
@@ -253,7 +229,7 @@
   "Rats of Wistar: Clans & Portals": {
    "q": "Rats of Wistar: Clans & Portals",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/455451",
-   "at": "2026-12-22T13:35:01.578Z",
+   "at": "2026-12-22T14:07:50.751Z",
    "offers": [],
    "n": 0,
    "inStock": 0,
@@ -265,7 +241,7 @@
   "Faraway: Beyond the Veil": {
    "q": "Faraway: Beyond the Veil",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/471430",
-   "at": "2026-12-22T13:35:01.578Z",
+   "at": "2026-12-22T14:07:50.751Z",
    "offers": [],
    "n": 0,
    "inStock": 0,
@@ -277,7 +253,7 @@
   "Got Five: Ghost!": {
    "q": "Got Five: Ghost!",
    "bgg": "https://boardgamegeek.com/boardgameexpansion/477459",
-   "at": "2026-12-22T13:35:01.578Z",
+   "at": "2026-12-22T14:07:50.751Z",
    "offers": [],
    "n": 0,
    "inStock": 0,
@@ -289,7 +265,7 @@
   "Wondrous Creatures: Paradisnake Promo Card": {
    "q": "Wondrous Creatures: Paradisnake Promo Card",
    "bgg": "",
-   "at": "2026-12-22T13:35:01.578Z",
+   "at": "2026-12-22T14:07:50.751Z",
    "offers": [],
    "n": 0,
    "inStock": 0,
