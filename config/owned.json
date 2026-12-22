@@ -3934,16 +3934,6 @@
    "bgg": "https://boardgamegeek.com/boardgame/15261"
   },
   {
-   "name": "ワンナイト人狼（ミニチュア版）",
-   "from": "チャット 12/22",
-   "bgg": "https://boardgamegeek.com/boardgame/142503"
-  },
-  {
-   "name": "ito（ミニチュア版）",
-   "from": "チャット 12/22",
-   "bgg": "https://boardgamegeek.com/boardgame/327778"
-  },
-  {
    "name": "小早川",
    "from": "チャット 12/22",
    "bgg": "https://boardgamegeek.com/boardgame/142325"
@@ -3987,7 +3977,9 @@
   "テストプレイなんてしてないよ デッキ構築",
   "オラパマイン",
   "ペントリーニ",
-  "ラスベガス"
+  "ラスベガス",
+  "ワンナイト人狼（ミニチュア版）",
+  "ito（ミニチュア版）"
  ],
  "sleeveCat": [
   {
