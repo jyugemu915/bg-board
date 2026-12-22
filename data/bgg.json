@@ -5800,7 +5800,22 @@
    "label": "ヒューズ アンド キューズ【THE OP】",
    "miss": true,
    "at": "2026-12-22T11:08:28.877Z"
+  },
+  "カルカソンヌ拡張王女とドラゴン": {
+   "label": "カルカソンヌ 拡張：王女とドラゴン",
+   "id": "822",
+   "name": "Carcassonne",
+   "image": "https://cf.geekdo-images.com/peUgu3A20LRmAXAMyDQfpQ__original/img/bP18m_PYjyFOv1IBGgMOteQUneA=/0x0/filters:format(jpeg)/pic8621446.jpg",
+   "thumb": "https://cf.geekdo-images.com/peUgu3A20LRmAXAMyDQfpQ__small/img/oEEslN-EGqh82sNI6Aj4_MFXYg0=/fit-in/200x150/filters:strip_icc()/pic8621446.jpg",
+   "query": "id:822",
+   "at": "2026-12-22T11:48:12.613Z",
+   "alias": "822"
+  },
+  "もっと私の世界の見方": {
+   "label": "もっと私の世界の見方",
+   "miss": true,
+   "at": "2026-12-22T11:48:15.213Z"
   }
  },
- "updatedAt": "2026-12-22T11:08:28.880Z"
+ "updatedAt": "2026-12-22T11:48:15.215Z"
 }
