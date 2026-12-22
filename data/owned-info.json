@@ -82884,7 +82884,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-12-22T11:48:16.188Z",
+ "updatedAt": "2026-12-22T13:22:51.059Z",
  "exps": {
   "5": {
    "id": "5",
@@ -82918,6 +82918,17 @@
    "maxp": 4,
    "time": 60,
    "at": "2026-12-22T08:52:15.775Z"
+  },
+  "112": {
+   "id": "112",
+   "en": "Condottiere",
+   "thumb": "https://cf.geekdo-images.com/PZ3Y8nJBWeQzLrCbjFcNFA__small/img/JlexS7tQcxoP8MUfTCd0ct39a2A=/fit-in/200x150/filters:strip_icc()/pic6974400.jpg",
+   "image": "https://cf.geekdo-images.com/PZ3Y8nJBWeQzLrCbjFcNFA__original/img/8Bpu1jLH8p2HG7Wr3qvtd_v4LP8=/0x0/filters:format(jpeg)/pic6974400.jpg",
+   "year": 1995,
+   "minp": 2,
+   "maxp": 6,
+   "time": 45,
+   "at": "2026-12-22T13:22:42.429Z"
   },
   "140": {
    "id": "140",
@@ -83138,6 +83149,17 @@
    "maxp": 6,
    "time": 60,
    "at": "2026-11-26T03:32:01.767Z"
+  },
+  "6249": {
+   "id": "6249",
+   "en": "Alhambra",
+   "thumb": "https://cf.geekdo-images.com/OiqKsYDh7pqeRYKG__kMSw__small/img/Pj2FP8bV-BHofcDS0eGLh8gzTmI=/fit-in/200x150/filters:strip_icc()/pic4893652.jpg",
+   "image": "https://cf.geekdo-images.com/OiqKsYDh7pqeRYKG__kMSw__original/img/Oe2ZTGE2hUnyZQIEoIjM_zwYfcY=/0x0/filters:format(jpeg)/pic4893652.jpg",
+   "year": 2003,
+   "minp": 2,
+   "maxp": 6,
+   "time": 60,
+   "at": "2026-12-22T13:22:42.429Z"
   },
   "6264": {
    "id": "6264",
@@ -85013,6 +85035,17 @@
    "time": 60,
    "at": "2026-12-22T08:52:04.500Z"
   },
+  "89415": {
+   "id": "89415",
+   "en": "Rory's Story Cubes: Actions",
+   "thumb": "https://cf.geekdo-images.com/exURXm_EMQKZ2XnUnYe_1Q__small/img/P3Q-2yHC8IJsdAcRyO-NRe-fKkg=/fit-in/200x150/filters:strip_icc()/pic5875391.jpg",
+   "image": "https://cf.geekdo-images.com/exURXm_EMQKZ2XnUnYe_1Q__original/img/bFZ32_6iKDO9rfUK-XiomCzGL1k=/0x0/filters:format(jpeg)/pic5875391.jpg",
+   "year": 2007,
+   "minp": 1,
+   "maxp": 12,
+   "time": 20,
+   "at": "2026-12-22T13:22:42.429Z"
+  },
   "90566": {
    "id": "90566",
    "en": "Munchkin Monster Enhancers",
@@ -85480,6 +85513,17 @@
    "time": 40,
    "at": "2026-11-26T03:31:49.189Z"
   },
+  "122522": {
+   "id": "122522",
+   "en": "Smash Up",
+   "thumb": "https://cf.geekdo-images.com/c1DOHkXD35OcqfPoxoSXlA__small/img/kdzBzdj4prsoztFNEFZ6eWv1RVI=/fit-in/200x150/filters:strip_icc()/pic1269874.jpg",
+   "image": "https://cf.geekdo-images.com/c1DOHkXD35OcqfPoxoSXlA__original/img/QhTMABCVrt58dLsps9sAWEu8CpI=/0x0/filters:format(jpeg)/pic1269874.jpg",
+   "year": 2012,
+   "minp": 2,
+   "maxp": 4,
+   "time": 45,
+   "at": "2026-12-22T13:22:42.429Z"
+  },
   "123095": {
    "id": "123095",
    "en": "The Scrolls of Power (fan expansion for Dominion)",
@@ -85886,6 +85930,17 @@
    "maxp": 6,
    "time": 90,
    "at": "2026-12-12T04:29:01.600Z"
+  },
+  "139030": {
+   "id": "139030",
+   "en": "Mascarade",
+   "thumb": "https://cf.geekdo-images.com/OS3ckk3rZbwFi8en1rjiGQ__small/img/p4r9ENijnNYPOB9L_i4ZkPCCACg=/fit-in/200x150/filters:strip_icc()/pic1762410.jpg",
+   "image": "https://cf.geekdo-images.com/OS3ckk3rZbwFi8en1rjiGQ__original/img/LhjLUWnk4Cy0ropDcLAA4A4V20w=/0x0/filters:format(jpeg)/pic1762410.jpg",
+   "year": 2013,
+   "minp": 2,
+   "maxp": 13,
+   "time": 30,
+   "at": "2026-12-22T13:22:42.430Z"
   },
   "139051": {
    "id": "139051",
@@ -86788,6 +86843,17 @@
    "time": 45,
    "at": "2026-11-26T03:31:52.287Z"
   },
+  "169426": {
+   "id": "169426",
+   "en": "Roll Player",
+   "thumb": "https://cf.geekdo-images.com/enmQAOQl99U6wiQvZoL5GQ__small/img/zdtrILXRjphkt5HYP0tuxzlenG4=/fit-in/200x150/filters:strip_icc()/pic2556921.jpg",
+   "image": "https://cf.geekdo-images.com/enmQAOQl99U6wiQvZoL5GQ__original/img/iiKhufERu8v8JpErc5kUoO8WiNw=/0x0/filters:format(jpeg)/pic2556921.jpg",
+   "year": 2016,
+   "minp": 1,
+   "maxp": 4,
+   "time": 90,
+   "at": "2026-12-22T13:22:42.429Z"
+  },
   "169513": {
    "id": "169513",
    "en": "Dorasure",
@@ -86808,6 +86874,17 @@
    "maxp": 6,
    "time": 90,
    "at": "2026-12-12T04:29:20.339Z"
+  },
+  "171492": {
+   "id": "171492",
+   "en": "Vienna",
+   "thumb": "https://cf.geekdo-images.com/-zPsw7fGBFgrd5GQxMcS5Q__small/img/KzEstHYacMi9tjw2f0VDmjTSKFI=/fit-in/200x150/filters:strip_icc()/pic2365501.jpg",
+   "image": "https://cf.geekdo-images.com/-zPsw7fGBFgrd5GQxMcS5Q__original/img/q-zeOmj1a_JGiaKbfbn1iOpW2mM=/0x0/filters:format(jpeg)/pic2365501.jpg",
+   "year": 2015,
+   "minp": 3,
+   "maxp": 5,
+   "time": 30,
+   "at": "2026-12-22T13:22:42.429Z"
   },
   "171915": {
    "id": "171915",
@@ -88817,6 +88894,17 @@
    "time": 45,
    "at": "2026-11-27T13:10:17.048Z"
   },
+  "244521": {
+   "id": "244521",
+   "en": "Quacks",
+   "thumb": "https://cf.geekdo-images.com/B1bLRWzTASZ-xx9NoAE79A__small/img/deG3pr-ORZ3JrGvQA-oQNrwh0l0=/fit-in/200x150/filters:strip_icc()/pic8780293.png",
+   "image": "https://cf.geekdo-images.com/B1bLRWzTASZ-xx9NoAE79A__original/img/HulJk6gFzp_bxl0wzc2XEMq8NLM=/0x0/filters:format(png)/pic8780293.png",
+   "year": 2018,
+   "minp": 2,
+   "maxp": 4,
+   "time": 45,
+   "at": "2026-12-22T13:22:42.429Z"
+  },
   "245473": {
    "id": "245473",
    "en": "Paper Tales: Beyond the Gates",
@@ -89339,6 +89427,17 @@
    "time": 120,
    "at": "2026-12-22T08:52:10.219Z"
   },
+  "256226": {
+   "id": "256226",
+   "en": "Azul: Stained Glass of Sintra",
+   "thumb": "https://cf.geekdo-images.com/RrYR1xB8H7D1B5GwNV8jgQ__small/img/vUGmS3mniayuyVOG-1ulrVGnjSg=/fit-in/200x150/filters:strip_icc()/pic4212417.jpg",
+   "image": "https://cf.geekdo-images.com/RrYR1xB8H7D1B5GwNV8jgQ__original/img/unI8OEWp9Fdv3D_dLahPPdLG1qc=/0x0/filters:format(jpeg)/pic4212417.jpg",
+   "year": 2018,
+   "minp": 2,
+   "maxp": 4,
+   "time": 45,
+   "at": "2026-12-22T13:22:42.429Z"
+  },
   "256783": {
    "id": "256783",
    "en": "Splendor: Jacques Cartier Promo Noble",
@@ -89400,6 +89499,17 @@
    "time": null,
    "at": "2026-12-12T04:29:28.697Z"
   },
+  "257733": {
+   "id": "257733",
+   "en": "Fine Sand",
+   "thumb": "https://cf.geekdo-images.com/fr7qfy2PrtcpVG2S025k1g__small/img/KGhYm8-ZaivQaPaadsbtG5bQZWg=/fit-in/200x150/filters:strip_icc()/pic4250475.jpg",
+   "image": "https://cf.geekdo-images.com/fr7qfy2PrtcpVG2S025k1g__original/img/4yqTqt-qTqITY_ZJ5v3vyVc5QQk=/0x0/filters:format(jpeg)/pic4250475.jpg",
+   "year": 2018,
+   "minp": 1,
+   "maxp": 4,
+   "time": 30,
+   "at": "2026-12-22T13:22:42.430Z"
+  },
   "258218": {
    "id": "258218",
    "en": "Steampunk Rally: Zhuge Liang & Lady Huang",
@@ -89429,6 +89539,17 @@
    "maxp": 8,
    "time": 60,
    "at": "2026-12-12T04:29:31.543Z"
+  },
+  "258244": {
+   "id": "258244",
+   "en": "Discover: Lands Unknown",
+   "thumb": "https://cf.geekdo-images.com/VqU_iPFSE04TL5Dytgh6GQ__small/img/YHdVUbgwrS9TFWVg1aXKdKW_CVE=/fit-in/200x150/filters:strip_icc()/pic4275250.jpg",
+   "image": "https://cf.geekdo-images.com/VqU_iPFSE04TL5Dytgh6GQ__original/img/jjE-X2N3q2FJ6UrZg9CUwCuSguU=/0x0/filters:format(jpeg)/pic4275250.jpg",
+   "year": 2018,
+   "minp": 1,
+   "maxp": 4,
+   "time": 120,
+   "at": "2026-12-22T13:22:42.429Z"
   },
   "259557": {
    "id": "259557",
@@ -89623,6 +89744,17 @@
    "time": 25,
    "at": "2026-12-22T08:52:12.990Z"
   },
+  "270847": {
+   "id": "270847",
+   "en": "Set & Match",
+   "thumb": "https://cf.geekdo-images.com/l0Mk-s0TJKlHZrhWvuNa3w__small/img/qAbXtKhk-5KOwdUXxbz77puBfww=/fit-in/200x150/filters:strip_icc()/pic4594738.png",
+   "image": "https://cf.geekdo-images.com/l0Mk-s0TJKlHZrhWvuNa3w__original/img/5w-n1MPi-laGyg2kHm6hKn11-YY=/0x0/filters:format(png)/pic4594738.png",
+   "year": 2017,
+   "minp": 2,
+   "maxp": 4,
+   "time": 30,
+   "at": "2026-12-22T13:22:42.430Z"
+  },
   "271614": {
    "id": "271614",
    "en": "Millennium Blades: Collusion",
@@ -89682,6 +89814,28 @@
    "maxp": 5,
    "time": 150,
    "at": "2026-11-27T13:10:32.835Z"
+  },
+  "273477": {
+   "id": "273477",
+   "en": "Obscurio",
+   "thumb": "https://cf.geekdo-images.com/gSBn3vnTQ6Hh6JmxA38N7g__small/img/oYWbj-zNavmDg7fS22uOp6NKnnY=/fit-in/200x150/filters:strip_icc()/pic4611791.jpg",
+   "image": "https://cf.geekdo-images.com/gSBn3vnTQ6Hh6JmxA38N7g__original/img/hZUqpAVXnuStIYiL7Poqy-7JLXw=/0x0/filters:format(jpeg)/pic4611791.jpg",
+   "year": 2019,
+   "minp": 2,
+   "maxp": 8,
+   "time": 40,
+   "at": "2026-12-22T13:22:42.429Z"
+  },
+  "275973": {
+   "id": "275973",
+   "en": "Curios",
+   "thumb": "https://cf.geekdo-images.com/uhwNwL-2RKJEg3u-HtPBZQ__small/img/QyEDN9H8_1csXSK2lZGaF4KnD-M=/fit-in/200x150/filters:strip_icc()/pic4643794.jpg",
+   "image": "https://cf.geekdo-images.com/uhwNwL-2RKJEg3u-HtPBZQ__original/img/HAB1FUnD-eOx9DT8u6YA3dEIg9U=/0x0/filters:format(jpeg)/pic4643794.jpg",
+   "year": 2019,
+   "minp": 2,
+   "maxp": 5,
+   "time": 20,
+   "at": "2026-12-22T13:22:42.429Z"
   },
   "276673": {
    "id": "276673",
@@ -90260,6 +90414,17 @@
    "time": 180,
    "at": "2026-11-27T04:56:38.626Z"
   },
+  "296912": {
+   "id": "296912",
+   "en": "Fort",
+   "thumb": "https://cf.geekdo-images.com/hAsqLdANmtExR5Zi41v94Q__small/img/YqmIsRVLpQqM-r5i1rsN91Q6fzg=/fit-in/200x150/filters:strip_icc()/pic5241325.png",
+   "image": "https://cf.geekdo-images.com/hAsqLdANmtExR5Zi41v94Q__original/img/YSzUnMqcnTg-mSk8VEnBQaRRmJU=/0x0/filters:format(png)/pic5241325.png",
+   "year": 2020,
+   "minp": 2,
+   "maxp": 4,
+   "time": 40,
+   "at": "2026-12-22T13:22:42.430Z"
+  },
   "297107": {
    "id": "297107",
    "en": "Munchkin 6: Double Dungeons",
@@ -90341,6 +90506,17 @@
    "maxp": 8,
    "time": 60,
    "at": "2026-12-12T04:29:28.697Z"
+  },
+  "300664": {
+   "id": "300664",
+   "en": "Arkwright: The Card Game",
+   "thumb": "https://cf.geekdo-images.com/8idwh3TfQ5FWGaMExD5HRw__small/img/x0jHHNTOBBwxhRXNGUzMpvGRXGI=/fit-in/200x150/filters:strip_icc()/pic5408665.jpg",
+   "image": "https://cf.geekdo-images.com/8idwh3TfQ5FWGaMExD5HRw__original/img/B1k6WF1u1t4JFMLfF4BgTsAlvuI=/0x0/filters:format(jpeg)/pic5408665.jpg",
+   "year": 2021,
+   "minp": 1,
+   "maxp": 4,
+   "time": 100,
+   "at": "2026-12-22T13:22:45.014Z"
   },
   "301333": {
    "id": "301333",
@@ -90493,6 +90669,17 @@
    "maxp": 4,
    "time": 90,
    "at": "2026-11-27T03:31:08.154Z"
+  },
+  "310198": {
+   "id": "310198",
+   "en": "Escape: Roll & Write",
+   "thumb": "https://cf.geekdo-images.com/aoi0zQkhBESQ_x0CbO8C5A__small/img/qg0Ns9Zc2U39d8jMIdyMcA__a98=/fit-in/200x150/filters:strip_icc()/pic5660629.jpg",
+   "image": "https://cf.geekdo-images.com/aoi0zQkhBESQ_x0CbO8C5A__original/img/SzDv1beLRun9wQs20cx_mGGUc3E=/0x0/filters:format(jpeg)/pic5660629.jpg",
+   "year": 2021,
+   "minp": 2,
+   "maxp": 4,
+   "time": 30,
+   "at": "2026-12-22T13:22:42.430Z"
   },
   "311247": {
    "id": "311247",
@@ -90804,6 +90991,17 @@
    "time": 30,
    "at": "2026-11-26T03:32:23.548Z"
   },
+  "318977": {
+   "id": "318977",
+   "en": "MicroMacro: Crime City",
+   "thumb": "https://cf.geekdo-images.com/bLL3P-G25nIUkFjHxfJfnw__small/img/XY_Z5rRJe3IPLRfOvWp70OM2B68=/fit-in/200x150/filters:strip_icc()/pic7632081.jpg",
+   "image": "https://cf.geekdo-images.com/bLL3P-G25nIUkFjHxfJfnw__original/img/HBEhgjfb0QcF9pFrdJ8VYhBapoU=/0x0/filters:format(jpeg)/pic7632081.jpg",
+   "year": 2020,
+   "minp": 1,
+   "maxp": 4,
+   "time": 45,
+   "at": "2026-12-22T13:22:42.429Z"
+  },
   "319080": {
    "id": "319080",
    "en": "Cartographers: New Discoveries",
@@ -90903,6 +91101,17 @@
    "maxp": 5,
    "time": 45,
    "at": "2026-11-26T03:32:01.767Z"
+  },
+  "320718": {
+   "id": "320718",
+   "en": "Hidden Leaders",
+   "thumb": "https://cf.geekdo-images.com/vDu0Zb4ooGEOF29ZaRQ3EQ__small/img/3AcQZQ_MB1dJiQlQzcJMjDK637M=/fit-in/200x150/filters:strip_icc()/pic5845169.jpg",
+   "image": "https://cf.geekdo-images.com/vDu0Zb4ooGEOF29ZaRQ3EQ__original/img/SP1CFuPlOKKOVtz66o1nKQwBS3o=/0x0/filters:format(jpeg)/pic5845169.jpg",
+   "year": 2022,
+   "minp": 2,
+   "maxp": 6,
+   "time": 40,
+   "at": "2026-12-22T13:22:42.430Z"
   },
   "321496": {
    "id": "321496",
@@ -91013,6 +91222,17 @@
    "maxp": 6,
    "time": null,
    "at": "2026-11-26T03:32:01.766Z"
+  },
+  "325013": {
+   "id": "325013",
+   "en": "ナワバリ (Nawabari)",
+   "thumb": "https://cf.geekdo-images.com/_qfzpwymsBN8LjoE4I5Xrw__small/img/bI0AWISMjou8l_lUmY-NRsQfOC0=/fit-in/200x150/filters:strip_icc()/pic5876632.jpg",
+   "image": "https://cf.geekdo-images.com/_qfzpwymsBN8LjoE4I5Xrw__original/img/Fa7WgP7lUvbo3pdmEdreua5GE6o=/0x0/filters:format(jpeg)/pic5876632.jpg",
+   "year": 2020,
+   "minp": 2,
+   "maxp": 5,
+   "time": 15,
+   "at": "2026-12-22T13:22:42.429Z"
   },
   "325310": {
    "id": "325310",
@@ -91875,6 +92095,17 @@
    "maxp": 5,
    "time": null,
    "at": "2026-11-27T04:56:42.131Z"
+  },
+  "351155": {
+   "id": "351155",
+   "en": "Recto Verso",
+   "thumb": "https://cf.geekdo-images.com/N-CfaDK7BfCI-mGzMK4v9Q__small/img/35Q6_70_g3mgMycVCu2wkY-2U-s=/fit-in/200x150/filters:strip_icc()/pic6574768.jpg",
+   "image": "https://cf.geekdo-images.com/N-CfaDK7BfCI-mGzMK4v9Q__original/img/2OuvYhX_An11_iSjwL2_H4pm-7o=/0x0/filters:format(jpeg)/pic6574768.jpg",
+   "year": 2021,
+   "minp": 2,
+   "maxp": 6,
+   "time": null,
+   "at": "2026-12-22T13:22:42.430Z"
   },
   "351232": {
    "id": "351232",
@@ -104433,6 +104664,16 @@
    "at": "2026-12-22T11:08:59.829Z",
    "img": "https://image-bodoge.cdn-hoobby.net/small_light(dw=500,dh=500,da=l,ds=s)/picture_5b7ce670-3501-4ff4-9db9-ddbe5609d53d.jpg",
    "title": "パンデミック・レガシー：シーズン1"
+  },
+  "carcassonne-burfraulen-und-drache": {
+   "at": "2026-12-22T13:22:48.287Z",
+   "img": "https://image-bodoge.cdn-hoobby.net/small_light(dw=500,dh=500,da=l,ds=s)/picture_51e0e9ec-fedc-468e-8e11-e6b817370185.jpg",
+   "title": "カルカソンヌ：王女とドラゴン"
+  },
+  "wie-ich-die-welt-sehe-motto": {
+   "at": "2026-12-22T13:22:49.857Z",
+   "img": "https://image-bodoge.cdn-hoobby.net/small_light(dw=500,dh=500,da=l,ds=s)/picture_89090b40-89a1-40ce-be62-51893bef5e3a.jpg",
+   "title": "もっと私の世界の見方"
   }
  }
 }
