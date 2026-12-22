@@ -1,6 +1,6 @@
 const T=process.env.BGG_TOKEN,sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function api(p){for(let i=0;i<6;i++){const r=await fetch("https://boardgamegeek.com/xmlapi2/"+p,{headers:{Authorization:`Bearer ${T}`}});if(r.status===202||r.status===429){await sleep(5000);continue}if(!r.ok)return "";return r.text()}return ""}
-const Q=`Settlers of America|Catan Histories|Nanjamonja|ナンジャモンジャ|Toddles|Dorasure|ドラスレ|Manchester|Zero`.split("|");
+const Q=`Roll Player|Azul: Stained Glass of Sintra|The Quacks of Quedlinburg|Discover: Lands Unknown|Condottiere|Curios|Nawabari|ナワバリ|Story Cubes: Actions|ゾン噛ま|ポケットに|Smash Up|MicroMacro: Crime City|Fine Sand|Recto Verso|ゴールデン|News Golden|Mascarade|Fort|Hidden Leaders|Set & Match|Escape: Roll & Write|Race for the Galaxy|Roll for the Galaxy|Arkwright: The Card Game|Alhambra|Vienna|Farm Bunny|Game Binder`.split("|");
 const m={},all=new Set();const dec=s=>s.replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(+n)).replace(/&#039;/g,"'").replace(/&amp;/g,"&").replace(/&quot;/g,'"');
 for(const q of Q){const x=await api("search?type=boardgame,boardgameexpansion&query="+encodeURIComponent(q));const h=[...x.matchAll(/<item type="(\w+)" id="(\d+)">\s*<name type="\w+" value="([^"]*)"\s*\/>(?:\s*<yearpublished value="(\d+)")?/g)].map(a=>({id:a[2],n:dec(a[3]),y:a[4]}));
 const l=q.toLowerCase();const s=h.sort((a,b)=>(b.n.toLowerCase()===l)-(a.n.toLowerCase()===l)||(b.n.toLowerCase().startsWith(l))-(a.n.toLowerCase().startsWith(l))||a.n.length-b.n.length).slice(0,14);m[q]=s;s.forEach(r=>all.add(r.id));await sleep(700)}
