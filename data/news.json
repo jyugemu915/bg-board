@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T21:49:48.244Z",
+ "updatedAt": "2026-12-22T02:43:57.385Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -60,6 +60,21 @@
   }
  ],
  "items": [
+  {
+   "title": "ストーリープレイング『ハッピーバースデーグローリア』1月22日発売",
+   "url": "https://tgiw.info/2026/12/happy-birthday-gloria.html",
+   "date": "2026-12-21T22:53:06.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": {
+    "date": "2027-01-22",
+    "label": "1月22日",
+    "exact": true,
+    "kind": "発売"
+   }
+  },
   {
    "title": "クニツィアのレースゲーム『サーカス・マキシマス』日本語版、12月下旬発売",
    "url": "https://tgiw.info/2026/12/circus-maximusj.html",
@@ -610,21 +625,6 @@
    "kind": "news",
    "label": "記事",
    "release": null
-  },
-  {
-   "title": "3COINSがボードゲーム発売中止「クリエーターへの配慮不十分」",
-   "url": "https://tgiw.info/2026/12/3coins-cancel.html",
-   "date": "2026-12-15T23:16:24.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
-   "label": "記事",
-   "release": {
-    "date": "2026-12-19",
-    "label": "12月19日",
-    "exact": true,
-    "kind": "発売"
-   }
   },
   {
    "title": "Clank!: Traveler's Hat",
@@ -3244,6 +3244,22 @@
      "source": "Table Games in the World",
      "url": "https://tgiw.info/2026/12/extremes-onlyj.html",
      "title": "ベストとワースト回答に得点『エクストリームス・オンリー』日本語版、1月22日発売"
+    }
+   ]
+  },
+  {
+   "key": "a:ハッピーバースデーグローリア:2027-01-22",
+   "game": "ハッピーバースデーグローリア",
+   "date": "2027-01-22",
+   "label": "1月22日",
+   "exact": true,
+   "type": "発売",
+   "image": "",
+   "links": [
+    {
+     "source": "Table Games in the World",
+     "url": "https://tgiw.info/2026/12/happy-birthday-gloria.html",
+     "title": "ストーリープレイング『ハッピーバースデーグローリア』1月22日発売"
     }
    ]
   },
@@ -11144,10 +11160,7 @@
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
   "https://tgiw.info/2026/12/matsuko-bg.html": {
-   "failedAt": "2026-12-21T00:29:08.061Z"
-  },
-  "https://tgiw.info/2026/12/3coins-cancel.html": {
-   "failedAt": "2026-12-21T00:29:08.061Z"
+   "failedAt": "2026-12-22T02:43:57.385Z"
   },
   "https://tgiw.info/2026/12/sealed-sanatorium.html": {
    "failedAt": "2026-12-21T10:50:23.521Z"
@@ -11168,10 +11181,13 @@
    "failedAt": "2026-12-21T10:50:23.521Z"
   },
   "https://tgiw.info/2026/12/circus-maximusj.html": {
-   "failedAt": "2026-12-21T00:29:08.061Z"
+   "failedAt": "2026-12-22T02:43:57.385Z"
   },
   "https://tgiw.info/2026/12/jelly-jelly-cafe-umeda.html": {
-   "failedAt": "2026-12-21T00:29:08.061Z"
+   "failedAt": "2026-12-22T02:43:57.385Z"
+  },
+  "https://tgiw.info/2026/12/happy-birthday-gloria.html": {
+   "failedAt": "2026-12-22T02:43:57.385Z"
   }
  }
 }
