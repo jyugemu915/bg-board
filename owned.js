@@ -306,7 +306,7 @@ function buildOwnedPage(root) {
     </div>
       <div class="ffoot"><button type="button" id="oClear2" class="chip ghost">条件をクリア</button><button type="button" id="oFindGo" class="pill" data-a="findx">表示する</button></div>
     </div></div>
-    <div class="foot"><button type="button" data-a="sale" title="売却候補に相場を付けた一覧と合計額">💴 売却候補と相場</button><button type="button" data-a="req" title="BGGの詳細が取れていないゲームを、チャットで登録を頼むための文章にしてコピー">未登録をコピー</button><button type="button" data-a="exp">書き出し</button><label>読み込み<input type="file" accept=".json" hidden></label></div>
+    <div class="foot"><button type="button" data-a="sale" title="売却候補に相場を付けた一覧と合計額">💴 売却候補と相場</button><button type="button" data-a="past" title="過去に持っていて手放したゲームの一覧">📦 手放したゲーム</button><button type="button" data-a="req" title="BGGの詳細が取れていないゲームを、チャットで登録を頼むための文章にしてコピー">未登録をコピー</button><button type="button" data-a="exp">書き出し</button><label>読み込み<input type="file" accept=".json" hidden></label></div>
 `;
   const $ = (id) => root.querySelector("#" + id);
   const segs = [["oPl", "players", (v) => +v], ["oTime", "time"], ["oWt", "weight"], ["oFlag", "flag"], ["oRate", "rate"], ["oJa", "ja"], ["oView", "view"], ["oNm", null], ["oMeta", "meta"], ["oOwn", "own"]];
@@ -331,6 +331,7 @@ function buildOwnedPage(root) {
   $("oTsumiBtn").onclick = () => openTsumi();
   $("oSaleBtn").onclick = () => openSale();
   root.querySelector("[data-a=sale]").onclick = () => openSale();
+  root.querySelector("[data-a=past]").onclick = () => openPast();
   root.querySelectorAll("[data-a=findx]").forEach((b) => b.onclick = () => { OS.find = false; drawOwned(); });
   $("oQ").onkeydown = (e) => { if (e.key === "Enter" && !e.isComposing) { e.preventDefault(); e.target.blur(); OS.find = false; drawOwned(); } };
   $("oAddBtn").onclick = () => { OS.adding = !OS.adding; drawAdd(); };

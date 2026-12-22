@@ -112,7 +112,9 @@ db.exps ||= {};
 const wishIds = ((await read("../config/notify.json", {})).wish || []).map((w) => idOf(w.bgg)).filter(Boolean);
 // マップ一覧（config/maps.json）の元マップの BGG ID（最初の1つ）も取る（マップの画像を出すため。12/19）
 const mapIds = Object.entries(await read("../config/maps.json", {})).filter(([k]) => !k.startsWith("_")).flatMap(([, s]) => (s?.maps || []).map((m) => m.bgg?.[0] && String(m.bgg[0]))).filter(Boolean);
-wishIds.push(...mapIds);
+// 手放したゲーム（config/past.json）の BGG ID も取る（箱絵を出すため。12/22）
+const pastIds = ((await read("../config/past.json", {})).games || []).map((g) => idOf(g.bgg)).filter(Boolean);
+wishIds.push(...mapIds, ...pastIds);
 const expIds = [...new Set([...wishIds, ...Object.values(db.games).flatMap((g) => (g.expansions || []).map((e) => e.id))])]
   .filter((id) => !db.games[id] && (!db.exps[id] || (wishIds.includes(id) && db.exps[id].image == null) || Date.now() - Date.parse(db.exps[id].at) > REFRESH_DAYS * 864e5));
 let nb = 0;
