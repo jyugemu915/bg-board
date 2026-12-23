@@ -3939,9 +3939,12 @@
    "bgg": "https://boardgamegeek.com/boardgame/142325"
   },
   {
-   "name": "NONO playing cards",
-   "from": "チャット 12/22",
-   "bgg": ""
+   "name": "ノノトランプ",
+   "from": "チャット 12/23",
+   "bgg": "",
+   "maker": "サグイネル",
+   "includes": "NONO playing cards（数字のないトランプ）",
+   "img": "https://image-bodoge.cdn-hoobby.net/small_light(dw=500,dh=500,da=l,ds=s)/item_c272c6e2-8ed6-458e-9b59-25702c043fc9.png"
   },
   {
    "name": "ニムト",
@@ -3970,7 +3973,8 @@
   "ワンナイト人狼（ミニチュア版）",
   "ito（ミニチュア版）",
   "人狼バトルロワイヤル2",
-  "ダンジョンオブマンダム"
+  "ダンジョンオブマンダム",
+  "NONO playing cards"
  ],
  "sleeveCat": [
   {
