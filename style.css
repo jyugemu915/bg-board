@@ -630,6 +630,7 @@ button.tstile{cursor:pointer}
 /* 手放したゲーム（12/22・past.js） */
 .pasthd{display:flex;align-items:baseline;gap:8px;padding:12px 2px 5px;font-size:13px;font-weight:700;border-bottom:1px solid var(--line)}.pasthd small{font-weight:400;color:var(--muted)}
 .pastrow{cursor:default}
+.pastact{display:flex;flex-direction:column;gap:5px;flex:none;margin-left:auto;align-items:stretch}.pastact a,.pastact button{font:inherit;font-size:12px;line-height:1;padding:8px 9px;border:1px solid var(--line);border-radius:8px;background:none;color:inherit;text-align:center;text-decoration:none;white-space:nowrap;cursor:pointer}.pastact button.on{background:#c0392b;border-color:#c0392b;color:#fff}
 #oPast .osearch{margin-bottom:10px}
 #ownedPage .foot button,#ownedPage .foot label{white-space:nowrap}
 /* play:game（PGDB）の欄（12/19） */
