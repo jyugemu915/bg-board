@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T10:22:25.201Z",
+ "updatedAt": "2026-12-23T13:10:34.585Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -91,7 +91,7 @@
    "url": "https://bluefinch.base.shop/items/160459601",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/c6ba6c743addddaab3fffce0415073a2.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "6,600円",
-   "status": "sale",
+   "status": "sold",
    "firstSeen": "2026-12-22T11:06:07.182Z",
    "saleAt": "2026-12-23T10:22:25.201Z",
    "date": "2026-12-23T10:22:25.201Z",
@@ -11259,8 +11259,8 @@
   },
   "https://bluefinch.base.shop/items/160459601": {
    "firstSeen": "2026-12-22T11:06:07.182Z",
-   "status": "sale",
-   "since": "2026-12-23T10:22:25.201Z",
+   "status": "sold",
+   "since": "2026-12-23T13:10:34.585Z",
    "saleAt": "2026-12-23T10:22:25.201Z"
   },
   "https://bluefinch.base.shop/items/163868465": {
@@ -11305,16 +11305,16 @@
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
   "https://tgiw.info/2026/12/the-voynich-puzzlej.html": {
-   "failedAt": "2026-12-22T11:06:07.182Z"
+   "failedAt": "2026-12-23T13:10:34.585Z"
   },
   "https://tgiw.info/2026/12/dark-dungeonsj.html": {
-   "failedAt": "2026-12-22T11:06:07.182Z"
+   "failedAt": "2026-12-23T13:10:34.585Z"
   },
   "https://tgiw.info/2026/12/railway-porters-new-destinations.html": {
-   "failedAt": "2026-12-22T11:06:07.182Z"
+   "failedAt": "2026-12-23T13:10:34.585Z"
   },
   "https://tgiw.info/2026/12/taruka.html": {
-   "failedAt": "2026-12-22T11:06:07.182Z"
+   "failedAt": "2026-12-23T13:10:34.585Z"
   },
   "https://tgiw.info/2026/12/circus-maximusj.html": {
    "failedAt": "2026-12-23T05:52:00.205Z"
