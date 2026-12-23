@@ -3939,11 +3939,6 @@
    "bgg": "https://boardgamegeek.com/boardgame/142325"
   },
   {
-   "name": "ダンジョンオブマンダム",
-   "from": "チャット 12/22",
-   "bgg": "https://boardgamegeek.com/boardgame/150312"
-  },
-  {
    "name": "NONO playing cards",
    "from": "チャット 12/22",
    "bgg": ""
@@ -3952,12 +3947,6 @@
    "name": "ニムト",
    "from": "チャット 12/22",
    "bgg": "https://boardgamegeek.com/boardgame/432"
-  },
-  {
-   "name": "人狼バトルロワイヤル2",
-   "from": "チャット 12/22",
-   "bgg": "",
-   "bodoge": "https://bodoge.hoobby.net/games/jinro-battle-royal-2"
   },
   {
    "name": "リベリウム",
@@ -3979,7 +3968,9 @@
   "ペントリーニ",
   "ラスベガス",
   "ワンナイト人狼（ミニチュア版）",
-  "ito（ミニチュア版）"
+  "ito（ミニチュア版）",
+  "人狼バトルロワイヤル2",
+  "ダンジョンオブマンダム"
  ],
  "sleeveCat": [
   {
