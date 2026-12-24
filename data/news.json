@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T14:49:07.493Z",
+ "updatedAt": "2026-12-24T01:33:17.107Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -60,6 +60,21 @@
   }
  ],
  "items": [
+  {
+   "title": "新たな破孔魔術師とネメシス『イーオンズ・エンド』拡張3種、1月29日発売",
+   "url": "https://tgiw.info/2026/12/aeons-end-3expsj.html",
+   "date": "2026-12-23T23:40:19.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": {
+    "date": "2027-01-29",
+    "label": "1月29日",
+    "exact": true,
+    "kind": "発売"
+   }
+  },
   {
    "title": "ライトニングトレイン【DIRE WOLF DIGITAL】",
    "url": "https://bluefinch.base.shop/items/168584959",
@@ -281,21 +296,6 @@
    "release": {
     "date": "2027-01-25",
     "label": "1月25日",
-    "exact": true,
-    "kind": "発売"
-   }
-  },
-  {
-   "title": "ランダム生成ダンジョンでミッションに挑戦『ダークダンジョン』日本語版、1月16日発売",
-   "url": "https://tgiw.info/2026/12/dark-dungeonsj.html",
-   "date": "2026-12-18T03:11:32.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
-   "label": "記事",
-   "release": {
-    "date": "2027-01-16",
-    "label": "1月16日",
     "exact": true,
     "kind": "発売"
    }
@@ -3397,6 +3397,22 @@
      "source": "Table Games in the World",
      "url": "https://tgiw.info/2026/12/ronaena2.html",
      "title": "マーダーミステリーミニ『ロナエナ』1月29日発売"
+    }
+   ]
+  },
+  {
+   "key": "a:イーオンズ・エンド:2027-01-29",
+   "game": "イーオンズ・エンド",
+   "date": "2027-01-29",
+   "label": "1月29日",
+   "exact": true,
+   "type": "発売",
+   "image": "",
+   "links": [
+    {
+     "source": "Table Games in the World",
+     "url": "https://tgiw.info/2026/12/aeons-end-3expsj.html",
+     "title": "新たな破孔魔術師とネメシス『イーオンズ・エンド』拡張3種、1月29日発売"
     }
    ]
   },
@@ -11307,9 +11323,6 @@
   "https://tgiw.info/2026/12/the-voynich-puzzlej.html": {
    "failedAt": "2026-12-23T13:10:34.585Z"
   },
-  "https://tgiw.info/2026/12/dark-dungeonsj.html": {
-   "failedAt": "2026-12-23T13:10:34.585Z"
-  },
   "https://tgiw.info/2026/12/railway-porters-new-destinations.html": {
    "failedAt": "2026-12-23T13:10:34.585Z"
   },
@@ -11329,10 +11342,13 @@
    "failedAt": "2026-12-23T10:22:25.201Z"
   },
   "https://tgiw.info/2026/12/ronaena2.html": {
-   "failedAt": "2026-12-23T01:28:11.489Z"
+   "failedAt": "2026-12-24T01:33:17.107Z"
   },
   "https://tgiw.info/2026/12/sea-salt-paper-epj.html": {
-   "failedAt": "2026-12-23T01:28:11.489Z"
+   "failedAt": "2026-12-24T01:33:17.107Z"
+  },
+  "https://tgiw.info/2026/12/aeons-end-3expsj.html": {
+   "failedAt": "2026-12-24T01:33:17.107Z"
   }
  }
 }
