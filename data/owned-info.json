@@ -64158,6 +64158,181 @@
    "maker": "Catch Up Games",
    "at": "2026-12-12T04:28:09.621Z"
   },
+  "378001": {
+   "v": 5,
+   "id": "378001",
+   "type": "boardgame",
+   "best": "2",
+   "rec": "2〜4",
+   "minTime": 45,
+   "maxTime": 45,
+   "age": 8,
+   "rating": 6.67,
+   "weight": 2.03,
+   "rank": 4320,
+   "mechanics": [
+    "Open Drafting",
+    "Take That",
+    "Tile Placement",
+    "Turn Order: Claim Action"
+   ],
+   "categories": [
+    "American West",
+    "Territory Building"
+   ],
+   "designers": [
+    "Bruno Cathala",
+    "Yohan Servais"
+   ],
+   "artists": [
+    "Régis Torres"
+   ],
+   "publishers": [
+    "Blue Orange (EU)",
+    "Blue Orange Games",
+    "Broadway Toys LTD",
+    "FoxGames",
+    "Ghenos Games",
+    "Lifestyle Boardgames Ltd",
+    "Pegasus Spiele"
+   ],
+   "families": [
+    "Animals: Cattle / Cows",
+    "Game: Kingdomino",
+    "Occupation: Farmer"
+   ],
+   "desc": "Moon River uses the Kingdomino game system — but without dominoes.\n\nIn the game, you will build a personal landscape of tiles to score points, but instead of tiling dominoes in your landscape, the game uses half-dominoes in which one edge has a jigsaw puzzle-style connection. You combine two of these half puzzle pieces to craft your own dominoes. This mechanism is meant to provide more variability and randomization in each play.\n\nInstead of building your landscape around a central castle, you start from the river and expand away from it. Also, the crowns (i.e., the victory point multiplier) from Kingdomino are replaced by cow meeples, with players being able to use cowboys to move them.",
+   "expansions": [],
+   "bases": [],
+   "en": "Moon River",
+   "ja": "",
+   "minp": 2,
+   "maxp": 4,
+   "time": 45,
+   "year": 2023,
+   "thumb": "https://cf.geekdo-images.com/A9B6_CiPQhI4-H6S4VVgKA__small/img/0StXBbYNLHrWUxtrsDkKY7i0hRo=/fit-in/200x150/filters:strip_icc()/pic7600249.png",
+   "image": "https://cf.geekdo-images.com/A9B6_CiPQhI4-H6S4VVgKA__original/img/5UH3N6Irvf0A88Ugllu_4PTdDFM=/0x0/filters:format(png)/pic7600249.png",
+   "box": [
+    26.4,
+    19.8,
+    6.1
+   ],
+   "versions": [
+    {
+     "id": "712530",
+     "name": "Chinese edition",
+     "year": 2024,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/vQktnuQLXOijSRTPTVwAZw__small/img/-Hm1Ezgy-GyPX0kbXnQ989HiZCc=/fit-in/200x150/filters:strip_icc()/pic8174805.png",
+     "image": "https://cf.geekdo-images.com/vQktnuQLXOijSRTPTVwAZw__original/img/LCfAWsR67Qc9UwOJHtpDBzG50ZI=/0x0/filters:format(png)/pic8174805.png",
+     "size": null,
+     "pub": [
+      "Blue Orange (EU)",
+      "Broadway Toys LTD"
+     ]
+    },
+    {
+     "id": "649353",
+     "name": "English edition",
+     "year": 2023,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/A9B6_CiPQhI4-H6S4VVgKA__small/img/0StXBbYNLHrWUxtrsDkKY7i0hRo=/fit-in/200x150/filters:strip_icc()/pic7600249.png",
+     "image": "https://cf.geekdo-images.com/A9B6_CiPQhI4-H6S4VVgKA__original/img/5UH3N6Irvf0A88Ugllu_4PTdDFM=/0x0/filters:format(png)/pic7600249.png",
+     "size": [
+      26.4,
+      19.8,
+      6.1
+     ],
+     "pub": [
+      "Blue Orange Games"
+     ]
+    },
+    {
+     "id": "645496",
+     "name": "French edition",
+     "year": 2023,
+     "lang": "French",
+     "thumb": "https://cf.geekdo-images.com/UivzqGiKCNqGot5-XIQXvw__small/img/1Bzkv9UzsO2HAmMGGkiKqvXvSI8=/fit-in/200x150/filters:strip_icc()/pic7297953.jpg",
+     "image": "https://cf.geekdo-images.com/UivzqGiKCNqGot5-XIQXvw__original/img/B7nHxcmwwVjCrwvL2CwsYaf635M=/0x0/filters:format(jpeg)/pic7297953.jpg",
+     "size": [
+      26.4,
+      19.8,
+      6.1
+     ],
+     "pub": [
+      "Blue Orange (EU)"
+     ]
+    },
+    {
+     "id": "681830",
+     "name": "German edition",
+     "year": 2023,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/XmKx0-8zSAxTeNgHnSUwvQ__small/img/lNhL6sFdBGW80z8zUtvI93PGEVQ=/fit-in/200x150/filters:strip_icc()/pic7747492.jpg",
+     "image": "https://cf.geekdo-images.com/XmKx0-8zSAxTeNgHnSUwvQ__original/img/gqo2m-uMd5lnxz-9-7HQgk5f_XU=/0x0/filters:format(jpeg)/pic7747492.jpg",
+     "size": [
+      26.4,
+      19.9,
+      5.9
+     ],
+     "pub": [
+      "Pegasus Spiele"
+     ]
+    },
+    {
+     "id": "689361",
+     "name": "Italian edition",
+     "year": 2023,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/nvog1C8Xxa6kB2R9M6rXvw__small/img/T-uUNIhbYfExPa8pGOitGymiTKA=/fit-in/200x150/filters:strip_icc()/pic7852983.png",
+     "image": "https://cf.geekdo-images.com/nvog1C8Xxa6kB2R9M6rXvw__original/img/3AULYH82AwndEgfbhazDtyXOQ4o=/0x0/filters:format(png)/pic7852983.png",
+     "size": [
+      26.5,
+      19.8,
+      6.1
+     ],
+     "pub": [
+      "Blue Orange (EU)",
+      "Ghenos Games"
+     ]
+    },
+    {
+     "id": "702714",
+     "name": "Multilingual edition",
+     "year": 2023,
+     "lang": "Dutch・English・French",
+     "thumb": "https://cf.geekdo-images.com/uvqsOPXGUAweAajE_EoszA__small/img/BELMnH7qsPHMdTf-20BMjdUui78=/fit-in/200x150/filters:strip_icc()/pic8038499.png",
+     "image": "https://cf.geekdo-images.com/uvqsOPXGUAweAajE_EoszA__original/img/dsDD0EVN-JmkHAUr8z0EgJSJJtI=/0x0/filters:format(png)/pic8038499.png",
+     "size": [
+      26.4,
+      20,
+      6
+     ],
+     "pub": [
+      "Blue Orange (EU)"
+     ]
+    },
+    {
+     "id": "698471",
+     "name": "Russian edition",
+     "year": 2023,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/rZSFEmpaPw7JUUo8F7WZRw__small/img/ju3FDbsRqQJ-Cu_59M1kOaNc_Mg=/fit-in/200x150/filters:strip_icc()/pic7981208.jpg",
+     "image": "https://cf.geekdo-images.com/rZSFEmpaPw7JUUo8F7WZRw__original/img/1FYkgIz-As7Eh_0rgsYT0dBcHCg=/0x0/filters:format(jpeg)/pic7981208.jpg",
+     "size": [
+      26,
+      20,
+      6
+     ],
+     "pub": [
+      "Blue Orange Games",
+      "Lifestyle Boardgames Ltd"
+     ]
+    }
+   ],
+   "maker": "Blue Orange Games",
+   "at": "2026-12-24T06:25:48.629Z"
+  },
   "378010": {
    "v": 5,
    "id": "378010",
@@ -64724,6 +64899,224 @@
    ],
    "maker": "Road To Infamy Games (R2i Games)",
    "at": "2026-12-06T14:58:04.534Z"
+  },
+  "380165": {
+   "v": 5,
+   "id": "380165",
+   "type": "boardgame",
+   "best": "2",
+   "rec": "1〜4",
+   "minTime": 25,
+   "maxTime": 30,
+   "age": 8,
+   "rating": 7.14,
+   "weight": 1.83,
+   "rank": 1692,
+   "mechanics": [
+    "Connections",
+    "End Game Bonuses",
+    "Line Drawing",
+    "Network and Route Building",
+    "Paper-and-Pencil"
+   ],
+   "categories": [
+    "City Building",
+    "Trains"
+   ],
+   "designers": [
+    "Matthew Dunstan"
+   ],
+   "artists": [
+    "Maxime Morin"
+   ],
+   "publishers": [
+    "Blue Orange (EU)",
+    "Blue Orange Games",
+    "Broadway Toys LTD",
+    "Fractal Juegos",
+    "HCM Kinzel",
+    "MEBO Games",
+    "MINDOK",
+    "Pegasus Spiele",
+    "Siam Board Games",
+    "テンデイズゲームズ (TendaysGames)"
+   ],
+   "families": [
+    "Cities: Tokyo (Japan)",
+    "Country: Japan",
+    "Mechanism: Flip-and-Write",
+    "Series: Next Station (Blue Orange)"
+   ],
+   "desc": "Travel to the city of Tokyo, Japan, and compete to redraw their metro plans in order to meet the tourist challenges of tomorrow.\n\nEach turn in Next Station: Tokyo, you reveal the next station card and draw a subway line on your map. You have to optimize your network to collect a maximum number of stamps and stay connected to the central green loop to earn as many points as possible.",
+   "expansions": [],
+   "bases": [],
+   "en": "Next Station: Tokyo",
+   "ja": "",
+   "minp": 1,
+   "maxp": 4,
+   "time": 30,
+   "year": 2023,
+   "thumb": "https://cf.geekdo-images.com/2lXilYYoalwAaU-DiVN8CQ__small/img/EB4T2fjCN4W0bhirADaO8xDWfQI=/fit-in/200x150/filters:strip_icc()/pic7531551.jpg",
+   "image": "https://cf.geekdo-images.com/2lXilYYoalwAaU-DiVN8CQ__original/img/R0cYczenMFvCVjOLuOUpgMyH7cc=/0x0/filters:format(jpeg)/pic7531551.jpg",
+   "box": [
+    18,
+    10.9,
+    4.1
+   ],
+   "versions": [
+    {
+     "id": "789980",
+     "name": "Japanese edition",
+     "year": 2024,
+     "lang": "Japanese",
+     "thumb": "https://cf.geekdo-images.com/NcmdeMoJKNguiTcFPSsdsw__small/img/1fofBkwc2-2QVqWbiwr_YRW5a7k=/fit-in/200x150/filters:strip_icc()/pic9385605.png",
+     "image": "https://cf.geekdo-images.com/NcmdeMoJKNguiTcFPSsdsw__original/img/v7UNwQxd_SMSlm3v2HFAVqM7zqE=/0x0/filters:format(png)/pic9385605.png",
+     "size": [
+      18,
+      10.9,
+      4.1
+     ],
+     "pub": [
+      "テンデイズゲームズ (TendaysGames)"
+     ]
+    },
+    {
+     "id": "805860",
+     "name": "Czech edition",
+     "year": 2026,
+     "lang": "Czech",
+     "thumb": "https://cf.geekdo-images.com/jdH2gpwqiGB8CXNne_4_dw__small/img/AJ8tD05ncU_Ly1m5Am815vLjK1w=/fit-in/200x150/filters:strip_icc()/pic9652485.jpg",
+     "image": "https://cf.geekdo-images.com/jdH2gpwqiGB8CXNne_4_dw__original/img/r0dXpH9iYZzByMVMMFPDE-ZuZGc=/0x0/filters:format(jpeg)/pic9652485.jpg",
+     "size": null,
+     "pub": [
+      "MINDOK"
+     ]
+    },
+    {
+     "id": "774191",
+     "name": "German edition",
+     "year": 2025,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/y0OkEfGqyoFRiJ9xQQq-WA__small/img/_bLjbXGMQKpuDn4KvKcbNo5t1nM=/fit-in/200x150/filters:strip_icc()/pic9130767.jpg",
+     "image": "https://cf.geekdo-images.com/y0OkEfGqyoFRiJ9xQQq-WA__original/img/XWDrDtq8f5YQIO0PPgnFoiPZf-Q=/0x0/filters:format(jpeg)/pic9130767.jpg",
+     "size": null,
+     "pub": [
+      "Pegasus Spiele"
+     ]
+    },
+    {
+     "id": "696655",
+     "name": "Chinese edition",
+     "year": 2024,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/kO1MUdQJb3tCkwIyuX2W2g__small/img/EZZL0xO1P53LNBBPpyV-69HONUs=/fit-in/200x150/filters:strip_icc()/pic7949047.png",
+     "image": "https://cf.geekdo-images.com/kO1MUdQJb3tCkwIyuX2W2g__original/img/EDxX0_B2dsbLJFtKJAXqK8-4hCM=/0x0/filters:format(png)/pic7949047.png",
+     "size": null,
+     "pub": [
+      "Blue Orange (EU)",
+      "Broadway Toys LTD"
+     ]
+    },
+    {
+     "id": "731570",
+     "name": "German second edition",
+     "year": 2024,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/Ta8ddWR-lG1aIv6XbL5I8A__small/img/xHFwT4FuGLwbhufrz9h9HMtZl5k=/fit-in/200x150/filters:strip_icc()/pic8477355.jpg",
+     "image": "https://cf.geekdo-images.com/Ta8ddWR-lG1aIv6XbL5I8A__original/img/4hSBQiUKmG7ZHPaDFMbIW90Jw0g=/0x0/filters:format(jpeg)/pic8477355.jpg",
+     "size": [
+      18,
+      11.1,
+      4.1
+     ],
+     "pub": [
+      "HCM Kinzel"
+     ]
+    },
+    {
+     "id": "717757",
+     "name": "Spanish edition",
+     "year": 2024,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/ffPYUJlQjMQTrbS4VHUzPg__small/img/5KOPAEG8Ien3SOGwTNs8u95g7bc=/fit-in/200x150/filters:strip_icc()/pic8556770.png",
+     "image": "https://cf.geekdo-images.com/ffPYUJlQjMQTrbS4VHUzPg__original/img/6XgWaKXSvbOKlC7okVNIm_6EEWc=/0x0/filters:format(png)/pic8556770.png",
+     "size": [
+      18,
+      11,
+      4
+     ],
+     "pub": [
+      "Fractal Juegos"
+     ]
+    },
+    {
+     "id": "750796",
+     "name": "Thai edition",
+     "year": 2024,
+     "lang": "Thai",
+     "thumb": "https://cf.geekdo-images.com/OdpioJuTQQotJUzoSJ5BwA__small/img/lOLtAvWgNFgmjIOFgxN0RjkKV2I=/fit-in/200x150/filters:strip_icc()/pic8717282.png",
+     "image": "https://cf.geekdo-images.com/OdpioJuTQQotJUzoSJ5BwA__original/img/yTDrmTe2UGOO66QVbarma8yKus4=/0x0/filters:format(png)/pic8717282.png",
+     "size": [
+      18,
+      11,
+      4
+     ],
+     "pub": [
+      "Siam Board Games"
+     ]
+    },
+    {
+     "id": "649352",
+     "name": "English edition",
+     "year": 2023,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/2lXilYYoalwAaU-DiVN8CQ__small/img/EB4T2fjCN4W0bhirADaO8xDWfQI=/fit-in/200x150/filters:strip_icc()/pic7531551.jpg",
+     "image": "https://cf.geekdo-images.com/2lXilYYoalwAaU-DiVN8CQ__original/img/R0cYczenMFvCVjOLuOUpgMyH7cc=/0x0/filters:format(jpeg)/pic7531551.jpg",
+     "size": [
+      18,
+      10.9,
+      4.1
+     ],
+     "pub": [
+      "Blue Orange Games"
+     ]
+    },
+    {
+     "id": "814642",
+     "name": "English/French edition",
+     "year": 2023,
+     "lang": "English・French",
+     "thumb": "https://cf.geekdo-images.com/FTchGG570xYT3b8ITNr9MA__small/img/XQS6l4Z_JhnGH0-Ngj65iLZXmr8=/fit-in/200x150/filters:strip_icc()/pic8535336.png",
+     "image": "https://cf.geekdo-images.com/FTchGG570xYT3b8ITNr9MA__original/img/-4cQ6hQttcS7ZB1c3vFcZBQEdzQ=/0x0/filters:format(png)/pic8535336.png",
+     "size": [
+      18,
+      10.9,
+      4.1
+     ],
+     "pub": [
+      "Blue Orange (EU)"
+     ]
+    },
+    {
+     "id": "691430",
+     "name": "Portuguese/Spanish edition",
+     "year": 2023,
+     "lang": "Portuguese・Spanish",
+     "thumb": "https://cf.geekdo-images.com/XOU2TSk8NuRHkUrlu575IA__small/img/X0nJRzLkXCk37jXm8KyUUFCK9sE=/fit-in/200x150/filters:strip_icc()/pic7882652.png",
+     "image": "https://cf.geekdo-images.com/XOU2TSk8NuRHkUrlu575IA__original/img/-UybUtkcLMdXVFhcJ6Es4T0we38=/0x0/filters:format(png)/pic7882652.png",
+     "size": [
+      18,
+      11,
+      4
+     ],
+     "pub": [
+      "Blue Orange Games",
+      "MEBO Games"
+     ]
+    }
+   ],
+   "maker": "テンデイズゲームズ (TendaysGames)",
+   "at": "2026-12-24T06:25:53.817Z"
   },
   "382350": {
    "v": 5,
@@ -69739,6 +70132,237 @@
    "versions": [],
    "maker": "",
    "at": "2026-12-06T14:58:12.873Z"
+  },
+  "402111": {
+   "v": 5,
+   "id": "402111",
+   "type": "boardgame",
+   "best": "2〜3",
+   "rec": "1〜4",
+   "minTime": 30,
+   "maxTime": 30,
+   "age": 10,
+   "rating": 7.47,
+   "weight": 2.03,
+   "rank": 1460,
+   "mechanics": [
+    "Deduction",
+    "Grid Movement",
+    "Paper-and-Pencil",
+    "Point to Point Movement",
+    "Race"
+   ],
+   "categories": [
+    "Deduction",
+    "Murder / Mystery",
+    "Puzzle"
+   ],
+   "designers": [
+    "Fabien Gridel",
+    "Yoann Levet"
+   ],
+   "artists": [
+    "Arch Apolar",
+    "Yann Valéani"
+   ],
+   "publishers": [
+    "Origames",
+    "Super Meeple",
+    "Gémklub",
+    "Geronimo Games",
+    "Ghenos Games",
+    "Hachette Boardgames UK",
+    "HIT Games",
+    "MeepleBR",
+    "Muduko",
+    "Pegasus Spiele",
+    "Tranjis Games",
+    "Zvezda"
+   ],
+   "families": [
+    "Cities: Paris (France)",
+    "Country: France",
+    "Decades: The 1920's",
+    "History: Roaring Twenties (1920-1929)",
+    "Series: Kronologic",
+    "Theme: Art style – Art Nouveau",
+    "Theme: Burglary and Heists"
+   ],
+   "desc": "Investigators, embark on an unprecedented voyage with Kronologic and play in an era of your choosing! Do you think you have what it takes to be the first to solve the mystery?\n\nUnravel a series of unexplained affairs at the Paris Opera to reestablish the truth. Collect clues about the movements of the implicated characters by determining where they were at the time of the incident: on your turn, align a suspect's card with a special perforated tile and get two pieces of information about their movements. The first piece is for your eyes only, but the second one must be shared with other players!\n\nKEY POINTS:\n=> An engaging puzzle with a clever twist of having shared and private information\n=> Each investigation, varying in complexity, will test your insight and deductive reasoning\n=> Three different eras (contemporary, historic, and futuristic), and every scenario can be replayed 5 times\n=> Gorgeous artwork and neat components",
+   "expansions": [
+    {
+     "id": "453011",
+     "name": "Kronologic: Paris 1920 – L'Invité Mystère"
+    },
+    {
+     "id": "425974",
+     "name": "Kronologic: Paris 1920 – Les Amants Maudits"
+    },
+    {
+     "id": "435421",
+     "name": "Kronologic: Paris 1920 – Panic at the Opera & The Cursed Lovers"
+    },
+    {
+     "id": "425970",
+     "name": "Kronologic: Paris 1920 – Panique à l'Opera"
+    }
+   ],
+   "bases": [],
+   "en": "Kronologic: Paris 1920",
+   "ja": "",
+   "minp": 1,
+   "maxp": 4,
+   "time": 30,
+   "year": 2024,
+   "thumb": "https://cf.geekdo-images.com/BTLIJvNhaROMzo6cqP0aNw__small/img/pZ40LewUI2fCRrpd3-0sKELUG4I=/fit-in/200x150/filters:strip_icc()/pic7963849.png",
+   "image": "https://cf.geekdo-images.com/BTLIJvNhaROMzo6cqP0aNw__original/img/BagaofOFwLoN8hOqY3AKd6ij7Lk=/0x0/filters:format(png)/pic7963849.png",
+   "box": [
+    23.4,
+    15.9,
+    5.2
+   ],
+   "versions": [
+    {
+     "id": "714439",
+     "name": "Korean edition",
+     "year": 2025,
+     "lang": "Korean",
+     "thumb": "https://cf.geekdo-images.com/8y9d0AUORBudSpJSKK3GFw__small/img/hwjb45lbsieDQMiUuWFlPiOsGs0=/fit-in/200x150/filters:strip_icc()/pic9699491.png",
+     "image": "https://cf.geekdo-images.com/8y9d0AUORBudSpJSKK3GFw__original/img/vT3EySeN-IzxSk8YOTUVIK8Djek=/0x0/filters:format(png)/pic9699491.png",
+     "size": null,
+     "pub": [
+      "HIT Games"
+     ]
+    },
+    {
+     "id": "769374",
+     "name": "Polish edition",
+     "year": 2025,
+     "lang": "Polish",
+     "thumb": "https://cf.geekdo-images.com/38m_Z1Eh6tNsjMa96CM2ow__small/img/pY6wfSBCi9mQ-Hzwfp5ojNtVPnI=/fit-in/200x150/filters:strip_icc()/pic9042065.png",
+     "image": "https://cf.geekdo-images.com/38m_Z1Eh6tNsjMa96CM2ow__original/img/M9DYcOn2A1h7fQqcXHxBPlnF8fQ=/0x0/filters:format(png)/pic9042065.png",
+     "size": null,
+     "pub": [
+      "Muduko"
+     ]
+    },
+    {
+     "id": "715693",
+     "name": "Spanish edition",
+     "year": 2025,
+     "lang": "Spanish",
+     "thumb": "https://cf.geekdo-images.com/BTLIJvNhaROMzo6cqP0aNw__small/img/pZ40LewUI2fCRrpd3-0sKELUG4I=/fit-in/200x150/filters:strip_icc()/pic7963849.png",
+     "image": "https://cf.geekdo-images.com/BTLIJvNhaROMzo6cqP0aNw__original/img/BagaofOFwLoN8hOqY3AKd6ij7Lk=/0x0/filters:format(png)/pic7963849.png",
+     "size": null,
+     "pub": [
+      "Tranjis Games"
+     ]
+    },
+    {
+     "id": "709235",
+     "name": "Dutch edition",
+     "year": 2024,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/rdechhNgMBx3bSPDVNsS_A__small/img/3O1vhZ68d6H7Qc9h7pbxUJYPl3k=/fit-in/200x150/filters:strip_icc()/pic8128828.png",
+     "image": "https://cf.geekdo-images.com/rdechhNgMBx3bSPDVNsS_A__original/img/JWf-g9OPMBePnq5DVtDxPXZzf4U=/0x0/filters:format(png)/pic8128828.png",
+     "size": null,
+     "pub": [
+      "Geronimo Games"
+     ]
+    },
+    {
+     "id": "708437",
+     "name": "German edition",
+     "year": 2024,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/KNVZ60zfi1C3IAKeIDZsEQ__small/img/H37XTi8zTgg3getYQr-Gra8j9WM=/fit-in/200x150/filters:strip_icc()/pic8119213.jpg",
+     "image": "https://cf.geekdo-images.com/KNVZ60zfi1C3IAKeIDZsEQ__original/img/MnwBi4KFYj5UxsNYNh-iO82N2G0=/0x0/filters:format(jpeg)/pic8119213.jpg",
+     "size": [
+      23.4,
+      15.9,
+      5.2
+     ],
+     "pub": [
+      "Pegasus Spiele"
+     ]
+    },
+    {
+     "id": "712592",
+     "name": "Hungarian edition",
+     "year": 2024,
+     "lang": "Hungarian",
+     "thumb": "https://cf.geekdo-images.com/MFFjyk5YPBwawoo-OawOzQ__small/img/dkn9jpSiptOeNRsHuoQKdSF4s44=/fit-in/200x150/filters:strip_icc()/pic8916344.jpg",
+     "image": "https://cf.geekdo-images.com/MFFjyk5YPBwawoo-OawOzQ__original/img/IT2O7Y9R4kb_49yPXIlevAZxfTo=/0x0/filters:format(jpeg)/pic8916344.jpg",
+     "size": null,
+     "pub": [
+      "Gémklub"
+     ]
+    },
+    {
+     "id": "717904",
+     "name": "Italian edition",
+     "year": 2024,
+     "lang": "Italian",
+     "thumb": "https://cf.geekdo-images.com/8WWctDGhZz0lvCz5AH9-qg__small/img/k8Igxvm4HzeWGgHlZvroQ6TiSnU=/fit-in/200x150/filters:strip_icc()/pic8257303.png",
+     "image": "https://cf.geekdo-images.com/8WWctDGhZz0lvCz5AH9-qg__original/img/3dhxifzrhZ-3ZZGoBqn3rW4wQKg=/0x0/filters:format(png)/pic8257303.png",
+     "size": null,
+     "pub": [
+      "Ghenos Games"
+     ]
+    },
+    {
+     "id": "725234",
+     "name": "Portuguese edition",
+     "year": 2024,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/esQnrZl1ULmkwANwn74LXQ__small/img/VW4Zo7cW8EoBVyoesM5rgGbHbPY=/fit-in/200x150/filters:strip_icc()/pic8375535.png",
+     "image": "https://cf.geekdo-images.com/esQnrZl1ULmkwANwn74LXQ__original/img/wHAf_qw5lFgQMb8o_Dx1Q-uwEtc=/0x0/filters:format(png)/pic8375535.png",
+     "size": [
+      23.4,
+      15.9,
+      5.2
+     ],
+     "pub": [
+      "MeepleBR"
+     ]
+    },
+    {
+     "id": "700763",
+     "name": "Russian edition",
+     "year": 2024,
+     "lang": "Russian",
+     "thumb": "https://cf.geekdo-images.com/vTNa80LWkZ7l4EPJZdBW2A__small/img/DihKmjN95CAtpe6x7fiBur39AWY=/fit-in/200x150/filters:strip_icc()/pic8402584.png",
+     "image": "https://cf.geekdo-images.com/vTNa80LWkZ7l4EPJZdBW2A__original/img/YSbBVk1SowexndEdqD1mrzQAnzQ=/0x0/filters:format(png)/pic8402584.png",
+     "size": [
+      23.5,
+      16,
+      5
+     ],
+     "pub": [
+      "Super Meeple",
+      "Zvezda"
+     ]
+    },
+    {
+     "id": "718494",
+     "name": "Simplified Chinese edition",
+     "year": 2024,
+     "lang": "Chinese",
+     "thumb": "https://cf.geekdo-images.com/hs2S-MqxnVImXby7ZZQzHw__small/img/_cGJqwWGF7t9biP1rX9Bz5ePpuY=/fit-in/200x150/filters:strip_icc()/pic8334576.jpg",
+     "image": "https://cf.geekdo-images.com/hs2S-MqxnVImXby7ZZQzHw__original/img/Y6IJxbtPhPT9nl_s71hsMr5hrHY=/0x0/filters:format(jpeg)/pic8334576.jpg",
+     "size": [
+      23.5,
+      16,
+      5.2
+     ],
+     "pub": [
+      "Origames",
+      "Super Meeple"
+     ]
+    }
+   ],
+   "maker": "Geronimo Games",
+   "at": "2026-12-24T06:25:51.234Z"
   },
   "402310": {
    "v": 5,
@@ -84338,7 +84962,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-12-24T01:36:54.688Z",
+ "updatedAt": "2026-12-24T06:26:03.743Z",
  "exps": {
   "5": {
    "id": "5",
@@ -96059,6 +96683,28 @@
    "time": 45,
    "at": "2026-11-26T03:32:26.724Z"
   },
+  "425970": {
+   "id": "425970",
+   "en": "Kronologic: Paris 1920 – Panique à l'Opera",
+   "thumb": "https://cf.geekdo-images.com/vJsjN2rdwm_YqWe2ZyLaxg__small/img/X4PLWq4TYCxlEIGlbssQFWwfSc8=/fit-in/200x150/filters:strip_icc()/pic8344767.jpg",
+   "image": "https://cf.geekdo-images.com/vJsjN2rdwm_YqWe2ZyLaxg__original/img/R6XRRt2EHhcfscYNXndQ95Ji42U=/0x0/filters:format(jpeg)/pic8344767.jpg",
+   "year": 2024,
+   "minp": 1,
+   "maxp": 4,
+   "time": 30,
+   "at": "2026-12-24T06:25:56.428Z"
+  },
+  "425974": {
+   "id": "425974",
+   "en": "Kronologic: Paris 1920 – Les Amants Maudits",
+   "thumb": "https://cf.geekdo-images.com/s1v_JZPjEu4rEUAP7eeO7w__small/img/AU6s-VH9uv7SPrzsw_BHpHPVQAE=/fit-in/200x150/filters:strip_icc()/pic8344766.jpg",
+   "image": "https://cf.geekdo-images.com/s1v_JZPjEu4rEUAP7eeO7w__original/img/gNlkwK1EOSSDg2vCHcn314BLD1A=/0x0/filters:format(jpeg)/pic8344766.jpg",
+   "year": 2024,
+   "minp": 1,
+   "maxp": 4,
+   "time": 30,
+   "at": "2026-12-24T06:25:56.427Z"
+  },
   "426189": {
    "id": "426189",
    "en": "Things in Rings: Pop Culture Promo Pack",
@@ -96691,6 +97337,17 @@
    "time": null,
    "at": "2026-11-26T03:31:54.948Z"
   },
+  "435421": {
+   "id": "435421",
+   "en": "Kronologic: Paris 1920 – Panic at the Opera & The Cursed Lovers",
+   "thumb": "https://cf.geekdo-images.com/R5Jp3BSIsYhvuxX71qu5vQ__small/img/ZXGjo_dWIoudpfTkGmWHuZ6KYiY=/fit-in/200x150/filters:strip_icc()/pic8598238.jpg",
+   "image": "https://cf.geekdo-images.com/R5Jp3BSIsYhvuxX71qu5vQ__original/img/y-CeEyHIVy2eCxJuJ5jC6KQG5dE=/0x0/filters:format(jpeg)/pic8598238.jpg",
+   "year": 2024,
+   "minp": 1,
+   "maxp": 4,
+   "time": 30,
+   "at": "2026-12-24T06:25:56.427Z"
+  },
   "436228": {
    "id": "436228",
    "en": "Age of Steam: The NYC & The Erie Canal Express",
@@ -97251,6 +97908,17 @@
    "maxp": 4,
    "time": 60,
    "at": "2026-11-26T03:32:26.724Z"
+  },
+  "453011": {
+   "id": "453011",
+   "en": "Kronologic: Paris 1920 – L'Invité Mystère",
+   "thumb": "https://cf.geekdo-images.com/I1qsBgwKRePKJHXtpuOIWg__small/img/8YxgByehQDDLDJsyGmgA8ci7zeo=/fit-in/200x150/filters:strip_icc()/pic9066034.jpg",
+   "image": "https://cf.geekdo-images.com/I1qsBgwKRePKJHXtpuOIWg__original/img/qGmNLKTEMKKbc7OXNRpQTBOA3uo=/0x0/filters:format(jpeg)/pic9066034.jpg",
+   "year": 2025,
+   "minp": 1,
+   "maxp": 4,
+   "time": 30,
+   "at": "2026-12-24T06:25:56.427Z"
   },
   "453471": {
    "id": "453471",
@@ -103908,6 +104576,10 @@
     }
    ]
   },
+  "378001": {
+   "at": "2026-12-24T06:25:59.102Z",
+   "sets": []
+  },
   "378010": {
    "at": "2026-12-12T04:29:43.996Z",
    "sets": []
@@ -103971,6 +104643,32 @@
   "379804": {
    "at": "2026-12-06T15:00:11.978Z",
    "sets": []
+  },
+  "380165": {
+   "at": "2026-12-24T06:26:02.240Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "Shared Objective and Special Station Cards",
+       "w": 60,
+       "h": 60,
+       "n": 13,
+       "note": ""
+      },
+      {
+       "name": "Station Cards",
+       "w": 55,
+       "h": 85,
+       "n": 11,
+       "note": ""
+      }
+     ]
+    }
+   ]
   },
   "382350": {
    "at": "2026-12-14T06:40:47.243Z",
@@ -104478,6 +105176,25 @@
   "401149": {
    "at": "2026-12-06T15:00:16.715Z",
    "sets": []
+  },
+  "402111": {
+   "at": "2026-12-24T06:26:00.677Z",
+   "sets": [
+    {
+     "name": "",
+     "addon": false,
+     "notes": "",
+     "cards": [
+      {
+       "name": "Location cards",
+       "w": 65,
+       "h": 88,
+       "n": 90,
+       "note": ""
+      }
+     ]
+    }
+   ]
   },
   "402310": {
    "at": "2026-11-27T11:58:24.846Z",

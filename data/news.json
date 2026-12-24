@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T01:33:17.107Z",
+ "updatedAt": "2026-12-24T06:22:46.105Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -60,6 +60,16 @@
   }
  ],
  "items": [
+  {
+   "title": "ボードゲームカフェバー2026：新規開店は2年連続減少",
+   "url": "https://tgiw.info/2026/12/bgcafe-open2026.html",
+   "date": "2026-12-24T04:13:16.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": null
+  },
   {
    "title": "新たな破孔魔術師とネメシス『イーオンズ・エンド』拡張3種、1月29日発売",
    "url": "https://tgiw.info/2026/12/aeons-end-3expsj.html",
@@ -284,21 +294,6 @@
    "kind": "maker",
    "label": "記事",
    "release": null
-  },
-  {
-   "title": "5分野を研究して知識を競う『ヴォイニッチ・パズル』日本語版、1月25日発売",
-   "url": "https://tgiw.info/2026/12/the-voynich-puzzlej.html",
-   "date": "2026-12-18T04:52:21.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
-   "label": "記事",
-   "release": {
-    "date": "2027-01-25",
-    "label": "1月25日",
-    "exact": true,
-    "kind": "発売"
-   }
   },
   {
    "title": "Power Grid: Taxes",
@@ -11320,9 +11315,6 @@
   "https://boardgamegeekstore.com/blogs/news/march-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.png?v=1683935162",
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
-  "https://tgiw.info/2026/12/the-voynich-puzzlej.html": {
-   "failedAt": "2026-12-23T13:10:34.585Z"
-  },
   "https://tgiw.info/2026/12/railway-porters-new-destinations.html": {
    "failedAt": "2026-12-23T13:10:34.585Z"
   },
@@ -11330,13 +11322,13 @@
    "failedAt": "2026-12-23T13:10:34.585Z"
   },
   "https://tgiw.info/2026/12/circus-maximusj.html": {
-   "failedAt": "2026-12-23T05:52:00.205Z"
+   "failedAt": "2026-12-24T06:22:46.105Z"
   },
   "https://tgiw.info/2026/12/jelly-jelly-cafe-umeda.html": {
-   "failedAt": "2026-12-23T05:52:00.205Z"
+   "failedAt": "2026-12-24T06:22:46.105Z"
   },
   "https://tgiw.info/2026/12/happy-birthday-gloria.html": {
-   "failedAt": "2026-12-23T05:52:00.205Z"
+   "failedAt": "2026-12-24T06:22:46.105Z"
   },
   "https://tgiw.info/2026/12/momo34.html": {
    "failedAt": "2026-12-23T10:22:25.201Z"
@@ -11349,6 +11341,9 @@
   },
   "https://tgiw.info/2026/12/aeons-end-3expsj.html": {
    "failedAt": "2026-12-24T01:33:17.107Z"
+  },
+  "https://tgiw.info/2026/12/bgcafe-open2026.html": {
+   "failedAt": "2026-12-24T06:22:46.105Z"
   }
  }
 }
