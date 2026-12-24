@@ -3956,6 +3956,33 @@
    "from": "チャット 12/22",
    "bgg": "",
    "bodoge": "https://bodoge.hoobby.net/games/librium"
+  },
+  {
+   "name": "ムーン・リバー",
+   "from": "チャット 12/24",
+   "bgg": "https://boardgamegeek.com/boardgame/378001",
+   "flags": [
+    "unopened"
+   ],
+   "bought": "2026-12"
+  },
+  {
+   "name": "クロノロジック：パリ 1920",
+   "from": "チャット 12/24",
+   "bgg": "https://boardgamegeek.com/boardgame/402111",
+   "flags": [
+    "unopened"
+   ],
+   "bought": "2026-12"
+  },
+  {
+   "name": "ネクストステーション：トーキョー",
+   "from": "チャット 12/24",
+   "bgg": "https://boardgamegeek.com/boardgame/380165",
+   "flags": [
+    "unopened"
+   ],
+   "bought": "2026-12"
   }
  ],
  "remove": [
