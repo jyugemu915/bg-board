@@ -84962,7 +84962,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-12-25T10:48:30.717Z",
+ "updatedAt": "2026-12-25T13:40:07.395Z",
  "exps": {
   "5": {
    "id": "5",
@@ -97919,6 +97919,17 @@
    "maxp": 4,
    "time": 30,
    "at": "2026-12-24T06:25:56.427Z"
+  },
+  "453162": {
+   "id": "453162",
+   "en": "Amanite",
+   "thumb": "https://cf.geekdo-images.com/N11FtTMUMN1FEsRZ2QABMg__small/img/r6p9jqegdM0mOO3GQfmIETT-Q_0=/fit-in/200x150/filters:strip_icc()/pic9075748.png",
+   "image": "https://cf.geekdo-images.com/N11FtTMUMN1FEsRZ2QABMg__original/img/RFUCht89oLicyJzBwCNN_eJOA8w=/0x0/filters:format(png)/pic9075748.png",
+   "year": 2025,
+   "minp": 2,
+   "maxp": 4,
+   "time": 30,
+   "at": "2026-12-25T13:40:04.891Z"
   },
   "453471": {
    "id": "453471",
