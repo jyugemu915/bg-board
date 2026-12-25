@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T10:37:19.809Z",
+ "updatedAt": "2026-12-25T01:26:12.039Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -60,6 +60,71 @@
   }
  ],
  "items": [
+  {
+   "title": "シーディ・シャッフル",
+   "url": "https://honugames.thebase.in/items/170914053",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/4445e6416ce9d987fa8113fa4fd63707.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "3,300円",
+   "status": "sale",
+   "firstSeen": "2026-12-25T01:26:12.039Z",
+   "saleAt": "2026-12-25T01:26:12.039Z",
+   "date": "2026-12-25T01:26:12.039Z",
+   "source": "ホヌゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
+   "title": "フォルム・ロマヌム",
+   "url": "https://honugames.thebase.in/items/170914076",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/55ebafdeb80334bb549d307a633336c1.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "3,960円",
+   "status": "sale",
+   "firstSeen": "2026-12-25T01:26:12.039Z",
+   "saleAt": "2026-12-25T01:26:12.039Z",
+   "date": "2026-12-25T01:26:12.039Z",
+   "source": "ホヌゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
+   "title": "ペントサカ",
+   "url": "https://honugames.thebase.in/items/170914490",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/f850419a511f6fd78cc44105b08260f4.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "2,860円",
+   "status": "sale",
+   "firstSeen": "2026-12-25T01:26:12.039Z",
+   "saleAt": "2026-12-25T01:26:12.039Z",
+   "date": "2026-12-25T01:26:12.039Z",
+   "source": "ホヌゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
+   "title": "ゴーストドット！",
+   "url": "https://honugames.thebase.in/items/170914438",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/36ea7e480577b03ef490b350df0d4342.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "2,530円",
+   "status": "sale",
+   "firstSeen": "2026-12-25T01:26:12.039Z",
+   "saleAt": "2026-12-25T01:26:12.039Z",
+   "date": "2026-12-25T01:26:12.039Z",
+   "source": "ホヌゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
+   "title": "マルチストーリー・マンション",
+   "url": "https://honugames.thebase.in/items/170914093",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/63a2cc4502ef6869ac0e7807affdd32b.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "2,420円",
+   "status": "sale",
+   "firstSeen": "2026-12-25T01:26:12.039Z",
+   "saleAt": "2026-12-25T01:26:12.039Z",
+   "date": "2026-12-25T01:26:12.039Z",
+   "source": "ホヌゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
   {
    "title": "ボードゲームカフェバー2026：新規開店は2年連続減少",
    "url": "https://tgiw.info/2026/12/bgcafe-open2026.html",
@@ -572,7 +637,7 @@
    "url": "https://bluefinch.base.shop/items/168351797",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/aee48a9edc2d251576322a68f147eea0.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "14,300円",
-   "status": "sale",
+   "status": "sold",
    "firstSeen": "2026-12-15T15:29:12.333Z",
    "saleAt": "2026-12-16T09:31:45.497Z",
    "date": "2026-12-16T09:31:45.497Z",
@@ -2080,10 +2145,10 @@
    "release": null
   },
   {
-   "title": "ダイスタック 日本語版",
-   "url": "https://honugames.thebase.in/items/133659222",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/526e7d8704d0f7acb922e3aede586384.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "4,620円",
+   "title": "ロミオとジュリエットIFストーリー",
+   "url": "https://honugames.thebase.in/items/164448198",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d330efc46adab3859aee54bbb8fbf9ec.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "2,530円",
    "status": "sale",
    "firstSeen": null,
    "saleAt": null,
@@ -2097,7 +2162,7 @@
    "url": "https://honugames.thebase.in/items/164281545",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/773058c81494c2055960da1ffcaf36fc.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "4,400円",
-   "status": "sold",
+   "status": "sale",
    "firstSeen": null,
    "saleAt": null,
    "date": null,
@@ -2110,7 +2175,33 @@
    "url": "https://honugames.thebase.in/items/164281231",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/2428a24f215f426ebca2ce1fc1954be5.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "3,960円",
-   "status": "sold",
+   "status": "sale",
+   "firstSeen": null,
+   "saleAt": null,
+   "date": null,
+   "source": "ホヌゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
+   "title": "カリベ 和訳ルール付き",
+   "url": "https://honugames.thebase.in/items/158992809",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/c0c5e3cd934e59bed79c0981b0140bb1.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "7,480円",
+   "status": "sale",
+   "firstSeen": null,
+   "saleAt": null,
+   "date": null,
+   "source": "ホヌゲームズ",
+   "kind": "maker",
+   "label": "ショップ"
+  },
+  {
+   "title": "ダイスタック 日本語版",
+   "url": "https://honugames.thebase.in/items/133659222",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/526e7d8704d0f7acb922e3aede586384.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "price": "4,620円",
+   "status": "sale",
    "firstSeen": null,
    "saleAt": null,
    "date": null,
@@ -2132,101 +2223,10 @@
    "label": "ショップ"
   },
   {
-   "title": "ロミオとジュリエットIFストーリー",
-   "url": "https://honugames.thebase.in/items/164448198",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d330efc46adab3859aee54bbb8fbf9ec.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "2,530円",
-   "status": "sold",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
    "title": "メモリーチ",
    "url": "https://honugames.thebase.in/items/164449406",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/acf5cf6b2b6deba619f84825135e9454.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "3,300円",
-   "status": "sale",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "モールキング",
-   "url": "https://honugames.thebase.in/items/164447044",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/c0e72987c3bb41a622b3023e2d9b13df.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "2,530円",
-   "status": "sale",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "ヴァンパイアクイーン 新版",
-   "url": "https://honugames.thebase.in/items/164218537",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/69b03847ea0338140e417e9adfff91a6.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "2,530円",
-   "status": "sale",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "ペントリーニ",
-   "url": "https://honugames.thebase.in/items/135124229",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/3d18ba80143d51515149022253535a3c.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "2,860円",
-   "status": "sale",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "エイダの図書館(エイダの書庫) Iボード版",
-   "url": "https://honugames.thebase.in/items/138860409",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/16d0c86ca40272c2a15fc67cd49f6996.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "3,960円",
-   "status": "sold",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "チェスレース 和訳ルール付き",
-   "url": "https://honugames.thebase.in/items/75779058",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/29fc6053572ac6f95bbc1bc6122b7eb2.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "4,620円",
-   "status": "sale",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "ローリー",
-   "url": "https://honugames.thebase.in/items/128836114",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/7d2eebe115955636e8454f00409b2e11.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "4,620円",
    "status": "sale",
    "firstSeen": null,
    "saleAt": null,
@@ -2266,7 +2266,7 @@
    "url": "https://bluefinch.base.shop/items/165734059",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/58807fa5d3cb740f37af91f38406454e.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
    "price": "6,930円",
-   "status": "sale",
+   "status": "sold",
    "firstSeen": null,
    "saleAt": null,
    "date": null,
@@ -3268,6 +3268,91 @@
    ]
   },
   {
+   "key": "s:https://honugames.thebase.in/items/170914053",
+   "game": "シーディ・シャッフル",
+   "date": "2026-12-25",
+   "label": null,
+   "exact": true,
+   "type": "販売開始",
+   "price": "3,300円",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/4445e6416ce9d987fa8113fa4fd63707.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "links": [
+    {
+     "source": "ホヌゲームズ",
+     "url": "https://honugames.thebase.in/items/170914053",
+     "title": "シーディ・シャッフル"
+    }
+   ]
+  },
+  {
+   "key": "s:https://honugames.thebase.in/items/170914076",
+   "game": "フォルム・ロマヌム",
+   "date": "2026-12-25",
+   "label": null,
+   "exact": true,
+   "type": "販売開始",
+   "price": "3,960円",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/55ebafdeb80334bb549d307a633336c1.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "links": [
+    {
+     "source": "ホヌゲームズ",
+     "url": "https://honugames.thebase.in/items/170914076",
+     "title": "フォルム・ロマヌム"
+    }
+   ]
+  },
+  {
+   "key": "s:https://honugames.thebase.in/items/170914490",
+   "game": "ペントサカ",
+   "date": "2026-12-25",
+   "label": null,
+   "exact": true,
+   "type": "販売開始",
+   "price": "2,860円",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/f850419a511f6fd78cc44105b08260f4.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "links": [
+    {
+     "source": "ホヌゲームズ",
+     "url": "https://honugames.thebase.in/items/170914490",
+     "title": "ペントサカ"
+    }
+   ]
+  },
+  {
+   "key": "s:https://honugames.thebase.in/items/170914438",
+   "game": "ゴーストドット！",
+   "date": "2026-12-25",
+   "label": null,
+   "exact": true,
+   "type": "販売開始",
+   "price": "2,530円",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/36ea7e480577b03ef490b350df0d4342.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "links": [
+    {
+     "source": "ホヌゲームズ",
+     "url": "https://honugames.thebase.in/items/170914438",
+     "title": "ゴーストドット！"
+    }
+   ]
+  },
+  {
+   "key": "s:https://honugames.thebase.in/items/170914093",
+   "game": "マルチストーリー・マンション",
+   "date": "2026-12-25",
+   "label": null,
+   "exact": true,
+   "type": "販売開始",
+   "price": "2,420円",
+   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/63a2cc4502ef6869ac0e7807affdd32b.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
+   "links": [
+    {
+     "source": "ホヌゲームズ",
+     "url": "https://honugames.thebase.in/items/170914093",
+     "title": "マルチストーリー・マンション"
+    }
+   ]
+  },
+  {
    "key": "a:知識ゼロ カード買取専門店！:2027-01-16",
    "game": "知識ゼロ カード買取専門店！",
    "date": "2027-01-16",
@@ -3506,14 +3591,14 @@
   },
   "https://honugames.thebase.in/items/164281545": {
    "firstSeen": null,
-   "status": "sold",
-   "since": null,
+   "status": "sale",
+   "since": "2026-12-25T01:26:12.039Z",
    "saleAt": null
   },
   "https://honugames.thebase.in/items/164281231": {
    "firstSeen": null,
-   "status": "sold",
-   "since": null,
+   "status": "sale",
+   "since": "2026-12-25T01:26:12.039Z",
    "saleAt": null
   },
   "https://honugames.thebase.in/items/164281258": {
@@ -3524,8 +3609,8 @@
   },
   "https://honugames.thebase.in/items/164448198": {
    "firstSeen": null,
-   "status": "sold",
-   "since": null,
+   "status": "sale",
+   "since": "2026-12-25T01:26:12.039Z",
    "saleAt": null
   },
   "https://honugames.thebase.in/items/164449406": {
@@ -3668,8 +3753,8 @@
   },
   "https://bluefinch.base.shop/items/165734059": {
    "firstSeen": null,
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-12-25T01:26:12.039Z",
    "saleAt": null
   },
   "https://bluefinch.base.shop/items/160081336": {
@@ -11192,8 +11277,8 @@
   },
   "https://bluefinch.base.shop/items/168351797": {
    "firstSeen": "2026-12-15T15:29:12.333Z",
-   "status": "sale",
-   "since": "2026-12-16T09:31:45.497Z",
+   "status": "sold",
+   "since": "2026-12-25T01:26:12.039Z",
    "saleAt": "2026-12-16T09:31:45.497Z"
   },
   "https://bluefinch.base.shop/items/168351997": {
@@ -11279,6 +11364,36 @@
    "status": "sale",
    "since": "2026-12-23T10:22:25.201Z",
    "saleAt": "2026-12-23T10:22:25.201Z"
+  },
+  "https://honugames.thebase.in/items/170914053": {
+   "firstSeen": "2026-12-25T01:26:12.039Z",
+   "status": "sale",
+   "since": "2026-12-25T01:26:12.039Z",
+   "saleAt": "2026-12-25T01:26:12.039Z"
+  },
+  "https://honugames.thebase.in/items/170914076": {
+   "firstSeen": "2026-12-25T01:26:12.039Z",
+   "status": "sale",
+   "since": "2026-12-25T01:26:12.039Z",
+   "saleAt": "2026-12-25T01:26:12.039Z"
+  },
+  "https://honugames.thebase.in/items/170914490": {
+   "firstSeen": "2026-12-25T01:26:12.039Z",
+   "status": "sale",
+   "since": "2026-12-25T01:26:12.039Z",
+   "saleAt": "2026-12-25T01:26:12.039Z"
+  },
+  "https://honugames.thebase.in/items/170914438": {
+   "firstSeen": "2026-12-25T01:26:12.039Z",
+   "status": "sale",
+   "since": "2026-12-25T01:26:12.039Z",
+   "saleAt": "2026-12-25T01:26:12.039Z"
+  },
+  "https://honugames.thebase.in/items/170914093": {
+   "firstSeen": "2026-12-25T01:26:12.039Z",
+   "status": "sale",
+   "since": "2026-12-25T01:26:12.039Z",
+   "saleAt": "2026-12-25T01:26:12.039Z"
   }
  },
  "imgCache": {
@@ -11316,10 +11431,10 @@
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
   "https://tgiw.info/2026/12/railway-porters-new-destinations.html": {
-   "failedAt": "2026-12-23T13:10:34.585Z"
+   "failedAt": "2026-12-25T01:26:12.039Z"
   },
   "https://tgiw.info/2026/12/taruka.html": {
-   "failedAt": "2026-12-23T13:10:34.585Z"
+   "failedAt": "2026-12-25T01:26:12.039Z"
   },
   "https://tgiw.info/2026/12/circus-maximusj.html": {
    "failedAt": "2026-12-24T06:22:46.105Z"
