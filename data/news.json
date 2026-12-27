@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T10:28:30.621Z",
+ "updatedAt": "2026-12-27T15:23:01.350Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -60,6 +60,16 @@
   }
  ],
  "items": [
+  {
+   "title": "ボードゲームCF総額ランキング2026、初の2億円超",
+   "url": "https://tgiw.info/2026/12/bgcf2026.html",
+   "date": "2026-12-27T11:55:36.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": null
+  },
   {
    "title": "クニツィアのロール＆ライト『ホビットの冒険 ゆきて帰りし物語』日本語版、1月25日発売",
    "url": "https://tgiw.info/2026/12/the-hobbitj.html",
@@ -226,21 +236,6 @@
     "date": "2027-01-22",
     "label": "1月22日",
     "exact": true,
-    "kind": "発売"
-   }
-  },
-  {
-   "title": "クニツィアのレースゲーム『サーカス・マキシマス』日本語版、12月下旬発売",
-   "url": "https://tgiw.info/2026/12/circus-maximusj.html",
-   "date": "2026-12-21T00:13:28.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
-   "label": "記事",
-   "release": {
-    "date": "2026-12-25",
-    "label": "12月下旬",
-    "exact": false,
     "kind": "発売"
    }
   },
@@ -11171,9 +11166,6 @@
   "https://boardgamegeekstore.com/blogs/news/march-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.png?v=1683935162",
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
-  "https://tgiw.info/2026/12/circus-maximusj.html": {
-   "failedAt": "2026-12-27T00:55:04.671Z"
-  },
   "https://tgiw.info/2026/12/happy-birthday-gloria.html": {
    "failedAt": "2026-12-27T00:55:04.671Z"
   },
@@ -11200,6 +11192,9 @@
   },
   "https://tgiw.info/2026/12/the-hobbitj.html": {
    "failedAt": "2026-12-27T10:28:30.621Z"
+  },
+  "https://tgiw.info/2026/12/bgcf2026.html": {
+   "failedAt": "2026-12-27T15:23:01.350Z"
   }
  }
 }
