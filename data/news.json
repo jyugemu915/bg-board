@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-26T10:15:11.239Z",
+ "updatedAt": "2026-12-27T00:55:04.671Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
    "channel": "ショップ",
    "kind": "maker",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "商品が見つかりません",
    "feed": "https://honugames.thebase.in/"
   },
   {
@@ -104,71 +104,6 @@
     "exact": true,
     "kind": "発売"
    }
-  },
-  {
-   "title": "シーディ・シャッフル",
-   "url": "https://honugames.thebase.in/items/170914053",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/4445e6416ce9d987fa8113fa4fd63707.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "3,300円",
-   "status": "sale",
-   "firstSeen": "2026-12-25T01:26:12.039Z",
-   "saleAt": "2026-12-25T01:26:12.039Z",
-   "date": "2026-12-25T01:26:12.039Z",
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "フォルム・ロマヌム",
-   "url": "https://honugames.thebase.in/items/170914076",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/55ebafdeb80334bb549d307a633336c1.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "3,960円",
-   "status": "sale",
-   "firstSeen": "2026-12-25T01:26:12.039Z",
-   "saleAt": "2026-12-25T01:26:12.039Z",
-   "date": "2026-12-25T01:26:12.039Z",
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "ペントサカ",
-   "url": "https://honugames.thebase.in/items/170914490",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/f850419a511f6fd78cc44105b08260f4.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "2,860円",
-   "status": "sale",
-   "firstSeen": "2026-12-25T01:26:12.039Z",
-   "saleAt": "2026-12-25T01:26:12.039Z",
-   "date": "2026-12-25T01:26:12.039Z",
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "ゴーストドット！",
-   "url": "https://honugames.thebase.in/items/170914438",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/36ea7e480577b03ef490b350df0d4342.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "2,530円",
-   "status": "sale",
-   "firstSeen": "2026-12-25T01:26:12.039Z",
-   "saleAt": "2026-12-25T01:26:12.039Z",
-   "date": "2026-12-25T01:26:12.039Z",
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "マルチストーリー・マンション",
-   "url": "https://honugames.thebase.in/items/170914093",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/63a2cc4502ef6869ac0e7807affdd32b.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "2,420円",
-   "status": "sale",
-   "firstSeen": "2026-12-25T01:26:12.039Z",
-   "saleAt": "2026-12-25T01:26:12.039Z",
-   "date": "2026-12-25T01:26:12.039Z",
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
   },
   {
    "title": "ボードゲームカフェバー2026：新規開店は2年連続減少",
@@ -372,7 +307,7 @@
    "url": "https://boardgamegeekstore.com/products/marco-polo-secret-paths",
    "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/pic4787902.webp?v=1791563591",
    "price": "$8.00",
-   "status": "sale",
+   "status": "sold",
    "firstSeen": "2026-10-09T15:42:50.000Z",
    "saleAt": "2026-12-16T23:57:18.160Z",
    "restock": true,
@@ -1377,7 +1312,7 @@
    "url": "https://boardgamegeekstore.com/products/carcassonne-the-dutch-churches",
    "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/CC_NL_Kirchen.png?v=1795645976",
    "price": "$8.00",
-   "status": "sale",
+   "status": "sold",
    "firstSeen": "2026-11-27T14:48:21.000Z",
    "saleAt": null,
    "restock": false,
@@ -1431,162 +1366,6 @@
    "kind": "news",
    "label": "ショップ",
    "vendor": "Gamewright Games"
-  },
-  {
-   "title": "パンダロイヤル メイヘム拡張セット 日本語版",
-   "url": "https://honugames.thebase.in/items/166814920",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/fa16704fad80a18f41674e83512df8c9.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "3,300円",
-   "status": "sale",
-   "firstSeen": "2026-11-23T22:10:24.094Z",
-   "saleAt": "2026-11-23T22:10:24.094Z",
-   "date": "2026-11-23T22:10:24.094Z",
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "パンダロイヤル 日本語版",
-   "url": "https://honugames.thebase.in/items/108928089",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d7e7880152b2eb1e2929edfd4e7fbcbb.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "6,050円",
-   "status": "sale",
-   "firstSeen": "2026-11-23T22:10:24.094Z",
-   "saleAt": "2026-11-23T22:10:24.094Z",
-   "date": "2026-11-23T22:10:24.094Z",
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "パンダロイヤル拡張セット 日本語版",
-   "url": "https://honugames.thebase.in/items/145565624",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/82b08bec4eae82c9884d6023e14d970d.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "2,860円",
-   "status": "sale",
-   "firstSeen": "2026-11-23T22:10:24.094Z",
-   "saleAt": "2026-11-23T22:10:24.094Z",
-   "date": "2026-11-23T22:10:24.094Z",
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "ザ・ドーン・オブ・パンゲア 和訳ルール付き",
-   "url": "https://honugames.thebase.in/items/166814586",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/bd8c871c03de25278793a5fb8e5dd064.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "12,100円",
-   "status": "sale",
-   "firstSeen": "2026-11-23T22:10:24.094Z",
-   "saleAt": "2026-11-23T22:10:24.094Z",
-   "date": "2026-11-23T22:10:24.094Z",
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "ザ・ドーン・オブ・パンゲア 拡張ワイルドウッズ 和訳ルール付き",
-   "url": "https://honugames.thebase.in/items/166814715",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/0c5c3083b7bff023b8b3b80d2a47ffa1.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "4,620円",
-   "status": "sale",
-   "firstSeen": "2026-11-23T22:10:24.094Z",
-   "saleAt": "2026-11-23T22:10:24.094Z",
-   "date": "2026-11-23T22:10:24.094Z",
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "P.I 和訳ルール付き",
-   "url": "https://honugames.thebase.in/items/166807833",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/82a6cf0a0b936a5b41fab31d2f53100e.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "5,720円",
-   "status": "sold",
-   "firstSeen": "2026-11-23T22:10:24.094Z",
-   "saleAt": null,
-   "date": "2026-11-23T22:10:24.094Z",
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "オンダ 和訳ルール付き",
-   "url": "https://honugames.thebase.in/items/166807599",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/4e414c93e73a2e627bc76eb3e27aa620.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "3,520円",
-   "status": "sale",
-   "firstSeen": "2026-11-23T22:10:24.094Z",
-   "saleAt": "2026-11-23T22:10:24.094Z",
-   "date": "2026-11-23T22:10:24.094Z",
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "花嫁の引き立て役",
-   "url": "https://honugames.thebase.in/items/166808514",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/b2beedafbd9bcbbd9d26b3a35678c2bb.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "2,500円",
-   "status": "sale",
-   "firstSeen": "2026-11-23T22:10:24.094Z",
-   "saleAt": "2026-11-23T22:10:24.094Z",
-   "date": "2026-11-23T22:10:24.094Z",
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "クレイジーシャーロック 和訳ルール付き",
-   "url": "https://honugames.thebase.in/items/166814826",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/7d677c5c40d75416973908313e4fa858.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "2,200円",
-   "status": "sale",
-   "firstSeen": "2026-11-23T22:10:24.094Z",
-   "saleAt": "2026-11-23T22:10:24.094Z",
-   "date": "2026-11-23T22:10:24.094Z",
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "イエロー・ブリック・ロード 和訳ルール付き",
-   "url": "https://honugames.thebase.in/items/166814804",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/ed38693cf4587e230be5b673295e8ab0.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "2,200円",
-   "status": "sale",
-   "firstSeen": "2026-11-23T22:10:24.094Z",
-   "saleAt": "2026-11-23T22:10:24.094Z",
-   "date": "2026-11-23T22:10:24.094Z",
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "ミゴ 和訳ルール付き",
-   "url": "https://honugames.thebase.in/items/166814774",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/0f07c62d39be0861cdef89a4eb70f92a.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "2,200円",
-   "status": "sale",
-   "firstSeen": "2026-11-23T22:10:24.094Z",
-   "saleAt": "2026-11-23T22:10:24.094Z",
-   "date": "2026-11-23T22:10:24.094Z",
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "フルーツカクテル 和訳ルール付き",
-   "url": "https://honugames.thebase.in/items/166814751",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/fd273947a40c8b261329faffa72e965e.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "2,200円",
-   "status": "sale",
-   "firstSeen": "2026-11-23T22:10:24.094Z",
-   "saleAt": "2026-11-23T22:10:24.094Z",
-   "date": "2026-11-23T22:10:24.094Z",
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
   },
   {
    "title": "ボードゲームの体験版を作ってみた話",
@@ -2122,97 +1901,6 @@
    "kind": "news",
    "label": "記事",
    "release": null
-  },
-  {
-   "title": "ロミオとジュリエットIFストーリー",
-   "url": "https://honugames.thebase.in/items/164448198",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d330efc46adab3859aee54bbb8fbf9ec.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "2,530円",
-   "status": "sale",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "マニラ",
-   "url": "https://honugames.thebase.in/items/164281545",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/773058c81494c2055960da1ffcaf36fc.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "4,400円",
-   "status": "sale",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "ザ・キング・イズ・デッド",
-   "url": "https://honugames.thebase.in/items/164281231",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/2428a24f215f426ebca2ce1fc1954be5.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "3,960円",
-   "status": "sale",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "カリベ 和訳ルール付き",
-   "url": "https://honugames.thebase.in/items/158992809",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/c0c5e3cd934e59bed79c0981b0140bb1.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "7,480円",
-   "status": "sale",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "ダイスタック 日本語版",
-   "url": "https://honugames.thebase.in/items/133659222",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/526e7d8704d0f7acb922e3aede586384.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "4,620円",
-   "status": "sale",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "カール大帝",
-   "url": "https://honugames.thebase.in/items/164281258",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/391ca8a776e31a7c4ce964f16b0befc7.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "3,630円",
-   "status": "sale",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
-  },
-  {
-   "title": "メモリーチ",
-   "url": "https://honugames.thebase.in/items/164449406",
-   "image": "https://baseec-img-mng.akamaized.net/images/item/origin/acf5cf6b2b6deba619f84825135e9454.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
-   "price": "3,300円",
-   "status": "sale",
-   "firstSeen": null,
-   "saleAt": null,
-   "date": null,
-   "source": "ホヌゲームズ",
-   "kind": "maker",
-   "label": "ショップ"
   },
   {
    "title": "フォーミダブルファーム【2F-Spiele】",
@@ -3938,8 +3626,8 @@
   },
   "https://boardgamegeekstore.com/products/marco-polo-secret-paths": {
    "firstSeen": "2026-10-09T15:42:50.000Z",
-   "status": "sale",
-   "since": "2026-12-16T23:57:18.160Z",
+   "status": "sold",
+   "since": "2026-12-27T00:55:04.671Z",
    "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/planet-b-pad-of-game-money": {
@@ -11276,8 +10964,8 @@
   },
   "https://boardgamegeekstore.com/products/carcassonne-the-dutch-churches": {
    "firstSeen": "2026-11-27T14:48:21.000Z",
-   "status": "sale",
-   "since": null,
+   "status": "sold",
+   "since": "2026-12-27T00:55:04.671Z",
    "saleAt": null
   },
   "https://boardgamegeekstore.com/products/carcassonne-the-signposts": {
@@ -11484,31 +11172,31 @@
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
   "https://tgiw.info/2026/12/circus-maximusj.html": {
-   "failedAt": "2026-12-25T10:45:24.115Z"
+   "failedAt": "2026-12-27T00:55:04.671Z"
   },
   "https://tgiw.info/2026/12/happy-birthday-gloria.html": {
-   "failedAt": "2026-12-25T10:45:24.115Z"
+   "failedAt": "2026-12-27T00:55:04.671Z"
   },
   "https://tgiw.info/2026/12/momo34.html": {
-   "failedAt": "2026-12-25T10:45:24.115Z"
+   "failedAt": "2026-12-27T00:55:04.671Z"
   },
   "https://tgiw.info/2026/12/ronaena2.html": {
-   "failedAt": "2026-12-25T10:45:24.115Z"
+   "failedAt": "2026-12-27T00:55:04.671Z"
   },
   "https://tgiw.info/2026/12/sea-salt-paper-epj.html": {
-   "failedAt": "2026-12-25T10:45:24.115Z"
+   "failedAt": "2026-12-27T00:55:04.671Z"
   },
   "https://tgiw.info/2026/12/aeons-end-3expsj.html": {
-   "failedAt": "2026-12-25T10:45:24.115Z"
+   "failedAt": "2026-12-27T00:55:04.671Z"
   },
   "https://tgiw.info/2026/12/bgcafe-open2026.html": {
-   "failedAt": "2026-12-25T10:45:24.115Z"
+   "failedAt": "2026-12-27T00:55:04.671Z"
   },
   "https://tgiw.info/2026/12/cry-babyj.html": {
-   "failedAt": "2026-12-25T10:45:24.115Z"
+   "failedAt": "2026-12-27T00:55:04.671Z"
   },
   "https://tgiw.info/2026/12/no-air-left.html": {
-   "failedAt": "2026-12-25T10:45:24.115Z"
+   "failedAt": "2026-12-27T00:55:04.671Z"
   },
   "https://tgiw.info/2026/12/the-hobbitj.html": {
    "failedAt": "2026-12-26T10:15:11.239Z"
