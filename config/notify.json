@@ -224,7 +224,12 @@
       "q": "Vroom",
       "en": "Vroom",
       "bgg": "https://boardgamegeek.com/boardgame/461381",
-      "from": "チャット（12/28）"
+      "from": "チャット（12/28）",
+      "pw": [
+        "Vroom 日本語版",
+        "Vroom ボードゲーム",
+        "ボードゲーム Vroom"
+      ]
     },
     {
       "q": "On Point",
@@ -272,7 +277,16 @@
       "q": "Yotei",
       "en": "Yotei",
       "bgg": "https://boardgamegeek.com/boardgame/456860",
-      "from": "チャット（12/28）"
+      "from": "チャット（12/28）",
+      "pw": [
+        "YOTEI 日本語",
+        "クマゲラ YOTEI",
+        "KUMAGERA YOTEI"
+      ],
+      "px": [
+        "Ghost of",
+        "ゴースト"
+      ]
     },
     {
       "q": "My First Carcassonne",
