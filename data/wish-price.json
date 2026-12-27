@@ -294,11 +294,8 @@
    "n": 0,
    "inStock": 0,
    "min": null,
-   "low": {
-    "price": 1215,
-    "at": "2026-12-27T15:23:04.317Z"
-   },
-   "everStock": true,
+   "low": null,
+   "everStock": false,
    "chg": null
   },
   "On Point": {
@@ -406,15 +403,11 @@
     "title": "「YOTEI 日本語小売版」クマゲラ製作KUMAGERA ボードゲーム カードゲーム北海道ニセコ町 戦略ボードゲーム 羊蹄山"
    },
    "low": {
-    "price": 2150,
-    "at": "2026-12-27T15:23:04.317Z"
+    "price": 5500,
+    "at": "2026-12-27T15:29:23.511Z"
    },
    "everStock": true,
-   "chg": {
-    "from": 2150,
-    "to": 5500,
-    "at": "2026-12-27T15:29:23.511Z"
-   }
+   "chg": null
   },
   "My First Carcassonne": {
    "q": "My First Carcassonne",
