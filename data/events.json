@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T15:26:39.337Z",
+ "updatedAt": "2026-12-27T15:31:57.566Z",
  "status": [
   {
    "name": "ゲームマーケット公式",
@@ -13,8 +13,8 @@
   },
   {
    "name": "ボドゲーマ（宮城県）",
-   "ok": false,
-   "error": "403 https://bodoge.hoobby.net/events?search%5Bprefecture_id%5D=4"
+   "ok": true,
+   "n": 3
   }
  ],
  "trips": [],
@@ -118,6 +118,19 @@
    "url": "https://x.com/hiyoko__forest"
   },
   {
+   "title": "1/16(土)新春🎍小牛田おんべこボードゲーム会〜エンジョイして遊ぼう♪〜#30",
+   "date": "2027-01-16",
+   "end": "2027-01-16",
+   "time": "13:00〜19:30",
+   "place": "美里町駅東地域交流センター / 遠田郡美里町駅東２丁目１７−４",
+   "pref": "宮城県",
+   "price": "400円",
+   "source": "ボドゲーマ",
+   "url": "https://bodoge.hoobby.net/events/34163",
+   "kind": "local",
+   "image": "https://image-bodoge.cdn-hoobby.net/small_light(dw=1200,dh=630,cw=1200,ch=630,da=s,ds=s,q=90,cc=FFFFFF)/event_image_67c7c3b3-54f5-4dca-a7eb-91ac90d3ce32.jpeg"
+  },
+  {
    "kind": "manual",
    "source": "ひよこの杜",
    "pref": "宮城県",
@@ -127,6 +140,19 @@
    "tag": "謎解き",
    "place": "ひよこの杜",
    "url": "https://x.com/hiyoko__forest"
+  },
+  {
+   "title": "【1/23】ボードゲーム・テストプレイ会 第8回【ACB仙台】",
+   "date": "2027-01-23",
+   "end": "2027-01-23",
+   "time": "13:30〜21:00",
+   "place": "新田コミュニティ・センター / 仙台市宮城野区新田２丁目１１−３０",
+   "pref": "宮城県",
+   "price": "0円",
+   "source": "ボドゲーマ",
+   "url": "https://bodoge.hoobby.net/events/34571",
+   "kind": "local",
+   "image": "https://image-bodoge.cdn-hoobby.net/small_light(dw=1200,dh=630,cw=1200,ch=630,da=s,ds=s,q=90,cc=FFFFFF)/event_image_49c2c22f-ff88-44c4-872c-4adecfe8671d.jpg"
   },
   {
    "kind": "manual",
@@ -175,6 +201,19 @@
    "note": "オープンスペース。奇数月に開催",
    "place": "ひよこの杜",
    "url": "https://x.com/hiyoko__forest"
+  },
+  {
+   "title": "【仙台】初心者歓迎・20代〜30代向けボードゲーム会｜2/27",
+   "date": "2027-02-27",
+   "end": "2027-02-27",
+   "time": "13:00〜16:00",
+   "place": "仙台駅Place204（チサンマンション第3仙台2階204号室） / 仙台市若林区新寺1-6-8",
+   "pref": "宮城県",
+   "price": "1500円",
+   "source": "ボドゲーマ",
+   "url": "https://bodoge.hoobby.net/events/34282",
+   "kind": "local",
+   "image": "https://image-bodoge.cdn-hoobby.net/small_light(dw=1200,dh=630,cw=1200,ch=630,da=s,ds=s,q=90,cc=FFFFFF)/event_image_2aa09c2d-bb78-4731-8039-c636ba404d11.jpg"
   },
   {
    "title": "ゲームマーケット2027春",
