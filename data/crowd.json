@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T01:24:08.003Z",
+ "updatedAt": "2026-12-28T11:53:13.174Z",
  "status": [
   {
    "name": "ボドファン",
@@ -8,6 +8,20 @@
   }
  ],
  "bodofun": [
+  {
+   "site": "ボドファン",
+   "id": "bodofun:project-brewtres",
+   "title": "第6回みさき工房杯最優秀賞受賞の中重量級ゲーム「Brewtres」を多くの方に遊んで欲しい！",
+   "url": "https://bodofun.hoobby.net/projects/project-brewtres",
+   "image": "https://subcdn.en-jine.com/projects/images/8969/7c2444a406ed2a150cc5846ebc6fcbef.jpg?r=640x360&c=640x358",
+   "total": null,
+   "goal": null,
+   "rate": null,
+   "currency": "¥",
+   "end": null,
+   "delivery": "2027年3月下旬～4月上旬",
+   "owner": ""
+  },
   {
    "site": "ボドファン",
    "id": "bodofun:instant-legion",
@@ -56,9 +70,9 @@
    "title": "対戦カードゲーム「フロントサイドトリプルコークフォーティーンフォーティ」を届けたい",
    "url": "https://bodofun.hoobby.net/projects/frontside-triple-cork-1440",
    "image": "https://subcdn.en-jine.com/projects/images/8950/e507a1aa969dd1407df629b14005ab07.jpg?r=640x361&c=640x358",
-   "total": 15600,
+   "total": 16800,
    "goal": 30000,
-   "rate": 52,
+   "rate": 56,
    "currency": "¥",
    "end": "2027-01-10T15:00:00.000Z",
    "delivery": "2027年2月末",
@@ -84,9 +98,9 @@
    "title": "財宝か使命か……【第3弾　火脈の奔流】FOREST＆FORTUNE　ダイス系ダンジョン探索",
    "url": "https://bodofun.hoobby.net/projects/forest-fortune-3rd",
    "image": "https://subcdn.en-jine.com/projects/images/8819/a54e422691552cd92b8601c3b8823c58.jpg?r=640x396&c=640x358",
-   "total": 471600,
+   "total": 494700,
    "goal": 500000,
-   "rate": 94,
+   "rate": 98,
    "currency": "¥",
    "end": "2026-12-31T14:00:00.000Z",
    "delivery": "2027年5月頃",
@@ -328,20 +342,6 @@
    "currency": "¥",
    "end": null,
    "delivery": "ゲームマーケット2026秋",
-   "owner": ""
-  },
-  {
-   "site": "ボドファン",
-   "id": "bodofun:gwent",
-   "title": "『ウィッチャー3』の世界のカードゲーム「グウェント：ザ・レジェンダリー・カードゲーム日本語版」登場!",
-   "url": "https://bodofun.hoobby.net/projects/gwent",
-   "image": "https://subcdn.en-jine.com/projects/images/8524/3cf1a8a4a29ab4a8963bdf7bf9b63ce1.jpg?r=640x360&c=640x358",
-   "total": 8769000,
-   "goal": 1000000,
-   "rate": 876,
-   "currency": "¥",
-   "end": null,
-   "delivery": "2026-10-30 12:00:00",
    "owner": ""
   }
  ],
