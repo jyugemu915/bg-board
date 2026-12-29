@@ -8,8 +8,8 @@ const KEEP_RELEASE_DAYS = 365;
 const NOW = new Date();
 const nowIso = NOW.toISOString();
 
-async function get(url) {
-  const res = await fetch(url, { headers: { "User-Agent": UA, "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8", "Accept-Language": "ja,en;q=0.8" }, redirect: "follow", signal: AbortSignal.timeout(20000) });
+async function get(url, ua = UA) {
+  const res = await fetch(url, { headers: { "User-Agent": ua, "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8", "Accept-Language": "ja,en;q=0.8" }, redirect: "follow", signal: AbortSignal.timeout(20000) });
   if (!res.ok) throw new Error(`${res.status} ${url}`);
   return await res.text();
 }
@@ -84,7 +84,7 @@ async function collectFeed(src, kind) {
   try {
     const feed = src.rss || await findFeed(src.site);
     out.feed = feed;
-    const items = parseFeed(await get(feed)).slice(0, src.max || MAX_ARTICLES).map((i) => {
+    const items = parseFeed(await get(feed, kind === "blog" ? "bg-board personal feed reader" : UA)).slice(0, src.max || MAX_ARTICLES).map((i) => {
       const t = Date.parse(i.date);
       const date = isNaN(t) ? null : new Date(t).toISOString();
       // ブログの感想記事は、昔の発売日などを拾うので発売カレンダーに入れない（calendar: true のものだけ入れる）
