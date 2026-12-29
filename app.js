@@ -957,7 +957,8 @@ function crowdBox(b) {
   const st = (ui[b.id] ||= { tab: "注目", n: 6 });
   const bodo = (crowd?.bodofun || []).filter((p) => !p.end || new Date(p.end) > Date.now() - 3 * 864e5)
     .sort((a, c) => (a.end || "9").localeCompare(c.end || "9"));
-  const world = (crowd?.world || []).filter((p) => !p.end || new Date(p.end) > Date.now());
+  const world = (crowd?.world || []).filter((p) => !p.end || new Date(p.end) > Date.now())
+    .sort((a, c) => (c.backers || 0) - (a.backers || 0));   // 小さな企画が多いので支援者の多い順
   const watched = [...(crowd?.watch || []), ...[...bodo, ...world].filter((p) => crowdStar.has(p.id))];
   const tabs = { 注目: watched, ボドファン: bodo, 海外: world };
   const label = { ボドファン: "ボドファン募集中", 海外: "海外の募集中" };
@@ -974,7 +975,7 @@ function crowdBox(b) {
   el.appendChild(chips);
   const list = tabs[st.tab];
   if (!list.length) el.insertAdjacentHTML("beforeend", `<div class="empty">${st.tab === "注目" ? "「ボドファン募集中」「海外の募集中」のプロジェクトは☆で注目に追加できます。" : "取得できていません。"}</div>`);
-  if (st.tab === "海外" && list.length) el.insertAdjacentHTML("beforeend", `<div class="empty">Gamefoundは毎日、KickstarterとBackerKitは週1回のまとめ記事から拾います。</div>`);
+  if (st.tab === "海外" && list.length) el.insertAdjacentHTML("beforeend", `<div class="empty">Gamefoundは毎日、KickstarterとBackerKitは週1回のまとめ記事から拾います。支援者の多い順です。</div>`);
   for (const p of list.slice(0, st.n)) {
     const img = p.image || art(p.title);
     const starred = crowdStar.has(p.id);
@@ -983,7 +984,7 @@ function crowdBox(b) {
     const r = document.createElement("div");
     r.className = "row" + (starred ? " starred" : "");
     r.innerHTML = `<div class="thumb big" ${img ? `style="background-image:url('${esc(img)}')"` : ""}>${img ? "" : "💡"}</div>
-      <a class="rt" href="${esc(p.url)}" target="_blank" rel="noopener"><div class="t">${esc(p.title)}</div>
+      <a class="rt" href="${esc(p.url)}" target="_blank" rel="noopener"><div class="t">${p.start && Date.now() - Date.parse(p.start) < 14 * 864e5 ? `<span class="tag newtag">新</span>` : ""}${esc(p.title)}</div>
       <div class="s wrap">${esc(facts.join(" ・ "))}</div>
       ${p.desc ? `<div class="s wrap">${esc(p.desc.length > 90 ? p.desc.slice(0, 90) + "…" : p.desc)}</div>` : ""}
       ${p.rate != null ? `<div class="bar"><i style="width:${Math.min(100, p.rate)}%"></i></div>` : ""}</a>
