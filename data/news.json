@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T03:45:32.491Z",
+ "updatedAt": "2026-12-29T14:12:18.561Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -60,6 +60,16 @@
   }
  ],
  "items": [
+  {
+   "title": "2026年の日本語版新作ボードゲーム発売：昨年から大幅減",
+   "url": "https://tgiw.info/2026/12/jversion2026.html",
+   "date": "2026-12-29T10:29:18.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": null
+  },
   {
    "title": "White Castle, The: Promo 3",
    "url": "https://boardgamegeekstore.com/products/white-castle-the-promo-3",
@@ -293,21 +303,6 @@
     "date": "2027-01-25",
     "label": "1月下旬",
     "exact": false,
-    "kind": "発売"
-   }
-  },
-  {
-   "title": "『momo』マガジンでボードゲーム＆カードゲーム特集",
-   "url": "https://tgiw.info/2026/12/momo34.html",
-   "date": "2026-12-22T04:49:48.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
-   "label": "記事",
-   "release": {
-    "date": "2026-12-07",
-    "label": "12月7日",
-    "exact": true,
     "kind": "発売"
    }
   },
@@ -11251,9 +11246,6 @@
   "https://boardgamegeekstore.com/blogs/news/march-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.png?v=1683935162",
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
-  "https://tgiw.info/2026/12/momo34.html": {
-   "failedAt": "2026-12-29T03:45:32.491Z"
-  },
   "https://tgiw.info/2026/12/ronaena2.html": {
    "failedAt": "2026-12-29T03:45:32.491Z"
   },
@@ -11273,13 +11265,16 @@
    "failedAt": "2026-12-29T03:45:32.491Z"
   },
   "https://tgiw.info/2026/12/the-hobbitj.html": {
-   "failedAt": "2026-12-28T11:48:54.200Z"
+   "failedAt": "2026-12-29T14:12:18.561Z"
   },
   "https://tgiw.info/2026/12/bgcf2026.html": {
    "failedAt": "2026-12-29T03:45:32.491Z"
   },
   "https://tgiw.info/2026/12/bgawards2026.html": {
-   "failedAt": "2026-12-28T11:48:54.200Z"
+   "failedAt": "2026-12-29T14:12:18.561Z"
+  },
+  "https://tgiw.info/2026/12/jversion2026.html": {
+   "failedAt": "2026-12-29T14:12:18.561Z"
   }
  }
 }

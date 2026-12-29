@@ -84623,6 +84623,66 @@
    "maker": "GEM Games",
    "at": "2026-12-06T13:51:13.722Z"
   },
+  "478821": {
+   "v": 5,
+   "id": "478821",
+   "type": "boardgame",
+   "best": "3〜4",
+   "rec": "2〜4",
+   "minTime": 20,
+   "maxTime": 20,
+   "age": 14,
+   "rating": 7.11,
+   "weight": 2,
+   "rank": 19563,
+   "mechanics": [
+    "Hand Management",
+    "Pattern Building"
+   ],
+   "categories": [
+    "Card Game",
+    "Puzzle"
+   ],
+   "designers": [
+    "Anuc Kim",
+    "Reader on Jupiter"
+   ],
+   "artists": [
+    "Anuc Kim"
+   ],
+   "publishers": [
+    "Playte"
+   ],
+   "families": [],
+   "desc": "Please knock twice at the front door before coming in. With a warm cup of coffee, pass the balcony with green palm trees and climb the spiral staircase up to the roof. This is a house of cards. It is time for you to build it up, layer by layer, with your own hands, filling each one with stories.\n\nInside the Box : 70 cards (44 x 67 mm) and 4 lock cards(44 x 67 mm).\n\n—description from the designer",
+   "expansions": [],
+   "bases": [],
+   "en": "Multi-Story Mansion",
+   "ja": "",
+   "minp": 2,
+   "maxp": 4,
+   "time": 20,
+   "year": 2026,
+   "thumb": "https://cf.geekdo-images.com/biloNkyUNBNPE1zEuMh4Pw__small/img/Z9oeSnzxT6HiD0T_4lTLdBzmlyQ=/fit-in/200x150/filters:strip_icc()/pic9813577.png",
+   "image": "https://cf.geekdo-images.com/biloNkyUNBNPE1zEuMh4Pw__original/img/9wdV8bM6C-VpEdO0AQzD3QpX2m4=/0x0/filters:format(png)/pic9813577.png",
+   "box": null,
+   "versions": [
+    {
+     "id": "815105",
+     "name": "ENG/JAP/KOR edition",
+     "year": 2026,
+     "lang": "English・Japanese・Korean",
+     "thumb": "https://cf.geekdo-images.com/biloNkyUNBNPE1zEuMh4Pw__small/img/Z9oeSnzxT6HiD0T_4lTLdBzmlyQ=/fit-in/200x150/filters:strip_icc()/pic9813577.png",
+     "image": "https://cf.geekdo-images.com/biloNkyUNBNPE1zEuMh4Pw__original/img/9wdV8bM6C-VpEdO0AQzD3QpX2m4=/0x0/filters:format(png)/pic9813577.png",
+     "size": null,
+     "pub": [
+      "Playte"
+     ]
+    }
+   ],
+   "maker": "Playte",
+   "at": "2026-12-29T14:16:30.328Z"
+  },
   "480070": {
    "v": 5,
    "id": "480070",
@@ -84962,7 +85022,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2026-12-29T03:51:21.236Z",
+ "updatedAt": "2026-12-29T14:16:34.471Z",
  "exps": {
   "5": {
    "id": "5",
@@ -107167,6 +107227,10 @@
   },
   "478323": {
    "at": "2026-12-06T13:51:36.168Z",
+   "sets": []
+  },
+  "478821": {
+   "at": "2026-12-29T14:16:32.969Z",
    "sets": []
   },
   "480070": {
