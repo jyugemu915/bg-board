@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T14:23:52.361Z",
+ "updatedAt": "2026-12-29T14:32:46.874Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -57,9 +57,59 @@
    "error": "",
    "feed": "https://boardgamegeekstore.com",
    "total": 1123
+  },
+  {
+   "name": "ぼっちのホビーBlog",
+   "channel": "記事",
+   "kind": "blog",
+   "ok": true,
+   "error": "",
+   "feed": "https://www.comonox.com/feed"
+  },
+  {
+   "name": "アークライト",
+   "channel": "記事",
+   "kind": "blog",
+   "ok": true,
+   "error": "",
+   "feed": "https://arclightgames.jp/feed/"
+  },
+  {
+   "name": "BGG News",
+   "channel": "記事",
+   "kind": "blog",
+   "ok": true,
+   "error": "",
+   "feed": "https://boardgamegeek.com/rss/blog/1"
+  },
+  {
+   "name": "Opinionated Gamers",
+   "channel": "記事",
+   "kind": "blog",
+   "ok": true,
+   "error": "",
+   "feed": "https://opinionatedgamers.com/feed/"
+  },
+  {
+   "name": "Meeple Mountain",
+   "channel": "記事",
+   "kind": "blog",
+   "ok": true,
+   "error": "",
+   "feed": "https://www.meeplemountain.com/feed/"
   }
  ],
  "items": [
+  {
+   "title": "Chronocritters Game Review",
+   "url": "https://www.meeplemountain.com/reviews/chronocritters/",
+   "date": "2026-12-29T14:00:48.000Z",
+   "image": "https://www.meeplemountain.com/wp-content/uploads/2026/12/Chronocritters-Sharing.jpeg",
+   "source": "Meeple Mountain",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
   {
    "title": "2026年の日本語版新作ボードゲーム発売：昨年から大幅減",
    "url": "https://tgiw.info/2026/12/jversion2026.html",
@@ -67,6 +117,16 @@
    "image": "",
    "source": "Table Games in the World",
    "kind": "news",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Dale Yu: Review of Mazescape: Versalles",
+   "url": "https://opinionatedgamers.com/2026/12/29/dale-yu-review-of-mazescape-versalles/",
+   "date": "2026-12-29T07:54:06.000Z",
+   "image": "https://opinionatedgamers.com/wp-content/uploads/2026/12/mazescape-versalles.webp",
+   "source": "Opinionated Gamers",
+   "kind": "blog",
    "label": "記事",
    "release": null
   },
@@ -161,6 +221,16 @@
    "vendor": "Hans im Glück"
   },
   {
+   "title": "Red Panda Surprise Game Review",
+   "url": "https://www.meeplemountain.com/reviews/red-panda-surprise/",
+   "date": "2026-12-28T14:00:11.000Z",
+   "image": "https://www.meeplemountain.com/wp-content/uploads/2026/12/Red-Panda-Surprise-1-768x1024.jpg",
+   "source": "Meeple Mountain",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
    "title": "2026年のボードゲーム各賞受賞タイトル一覧",
    "url": "https://tgiw.info/2026/12/bgawards2026.html",
    "date": "2026-12-28T07:23:56.000Z",
@@ -171,12 +241,92 @@
    "release": null
   },
   {
+   "title": "A Great Demo Table Changes Everything",
+   "url": "https://boardgamegeek.com/blog/1/blogpost/195021/a-great-demo-table-changes-everything",
+   "date": "2026-12-28T07:00:02.000Z",
+   "image": "https://cf.geekdo-images.com/Ln0pJ3oW9iqPi2RoYPNeDw__small/img/_14AZrY3J2AO_X2tjGbmxh2uILI=/fit-in/200x150/filters:strip_icc()/pic9991882.jpg",
+   "source": "BGG News",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Dale Yu: Review of Carolus Magnus",
+   "url": "https://opinionatedgamers.com/2026/12/28/dale-yu-review-of-carolus-magnus/",
+   "date": "2026-12-28T06:16:33.000Z",
+   "image": "https://opinionatedgamers.com/wp-content/uploads/2026/12/carolus-magnus-1024x1024.webp",
+   "source": "Opinionated Gamers",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Designer Diary: Risk the Abyss",
+   "url": "https://boardgamegeek.com/blog/1/blogpost/191518/designer-diary-risk-the-abyss",
+   "date": "2026-12-27T15:00:02.000Z",
+   "image": "https://cf.geekdo-images.com/nDwHCEvft3hpa7nCbsgNjg__small/img/XuGjtcfG-ai7Hl0xHsRhEU_Ufg0=/fit-in/200x150/filters:strip_icc()/pic9833688.png",
+   "source": "BGG News",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Carl v. Linné Game Review",
+   "url": "https://www.meeplemountain.com/reviews/carl-v-linne/",
+   "date": "2026-12-27T14:00:40.000Z",
+   "image": "https://www.meeplemountain.com/wp-content/uploads/2026/12/Carl-von-Linne-5-1024x768.jpg",
+   "source": "Meeple Mountain",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
    "title": "ボードゲームCF総額ランキング2026、初の2億円超",
    "url": "https://tgiw.info/2026/12/bgcf2026.html",
    "date": "2026-12-27T11:55:36.000Z",
    "image": "",
    "source": "Table Games in the World",
    "kind": "news",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Dale Yu: Review of North American Railways",
+   "url": "https://opinionatedgamers.com/2026/12/27/dale-yu-review-of-north-american-railways/",
+   "date": "2026-12-27T07:58:36.000Z",
+   "image": "https://opinionatedgamers.com/wp-content/uploads/2026/12/north-american-railways-731x1024.webp",
+   "source": "Opinionated Gamers",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Designer Diary: A New Year and New Ecosystems",
+   "url": "https://boardgamegeek.com/blog/1/blogpost/194814/designer-diary-a-new-year-and-new-ecosystems",
+   "date": "2026-12-26T15:00:02.000Z",
+   "image": "https://cf.geekdo-images.com/JuVtJCgUUf-wTjzUUXcAOw__small/img/xuz6jlGH31nwmhfydDplg5879Ik=/fit-in/200x150/filters:strip_icc()/pic4944962.jpg",
+   "source": "BGG News",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Quagmire Game Review",
+   "url": "https://www.meeplemountain.com/reviews/quagmire/",
+   "date": "2026-12-26T14:00:42.000Z",
+   "image": "https://www.meeplemountain.com/wp-content/uploads/2026/12/quagmire-review-sharing.jpg",
+   "source": "Meeple Mountain",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Dale Yu: Review of The King Is Dead (2nd Ed, 2026)",
+   "url": "https://opinionatedgamers.com/2026/12/26/dale-yu-review-of-the-king-is-dead-2nd-ed-2026/",
+   "date": "2026-12-26T06:52:14.000Z",
+   "image": "https://opinionatedgamers.com/wp-content/uploads/2026/12/king-is-dead-814x1024.avif",
+   "source": "Opinionated Gamers",
+   "kind": "blog",
    "label": "記事",
    "release": null
   },
@@ -194,6 +344,36 @@
     "exact": true,
     "kind": "発売"
    }
+  },
+  {
+   "title": "Fragments: Solara Game Review",
+   "url": "https://www.meeplemountain.com/reviews/fragments-solara/",
+   "date": "2026-12-25T14:00:21.000Z",
+   "image": "https://www.meeplemountain.com/wp-content/uploads/2026/12/fragments-solara-review-sharing.jpg",
+   "source": "Meeple Mountain",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Quick Peaks – Greylune, Bloom Kingdom, Lodge: Hospitality expansion, Dragon Overload, Oath: New Foundations",
+   "url": "https://www.meeplemountain.com/articles/quick-peaks-december-25-2026/",
+   "date": "2026-12-25T13:59:04.000Z",
+   "image": "https://www.meeplemountain.com/wp-content/uploads/2026/12/quick-peaks-2026-12-25-sharing.jpg",
+   "source": "Meeple Mountain",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Dale Yu: Review of The Birth of the Post",
+   "url": "https://opinionatedgamers.com/2026/12/25/dale-yu-review-of-the-birth-of-the-post/",
+   "date": "2026-12-25T07:47:20.000Z",
+   "image": "https://opinionatedgamers.com/wp-content/uploads/2026/12/Birth-of-the-post.webp",
+   "source": "Opinionated Gamers",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
   },
   {
    "title": "上下反転トリックテイキング『クライ・ベイビィ』日本語版、1月下旬発売",
@@ -226,6 +406,46 @@
    }
   },
   {
+   "title": "Lemonade Wars Game Review",
+   "url": "https://www.meeplemountain.com/reviews/lemonade-wars/",
+   "date": "2026-12-24T14:00:23.000Z",
+   "image": "https://www.meeplemountain.com/wp-content/uploads/2026/12/lemonade-wars-review-sharing.jpg",
+   "source": "Meeple Mountain",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【エラッタ】ワイアームスパン拡張：ドラゴン・アカデミー",
+   "url": "https://arclightgames.jp/529adwer/?utm_source=rss&utm_medium=rss&utm_campaign=529adwer",
+   "date": "2026-12-24T08:55:36.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/2026/12/8fd0eb8d94d592252991b50f23bf5cdd-383x575.jpg",
+   "source": "アークライト",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【エラッタ】アンツ",
+   "url": "https://arclightgames.jp/843fqzer/?utm_source=rss&utm_medium=rss&utm_campaign=843fqzer",
+   "date": "2026-12-24T08:55:13.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/tcd-w/logo-resized.png?1798554768",
+   "source": "アークライト",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Dale Yu: Review of Shimoda: Perry Road",
+   "url": "https://opinionatedgamers.com/2026/12/24/dale-yu-review-of-shimoda-perry-road/",
+   "date": "2026-12-24T06:21:40.000Z",
+   "image": "https://opinionatedgamers.com/wp-content/uploads/2026/11/shimoda-1024x660.webp",
+   "source": "Opinionated Gamers",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
    "title": "ボードゲームカフェバー2026：新規開店は2年連続減少",
    "url": "https://tgiw.info/2026/12/bgcafe-open2026.html",
    "date": "2026-12-24T04:13:16.000Z",
@@ -249,6 +469,36 @@
     "exact": true,
     "kind": "発売"
    }
+  },
+  {
+   "title": "Grabble your Vacuum to Light Speed to Valhalla",
+   "url": "https://boardgamegeek.com/blog/1/blogpost/195129/grabble-your-vacuum-to-light-speed-to-valhalla",
+   "date": "2026-12-23T17:00:02.000Z",
+   "image": "https://cf.geekdo-images.com/dAp6spoA4lAG89dG0jwZkQ__small/img/nMCsyJTIIR0cGmSmvNtsIsu5OXI=/fit-in/200x150/filters:strip_icc()/pic9955873.jpg",
+   "source": "BGG News",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "2026 Opinionated Gamers Quick Takes – Part 4 of 4 – S to Z",
+   "url": "https://opinionatedgamers.com/2026/12/23/2026-opinionated-gamers-quick-takes-part-4-of-4-s-to-z/",
+   "date": "2026-12-23T14:06:02.000Z",
+   "image": "https://opinionatedgamers.com/wp-content/uploads/2026/11/san.webp",
+   "source": "Opinionated Gamers",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Oil Rock Game Review",
+   "url": "https://www.meeplemountain.com/reviews/oil-rock/",
+   "date": "2026-12-23T14:00:43.000Z",
+   "image": "https://www.meeplemountain.com/wp-content/uploads/2026/12/Oil-Rock-2-1024x768.jpg",
+   "source": "Meeple Mountain",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
   },
   {
    "title": "ライトニングトレイン【DIRE WOLF DIGITAL】",
@@ -307,6 +557,76 @@
    }
   },
   {
+   "title": "Designer Diary: Sky 5",
+   "url": "https://boardgamegeek.com/blog/1/blogpost/194898/designer-diary-sky-5",
+   "date": "2026-12-22T15:00:01.000Z",
+   "image": "https://cf.geekdo-images.com/w2XYPOklFol3kiiwnLaftw__small/img/gbVvd0pelZTcIclNiMv7QyXgRO4=/fit-in/200x150/filters:strip_icc()/pic9539120.png",
+   "source": "BGG News",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "One in a Million Game Review",
+   "url": "https://www.meeplemountain.com/reviews/one-in-a-million/",
+   "date": "2026-12-22T14:00:08.000Z",
+   "image": "https://www.meeplemountain.com/wp-content/uploads/2026/12/one-in-a-million-review-sharing.jpg",
+   "source": "Meeple Mountain",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Hideous Abomination Review and Gaming Memory",
+   "url": "https://www.meeplemountain.com/reviews/hideous-abomination/",
+   "date": "2026-12-21T14:00:29.000Z",
+   "image": "https://www.meeplemountain.com/wp-content/uploads/2026/12/hideous-abomination-review-header.jpg",
+   "source": "Meeple Mountain",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Don't Bring Games for the Holidays",
+   "url": "https://boardgamegeek.com/blog/1/blogpost/195020/dont-bring-games-for-the-holidays",
+   "date": "2026-12-21T07:00:02.000Z",
+   "image": "https://cf.geekdo-images.com/rShixneYtWpkZiGrRjN-nQ__small/img/__00hpic-at4Qd27QbBzftM_-QM=/fit-in/200x150/filters:strip_icc()/pic9991874.jpg",
+   "source": "BGG News",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Designer Diary - Questline, or Ramin Djawadi",
+   "url": "https://boardgamegeek.com/blog/1/blogpost/194468/designer-diary-questline-or-ramin-djawadi",
+   "date": "2026-12-20T15:00:02.000Z",
+   "image": "https://cf.geekdo-images.com/d-rA-tC44b5xo8QvepbyjA__small/img/88ELqZjGjVHef2x4uIV7BnSqts0=/fit-in/200x150/filters:strip_icc()/pic9564738.jpg",
+   "source": "BGG News",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Designer / Artist Diary - Pilgrims: Curious Adventures",
+   "url": "https://boardgamegeek.com/blog/1/blogpost/191106/designer-artist-diary-pilgrims-curious-adventures",
+   "date": "2026-12-19T15:00:01.000Z",
+   "image": "https://cf.geekdo-images.com/EuwdtaYh-f9KhtzwCEypCg__small/img/DA2H2Lk6H3zjU9Gq9DUD_8tkr4g=/fit-in/200x150/filters:strip_icc()/pic9136603.jpg",
+   "source": "BGG News",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Designer Diary: Paleolino",
+   "url": "https://boardgamegeek.com/blog/1/blogpost/194639/designer-diary-paleolino",
+   "date": "2026-12-18T15:00:02.000Z",
+   "image": "https://cf.geekdo-images.com/GVhYSxiR7eyk4pfuCw8iHQ__small/img/d7LTIxCQUpBqDiHP_gWCZFCWVgY=/fit-in/200x150/filters:strip_icc()/pic9974046.png",
+   "source": "BGG News",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
    "title": "フォルマッジオ【R2i Games】",
    "url": "https://bluefinch.base.shop/items/150805143",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/74abc26c89ef45ef66f7d225a16cb479.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
@@ -363,6 +683,16 @@
    "kind": "news",
    "label": "ショップ",
    "vendor": "2F Spiele"
+  },
+  {
+   "title": "Citizen Critic",
+   "url": "https://boardgamegeek.com/blog/1/blogpost/194299/citizen-critic",
+   "date": "2026-12-17T15:00:02.000Z",
+   "image": "https://cf.geekdo-images.com/gETiieZYMcA_t-DsoaflcA__small/img/knT7EO5xfP7A_3fA6qnft3UmbWU=/fit-in/200x150/filters:strip_icc()/pic9957188.png",
+   "source": "BGG News",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
   },
   {
    "title": "The Voyages of Marco Polo - Secret Paths",
@@ -635,6 +965,16 @@
    "vendor": "Osprey Games"
   },
   {
+   "title": "New Years Nightmare were the Trial of the Parks Almighty",
+   "url": "https://boardgamegeek.com/blog/1/blogpost/194880/new-years-nightmare-were-the-trial-of-the-parks-al",
+   "date": "2026-12-16T17:00:02.000Z",
+   "image": "https://cf.geekdo-images.com/gxtWvji3Fz7Y3o7l7TrLHA__small/img/HrpptdbpCyRvc0jJIvIOE1-aoiY=/fit-in/200x150/filters:strip_icc()/pic9692699.jpg",
+   "source": "BGG News",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
    "title": "カーペットレーサーズ【PINK TROUBADOUR】",
    "url": "https://bluefinch.base.shop/items/168352449",
    "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d873e190e94635b2b6c351a6e004296b.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
@@ -717,6 +1057,46 @@
    "vendor": "PlayPunk"
   },
   {
+   "title": "A Day in the Office with...Devir",
+   "url": "https://boardgamegeek.com/blog/1/blogpost/194818/a-day-in-the-office-withdevir",
+   "date": "2026-12-14T07:00:02.000Z",
+   "image": "https://cf.geekdo-images.com/5NWqSKhOR11gtzVGbsMBkQ__small/img/xLxIicFPj9wltYzwLGzI0dPRQ3k=/fit-in/200x150/filters:strip_icc()/pic9982856.jpg",
+   "source": "BGG News",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Design Diary: An Edible Expansion for Light Speed: Arena",
+   "url": "https://boardgamegeek.com/blog/1/blogpost/191121/design-diary-an-edible-expansion-for-light-speed-a",
+   "date": "2026-12-13T15:00:02.000Z",
+   "image": "https://cf.geekdo-images.com/W6V-4lyPAQskqIYw05D6jg__small/img/Z3E_o51YrNMjtLSsIv0OwSpDP0s=/fit-in/200x150/filters:strip_icc()/pic9779619.png",
+   "source": "BGG News",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Developer Diary - Ostia: Mariner Edition",
+   "url": "https://boardgamegeek.com/blog/1/blogpost/191638/developer-diary-ostia-mariner-edition",
+   "date": "2026-12-12T15:00:01.000Z",
+   "image": "https://cf.geekdo-images.com/ae2l2ncSAuonp2bmygAkzg__small/img/2nqKsblQQIm5hSgXKhPMBkO5ok4=/fit-in/200x150/filters:strip_icc()/pic9161360.png",
+   "source": "BGG News",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Designer Diary: Melodies",
+   "url": "https://boardgamegeek.com/blog/1/blogpost/193673/designer-diary-melodies",
+   "date": "2026-12-11T15:00:01.000Z",
+   "image": "https://cf.geekdo-images.com/is0Qn_DxStsSqleAZoYUBg__small/img/1PoCKf_CHzkPpFsHheIkaIKbPW4=/fit-in/200x150/filters:strip_icc()/pic9700979.jpg",
+   "source": "BGG News",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
    "title": "Clank!: Traveler's Hat",
    "url": "https://boardgamegeekstore.com/products/clank-travelers-hat",
    "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/pic9340333.webp?v=1775236629",
@@ -796,6 +1176,16 @@
    "image": "https://assets.st-note.com/img/1796200507-4fXwrHNCgJj6lZU9OdsPe8AQ.jpg",
    "source": "ブルーフィンチゲームズ",
    "kind": "maker",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【サポート】マジカル・アスリート",
+   "url": "https://arclightgames.jp/908mnqsup/?utm_source=rss&utm_medium=rss&utm_campaign=908mnqsup",
+   "date": "2026-12-01T03:10:40.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/2026/11/DSC_2125-575x346.jpg",
+   "source": "アークライト",
+   "kind": "blog",
    "label": "記事",
    "release": null
   },
@@ -1428,6 +1818,16 @@
    "vendor": "Hans im Glück"
   },
   {
+   "title": "アークライトゲームズ2026年12月新商品発売スケジュール",
+   "url": "https://arclightgames.jp/schedule2612/?utm_source=rss&utm_medium=rss&utm_campaign=schedule2612",
+   "date": "2026-11-27T00:12:12.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/2026/06/a6e30810b74778665ba6b5e8db87789c-575x575.jpg",
+   "source": "アークライト",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
    "title": "Sushi Go Party!: Pickled Ginger Promo",
    "url": "https://boardgamegeekstore.com/products/sushi-go-party-pickled-ginger-promo",
    "image": "https://cdn.shopify.com/s/files/1/0220/1594/products/PickledGinger.png?v=1597681230",
@@ -1441,6 +1841,16 @@
    "kind": "news",
    "label": "ショップ",
    "vendor": "Gamewright Games"
+  },
+  {
+   "title": "リュウグウ（Ryugu）【ボドゲ紹介】｜オープンまであと75日！竜宮城のテーマパークを建てる工期はみんなでカッツカツ。。。亀もいる、玉手箱もある。あとは皆をもてなす建物たちが必要だっ！",
+   "url": "https://www.comonox.com/entry/boardgames/open/ryugu",
+   "date": "2026-11-19T11:09:33.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/5217b1dff7efbcb7ccdb5573249716c7d06ca511/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcomonox%2F20261119%2F20261119185441.jpg",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
   },
   {
    "title": "ボードゲームの体験版を作ってみた話",
@@ -1474,6 +1884,36 @@
    "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/a3ca06e9566a577e6b03de16417a0b9d747b4d01.png",
    "source": "うちばこや",
    "kind": "maker",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【エラッタ】マジカル・アスリート",
+   "url": "https://arclightgames.jp/908mnqer/?utm_source=rss&utm_medium=rss&utm_campaign=908mnqer",
+   "date": "2026-11-13T08:55:22.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/tcd-w/logo-resized.png?1798554770",
+   "source": "アークライト",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "アークライトゲームズ2026年11月新商品発売スケジュール",
+   "url": "https://arclightgames.jp/schedule2611/?utm_source=rss&utm_medium=rss&utm_campaign=schedule2611",
+   "date": "2026-10-30T07:11:43.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/2026/05/MA_box_L_low_square-575x575.jpg",
+   "source": "アークライト",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【ボドゲニュース】ファイナル・ガール シリーズ2 日本語版のクラファンが始まってる！シリーズ1を見送ったアタシに再び恐怖の夜が....でもスプラッタは苦手なんスよねぇ(꒪ᗜ꒪ ‧̣̥̇)",
+   "url": "https://www.comonox.com/entry/boardgames/news/20261026",
+   "date": "2026-10-26T00:13:08.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/d5c10702739d2ea728499af75887d390ae423957/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcmonjapan.shop%2Fcdn%2Fshop%2Ffiles%2FFG-S2-KV2-JP_1b4617b1-b91a-49da-aaa2-b683de11b041.jpg%3Fv%3D1789637161%26amp%3Bwidth%3D2400",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
    "label": "記事",
    "release": null
   },
@@ -1518,6 +1958,146 @@
    "release": null
   },
   {
+   "title": "【ボドゲニュース】アークライトがゲムマで発表した「オリエント急行の怪異」が気になって仕方ない！クトゥルフTRPGの名作キャンペーンがネメシスのデザイナーに手でボドゲになるとすと？",
+   "url": "https://www.comonox.com/entry/boardgames/news/20261020",
+   "date": "2026-10-19T23:41:54.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/9767cbf7de5266e592ede02fa95e7744d37b8770/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fwww.chaosium.com%2Fproduct_images%2Fuploaded_images%2Fhotoe-cover-art-v07-main-square-kopia-with-titles-1-.jpg",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【ボドゲニュース】テンデイズの新作が今月中に来るみたいだぞ！沈没船の財宝を引き揚げるテサウロス、革新の時代の拡張、アーク・ノヴァのマップパック再版......あぁぁぁ明日はゲムマっ！",
+   "url": "https://www.comonox.com/entry/boardgames/news/20261016",
+   "date": "2026-10-16T12:21:51.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/7c343a3fccfb118133d204576519070d769b40bd/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcf.geekdo-images.com%2F9ekL-kRlLMOEvoibUuXk5g__imagepagezoom%2Fimg%2FJ28HcEg5qoT8cKAwLu2DuC1mcXo%3D%2Ffit-in%2F1200x900%2Ffilters%3Ano_upscale%28%29%3Astrip_icc%28%29%2Fpic8764108.jpg",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【ボドゲニュース】ゲムマ秋のCMON JAPANブースが楽しそう。楽しそうすぎる。そしてエドラの祭司が国内で発売されるのね？！(ↀωↀ)✧",
+   "url": "https://www.comonox.com/entry/boardgames/news/20261015",
+   "date": "2026-10-14T23:26:09.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/24285c477237b8aa39f7e1610829b8fd8ae52260/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0670%2F3903%2F5685%2Ffiles%2FSquareImg_640x640px-3_480x480.png%3Fv%3D1790582133",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【エラッタ】ワイルド・タイルド・ウエスト",
+   "url": "https://arclightgames.jp/357utter/?utm_source=rss&utm_medium=rss&utm_campaign=357utter",
+   "date": "2026-10-14T09:00:46.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/2024/11/60f49aaea05f5b0f26ecee2627d24c1d.jpg",
+   "source": "アークライト",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【エラッタ】シャウティング・ポーカー",
+   "url": "https://arclightgames.jp/501asler/?utm_source=rss&utm_medium=rss&utm_campaign=501asler",
+   "date": "2026-10-14T09:00:35.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/tcd-w/logo-resized.png?1798554772",
+   "source": "アークライト",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【エラッタ】クアックサルバー拡張 錬金術師たち",
+   "url": "https://arclightgames.jp/657alder/?utm_source=rss&utm_medium=rss&utm_campaign=657alder",
+   "date": "2026-10-14T09:00:00.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/tcd-w/logo-resized.png?1798554772",
+   "source": "アークライト",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【ゲムマまとめ】今週末はゲームマーケットですってよ。あのゲムマですよ？やっぱ楽しそう。楽しそう。。。楽しそうだよー(´;ω;`)ﾌﾞﾜｯ〈気になるボドゲ・ゲームマーケット2026秋〉vol.2",
+   "url": "https://www.comonox.com/entry/boardgames/matome/20261013",
+   "date": "2026-10-12T23:12:22.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/3f01e04cc9acf51958b683010da23071b5ba9449/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fimg.gamemarket.jp%2F20260926_191008_pohjanmeri_0921-026_16-9_s2.jpg",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【ボドゲセール情報】三連休の中日ですが、忙しさは変わらず。。。でも朝イチでボドゲ眺めるくらいなら良いじゃ無い？って事で超久しぶりのセール情報まとめ〈2026/10/11〉",
+   "url": "https://www.comonox.com/entry/boardgames/news/20261011",
+   "date": "2026-10-11T00:00:01.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/5997a0a455f00428b786c55c7103c141fe7f3def/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fwww.suruga-ya.jp%2Fpics_webp%2Faffiliate%2Fbanner2026%2Fjp-hon3th_main_smp.jpg.webp",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【ゲムマまとめ】ゲムマが10月ってどゆことよ！クリュニーに、はらわたの路地へ2、木々の冠....ゲムマ秋がもう来週末ですよ！〈気になるボドゲ・ゲームマーケット2026秋〉vol.1",
+   "url": "https://www.comonox.com/entry/boardgames/matome/20261009",
+   "date": "2026-10-10T13:52:54.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/703c13625c05751730045a55973bea99db093e11/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fimg.gamemarket.jp%2F20260908_125333_cluny%2520box%2520art1.jpg",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【Gamefound】ネメシス：レガシーのプロジェクトがついに始まってるな！クトルゥフ様たちが降臨なされるタイトルも....あぁっぁボドゲしてぇぇぇ〈気になるGamefoundピックアップ2026年10月〉",
+   "url": "https://www.comonox.com/entry/boardgames/news/20261008",
+   "date": "2026-10-08T00:37:33.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/d812961063bc1e9f9593f054f362c2bb7b713d21/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fimgcdn.gamefound.com%2Frichtextimage%2Frichtext%2F18763d67-3c09-4cbb-8e64-3c2a3ae9d7c0.png",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【ボドゲニュース】ハーモニーズ2つ目の拡張「クレッシェンド」が10月下旬に発売！これは汝、迷うなかれ。そしてミニガンプラで戦うGUNDAM ASSEMBLEも出撃ですと？！",
+   "url": "https://www.comonox.com/entry/boardgames/news/20261007",
+   "date": "2026-10-06T15:13:49.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/b2387a86fa4d33ff458a2469f84554e18809208e/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fhobbyjapan.games%2Fwp-content%2Fuploads%2F2026%2F10%2FHARMONIES_Crescendo_JP_front.jpg",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【ボドゲ新作情報】アンマッチド新作2タイトルが11月30日に発売決定！織田信長VS巴御前、ジャパンのヒーローも参戦っ (｀・ω・´)✧ ！テイク・タイムの小拡張ミラージュも。。ほぅ。。",
+   "url": "https://www.comonox.com/entry/boardgames/news/20261006",
+   "date": "2026-10-05T23:07:02.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/6c525bb2cc035a4e24fabb0ba3aad688c4e70a58/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcmonjapan.shop%2Fcdn%2Fshop%2Ffiles%2FUnmatched_Sun_sOrigin-promo-jp_39d30057-6a73-4f51-8ad7-61452127606b_1200x630.jpg%3Fv%3D1788772229",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【ボドゲニュース】ワイン＆チーズ日本語版が10月下旬に発売！ビア＆ブレッドの流れをくむ2人用ワカプレ、これは気になる。。。ドラゴン・アカデミーと宝石の煌きの再販もキタっ！",
+   "url": "https://www.comonox.com/entry/boardgames/news/20261001_1",
+   "date": "2026-10-01T14:39:53.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/d0c8681bfacf36a1664504132e1db91d69e29e23/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fhobbyjapan.games%2Fwp-content%2Fuploads%2F2026%2F09%2FWineCheese_JP_SQ.jpg",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "アークライトゲームズ2026年10月新商品発売スケジュール",
+   "url": "https://arclightgames.jp/schedule2610/?utm_source=rss&utm_medium=rss&utm_campaign=schedule2610",
+   "date": "2026-09-30T07:40:10.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/2026/09/SP_box_L_square-575x575.jpg",
+   "source": "アークライト",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
    "title": "カードの穴から動物を覗いて撮影！『パーフェクトショット』",
    "url": "https://note.com/bluefinchgames/n/na70d77f644e2",
    "date": "2026-09-29T04:07:58.000Z",
@@ -1534,6 +2114,16 @@
    "image": "https://assets.st-note.com/img/1790847887-gHpDBjNqQURVk1KZtOfvTXoC.jpg",
    "source": "ブルーフィンチゲームズ",
    "kind": "maker",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【ボドゲニュース】ワイナリーの四季に新しい拡張が！ベストセラーに必須の拡張「トスカーナ」の再販も来たっ。あれ、フィンスパンの拡張出てたの...(꒪ᗜ꒪ ‧̣̥̇)？",
+   "url": "https://www.comonox.com/entry/boardgames/news/20260918",
+   "date": "2026-09-17T23:20:05.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/4402ab2021052fb49224a7fa213c0354692cee0a/backend=imagemagick;version=1;width=1300/https%3A%2F%2Farclightgames.jp%2Fwp-content%2Fuploads%2F2026%2F05%2FVCB_box_L_square-575x575.jpg",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
    "label": "記事",
    "release": null
   },
@@ -1598,6 +2188,16 @@
    "release": null
   },
   {
+   "title": "【ボドゲニュース】気がついたら8月ももう終わり近く....ボドゲに触れない日が続いておりますが欲しいボドゲはあるっ！",
+   "url": "https://www.comonox.com/entry/boardgames/news/20260824",
+   "date": "2026-08-23T23:38:24.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/6c3f9f135070f98380563f3454162ea497c72704/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fkorokorodou.com%2Fwp-content%2Fuploads%2F2026%2F08%2F1stcontact_thum.png",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
    "title": "今夜はどの屋敷へ？読み合いが白熱する泥棒ゲーム『ピンチド！』",
    "url": "https://note.com/bluefinchgames/n/nb6ebd5187ee8",
    "date": "2026-08-14T09:01:30.000Z",
@@ -1618,6 +2218,16 @@
    "release": null
   },
   {
+   "title": "【ボドゲセール情報】もの凄い勢いで過ぎていく夏。もの凄い勢いで減っていくサイフの中身。そして我が手元に残る、、、残ってないけど、ボドゲは欲しい夏のセール。〈2026/8/1〉",
+   "url": "https://www.comonox.com/entry/boardgame/news/20260801",
+   "date": "2026-08-01T05:29:49.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/8f15ba0850f9a3e8eccb2a9bdd03f92cf8265512/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fwww.suruga-ya.jp%2Fpics_webp%2Faffiliate%2Fbanner2026%2Fkessan2026-1_main_smp.jpg.webp",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
    "title": "How to Receive Your Promo Box / プロモボックスのお受け取り方法",
    "url": "https://note.com/uchibacoya/n/nd566713635bc",
    "date": "2026-07-31T10:32:14.000Z",
@@ -1628,12 +2238,62 @@
    "release": null
   },
   {
+   "title": "【週末ボドゲ宵っ張り】久しぶりの雑記更新。ボドゲ買っちゃう病につける薬はないってお話（反省）〈2026/7/26〉",
+   "url": "https://www.comonox.com/entry/boardgames/column/20260726",
+   "date": "2026-07-26T13:26:37.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/c71ad3cb105b1781c6395e4fefaf705d053ee7ae/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcomonox%2F20260726%2F20260726114539.png",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【ボドゲセール情報】散財している月ほどボドゲ欲しくなる病は続く。でもちょっと控えめなお値段のボドゲが気になるところが小心者である（自戒）〈2026/7/25〉",
+   "url": "https://www.comonox.com/entry/boardgames/news/20260725",
+   "date": "2026-07-25T12:58:36.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/c4e39cc04438d1939f91fcd5b99420010dcdf66c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fwww.suruga-ya.jp%2Fpics_webp%2Faffiliate%2Fbanner2026%2Foshinatu2026_main_smp.jpg.webp",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
    "title": "【日本語版】Rosalie kickstarterページ",
    "url": "https://note.com/uchibacoya/n/neb20d5377397",
    "date": "2026-07-24T14:05:01.000Z",
    "image": "https://assets.st-note.com/production/uploads/images/297223263/rectangle_large_type_2_71f223f72f60bc3d3c6832c72a75217c.png?fit=bounds&quality=85&width=1280",
    "source": "うちばこや",
    "kind": "maker",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【ボドゲニュース】グウェント：ザ・レジェンダリー・カードゲーム日本語版のクラファンが開始！ウィッチャー3のミニゲームが日本語版で登場ですぞ！",
+   "url": "https://www.comonox.com/entry/boardgames/news/20260723",
+   "date": "2026-07-23T03:08:32.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/eb3f9cd6c31423473e2e370577e0703c49b80f53/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fsubcdn.en-jine.com%2Fprojects%2Fimages%2F8524%2F3cf1a8a4a29ab4a8963bdf7bf9b63ce1.jpg%3Fr%3D1409x792%26c%3D1408x792",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【ボドゲミニニュース】ついにリコールの予約が始まったな！リバイブの後継となる重量級、楽しみすぎる！そしてロザリーのキャンペーンが始まった梅雨明けの暑い夜。",
+   "url": "https://www.comonox.com/entry/boardgames/news/20260722",
+   "date": "2026-07-21T15:00:00.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/b681886efb8221ae20966f64de11509dfa9c2d34/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fhobbyjapan.games%2Fwp-content%2Fuploads%2F2026%2F07%2FRECALL_JP_left_s.jpg",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【Gamefound】ガリレオの時代、終末後の時代、大航海時代、アレクサンドリアや悪魔のお祭り。嗚呼、ボドゲは僕をどこに連れて行こうとしているのか。〈気になるGamefoundピックアップ2026年07月〉",
+   "url": "https://www.comonox.com/entry/boardgames/news/20260721",
+   "date": "2026-07-21T00:21:41.000Z",
+   "image": "https://cdn.image.st-hatena.com/image/scale/9b9f1b293bf787f8c344c3a9f8e1505430293d4b/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fimgcdn.gamefound.com%2Frichtextimage%2Frichtext%2Fc4444ded-a998-42fe-b382-417035175cd8.png",
+   "source": "ぼっちのホビーBlog",
+   "kind": "blog",
    "label": "記事",
    "release": null
   },
@@ -11275,6 +11935,39 @@
   },
   "https://tgiw.info/2026/12/jversion2026.html": {
    "failedAt": "2026-12-29T14:12:18.561Z"
-  }
+  },
+  "https://www.meeplemountain.com/reviews/chronocritters/": "https://www.meeplemountain.com/wp-content/uploads/2026/12/Chronocritters-Sharing.jpeg",
+  "https://opinionatedgamers.com/2026/12/29/dale-yu-review-of-mazescape-versalles/": "https://opinionatedgamers.com/wp-content/uploads/2026/12/mazescape-versalles.webp",
+  "https://opinionatedgamers.com/2026/12/28/dale-yu-review-of-carolus-magnus/": "https://opinionatedgamers.com/wp-content/uploads/2026/12/carolus-magnus-1024x1024.webp",
+  "https://opinionatedgamers.com/2026/12/27/dale-yu-review-of-north-american-railways/": "https://opinionatedgamers.com/wp-content/uploads/2026/12/north-american-railways-731x1024.webp",
+  "https://opinionatedgamers.com/2026/12/26/dale-yu-review-of-the-king-is-dead-2nd-ed-2026/": "https://opinionatedgamers.com/wp-content/uploads/2026/12/king-is-dead-814x1024.avif",
+  "https://opinionatedgamers.com/2026/12/25/dale-yu-review-of-the-birth-of-the-post/": "https://opinionatedgamers.com/wp-content/uploads/2026/12/Birth-of-the-post.webp",
+  "https://arclightgames.jp/843fqzer/?utm_source=rss&utm_medium=rss&utm_campaign=843fqzer": "https://arclightgames.jp/wp-content/uploads/tcd-w/logo-resized.png?1798554768",
+  "https://opinionatedgamers.com/2026/12/24/dale-yu-review-of-shimoda-perry-road/": "https://opinionatedgamers.com/wp-content/uploads/2026/11/shimoda-1024x660.webp",
+  "https://opinionatedgamers.com/2026/12/23/2026-opinionated-gamers-quick-takes-part-4-of-4-s-to-z/": "https://opinionatedgamers.com/wp-content/uploads/2026/11/san.webp",
+  "https://www.meeplemountain.com/reviews/hideous-abomination/": "https://www.meeplemountain.com/wp-content/uploads/2026/12/hideous-abomination-review-header.jpg",
+  "https://www.comonox.com/entry/boardgames/open/ryugu": "https://cdn.image.st-hatena.com/image/scale/5217b1dff7efbcb7ccdb5573249716c7d06ca511/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcomonox%2F20261119%2F20261119185441.jpg",
+  "https://arclightgames.jp/908mnqer/?utm_source=rss&utm_medium=rss&utm_campaign=908mnqer": "https://arclightgames.jp/wp-content/uploads/tcd-w/logo-resized.png?1798554770",
+  "https://www.comonox.com/entry/boardgames/news/20261026": "https://cdn.image.st-hatena.com/image/scale/d5c10702739d2ea728499af75887d390ae423957/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcmonjapan.shop%2Fcdn%2Fshop%2Ffiles%2FFG-S2-KV2-JP_1b4617b1-b91a-49da-aaa2-b683de11b041.jpg%3Fv%3D1789637161%26amp%3Bwidth%3D2400",
+  "https://www.comonox.com/entry/boardgames/news/20261020": "https://cdn.image.st-hatena.com/image/scale/9767cbf7de5266e592ede02fa95e7744d37b8770/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fwww.chaosium.com%2Fproduct_images%2Fuploaded_images%2Fhotoe-cover-art-v07-main-square-kopia-with-titles-1-.jpg",
+  "https://www.comonox.com/entry/boardgames/news/20261016": "https://cdn.image.st-hatena.com/image/scale/7c343a3fccfb118133d204576519070d769b40bd/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcf.geekdo-images.com%2F9ekL-kRlLMOEvoibUuXk5g__imagepagezoom%2Fimg%2FJ28HcEg5qoT8cKAwLu2DuC1mcXo%3D%2Ffit-in%2F1200x900%2Ffilters%3Ano_upscale%28%29%3Astrip_icc%28%29%2Fpic8764108.jpg",
+  "https://www.comonox.com/entry/boardgames/news/20261015": "https://cdn.image.st-hatena.com/image/scale/24285c477237b8aa39f7e1610829b8fd8ae52260/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0670%2F3903%2F5685%2Ffiles%2FSquareImg_640x640px-3_480x480.png%3Fv%3D1790582133",
+  "https://arclightgames.jp/501asler/?utm_source=rss&utm_medium=rss&utm_campaign=501asler": "https://arclightgames.jp/wp-content/uploads/tcd-w/logo-resized.png?1798554772",
+  "https://arclightgames.jp/657alder/?utm_source=rss&utm_medium=rss&utm_campaign=657alder": "https://arclightgames.jp/wp-content/uploads/tcd-w/logo-resized.png?1798554772",
+  "https://www.comonox.com/entry/boardgames/matome/20261013": "https://cdn.image.st-hatena.com/image/scale/3f01e04cc9acf51958b683010da23071b5ba9449/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fimg.gamemarket.jp%2F20260926_191008_pohjanmeri_0921-026_16-9_s2.jpg",
+  "https://www.comonox.com/entry/boardgames/news/20261011": "https://cdn.image.st-hatena.com/image/scale/5997a0a455f00428b786c55c7103c141fe7f3def/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fwww.suruga-ya.jp%2Fpics_webp%2Faffiliate%2Fbanner2026%2Fjp-hon3th_main_smp.jpg.webp",
+  "https://www.comonox.com/entry/boardgames/matome/20261009": "https://cdn.image.st-hatena.com/image/scale/703c13625c05751730045a55973bea99db093e11/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fimg.gamemarket.jp%2F20260908_125333_cluny%2520box%2520art1.jpg",
+  "https://www.comonox.com/entry/boardgames/news/20261008": "https://cdn.image.st-hatena.com/image/scale/d812961063bc1e9f9593f054f362c2bb7b713d21/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fimgcdn.gamefound.com%2Frichtextimage%2Frichtext%2F18763d67-3c09-4cbb-8e64-3c2a3ae9d7c0.png",
+  "https://www.comonox.com/entry/boardgames/news/20261007": "https://cdn.image.st-hatena.com/image/scale/b2387a86fa4d33ff458a2469f84554e18809208e/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fhobbyjapan.games%2Fwp-content%2Fuploads%2F2026%2F10%2FHARMONIES_Crescendo_JP_front.jpg",
+  "https://www.comonox.com/entry/boardgames/news/20261006": "https://cdn.image.st-hatena.com/image/scale/6c525bb2cc035a4e24fabb0ba3aad688c4e70a58/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcmonjapan.shop%2Fcdn%2Fshop%2Ffiles%2FUnmatched_Sun_sOrigin-promo-jp_39d30057-6a73-4f51-8ad7-61452127606b_1200x630.jpg%3Fv%3D1788772229",
+  "https://www.comonox.com/entry/boardgames/news/20261001_1": "https://cdn.image.st-hatena.com/image/scale/d0c8681bfacf36a1664504132e1db91d69e29e23/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fhobbyjapan.games%2Fwp-content%2Fuploads%2F2026%2F09%2FWineCheese_JP_SQ.jpg",
+  "https://www.comonox.com/entry/boardgames/news/20260918": "https://cdn.image.st-hatena.com/image/scale/4402ab2021052fb49224a7fa213c0354692cee0a/backend=imagemagick;version=1;width=1300/https%3A%2F%2Farclightgames.jp%2Fwp-content%2Fuploads%2F2026%2F05%2FVCB_box_L_square-575x575.jpg",
+  "https://www.comonox.com/entry/boardgames/news/20260824": "https://cdn.image.st-hatena.com/image/scale/6c3f9f135070f98380563f3454162ea497c72704/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fkorokorodou.com%2Fwp-content%2Fuploads%2F2026%2F08%2F1stcontact_thum.png",
+  "https://www.comonox.com/entry/boardgame/news/20260801": "https://cdn.image.st-hatena.com/image/scale/8f15ba0850f9a3e8eccb2a9bdd03f92cf8265512/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fwww.suruga-ya.jp%2Fpics_webp%2Faffiliate%2Fbanner2026%2Fkessan2026-1_main_smp.jpg.webp",
+  "https://www.comonox.com/entry/boardgames/column/20260726": "https://cdn.image.st-hatena.com/image/scale/c71ad3cb105b1781c6395e4fefaf705d053ee7ae/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcomonox%2F20260726%2F20260726114539.png",
+  "https://www.comonox.com/entry/boardgames/news/20260725": "https://cdn.image.st-hatena.com/image/scale/c4e39cc04438d1939f91fcd5b99420010dcdf66c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fwww.suruga-ya.jp%2Fpics_webp%2Faffiliate%2Fbanner2026%2Foshinatu2026_main_smp.jpg.webp",
+  "https://www.comonox.com/entry/boardgames/news/20260723": "https://cdn.image.st-hatena.com/image/scale/eb3f9cd6c31423473e2e370577e0703c49b80f53/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fsubcdn.en-jine.com%2Fprojects%2Fimages%2F8524%2F3cf1a8a4a29ab4a8963bdf7bf9b63ce1.jpg%3Fr%3D1409x792%26c%3D1408x792",
+  "https://www.comonox.com/entry/boardgames/news/20260722": "https://cdn.image.st-hatena.com/image/scale/b681886efb8221ae20966f64de11509dfa9c2d34/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fhobbyjapan.games%2Fwp-content%2Fuploads%2F2026%2F07%2FRECALL_JP_left_s.jpg",
+  "https://www.comonox.com/entry/boardgames/news/20260721": "https://cdn.image.st-hatena.com/image/scale/9b9f1b293bf787f8c344c3a9f8e1505430293d4b/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fimgcdn.gamefound.com%2Frichtextimage%2Frichtext%2Fc4444ded-a998-42fe-b382-417035175cd8.png"
  }
 }
