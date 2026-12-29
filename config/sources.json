@@ -31,7 +31,6 @@
   ],
   "blogs": [
     { "name": "ぼっちのホビーBlog", "rss": "https://www.comonox.com/feed", "max": 20 },
-    { "name": "ボドゲーマ", "rss": "https://bodoge.hoobby.net/feed", "max": 10 },
     { "name": "アークライト", "rss": "https://arclightgames.jp/feed/", "max": 10, "calendar": true },
     { "name": "BGG News", "rss": "https://boardgamegeek.com/rss/blog/1", "max": 15 },
     { "name": "Opinionated Gamers", "rss": "https://opinionatedgamers.com/feed/", "max": 10 },
