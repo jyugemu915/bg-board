@@ -84,10 +84,11 @@ async function collectFeed(src, kind) {
   try {
     const feed = src.rss || await findFeed(src.site);
     out.feed = feed;
-    const items = parseFeed(await get(feed)).slice(0, MAX_ARTICLES).map((i) => {
+    const items = parseFeed(await get(feed)).slice(0, src.max || MAX_ARTICLES).map((i) => {
       const t = Date.parse(i.date);
       const date = isNaN(t) ? null : new Date(t).toISOString();
-      const release = findRelease(i.title, date) || findRelease(i.body, date);
+      // ブログの感想記事は、昔の発売日などを拾うので発売カレンダーに入れない（calendar: true のものだけ入れる）
+      const release = kind === "blog" && !src.calendar ? null : findRelease(i.title, date) || findRelease(i.body, date);
       const { body, ...rest } = i;
       return { ...rest, date, source: src.name, kind, label: "記事", release };
     });
@@ -196,7 +197,7 @@ const old = await readFile(dataUrl).then((b) => JSON.parse(b)).catch(() => ({}))
 const shopState = old.shopState || Object.fromEntries(Object.entries(old.seen || {}).map(([u, d]) => [u, { firstSeen: d === "first" ? null : d, status: null, since: null, saleAt: null }]));
 
 const jobs = [];
-for (const [kind, list] of [["maker", cfg.makers], ["news", cfg.news]]) {
+for (const [kind, list] of [["maker", cfg.makers], ["news", cfg.news], ["blog", cfg.blogs || []]]) {
   for (const s of list) {
     if (s.rss || s.site) jobs.push(collectFeed(s, kind));
     if (s.shop) jobs.push(collectShop(s, kind, shopState));

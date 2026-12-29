@@ -68,11 +68,26 @@ for (const x of curEW.items || []) {
 const EXP_WORD = /拡張|エクスパンション|プロモ|追加セット|expansion|promo/i;
 const ownedNames = [...new Set((ownedCfg.games || []).filter((g) => !g.parent).flatMap((g) => [g.name, oinfo[idOf(g.bgg)]?.en]).filter(Boolean).map(norm).filter((n) => n.length >= 3))];
 const prevUrls = new Set((prev.items || []).map((i) => i.url));
+const prevSrc = new Set((prev.sources || []).map((s) => s.name));
 for (const i of cur.items || []) {
   if (prevUrls.has(i.url) || !EXP_WORD.test(i.title) || out.some((o) => o.url === i.url)) continue;
   if (i.label === "ショップ" && ownedKeys.has(shopKey(i.title))) continue;   // 持っている拡張の商品
+  if (i.kind === "blog" && (!prevSrc.has(i.source) || /レビュー|リプレイ|戦略|review/i.test(i.title))) continue;   // ブログ：足したばかりの分と、感想記事は知らせない
   const t = norm(i.title), nm = ownedNames.find((n) => t.includes(n));
   if (nm) out.push({ ...i, kind: i.label === "ショップ" ? "拡張の商品" : "拡張の記事", w: true });
+}
+
+// ほしいもののクラファンが始まった（12/29。data/crowd.json の海外・ボドファンに新しく出たもの）
+let prevCF = null;
+try { prevCF = JSON.parse(execSync(`git show ${process.env.PREV || "HEAD"}:data/crowd.json`, { maxBuffer: 64 << 20 }).toString()); } catch {}
+const curCF = JSON.parse(await readFile("data/crowd.json", "utf8").catch(() => "{}"));
+const cfIds = new Set([...(prevCF?.world || []), ...(prevCF?.bodofun || [])].map((p) => p.id));
+// 英字の名前は単語の区切りで比べる（Pock が Pocket に当たらないように）
+const wtext = (s = "") => s.normalize("NFKC").toLowerCase().replace(/['’]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+const cfKeys = [...new Set([...(cfg.watch || []), ...wish.flatMap((w) => [w.q, w.en, ...(w.words || [])])].filter(Boolean).map(wtext).filter((k) => k.length >= 3))];
+const cfHit = (t) => cfKeys.some((k) => (/^[\x20-\x7e]+$/.test(k) ? ` ${wtext(t)} `.includes(` ${k} `) : wtext(t).includes(k)));
+for (const p of prevCF ? [...(curCF.world || []), ...(curCF.bodofun || [])] : []) {
+  if (!cfIds.has(p.id) && cfHit(p.title)) out.push({ title: p.title, url: p.url, source: p.site, kind: "クラファン開始", w: true });
 }
 
 // ほしいものの値段・在庫（scripts/wish-price.mjs → data/wish-price.json。12/18）：値下がり・再入荷・販売開始・目標価格
@@ -96,7 +111,7 @@ for (const [q, c] of Object.entries(prevWP ? curWP : {})) {
 
 if (process.env.TEST) out.push({ title: "テスト通知（届いていれば設定OK）", url: "https://jyugemu915.github.io/bg-board/", source: "bg-board", kind: "販売開始", w: true });
 if (!out.length) { console.log("通知なし"); process.exit(0); }
-const order = { 目標価格: -3, 値下がり: -2, 販売開始: -1, 拡張: 0, 拡張の商品: 1, 拡張の記事: 2, 再入荷: -1, 新商品: 5, 発売日: 6, "発売日の変更": 7 };
+const order = { クラファン開始: -4, 目標価格: -3, 値下がり: -2, 販売開始: -1, 拡張: 0, 拡張の商品: 1, 拡張の記事: 2, 再入荷: -1, 新商品: 5, 発売日: 6, "発売日の変更": 7 };
 out.sort((a, b) => (b.w ? 1 : 0) - (a.w ? 1 : 0) || order[a.kind] - order[b.kind]);
 const counts = Object.entries(out.reduce((m, x) => ((m[x.kind] = (m[x.kind] || 0) + 1), m), {})).map(([k, n]) => `${k}${n}`).join("・");
 const jst = new Date(Date.now() + 9 * 3600e3);
