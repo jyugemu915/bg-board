@@ -68,19 +68,21 @@ const plain = (s = "") => dec(s.replace(/<[^>]+>/g, "")).replace(/&#x27;/g, "'")
 // まとめ記事の「BOARD/CARD GAMES」「WARGAMES」の見出しの中だけを読む（RPG・ミニチュアは除く）
 export function parseWeekly(html, date) {
   const out = [];
-  for (const sec of html.split(/<h2[^>]*>/i).slice(1)) {
-    if (!/^(BOARD|CARD|WARGAMES)/i.test(plain(sec.split(/<\/h2>/i)[0]))) continue;
-    for (const [, p] of sec.matchAll(/<p>([\s\S]*?)<\/p>/gi)) {
-      const m = p.match(/<a[^>]+href="(https:\/\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/i);
-      if (!m) continue;
-      const url = dec(m[1]).split("?")[0];
-      const ks = url.match(/kickstarter\.com\/projects\/([\w-]+)\/([\w-]+)/), gf = url.match(/gamefound\.com\/(?:\w\w\/)?projects\/([\w-]+)\/([\w-]+)/);
-      const bk = url.match(/backerkit\.com\/c\/projects\/([\w-]+)\/([\w-]+)/);
-      const k = ks || gf || bk;
-      if (!k) continue;
-      out.push({ site: ks ? "Kickstarter" : gf ? "Gamefound" : "BackerKit", id: `${ks ? "ks" : gf ? "gf" : "bk"}:${k[1]}/${k[2]}`.toLowerCase(),
-        title: plain(m[2]), url, desc: plain(p.split(/<\/strong>/i)[1] || "").replace(/^[“"]|[”"]$/g, ""), owner: plain(p.match(/<strong>([\s\S]*?)<\/strong>/i)?.[1]), start: date });
-    }
+  let on = false;
+  // 見出しは <h2> の回と <p><strong> の回がある
+  for (const [, tag, p] of html.matchAll(/<(h2|p)[^>]*>([\s\S]*?)<\/\1>/gi)) {
+    const t = plain(p);
+    if (tag.toLowerCase() === "h2" || (!/<a\s/i.test(p) && /^<strong>/i.test(p) && t === t.replace(/[a-z]{4,}/g, ""))) { on = /^(BOARD|CARD|WARGAMES)/.test(t); continue; }
+    if (!on) continue;
+    const m = p.match(/<a[^>]+href="(https:\/\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/i);
+    if (!m) continue;
+    const url = dec(m[1]).split("?")[0];
+    const ks = url.match(/kickstarter\.com\/projects\/([\w-]+)\/([\w-]+)/), gf = url.match(/gamefound\.com\/(?:\w\w\/)?projects\/([\w-]+)\/([\w-]+)/);
+    const bk = url.match(/backerkit\.com\/c\/projects\/([\w-]+)\/([\w-]+)/);
+    const k = ks || gf || bk;
+    if (!k) continue;
+    out.push({ site: ks ? "Kickstarter" : gf ? "Gamefound" : "BackerKit", id: `${ks ? "ks" : gf ? "gf" : "bk"}:${k[1]}/${k[2]}`.toLowerCase(),
+      title: plain(m[2]), url, desc: plain(p.split(/<\/strong>/i)[1] || "").replace(/^[“"]|[”"]$/g, ""), owner: plain(p.match(/<strong>([\s\S]*?)<\/strong>/i)?.[1]), start: date });
   }
   return out;
 }
