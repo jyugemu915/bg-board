@@ -4025,12 +4025,12 @@
   "タクタtheopgames": {
    "label": "タクタ【THE OP GAMES】",
    "miss": true,
-   "at": "2026-12-14T19:35:55.940Z"
+   "at": "2026-12-29T03:50:36.191Z"
   },
   "マジックキーズhappybaobab": {
    "label": "マジックキーズ【HAPPY BAOBAB】",
    "miss": true,
-   "at": "2026-12-14T19:35:58.549Z"
+   "at": "2026-12-29T03:50:38.786Z"
   },
   "デッコ": {
    "label": "デッコ",
@@ -5966,7 +5966,61 @@
    "label": "ホビットの冒険 ゆきて帰りし物語",
    "miss": true,
    "at": "2026-12-26T10:18:06.892Z"
+  },
+  "whitecastlethepromo3": {
+   "label": "White Castle, The: Promo 3",
+   "id": "2389",
+   "name": "Othello",
+   "image": "https://cf.geekdo-images.com/EofS3EhloTaqeC_OYQu_UA__original/img/qk2Kmd-LtGT81AyYBmYaRJ1Akck=/0x0/filters:format(jpeg)/pic6568627.jpg",
+   "thumb": "https://cf.geekdo-images.com/EofS3EhloTaqeC_OYQu_UA__small/img/F92Y359Rf-maAtcIkjCoS53iP9o=/fit-in/200x150/filters:strip_icc()/pic6568627.jpg",
+   "query": "White",
+   "at": "2026-12-29T03:50:49.542Z"
+  },
+  "hadaranewnations": {
+   "label": "Hadara: New Nations",
+   "id": "312559",
+   "name": "Hadara: New Nations",
+   "image": "https://cf.geekdo-images.com/UspJHKxG3HiNBXuFs-nrRA__original/img/ukGsq-NCH8eIdFWNJswZLCebgyU=/0x0/filters:format(png)/pic9466032.png",
+   "thumb": "https://cf.geekdo-images.com/UspJHKxG3HiNBXuFs-nrRA__small/img/mwdSbvOd3g_1NSr9BscsRx4h-Dk=/fit-in/200x150/filters:strip_icc()/pic9466032.png",
+   "query": "Hadara: New Nations",
+   "at": "2026-12-29T03:50:54.823Z"
+  },
+  "carcassonnestartingtableau": {
+   "label": "Carcassonne: Starting Tableau",
+   "id": "822",
+   "name": "Carcassonne",
+   "image": "https://cf.geekdo-images.com/peUgu3A20LRmAXAMyDQfpQ__original/img/bP18m_PYjyFOv1IBGgMOteQUneA=/0x0/filters:format(jpeg)/pic8621446.jpg",
+   "thumb": "https://cf.geekdo-images.com/peUgu3A20LRmAXAMyDQfpQ__small/img/oEEslN-EGqh82sNI6Aj4_MFXYg0=/fit-in/200x150/filters:strip_icc()/pic8621446.jpg",
+   "query": "Carcassonne",
+   "at": "2026-12-29T03:51:02.954Z"
+  },
+  "paleoflashofwit": {
+   "label": "Paleo: Flash of Wit",
+   "id": "38865",
+   "name": "Paleo",
+   "image": "https://cf.geekdo-images.com/wBWTzu8t1yXDwbE54NxCog__original/img/S3rpXPwc_04EQjVcvlwYr464Ne8=/0x0/filters:format(jpeg)/pic381660.jpg",
+   "thumb": "https://cf.geekdo-images.com/wBWTzu8t1yXDwbE54NxCog__small/img/4m6fjksMLakDo9MTyF6myWVv5yk=/fit-in/200x150/filters:strip_icc()/pic381660.jpg",
+   "query": "Paleo",
+   "at": "2026-12-29T03:51:10.793Z"
+  },
+  "sushigopartyinaripromo": {
+   "label": "Sushi Go Party!: Inari Promo",
+   "id": "317274",
+   "name": "Sushi Go Party!: Inari Promo",
+   "image": "https://cf.geekdo-images.com/jPNaAEnBkDZ4GewX8cf1JQ__original/img/G9ouZEPOsbB70N6NwAqoU_yXUfA=/0x0/filters:format(jpeg)/pic8250895.jpg",
+   "thumb": "https://cf.geekdo-images.com/jPNaAEnBkDZ4GewX8cf1JQ__small/img/HKVXb81R_TxEKZf0-yONXdN6X0M=/fit-in/200x150/filters:strip_icc()/pic8250895.jpg",
+   "query": "Sushi Go Party!: Inari Promo",
+   "at": "2026-12-29T03:51:15.986Z"
+  },
+  "paleothehornets": {
+   "label": "Paleo: The Hornets",
+   "id": "372024",
+   "name": "Paleo: The Hornets",
+   "image": "https://cf.geekdo-images.com/RbDNu_NJCyO0Y0ncMkskYA__original/img/ZxSDAatC40S5qHnKUSZ_qd17t4M=/0x0/filters:format(png)/pic7828068.png",
+   "thumb": "https://cf.geekdo-images.com/RbDNu_NJCyO0Y0ncMkskYA__small/img/IzOTIAfVKLPbq7JozjZgVdxrw2c=/fit-in/200x150/filters:strip_icc()/pic7828068.png",
+   "query": "Paleo: The Hornets",
+   "at": "2026-12-29T03:51:21.163Z"
   }
  },
- "updatedAt": "2026-12-28T11:53:16.174Z"
+ "updatedAt": "2026-12-29T03:51:21.164Z"
 }
