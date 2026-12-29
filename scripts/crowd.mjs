@@ -70,7 +70,7 @@ export function parseWeekly(html, date) {
   const out = [];
   let on = false;
   // 見出しは <h2> の回と <p><strong> の回がある
-  for (const [, tag, p] of html.matchAll(/<(h2|p)[^>]*>([\s\S]*?)<\/\1>/gi)) {
+  for (const [, tag, p] of html.matchAll(/<(h2|p)\b[^>]*>([\s\S]*?)<\/\1>/gi)) {
     const t = plain(p);
     if (tag.toLowerCase() === "h2" || (!/<a\s/i.test(p) && /^<strong>/i.test(p) && t === t.replace(/[a-z]{4,}/g, ""))) { on = /^(BOARD|CARD|WARGAMES)/.test(t); continue; }
     if (!on) continue;
