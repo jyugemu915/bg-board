@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T14:32:46.874Z",
+ "updatedAt": "2026-12-29T17:22:41.851Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -100,6 +100,16 @@
   }
  ],
  "items": [
+  {
+   "title": "Designer Diary: Color Jam",
+   "url": "https://boardgamegeek.com/blog/1/blogpost/191816/designer-diary-color-jam",
+   "date": "2026-12-29T15:00:01.000Z",
+   "image": "https://cf.geekdo-images.com/f0KPNlSDOzF1llUaVBnxtA__small/img/Ima5PF4iu_9KgPMiZvEgjtBgFYs=/fit-in/200x150/filters:strip_icc()/pic9326810.jpg",
+   "source": "BGG News",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
   {
    "title": "Chronocritters Game Review",
    "url": "https://www.meeplemountain.com/reviews/chronocritters/",
@@ -1081,16 +1091,6 @@
    "url": "https://boardgamegeek.com/blog/1/blogpost/191638/developer-diary-ostia-mariner-edition",
    "date": "2026-12-12T15:00:01.000Z",
    "image": "https://cf.geekdo-images.com/ae2l2ncSAuonp2bmygAkzg__small/img/2nqKsblQQIm5hSgXKhPMBkO5ok4=/fit-in/200x150/filters:strip_icc()/pic9161360.png",
-   "source": "BGG News",
-   "kind": "blog",
-   "label": "記事",
-   "release": null
-  },
-  {
-   "title": "Designer Diary: Melodies",
-   "url": "https://boardgamegeek.com/blog/1/blogpost/193673/designer-diary-melodies",
-   "date": "2026-12-11T15:00:01.000Z",
-   "image": "https://cf.geekdo-images.com/is0Qn_DxStsSqleAZoYUBg__small/img/1PoCKf_CHzkPpFsHheIkaIKbPW4=/fit-in/200x150/filters:strip_icc()/pic9700979.jpg",
    "source": "BGG News",
    "kind": "blog",
    "label": "記事",
