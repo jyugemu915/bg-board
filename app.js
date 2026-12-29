@@ -13,6 +13,7 @@ const TYPES = {
   shop:     { title: "ショップ入荷" },
   maker:    { title: "メーカー記事", filter: (i) => i.kind === "maker" && i.label === "記事" },
   news:     { title: "ニュース", filter: (i) => i.kind === "news" },
+  blog:     { title: "ブログ", filter: (i) => i.kind === "blog" },
   owned:    { title: "所持ゲーム" },
   expnew:   { title: "所持ゲームの拡張・プロモ" },
   xlinks:   { title: "Xアカウント" },
@@ -23,6 +24,7 @@ const DEFAULT_LAYOUT = [
   { id: "be", type: "events", col: 0 },
   { id: "b2", type: "maker", col: 0 },
   { id: "b3", type: "news", col: 0 },
+  { id: "bb", type: "blog", col: 0 },
   { id: "bf", type: "funding", col: 1 },
   { id: "bc", type: "crowd", col: 1 },
   { id: "b4", type: "shop", col: 1 },
@@ -99,9 +101,15 @@ if (!store.get("bgb.added.expnew3", false)) {
   layout.find((b) => b.type === "expnew").col = i < 0 ? 0 : layout[i].col;
   store.set("bgb.added.expnew3", true);
 }
+// ブログ（12/29）：ニュースのすぐ下に一度だけ足す
+if (!layout.some((b) => b.type === "blog") && !store.get("bgb.added.blog", false)) {
+  const i = layout.findIndex((b) => b.type === "news");
+  layout.splice(i < 0 ? layout.length : i + 1, 0, { id: "bb", type: "blog", col: i < 0 ? 0 : layout[i].col });
+}
+store.set("bgb.added.blog", true);
 // 上の入れ替えを保存する（12/7：保存していなかったため、次に開くと元の配置に戻っていた）
 store.set(LS_LAYOUT, layout);
-for (const b of layout) if (b.unreadOnly === undefined) b.unreadOnly = b.type === "maker" || b.type === "news";
+for (const b of layout) if (b.unreadOnly === undefined) b.unreadOnly = b.type === "maker" || b.type === "news" || b.type === "blog";
 let editing = false;
 let news = null, sources = null, events = null, bgg = null, crowd = null;
 fetch("data/crowd.json?" + Date.now()).then((r) => r.json()).then((d) => { crowd = d; render(); }).catch(() => {});
@@ -382,7 +390,7 @@ function newsBox(b) {
     m.onclick = () => { st.n += 10; render(); };
     el.appendChild(m);
   }
-  const ng = (news?.sources || []).filter((s) => !s.ok && s.channel !== "ショップ" && s.kind === (b.type === "news" ? "news" : "maker"));
+  const ng = (news?.sources || []).filter((s) => !s.ok && s.channel !== "ショップ" && s.kind === b.type);
   if (ng.length) el.insertAdjacentHTML("beforeend", `<div class="warn">取得できなかった情報源：${ng.map((s) => `${esc(s.name)}${s.channel ? "・" + esc(s.channel) : ""}（${esc(s.error)}）`).join("、")}</div>`);
   return el;
 }
@@ -934,7 +942,7 @@ function fundingBox(b) {
   return el;
 }
 
-// ---- 注目クラファン（ボドファン一覧＋登録したKickstarter）----
+// ---- 注目クラファン（ボドファン一覧＋海外の新着＋登録したKickstarter）----
 let crowdStar = new Set(store.get("bgb.crowdstar.v1", []));
 const yen = (n, c = "¥") => n == null ? "" : c + Number(n).toLocaleString();
 function leftText(end) {
@@ -949,33 +957,37 @@ function crowdBox(b) {
   const st = (ui[b.id] ||= { tab: "注目", n: 6 });
   const bodo = (crowd?.bodofun || []).filter((p) => !p.end || new Date(p.end) > Date.now() - 3 * 864e5)
     .sort((a, c) => (a.end || "9").localeCompare(c.end || "9"));
-  const watched = [...(crowd?.watch || []), ...bodo.filter((p) => crowdStar.has(p.id))];
-  const tabs = { 注目: watched, ボドファン: bodo };
+  const world = (crowd?.world || []).filter((p) => !p.end || new Date(p.end) > Date.now());
+  const watched = [...(crowd?.watch || []), ...[...bodo, ...world].filter((p) => crowdStar.has(p.id))];
+  const tabs = { 注目: watched, ボドファン: bodo, 海外: world };
+  const label = { ボドファン: "ボドファン募集中", 海外: "海外の募集中" };
   const el = boxShell(b, TYPES.crowd.title, watched.length);
   const chips = document.createElement("div");
   chips.className = "chips";
   for (const k of Object.keys(tabs)) {
     const c = document.createElement("button");
     c.className = "chip" + (st.tab === k ? " on" : "");
-    c.textContent = `${k === "ボドファン" ? "ボドファン募集中" : k} ${tabs[k].length}`;
+    c.textContent = `${label[k] || k} ${tabs[k].length}`;
     c.onclick = () => { st.tab = k; st.n = 6; render(); };
     chips.appendChild(c);
   }
   el.appendChild(chips);
   const list = tabs[st.tab];
-  if (!list.length) el.insertAdjacentHTML("beforeend", `<div class="empty">${st.tab === "注目" ? "ボドファンのプロジェクトは☆で注目に追加できます。KickstarterやGamefoundのプロジェクトは、URLを教えてもらえれば登録します。" : "取得できていません。"}</div>`);
+  if (!list.length) el.insertAdjacentHTML("beforeend", `<div class="empty">${st.tab === "注目" ? "「ボドファン募集中」「海外の募集中」のプロジェクトは☆で注目に追加できます。" : "取得できていません。"}</div>`);
+  if (st.tab === "海外" && list.length) el.insertAdjacentHTML("beforeend", `<div class="empty">Gamefoundは毎日、KickstarterとBackerKitは週1回のまとめ記事から拾います。</div>`);
   for (const p of list.slice(0, st.n)) {
     const img = p.image || art(p.title);
     const starred = crowdStar.has(p.id);
-    const facts = [p.site, p.rate != null ? `${p.rate}%` : "", p.total != null ? yen(p.total, p.site === "Kickstarter" ? "$" : "¥") : "",
+    const facts = [p.site, p.rate != null ? `${p.rate}%` : "", p.total != null ? yen(p.total, p.site === "Kickstarter" ? "$" : p.site === "Gamefound" ? `${p.currency} ` : "¥") : "",
       p.backers != null ? `${p.backers}人` : "", p.state ? KS_STATE[p.state] || p.state : "", leftText(p.end), p.delivery ? `お届け ${p.delivery}` : ""].filter(Boolean);
     const r = document.createElement("div");
     r.className = "row" + (starred ? " starred" : "");
     r.innerHTML = `<div class="thumb big" ${img ? `style="background-image:url('${esc(img)}')"` : ""}>${img ? "" : "💡"}</div>
       <a class="rt" href="${esc(p.url)}" target="_blank" rel="noopener"><div class="t">${esc(p.title)}</div>
       <div class="s wrap">${esc(facts.join(" ・ "))}</div>
+      ${p.desc ? `<div class="s wrap">${esc(p.desc.length > 90 ? p.desc.slice(0, 90) + "…" : p.desc)}</div>` : ""}
       ${p.rate != null ? `<div class="bar"><i style="width:${Math.min(100, p.rate)}%"></i></div>` : ""}</a>
-      ${p.site === "ボドファン" ? `<div class="acts"><button class="${starred ? "on" : ""}" title="注目">${starred ? "★" : "☆"}</button></div>` : ""}`;
+      ${/^(bodofun|gf|bk|ks):/.test(p.id) && !(crowd?.watch || []).includes(p) ? `<div class="acts"><button class="${starred ? "on" : ""}" title="注目">${starred ? "★" : "☆"}</button></div>` : ""}`;
     r.querySelector(".acts button")?.addEventListener("click", () => {
       starred ? crowdStar.delete(p.id) : crowdStar.add(p.id);
       store.set("bgb.crowdstar.v1", [...crowdStar]); render();
