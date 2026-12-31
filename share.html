@@ -17,7 +17,7 @@
      状態タグ・相場・メモ・評価などは出さない。所持ゲームページの ⚙ 表示の設定 →「友人に見せる」から、そのときの並べ方・並び順・表記を URL に付けて送る
      URL：?view=mosaic|pack|shelf|list &sort=name|new|rating|heavy|light|short|year|votes &nm=both|ja|en &meta=on|name|off（見る人が ⚙ で変えられる）
      箱の並べ方（モザイク・詰める・棚）は owned.js の mosaicLayout / packLayout / groupGeom を写したもの。見た目は style.css の所持ゲームのクラスを使う -->
-<link rel="stylesheet" href="style.css?v=20261231a">
+<link rel="stylesheet" href="style.css?v=20261231b">
 <style>
 main{padding-top:4px}
 .fh{display:flex;align-items:center;gap:10px;margin:16px 2px 10px}
@@ -59,14 +59,19 @@ main{padding-top:4px}
 .xr .xt{font-size:13px;line-height:1.3}
 .xr .xm{font-size:11px;color:var(--muted)}
 .dsheet .sx{position:absolute;right:8px;top:10px}
+/* ニックネーム（12/31）：開いたときに入れてもらう（誰が見たかを持ち主が確認できる） */
+.nickwrap{align-items:center;z-index:30}
+.nicksheet{max-width:340px;border-radius:18px;padding:22px 20px 20px;display:flex;flex-direction:column;gap:10px;margin:0 16px}
+.nicksheet h2{font-size:17px;margin:0}
+.nicksheet input{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:16px;color:var(--ink)}
+.nicksheet .pill{align-self:flex-end;padding:9px 22px;font-size:14px}
+.fnick{border:0;background:none;font-size:12px;color:var(--muted);padding:4px 2px;white-space:nowrap}
 /* 投票（12/31）：プレイしたい！・興味ある！ */
 .vote{margin:16px 0 4px;padding:12px;background:#fff;border:1px solid var(--line);border-radius:12px}
 .vote .vbtns{display:flex;gap:8px}
 .vote .vbtn{flex:1;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:9px 8px;font-size:14px;color:var(--ink);cursor:pointer}
 .vote .vbtn.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
 .vote .vbtn b{font-weight:600;margin-left:2px}
-.vote .vname{display:flex;align-items:center;gap:6px;margin-top:10px;font-size:12px;color:var(--muted)}
-.vote .vname input{flex:1;min-width:0;border:1px solid var(--line);border-radius:8px;padding:5px 8px;font-size:13px;color:var(--ink)}
 .vote .vmsg{font-size:11.5px;color:var(--muted);margin-top:6px;min-height:1em}
 .tvote{position:absolute;left:4px;bottom:4px;background:#b5523be6;color:#fff;font-size:10px;border-radius:999px;padding:1px 6px;pointer-events:none}
 .omosaic .tvote,.tgroup .tvote{left:3px;bottom:3px}
@@ -74,7 +79,7 @@ main{padding-top:4px}
 </head>
 <body>
 <main>
-  <div class="fh"><h1>所持ゲーム</h1><span id="count" class="muted">読み込み中…</span><button id="setBtn" class="fset" aria-label="表示の設定">⚙ 表示</button></div>
+  <div class="fh"><h1>所持ゲーム</h1><span id="count" class="muted">読み込み中…</span><button id="nickBtn" class="fnick" hidden title="ニックネームを変える"></button><button id="setBtn" class="fset" aria-label="表示の設定">⚙ 表示</button></div>
   <div class="fbar">
     <input id="q" class="fq" type="search" placeholder="名前・英語名で探す" autocomplete="off" enterkeyhint="search">
     <div class="fchips" id="pl"><span class="lbl">人数</span></div>
@@ -90,6 +95,11 @@ main{padding-top:4px}
   <div class="ffoot"><button type="button" class="pill" data-x>閉じる</button></div>
 </div></div>
 <div id="detW" class="sheetwrap" hidden></div>
+<div id="nickW" class="sheetwrap nickwrap" hidden><div class="sback"></div><form class="sheet nicksheet" id="nickF" role="dialog" aria-label="ニックネーム">
+  <h2>ニックネームを入れてください</h2><p class="muted">誰が見たか、誰が押したかが持ち主に伝わります</p>
+  <input id="nickI" maxlength="20" required autocomplete="nickname" placeholder="例：たろう" enterkeyhint="done">
+  <button class="pill" type="submit">見る</button>
+</form></div>
 <script>
 (() => {
   const $ = (id) => document.getElementById(id);
@@ -106,7 +116,7 @@ main{padding-top:4px}
   const LABELS = { view: "並べ方", sort: "並び順", nm: "表記", meta: "箱の下" };
   const qs = new URLSearchParams(location.search);
   const pick = (k, d) => OPTS[k].some(([v]) => v === qs.get(k)) ? qs.get(k) : d;
-  const S = { q: "", pl: 0, tm: "", view: pick("view", "shelf"), sort: pick("sort", "name"), nm: pick("nm", "ja"), meta: pick("meta", "name"), n: 150 };
+  const S = { q: "", pl: 0, tm: "", view: pick("view", "shelf"), sort: pick("sort", "name"), nm: pick("nm", "ja"), meta: pick("meta", "name") };
   let games = [];
 
   // ---- 名前・人数・時間 ----
@@ -133,7 +143,7 @@ main{padding-top:4px}
   const imgTag = (u, alt = "") => `<img src="${esc(u)}" alt="${esc(alt)}" loading="lazy" referrerpolicy="no-referrer" onload="noteAspect(this)">`;
 
   // ---- 投票（12/31）：Supabase（プロジェクト bg-board）の関数 cast_vote / vote_counts / my_votes だけを呼ぶ。表は直接読めない ----
-  // voter＝この端末の秘密の番号（localStorage）。自分の投票の取り消しに使う。名前は任意
+  // voter＝この端末の秘密の番号（localStorage）。自分の投票の取り消しに使う。名前は開いたときに入れるニックネーム（log_visit で見た人も記録）
   const SB = "https://xotunpztmyeovywvgbfx.supabase.co/rest/v1/rpc/", SBKEY = "sb_publishable__qVhvrADNym2uumRzYDwkg_TuKj0LVa";
   const KINDS = [["play", "🎲 プレイしたい！"], ["interest", "👀 興味ある！"]];
   const ls = { get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
@@ -151,6 +161,25 @@ main{padding-top:4px}
       mine.clear(); for (const r of m || []) mine.add(r.game + "|" + r.kind);
     });
   }
+
+  // ---- ニックネーム：初めて開いたときに入れてもらう（この端末に保存）。開くたびに log_visit で「見た」を記録 ----
+  function showNick() { $("nickBtn").hidden = !vname; $("nickBtn").textContent = vname ? `👤 ${vname}` : ""; }
+  function askNick(force) {
+    showNick();
+    if (vname && !force) { rpc("log_visit", { p_voter: voter, p_name: vname }).catch(() => {}); return; }
+    $("nickI").value = vname; $("nickW").hidden = false; document.body.classList.add("noscroll");
+    setTimeout(() => $("nickI").focus(), 50);
+  }
+  $("nickF").onsubmit = (e) => {
+    e.preventDefault();
+    const v = $("nickI").value.trim().slice(0, 20);
+    if (!v) return;
+    vname = v; ls.set("bgs.name", vname);
+    $("nickW").hidden = true; document.body.classList.remove("noscroll");
+    showNick();
+    rpc("log_visit", { p_voter: voter, p_name: vname }).catch(() => {});
+  };
+  $("nickBtn").onclick = () => askNick(true);
 
   // ---- 絞り込み・並べ替え ----
   const fitsPl = (g) => !S.pl || [g, ...(g.x || [])].some((x) => x.p && (S.pl === 6 ? x.p[1] >= 6 : x.p[0] <= S.pl && S.pl <= x.p[1]));
@@ -382,25 +411,18 @@ main{padding-top:4px}
     list.style.gap = ""; list.style.gridTemplateColumns = ""; list.style.gridAutoRows = "";
     list.innerHTML = rows.length ? "" : `<div class="empty">当てはまるゲームはありません</div>`;
     packTiles = []; mosTiles = [];
-    const shown = rows.slice(0, S.n);
+    const shown = rows;
     if (S.view === "pack" && shown.length) packLayout(list, shown.map(tile));
     else if (S.view === "mosaic" && shown.length) mosaicLayout(list, shown.map((g) => g.x?.length ? groupTile(g) : tile(g)));
     else for (const g of shown) list.appendChild(S.view === "list" ? listRow(g) : tile(g));
-    if (rows.length > S.n) {
-      const m = document.createElement("button");
-      m.className = "more"; m.textContent = `さらに表示（全 ${rows.length} 件）`;
-      if (S.view === "mosaic") m.style.gridColumn = "1 / -1";
-      m.onclick = () => { S.n += 150; draw(); };
-      list.appendChild(m);
-    }
   }
 
   // ---- 人数・時間・検索 ----
   $("pl").insertAdjacentHTML("beforeend", PLAYERS.map(([v, l]) => `<button class="chip" data-v="${v}">${l}</button>`).join(""));
   $("tm").insertAdjacentHTML("beforeend", TIMES.map(([v, l]) => `<button class="chip" data-v="${v}">${l}</button>`).join(""));
-  $("pl").onclick = (e) => { const b = e.target.closest("button"); if (b) { S.pl = +b.dataset.v; S.n = 150; draw(); } };
-  $("tm").onclick = (e) => { const b = e.target.closest("button"); if (b) { S.tm = b.dataset.v; S.n = 150; draw(); } };
-  $("q").oninput = (e) => { S.q = norm(e.target.value); S.n = 150; draw(); };
+  $("pl").onclick = (e) => { const b = e.target.closest("button"); if (b) { S.pl = +b.dataset.v; draw(); } };
+  $("tm").onclick = (e) => { const b = e.target.closest("button"); if (b) { S.tm = b.dataset.v; draw(); } };
+  $("q").oninput = (e) => { S.q = norm(e.target.value); draw(); };
 
   // ---- 表示の設定（並べ方・並び順・表記・箱の下）。選んだものは URL に残す（開き直しても同じ） ----
   function drawOpts() {
@@ -427,26 +449,23 @@ main{padding-top:4px}
       <div class="dsh">${g.i ? `<img src="${esc(g.i)}" alt="" referrerpolicy="no-referrer">` : ""}<div><h2>${esc(g.n)}</h2>${g.e ? `<p class="en">${esc(g.e)}</p>` : ""}
         <div class="facts">${facts.map((f) => `<span class="fact">${esc(f)}</span>`).join("")}</div>
         ${g.b ? `<a class="slink" href="${esc(g.b)}" target="_blank" rel="noopener">BoardGameGeek で見る ↗</a>` : ""}</div></div>
-      <div class="vote"><div class="vbtns">${KINDS.map(([k, l]) => `<button class="vbtn${mine.has(g.k + "|" + k) ? " on" : ""}" data-vote="${k}" aria-pressed="${mine.has(g.k + "|" + k)}">${l}${vCount(g, k) ? `<b>${vCount(g, k)}</b>` : ""}</button>`).join("")}</div>
-        <label class="vname">お名前（任意）<input id="vname" maxlength="20" value="${esc(vname)}" placeholder="誰が押したか伝わります"></label><div class="vmsg" id="vmsg"></div></div>
+      <div class="vote"><div class="vbtns">${KINDS.map(([k, l]) => `<button class="vbtn${mine.has(g.k + "|" + k) ? " on" : ""}" data-vote="${k}" aria-pressed="${mine.has(g.k + "|" + k)}">${l}${vCount(g, k) ? `<b>${vCount(g, k)}</b>` : ""}</button>`).join("")}</div><div class="vmsg" id="vmsg">もう一度押すと取り消し</div></div>
       ${g.x?.length ? `<div class="xs"><h3>いっしょに持っているもの（${g.x.length}）</h3>${g.x.map((x) => `<a class="xr" ${x.b ? `href="${esc(x.b)}" target="_blank" rel="noopener"` : ""}>${x.i ? `<img src="${esc(x.i)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}<div><div class="xt">${esc(title(x).main)}</div>${metaText(x) ? `<div class="xm">${esc(metaText(x))}</div>` : ""}</div></a>`).join("")}</div>` : ""}
     </div>`;
     w.hidden = false;
     document.body.classList.add("noscroll");
     w._g = g;
   }
-  // 押す・もう一度押すと取り消し。名前を変えたら次に押したときに一緒に送る
-  $("detW").addEventListener("change", (e) => { if (e.target.id === "vname") { vname = e.target.value.trim().slice(0, 20); ls.set("bgs.name", vname); } });
+  // 押す・もう一度押すと取り消し。名前は開いたときに入れたニックネーム
   $("detW").addEventListener("click", async (e) => {
     const b = e.target.closest("[data-vote]");
     if (!b) return;
     const g = $("detW")._g, kind = b.dataset.vote, key = g.k + "|" + kind, on = !mine.has(key);
-    vname = ($("vname")?.value || "").trim().slice(0, 20); ls.set("bgs.name", vname);
     b.disabled = true;
     try {
       await rpc("cast_vote", { p_game: g.k, p_kind: kind, p_voter: voter, p_name: vname || null, p_on: on });
       if (on) { mine.add(key); counts[key] = (counts[key] || 0) + 1; } else { mine.delete(key); counts[key] = Math.max(0, (counts[key] || 1) - 1); }
-      openDetail(g); $("vmsg").textContent = on ? "伝えました。もう一度押すと取り消せます" : "取り消しました";
+      openDetail(g);
       draw();
     } catch { b.disabled = false; $("vmsg").textContent = "送れませんでした。少しして押し直してください"; }
   });
@@ -462,6 +481,7 @@ main{padding-top:4px}
     loadVotes().then(draw).catch(() => {});
     const m = /^#o=(\d+)$/.exec(location.hash); if (m) { const g = games.find((x) => x.o === +m[1]); if (g) openDetail(g); }
   }).catch(() => { $("count").textContent = "読み込めませんでした。少しして開き直してください"; });
+  askNick();
 })();
 </script>
 </body>

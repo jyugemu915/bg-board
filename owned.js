@@ -195,6 +195,16 @@ const voteOf = (g, k) => friendVotes[voteKey(g) + "|" + k];
 const voteTotal = (g) => VOTE_KINDS.reduce((a, [k]) => a + (voteOf(g, k)?.n || 0), 0);
 fetch("https://xotunpztmyeovywvgbfx.supabase.co/rest/v1/rpc/vote_counts", { method: "POST", headers: { apikey: "sb_publishable__qVhvrADNym2uumRzYDwkg_TuKj0LVa", "Content-Type": "application/json" }, body: "{}" })
   .then((r) => r.json()).then((rows) => { friendVotes = {}; for (const r of rows || []) friendVotes[r.game + "|" + r.kind] = { n: +r.n, names: r.names || [] }; render(); }).catch(() => {});
+// 見せる用ページを見た人（12/31）：開いたときに入れてもらうニックネーム。Supabase の visit_list（最後に見た順・日数）。⚙ 表示の設定の「友人に見せる」の下に出す
+let friendVisits = null;
+fetch("https://xotunpztmyeovywvgbfx.supabase.co/rest/v1/rpc/visit_list", { method: "POST", headers: { apikey: "sb_publishable__qVhvrADNym2uumRzYDwkg_TuKj0LVa", "Content-Type": "application/json" }, body: "{}" })
+  .then((r) => r.json()).then((rows) => { friendVisits = Array.isArray(rows) ? rows : []; drawVisits(); }).catch(() => {});
+function drawVisits() {
+  const el = document.getElementById("oVisits");
+  if (!el || !friendVisits) return;
+  const d = (t) => { const x = new Date(t); return `${x.getMonth() + 1}/${x.getDate()}`; };
+  el.innerHTML = friendVisits.length ? `<details><summary>👀 見た人 ${friendVisits.length}人</summary><ul>${friendVisits.map((v) => `<li><b>${esc(v.name)}</b><span>${d(v.last_seen)}${v.n > 1 ? `・${v.n}日` : ""}</span></li>`).join("")}</ul></details>` : `<span class="muted">まだ誰も見ていません</span>`;
+}
 const voteBlock = (g) => !voteTotal(g) ? "" : `<div class="svote" title="見せる用ページで友人が押したもの">友人の投票：${VOTE_KINDS.filter(([k]) => voteOf(g, k)?.n).map(([k, l]) => { const v = voteOf(g, k); return `<span>${l} <b>${v.n}</b>${v.names.length ? `（${esc(v.names.join("、"))}${v.names.length < v.n ? " ほか" : ""}）` : ""}</span>`; }).join("")}</div>`;
 function sortRows(rows) {
   const num = (f, dir) => (a, b) => { const x = f(oinfo(a.g)), y = f(oinfo(b.g)); return (!x) - (!y) || (x && y ? dir * (y - x) : 0); };
@@ -300,6 +310,7 @@ function buildOwnedPage(root) {
       <div class="frow"><span class="flbl">箱の下</span><div class="seg" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></div>
       </div>
       <div class="ofriendbox"><button type="button" data-a="friend" class="chip ofriend" title="友人に見せる用の一覧（閲覧専用。状態・相場・メモは出ません）のURLを、LINEなどで送る">💬 友人に見せる</button><span class="muted">いまの並べ方・並び順・表記で開く一覧のURLを送ります（状態・相場・メモは出ません）</span></div>
+      <div id="oVisits" class="ovisits"></div>
       <div class="ffoot"><button type="button" class="pill" data-a="setx">閉じる</button></div>
     </div></div>
     <div id="oFind" class="sheetwrap findwrap" hidden><div class="sback" data-a="findx"></div><div class="sheet findsheet" role="dialog" aria-label="詳細検索">
@@ -348,6 +359,7 @@ function buildOwnedPage(root) {
   $("oAddBtn").onclick = () => { OS.adding = !OS.adding; drawAdd(); };
   root.querySelector("[data-a=sync]").onclick = (e) => copySync(e.currentTarget);
   root.querySelector("[data-a=friend]").onclick = (e) => shareFriend(e.currentTarget);
+  drawVisits();
   root.querySelector("[data-a=req]").onclick = async (e) => {
     const btn = e.currentTarget, txt = unregisteredText();
     if (!txt) { flash(btn, "未登録はありません"); return; }
