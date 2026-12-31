@@ -15,9 +15,9 @@
 <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
 <!-- 友人に見せる用の所持ゲーム一覧（12/19）。data/share.json（scripts/share.mjs が config/owned.json から作る）だけを読む閲覧専用のページ。
      状態タグ・相場・メモ・評価などは出さない。所持ゲームページの ⚙ 表示の設定 →「友人に見せる」から、そのときの並べ方・並び順・表記を URL に付けて送る
-     URL：?view=mosaic|pack|shelf|list &sort=name|new|rating|heavy|light|short|year|votes &nm=both|ja|en &meta=on|name|off（見る人が ⚙ で変えられる）
+     URL：?view=mosaic（既定）|pack|shelf|list &sort=name|new|rating|heavy|light|short|year|votes|rec（既定） &nm=both|ja|en &meta=on|name|off（見る人が ⚙ で変えられる）
      箱の並べ方（モザイク・詰める・棚）は owned.js の mosaicLayout / packLayout / groupGeom を写したもの。見た目は style.css の所持ゲームのクラスを使う -->
-<link rel="stylesheet" href="style.css?v=20261231b">
+<link rel="stylesheet" href="style.css?v=20261231d">
 <style>
 main{padding-top:4px}
 .fh{display:flex;align-items:center;gap:10px;margin:16px 2px 10px}
@@ -75,6 +75,19 @@ main{padding-top:4px}
 .vote .vmsg{font-size:11.5px;color:var(--muted);margin-top:6px;min-height:1em}
 .tvote{position:absolute;left:4px;bottom:4px;background:#b5523be6;color:#fff;font-size:10px;border-radius:999px;padding:1px 6px;pointer-events:none}
 .omosaic .tvote,.tgroup .tvote{left:3px;bottom:3px}
+/* おすすめ（★お気に入り。12/31） */
+.trec{position:absolute;left:4px;top:4px;display:grid;place-items:center;width:20px;height:20px;background:#f2b92e;color:#fff;font-size:12px;border-radius:999px;pointer-events:none;box-shadow:0 1px 3px #0004;white-space:nowrap}
+.ogrid .trec{display:flex;gap:1px;width:auto;padding:0 7px;font-size:10.5px;font-weight:600;color:#4a3500}
+.ogrid .trec::after{content:"おすすめ"}
+.omosaic .trec,.tgroup .trec{left:3px;top:3px}
+.omosaic .tov.tnm{display:none}
+.frec{font-size:11px;color:var(--muted);margin:0 2px 6px}.frec b{color:#e0a000}
+.drec{font-size:12px;color:#8a6400;font-weight:600;margin-bottom:2px}
+.tnew{position:absolute;right:4px;bottom:4px;background:#2e7d5b;color:#fff;font-size:9.5px;font-weight:700;letter-spacing:.04em;border-radius:4px;padding:1px 5px;pointer-events:none;box-shadow:0 1px 2px #0003}
+.omosaic .tnew,.tgroup .tnew{right:3px;bottom:3px}
+.tbox .tbadge~.tnew{bottom:4px}
+.newtag{background:#2e7d5b;color:#fff;font-size:10px;font-weight:700;border-radius:4px;padding:0 5px;margin-right:4px}
+.dnew{color:#2e7d5b}
 </style>
 </head>
 <body>
@@ -109,14 +122,14 @@ main{padding-top:4px}
   const TIMES = [["", "指定なし"], ["s", "〜30分", (t) => t <= 30], ["m", "〜60分", (t) => t > 30 && t <= 60], ["l", "〜2時間", (t) => t > 60 && t <= 120], ["xl", "2時間〜", (t) => t > 120]];
   const OPTS = {
     view: [["mosaic", "▩ モザイク"], ["pack", "▦ 詰める"], ["shelf", "棚"], ["list", "☰ リスト"]],
-    sort: [["name", "名前順"], ["new", "最近入った順"], ["rating", "BGG評価が高い順"], ["heavy", "重い順"], ["light", "軽い順"], ["short", "短い順"], ["year", "発売が新しい順"], ["votes", "みんなの投票が多い順"]],
+    sort: [["rec", "新着・おすすめ順"], ["name", "名前順"], ["new", "最近入った順"], ["rating", "BGG評価が高い順"], ["heavy", "重い順"], ["light", "軽い順"], ["short", "短い順"], ["year", "発売が新しい順"], ["votes", "みんなの投票が多い順"]],
     nm: [["both", "両方"], ["ja", "日本語"], ["en", "English"]],
     meta: [["on", "人数・時間"], ["name", "名前"], ["off", "なし"]],
   };
   const LABELS = { view: "並べ方", sort: "並び順", nm: "表記", meta: "箱の下" };
   const qs = new URLSearchParams(location.search);
   const pick = (k, d) => OPTS[k].some(([v]) => v === qs.get(k)) ? qs.get(k) : d;
-  const S = { q: "", pl: 0, tm: "", view: pick("view", "shelf"), sort: pick("sort", "name"), nm: pick("nm", "ja"), meta: pick("meta", "name") };
+  const S = { q: "", pl: 0, tm: "", view: pick("view", "mosaic"), sort: pick("sort", "rec"), nm: pick("nm", "ja"), meta: pick("meta", "name") };
   let games = [];
 
   // ---- 名前・人数・時間 ----
@@ -186,7 +199,12 @@ main{padding-top:4px}
   const fitsTm = (g) => { const f = TIMES.find((x) => x[0] === S.tm)?.[2]; return !f || (g.t && f(g.t)); };
   const fitsQ = (g) => !S.q || (g.h ||= norm([g.n, g.e, ...(g.x || []).flatMap((x) => [x.n, x.e])].join("|"))).includes(S.q);
   const num = (f, dir) => (a, b) => { const x = f(a), y = f(b); return (!x) - (!y) || (x && y ? dir * (y - x) : 0); };
+  // 新着＝買った時期が今月か先月（12/31）。既定の並び「新着・おすすめ順」：新着（新しい順）→ おすすめ（★）→ 残りは自分の評価 → BGG評価の高い順（12/31 ユーザー「新着、おすすめ、残りを評価順」）
+  const ymNow = new Date(), ymKey = (d) => d.getFullYear() * 12 + d.getMonth();
+  const isNew = (g) => { const m = /^(\d{4})-(\d{2})/.exec(g.bt || ""); return !!m && ymKey(ymNow) - (+m[1] * 12 + (+m[2] - 1)) <= 1; };
+  const recRank = (g) => isNew(g) ? 0 : g.f ? 1 : 2;
   const sorters = {
+    rec: (a, b) => recRank(a) - recRank(b) || (recRank(a) === 0 ? String(b.bt).localeCompare(String(a.bt)) || b.o - a.o : 0) || (b.mr || 0) - (a.mr || 0) || (b.r || 0) - (a.r || 0),
     name: (a, b) => title(a).main.localeCompare(title(b).main, "ja"),
     new: (a, b) => b.o - a.o,
     votes: (a, b) => vTotal(b) - vTotal(a) || title(a).main.localeCompare(title(b).main, "ja"),
@@ -200,7 +218,7 @@ main{padding-top:4px}
     const tt = title(g);
     const under = S.meta === "name" ? `<div class="tov tnm">${esc(tt.main)}${tt.sub ? `<small>${esc(tt.sub)}</small>` : ""}</div>`
       : `<div class="tov">${[pText(g), tText(g)].map((m, k) => m ? `<span class="ic">${k ? "⏱" : "👥"}</span>${esc(m.replace(/〜/g, "-"))}` : "").filter(Boolean).join(" ") || "&nbsp;"}</div>`;
-    t.innerHTML = `<div class="tart"><span class="tbox">${g.i ? imgTag(g.i, tt.main) : `<span class="tname">${esc(tt.main)}</span>`}${g.x?.length ? `<span class="tbadge">＋拡張${g.x.length}</span>` : ""}${vBadge(g)}</span></div>${under}`;
+    t.innerHTML = `<div class="tart"><span class="tbox">${g.i ? imgTag(g.i, tt.main) : `<span class="tname">${esc(tt.main)}</span>`}${g.x?.length ? `<span class="tbadge">＋拡張${g.x.length}</span>` : ""}${vBadge(g)}${g.f ? REC : ""}${isNew(g) ? NEWB : ""}</span></div>${under}`;
     if (g.i) t.dataset.img = g.i;
     t.dataset.box = g.s || "M"; if (g.cm) t.dataset.cm = g.cm;
     t.title = tt.main;
@@ -213,7 +231,7 @@ main{padding-top:4px}
     t.className = "tile tgroup";
     const part = (x, cls) => `<button type="button" class="gpart ${cls}" title="${esc(title(x).main)}">${x.i ? imgTag(x.i) : `<span class="tname">${esc(title(x).main)}</span>`}</button>`;
     t.innerHTML = part(g, "gbase") + kids.map((k) => part(k, "gexp")).join("");
-    t.firstElementChild.insertAdjacentHTML("beforeend", vBadge(g));
+    t.firstElementChild.insertAdjacentHTML("beforeend", vBadge(g) + (g.f ? REC : "") + (isNew(g) ? NEWB : ""));
     const parts = [...t.children];
     parts.forEach((b) => { b.onclick = () => openDetail(g); });
     if (g.i) t.dataset.img = g.i;
@@ -227,13 +245,14 @@ main{padding-top:4px}
     };
     return t;
   }
+  const REC = `<span class="trec" title="持ち主のおすすめ">★</span>`, NEWB = `<span class="tnew" title="最近手に入れたもの">NEW</span>`;
   const vBadge = (g) => vTotal(g) ? `<span class="tvote" title="${KINDS.map(([k, l]) => `${l} ${vCount(g, k)}`).join("・")}">♥ ${vTotal(g)}</span>` : "";
   function listRow(g) {
     const r = document.createElement("div");
     r.className = "row";
     const t = title(g), meta = [pText(g) && "👥 " + pText(g), tText(g) && "⏱ " + tText(g), g.w && "重さ " + g.w.toFixed(1)].filter(Boolean).join("　");
     r.innerHTML = `<div class="thumb" ${g.i ? `style="background-image:url('${esc(g.i)}')"` : ""}>${g.i ? "" : "🎲"}</div><div class="rt">
-      <div class="t">${esc(t.main)}${g.x?.length ? `<span class="tag rel">拡張 ${g.x.length}</span>` : ""}${vTotal(g) ? `<span class="tag">♥ ${vTotal(g)}</span>` : ""}</div>${t.sub ? `<div class="en">${esc(t.sub)}</div>` : ""}<div class="s">${esc(meta)}</div></div><div class="rd">›</div>`;
+      <div class="t">${isNew(g) ? `<span class="tag newtag">NEW</span>` : ""}${g.f ? `<span class="favmark">★</span>` : ""}${esc(t.main)}${g.x?.length ? `<span class="tag rel">拡張 ${g.x.length}</span>` : ""}${vTotal(g) ? `<span class="tag">♥ ${vTotal(g)}</span>` : ""}</div>${t.sub ? `<div class="en">${esc(t.sub)}</div>` : ""}<div class="s">${esc(meta)}</div></div><div class="rd">›</div>`;
     r.onclick = () => openDetail(g);
     return r;
   }
@@ -404,8 +423,9 @@ main{padding-top:4px}
   function draw() {
     for (const b of $("pl").querySelectorAll("button")) b.classList.toggle("on", +b.dataset.v === S.pl);
     for (const b of $("tm").querySelectorAll("button")) b.classList.toggle("on", b.dataset.v === S.tm);
+    // おすすめ（★）はどの並び順でも先頭に（12/31 ユーザー「自分のおすすめが画面上に優先表示」）
     const rows = games.filter((g) => fitsPl(g) && fitsTm(g) && fitsQ(g)).sort(sorters[S.sort]);
-    $("hits").textContent = S.q || S.pl || S.tm ? `${rows.length}件` : "";
+    $("hits").innerHTML = (S.q || S.pl || S.tm ? `${rows.length}件　` : "") + [rows.some(isNew) && `<b class="newtag">NEW</b> 最近手に入れたもの`, rows.some((g) => g.f) && `<b style="color:#e0a000">★</b> 持ち主のおすすめ`].filter(Boolean).join("　");
     const list = $("list");
     list.className = ({ pack: "opack", shelf: "ogrid", mosaic: "omosaic" }[S.view] || "olist") + (S.meta === "off" && S.view !== "list" ? " nometa" : "");
     list.style.gap = ""; list.style.gridTemplateColumns = ""; list.style.gridAutoRows = "";
@@ -446,7 +466,7 @@ main{padding-top:4px}
     const facts = [pText(g) && `👥 ${pText(g)}${g.best ? `（ベスト${g.best}人）` : ""}`, tText(g) && `⏱ ${tText(g)}`, g.w && `重さ ${g.w.toFixed(1)} / 5`, g.y && `${g.y}年`].filter(Boolean);
     const w = $("detW");
     w.innerHTML = `<div class="sback" data-x></div><div class="sheet dsheet" role="dialog" aria-label="${esc(t.main)}"><button class="sx" data-x aria-label="閉じる">✕</button>
-      <div class="dsh">${g.i ? `<img src="${esc(g.i)}" alt="" referrerpolicy="no-referrer">` : ""}<div><h2>${esc(g.n)}</h2>${g.e ? `<p class="en">${esc(g.e)}</p>` : ""}
+      <div class="dsh">${g.i ? `<img src="${esc(g.i)}" alt="" referrerpolicy="no-referrer">` : ""}<div>${isNew(g) ? `<div class="drec dnew">NEW 最近手に入れたもの</div>` : ""}${g.f ? `<div class="drec">★ 持ち主のおすすめ</div>` : ""}<h2>${esc(g.n)}</h2>${g.e ? `<p class="en">${esc(g.e)}</p>` : ""}
         <div class="facts">${facts.map((f) => `<span class="fact">${esc(f)}</span>`).join("")}</div>
         ${g.b ? `<a class="slink" href="${esc(g.b)}" target="_blank" rel="noopener">BoardGameGeek で見る ↗</a>` : ""}</div></div>
       <div class="vote"><div class="vbtns">${KINDS.map(([k, l]) => `<button class="vbtn${mine.has(g.k + "|" + k) ? " on" : ""}" data-vote="${k}" aria-pressed="${mine.has(g.k + "|" + k)}">${l}${vCount(g, k) ? `<b>${vCount(g, k)}</b>` : ""}</button>`).join("")}</div><div class="vmsg" id="vmsg">もう一度押すと取り消し</div></div>

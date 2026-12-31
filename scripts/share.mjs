@@ -79,8 +79,9 @@ function item(g, parent) {
   });
 }
 // 並びは config の順（登録順）。画面で「最近入った順」に使う
+// f＝おすすめ（画面の「👍 友人におすすめ」＝owned の rec。見せる用ページで先頭に。12/31）、mr＝自分の評価・bt＝買った時期（本体とまとめたもののいちばん新しいもの。おすすめ順の並びに使う。数値は画面に出さない）
 // k＝投票（友人の「プレイしたい！」「興味ある！」。Supabase の votes.game）の鍵：BGG ID か "n:"＋名前。owned.js の voteKey と同じ
-const list = bases.map((g, idx) => clean({ ...item(g), k: bggId(g) || "n:" + norm(g.name), o: idx, x: (kids.get(g) || []).map((k) => item(k, g)) }));
+const list = bases.map((g, idx) => clean({ ...item(g), k: bggId(g) || "n:" + norm(g.name), o: idx, f: g.rec || (kids.get(g) || []).some((k) => k.rec) ? 1 : null, mr: +g.rate || null, bt: [g, ...(kids.get(g) || [])].map((x) => x.bought || "").sort().pop() || null, x: (kids.get(g) || []).map((k) => item(k, g)) }));
 const out = { updatedAt: new Date().toISOString(), count: list.length, expCount: list.reduce((s, g) => s + (g.x?.length || 0), 0), games: list };
 const prev = read("data/share.json", null);
 if (!prev || JSON.stringify({ ...prev, updatedAt: 0 }) !== JSON.stringify({ ...out, updatedAt: 0 })) writeFileSync("data/share.json", JSON.stringify(out));

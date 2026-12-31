@@ -199,11 +199,25 @@ fetch("https://xotunpztmyeovywvgbfx.supabase.co/rest/v1/rpc/vote_counts", { meth
 let friendVisits = null;
 fetch("https://xotunpztmyeovywvgbfx.supabase.co/rest/v1/rpc/visit_list", { method: "POST", headers: { apikey: "sb_publishable__qVhvrADNym2uumRzYDwkg_TuKj0LVa", "Content-Type": "application/json" }, body: "{}" })
   .then((r) => r.json()).then((rows) => { friendVisits = Array.isArray(rows) ? rows : []; drawVisits(); }).catch(() => {});
+// 入口は所持ゲームページの積みゲーの行の右端「👀 見た人 N」（12/31 ユーザー「設定の奥ではなく基本画面から直接」）→ ポップアップ
 function drawVisits() {
-  const el = document.getElementById("oVisits");
-  if (!el || !friendVisits) return;
-  const d = (t) => { const x = new Date(t); return `${x.getMonth() + 1}/${x.getDate()}`; };
-  el.innerHTML = friendVisits.length ? `<details><summary>👀 見た人 ${friendVisits.length}人</summary><ul>${friendVisits.map((v) => `<li><b>${esc(v.name)}</b><span>${d(v.last_seen)}${v.n > 1 ? `・${v.n}日` : ""}</span></li>`).join("")}</ul></details>` : `<span class="muted">まだ誰も見ていません</span>`;
+  const b = document.getElementById("oVisitBtn");
+  if (!b || !friendVisits) return;
+  b.hidden = false;
+  b.innerHTML = `👀 <b>${friendVisits.length}</b>人<span class="tgo">›</span>`;
+}
+function openVisits() {
+  let w = document.getElementById("oVisitW");
+  if (!w) { w = document.createElement("div"); w.id = "oVisitW"; w.className = "sheetwrap"; document.body.appendChild(w); }
+  const d = (t) => { const x = new Date(t); return `${x.getMonth() + 1}/${x.getDate()} ${x.getHours()}:${String(x.getMinutes()).padStart(2, "0")}`; };
+  const vs = friendVisits || [];
+  w.innerHTML = `<div class="sback" data-a="vx"></div><div class="sheet findsheet" role="dialog" aria-label="見た人">
+    <div class="fhead"><h2>👀 見た人 <small class="muted">${vs.length}人</small></h2><button class="sx" data-a="vx" aria-label="閉じる">✕</button></div>
+    ${vs.length ? `<ul class="ovisits">${vs.map((v) => `<li><b>${esc(v.name)}</b><span>最後に見た ${d(v.last_seen)}${v.n > 1 ? `・${v.n}日` : ""}</span></li>`).join("")}</ul>` : `<p class="muted">まだ誰も見ていません。⚙ 表示の設定の「友人に見せる」からURLを送れます</p>`}
+    <p class="muted">見せる用ページを開いたときに入れてもらったニックネームです（新しく見た順）</p>
+    <div class="ffoot"><button type="button" class="pill" data-a="vx">閉じる</button></div></div>`;
+  w.hidden = false; document.body.classList.add("noscroll");
+  w.querySelectorAll("[data-a=vx]").forEach((x) => x.onclick = () => { w.hidden = true; document.body.classList.remove("noscroll"); });
 }
 const voteBlock = (g) => !voteTotal(g) ? "" : `<div class="svote" title="見せる用ページで友人が押したもの">友人の投票：${VOTE_KINDS.filter(([k]) => voteOf(g, k)?.n).map(([k, l]) => { const v = voteOf(g, k); return `<span>${l} <b>${v.n}</b>${v.names.length ? `（${esc(v.names.join("、"))}${v.names.length < v.n ? " ほか" : ""}）` : ""}</span>`; }).join("")}</div>`;
 function sortRows(rows) {
@@ -296,7 +310,7 @@ function buildOwnedPage(root) {
     <div class="ohead"><h1>所持ゲーム</h1><span id="oCount" class="muted"></span><button type="button" data-a="sync" class="pill syncbtn osync" title="画面で追加・変更・削除した内容を、Claude に反映を頼む文章にしてコピー（箱絵の高画質化・BGGの詳細取得・機種変更でも消えないように）">Claudeに申し送り</button></div>
     <div class="obar otools"><button id="oAddBtn" class="chip tbtn" title="ゲームを追加">＋追加</button><button id="oFindBtn" class="chip tbtn findbtn" title="名前・人数・時間・重さ・状態・評価・カテゴリー・メカニクスで絞り込む"><span class="ic">🔍 </span>詳細検索</button><button id="oColBtn" class="chip tbtn" title="いま表示しているゲームの箱絵を並べた画像を作る（保存・共有）"><span class="ic">🖼 </span>コラージュ</button>
       <select id="oSort" title="並べ替え">${SORTS.map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select><button id="oIconBtn" class="chip tbtn iconbtn" title="箱絵の上の状態アイコン（未開封・未プレイなど）と★を表示／隠す" aria-label="状態アイコンと★の表示">${ICO('<g><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></g>')}<span class="slash"></span></button><button id="oSetBtn" class="chip tbtn setbtn" title="表示の設定（並べ方・名前の表記・箱の下の人数・時間）" aria-label="表示の設定">⚙</button></div>
-    <button type="button" id="oTsumiBtn" class="tsmini" title="積みゲー集計：未開封・未訳・未プレイの件数と推移"></button>
+    <div class="tsrow" id="oTsRow"><button type="button" id="oTsumiBtn" class="tsmini" title="積みゲー集計：未開封・未訳・未プレイの件数と推移"></button><button type="button" id="oVisitBtn" class="tsvisit" hidden title="見せる用ページを見た人（ニックネーム）"></button></div>
     <div class="ohits"><span id="oHits" class="muted"></span><button id="oSaleBtn" class="chip" hidden title="売却候補の相場と合計額の一覧">💴 相場の一覧</button><button id="oClear" class="chip ghost" hidden>条件をクリア</button></div>
     <div id="oAdd"></div>
     <div id="oList"></div>
@@ -310,7 +324,6 @@ function buildOwnedPage(root) {
       <div class="frow"><span class="flbl">箱の下</span><div class="seg" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></div>
       </div>
       <div class="ofriendbox"><button type="button" data-a="friend" class="chip ofriend" title="友人に見せる用の一覧（閲覧専用。状態・相場・メモは出ません）のURLを、LINEなどで送る">💬 友人に見せる</button><span class="muted">いまの並べ方・並び順・表記で開く一覧のURLを送ります（状態・相場・メモは出ません）</span></div>
-      <div id="oVisits" class="ovisits"></div>
       <div class="ffoot"><button type="button" class="pill" data-a="setx">閉じる</button></div>
     </div></div>
     <div id="oFind" class="sheetwrap findwrap" hidden><div class="sback" data-a="findx"></div><div class="sheet findsheet" role="dialog" aria-label="詳細検索">
@@ -351,6 +364,7 @@ function buildOwnedPage(root) {
   root.querySelectorAll("[data-a=setx]").forEach((b) => b.onclick = () => { OS.set = false; drawOwned(); });
   $("oColBtn").onclick = () => openCollage();
   $("oTsumiBtn").onclick = () => openTsumi();
+  $("oVisitBtn").onclick = () => openVisits();
   $("oSaleBtn").onclick = () => openSale();
   root.querySelector("[data-a=sale]").onclick = () => openSale();
   root.querySelector("[data-a=past]").onclick = () => openPast();
@@ -395,7 +409,7 @@ function buildOwnedPage(root) {
 // ===== Claude への申し送り（12/6） =====
 // 画面で追加・変更・削除した内容（config/owned.json との違い）を、チャットに貼る文章にする。Claude が config に反映すると、違いは消える
 const FLAG_JA = (fs) => (fs || []).map((f) => FLAGS.find(([k]) => k === f)?.[1] || f).join("・") || "なし";
-const SYNC_LABEL = { sleeves: "スリーブ", fav: "お気に入り", box: "箱の大きさ", parent: "本体", includes: "メモ", bgg: "BGG", flags: "状態", img: "箱絵", bodoge: "ボードゲーマ", maker: "メーカー", dims: "寸法cm", standalone: "独立拡張", inbox: "箱の中身", related: "関連作品", eta: "届く予定", sale: "相場", rate: "評価", bought: "買った時期", skew: "箱絵の斜め" };
+const SYNC_LABEL = { sleeves: "スリーブ", fav: "お気に入り", box: "箱の大きさ", parent: "本体", includes: "メモ", bgg: "BGG", flags: "状態", img: "箱絵", bodoge: "ボードゲーマ", maker: "メーカー", dims: "寸法cm", standalone: "独立拡張", inbox: "箱の中身", related: "関連作品", eta: "届く予定", sale: "相場", rate: "評価", bought: "買った時期", skew: "箱絵の斜め", rec: "おすすめ" };
 const ALL_SYNC = () => [...SYNC_FIELDS, ...PERSONAL_FIELDS];
 const slvJson = (v) => JSON.stringify((v || []).map(({ name, w, h, n, sid, kind, done }) => ({ name, w, h, n, ...(sid ? { sid } : {}), ...(kind ? { kind } : {}), ...(done ? { done: true } : {}) })));
 const syncShow = (f, v) => f === "skew" ? ({ y: "斜め", n: "まっすぐ" }[v] || "自動") : f === "rate" ? (v ? `${v}/10` : "なし") : f === "sleeves" ? (v?.length ? slvJson(v) : "なし") : f === "box" ? ({ L: "大", M: "中", S: "小" }[v] || "自動") : f === "flags" ? FLAG_JA(v) : f === "dims" ? (v || []).join("×") || "なし" : typeof v === "boolean" ? (v ? "はい" : "いいえ") : v || "なし";
@@ -451,7 +465,7 @@ function syncText() {
 async function shareFriend(btn) {
   // 所持ゲームのいまの表示（並べ方・並び順・表記・箱の下）を share.html の URL に付ける。share.html にないもの（整列・自分の評価順など）は近いものに
   const view = { mosaic: "mosaic", pack: "pack", shelf: "shelf", list: "list" }[OS.view] || "mosaic";
-  const sort = { added: "new", name: "name", rating: "rating", heavy: "heavy", light: "light", short: "short", year: "year", votes: "votes" }[OS.sort] || "name";
+  const sort = "rec";   // 並び順はいつも「おすすめ順」（おすすめ → 自分の評価 → 新着。12/31 ユーザー）
   const q = new URLSearchParams({ view, sort, nm: nameMode, meta: OS.meta === "off" ? "off" : "on" });
   const url = new URL("share.html", location.href.split(/[?#]/)[0]).href + "?" + q;
   if (navigator.share) { try { await navigator.share({ title: "所持ゲーム一覧", text: "持っているボードゲームの一覧です", url }); return; } catch (e) { if (e?.name === "AbortError") return; } }
@@ -579,7 +593,8 @@ function drawOwned() {
   root.querySelector(".ohits").hidden = !active;
   // 積みゲー集計への入口（絞り込み中は件数の行を出すので隠す。tsumi.js）
   $("oTsumiBtn").hidden = PLAY || active;
-  if (!$("oTsumiBtn").hidden && typeof tsumiCount === "function") { const c = tsumiCount("b"); $("oTsumiBtn").innerHTML = `📊 積みゲー　${TSUMI_KEYS.map(([, l], i) => `${l} <b>${c[i]}</b>`).join("・")}<span class="tgo">›</span>`; }
+  $("oTsRow").hidden = PLAY || active;
+  if (!$("oTsumiBtn").hidden && typeof tsumiCount === "function") { const c = tsumiCount("b"); $("oTsumiBtn").innerHTML = `📊 積みゲー ${TSUMI_KEYS.map(([, l], i) => `${l} <b>${c[i]}</b>`).join("・")}<span class="tgo">›</span>`; }
   const list = $("oList");
   list.className = ({ pack: "opack", shelf: "ogrid", mosaic: "omosaic", align: "oalign" }[OS.view] || "olist") + (OS.meta === "off" && OS.view !== "list" ? " nometa" : "") + (OS.icons === "off" ? " noicons" : "");
   list.style.gap = ""; list.style.gridTemplateColumns = ""; list.style.gridAutoRows = "";
@@ -927,6 +942,7 @@ function drawSheet() {
     <div class="shead"><button class="sx" data-a="close" aria-label="閉じる">✕</button></div>
     <div class="shero">${img ? `<img src="${esc(img)}" alt="">` : `<div class="noimg">${base ? "🧩" : "🎲"}</div>`}
       <div class="sttl"><h2><button class="favbtn${g.fav ? " on" : ""}" data-a="fav" aria-label="お気に入り" title="お気に入り">${g.fav ? "★" : "☆"}</button>${esc(t.main)}</h2>${t.sub ? `<div class="en">${esc(t.sub)}</div>` : ""}
+        ${base ? "" : `<button class="recbtn${g.rec ? " on" : ""}" data-a="rec" aria-pressed="${!!g.rec}" title="友人に見せる用ページで先頭に出す（申し送りで反映）">👍 友人におすすめ${g.rec ? "中" : ""}</button>`}
         ${base ? `<button class="plink" data-a="base">本体：${esc(ownedTitle(base).main)} ›</button>` : ""}
         ${isIncoming(g) ? `<div class="etarow">${FLAGS.find((x) => x[0] === "incoming")[2]} 到着予定${g.eta ? `：${esc(g.eta)}` : ""}<button data-a="arrived">届いた</button></div>` : ""}
         <div class="sflags">${FLAGS.map(([k, l, ic]) => `<button class="sflag f-${k}${(g.flags || []).includes(k) ? " on" : ""}" data-flag="${k}" aria-pressed="${(g.flags || []).includes(k)}">${ic}${l}</button>`).join("")}</div>
@@ -979,6 +995,7 @@ function drawSheet() {
     saveOwned();
   });
   w.querySelector("[data-a=fav]").onclick = () => { g.fav = !g.fav; if (!g.fav) delete g.fav; saveOwned(); };
+  w.querySelector("[data-a=rec]")?.addEventListener("click", () => { g.rec = !g.rec; if (!g.rec) delete g.rec; saveOwned(); });
   w.querySelector("[data-a=edit]").onclick = () => { OS.edit = !OS.edit; drawSheet(); };
   w.querySelector("[data-a=base]")?.addEventListener("click", () => { OS.sheet = base; OS.edit = false; OS.sleeveEdit = false; drawSheet(); });
   if (OS.edit) body.appendChild(editPanel(g));
