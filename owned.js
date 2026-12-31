@@ -167,7 +167,7 @@ const TIMES = [["s", "〜30分", (t) => t <= 30], ["m", "〜60分", (t) => t > 3
 const WEIGHTS = [["1", "軽め", (w) => w < 2], ["2", "中量", (w) => w >= 2 && w < 3], ["3", "重め", (w) => w >= 3]];
 // 自分の評価（1〜10。12/14）
 const RATES = [["8", "8以上", (r) => r >= 8], ["6", "6以上", (r) => r >= 6], ["low", "5以下", (r) => r && r <= 5], ["none", "未評価", (r) => !r]];
-const SORTS = [["added", "登録順"], ["name", "名前順"], ["mine", "自分の評価が高い順"], ["rating", "BGG評価が高い順"], ["pgdb", "PGDB評価が高い順"], ["heavy", "重い順"], ["light", "軽い順"], ["short", "短い順"], ["year", "発売が新しい順"]];
+const SORTS = [["added", "登録順"], ["name", "名前順"], ["mine", "自分の評価が高い順"], ["rating", "BGG評価が高い順"], ["pgdb", "PGDB評価が高い順"], ["heavy", "重い順"], ["light", "軽い順"], ["short", "短い順"], ["year", "発売が新しい順"], ["votes", "友人の投票が多い順"]];
 
 function passFilters(g, noFlag) {
   const i = oinfo(g);
@@ -186,6 +186,16 @@ function passFilters(g, noFlag) {
   if (OS.ja && !pgJaPass(g, OS.ja)) return false;   // 和訳（PGDB。12/19）
   return true;
 }
+// 友人の投票（12/31）：見せる用ページ（share.html）で友人が押した「プレイしたい！」「興味ある！」。Supabase（プロジェクト bg-board）の vote_counts を読む
+// 鍵は BGG ID か "n:"＋名前（scripts/share.mjs の k と同じ）。本体ごと
+const VOTE_KINDS = [["play", "🎲 プレイしたい"], ["interest", "👀 興味ある"]];
+let friendVotes = {};   // friendVotes["key|kind"] = { n, names }
+const voteKey = (g) => bggId(g) || "n:" + norm(g.name);
+const voteOf = (g, k) => friendVotes[voteKey(g) + "|" + k];
+const voteTotal = (g) => VOTE_KINDS.reduce((a, [k]) => a + (voteOf(g, k)?.n || 0), 0);
+fetch("https://xotunpztmyeovywvgbfx.supabase.co/rest/v1/rpc/vote_counts", { method: "POST", headers: { apikey: "sb_publishable__qVhvrADNym2uumRzYDwkg_TuKj0LVa", "Content-Type": "application/json" }, body: "{}" })
+  .then((r) => r.json()).then((rows) => { friendVotes = {}; for (const r of rows || []) friendVotes[r.game + "|" + r.kind] = { n: +r.n, names: r.names || [] }; render(); }).catch(() => {});
+const voteBlock = (g) => !voteTotal(g) ? "" : `<div class="svote" title="見せる用ページで友人が押したもの">友人の投票：${VOTE_KINDS.filter(([k]) => voteOf(g, k)?.n).map(([k, l]) => { const v = voteOf(g, k); return `<span>${l} <b>${v.n}</b>${v.names.length ? `（${esc(v.names.join("、"))}${v.names.length < v.n ? " ほか" : ""}）` : ""}</span>`; }).join("")}</div>`;
 function sortRows(rows) {
   const num = (f, dir) => (a, b) => { const x = f(oinfo(a.g)), y = f(oinfo(b.g)); return (!x) - (!y) || (x && y ? dir * (y - x) : 0); };
   const by = {
@@ -193,6 +203,7 @@ function sortRows(rows) {
     rating: num((i) => i?.rating, 1), heavy: num((i) => i?.weight, 1), light: num((i) => i?.weight, -1),
     short: num((i) => playTime(i), -1), year: num((i) => i?.year, 1),
     mine: (a, b) => (+b.g.rate || 0) - (+a.g.rate || 0),
+    votes: (a, b) => voteTotal(b.g) - voteTotal(a.g),
     pgdb: (a, b) => { const x = pgOf(a.g)?.r, y = pgOf(b.g)?.r; return (!x) - (!y) || (x && y ? y - x : 0); },
   }[OS.sort];
   return by ? [...rows].sort(by) : rows;
@@ -428,7 +439,7 @@ function syncText() {
 async function shareFriend(btn) {
   // 所持ゲームのいまの表示（並べ方・並び順・表記・箱の下）を share.html の URL に付ける。share.html にないもの（整列・自分の評価順など）は近いものに
   const view = { mosaic: "mosaic", pack: "pack", shelf: "shelf", list: "list" }[OS.view] || "mosaic";
-  const sort = { added: "new", name: "name", rating: "rating", heavy: "heavy", light: "light", short: "short", year: "year" }[OS.sort] || "name";
+  const sort = { added: "new", name: "name", rating: "rating", heavy: "heavy", light: "light", short: "short", year: "year", votes: "votes" }[OS.sort] || "name";
   const q = new URLSearchParams({ view, sort, nm: nameMode, meta: OS.meta === "off" ? "off" : "on" });
   const url = new URL("share.html", location.href.split(/[?#]/)[0]).href + "?" + q;
   if (navigator.share) { try { await navigator.share({ title: "所持ゲーム一覧", text: "持っているボードゲームの一覧です", url }); return; } catch (e) { if (e?.name === "AbortError") return; } }
@@ -909,6 +920,7 @@ function drawSheet() {
         <div class="sflags">${FLAGS.map(([k, l, ic]) => `<button class="sflag f-${k}${(g.flags || []).includes(k) ? " on" : ""}" data-flag="${k}" aria-pressed="${(g.flags || []).includes(k)}">${ic}${l}</button>`).join("")}</div>
         <div class="srate" title="自分の評価（タップで付ける・同じ数をもう一度で消す）"><span class="flbl">評価</span><div class="rbtns">${Array.from({ length: 10 }, (_, k) => k + 1).map((n) => `<button data-rate="${n}" class="${+g.rate >= n ? "on" : ""}${+g.rate === n ? " cur" : ""}" aria-label="${n}点">${n}</button>`).join("")}</div><span class="rv">${g.rate ? `${g.rate}<small>/10</small>` : "未評価"}</span></div>
         ${img ? `<div class="srate sskew" title="箱絵が斜め・立体の写真か（自動の判定を手で切り替える）"><span class="flbl">箱絵の斜め</span><div class="seg sm">${[["", `自動（${skewAuto(g) ? "斜め" : "まっすぐ"}）`], ["y", "斜め"], ["n", "まっすぐ"]].map(([v, l]) => `<button type="button" data-skew="${v}" class="${(g.skew || "") === v ? "on" : ""}">${l}</button>`).join("")}</div></div>` : ""}
+        ${base ? "" : voteBlock(g)}
         ${saleBlock(g)}
         <div class="stags">${OS.memo ? "" : `<button class="memobtn" data-a="memo">${g.includes ? `<span class="tag">${esc(g.includes)}</span> ✎` : "＋メモ"}</button>`}</div>
         ${OS.memo ? `<form class="memoform"><input name="m" value="${esc(g.includes || "")}" placeholder="例：拡張入り・スリーブ済み"><button>保存</button><button type="button" data-a="memox">やめる</button></form>` : ""}
