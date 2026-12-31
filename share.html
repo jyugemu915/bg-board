@@ -17,12 +17,14 @@
      状態タグ・相場・メモ・評価などは出さない。所持ゲームページの ⚙ 表示の設定 →「友人に見せる」から、そのときの並べ方・並び順・表記を URL に付けて送る
      URL：?view=mosaic（既定）|pack|shelf|list &sort=name|new|rating|heavy|light|short|year|votes|rec（既定） &nm=both|ja|en &meta=on|name|off（見る人が ⚙ で変えられる）
      箱の並べ方（モザイク・詰める・棚）は owned.js の mosaicLayout / packLayout / groupGeom を写したもの。見た目は style.css の所持ゲームのクラスを使う -->
-<link rel="stylesheet" href="style.css?v=20261231d">
+<link rel="stylesheet" href="style.css?v=20261231e">
 <style>
 main{padding-top:4px}
 .fh{display:flex;align-items:center;gap:10px;margin:16px 2px 10px}
 .fh h1{font-size:22px;margin:0;font-weight:600}
 .fh .muted{flex:1}
+.fback{display:inline-block;margin:12px 2px -6px;font-size:13px;color:var(--accent);text-decoration:none}
+.fback[hidden]{display:none}
 .fset{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;color:var(--ink);white-space:nowrap}
 .fbar{position:sticky;top:0;z-index:4;background:var(--bg);padding:4px 0 8px}
 .fq{width:100%;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:15px;outline:none;color:var(--ink)}
@@ -92,6 +94,7 @@ main{padding-top:4px}
 </head>
 <body>
 <main>
+  <a id="backApp" class="fback" href="./#owned" hidden>← アプリに戻る</a>
   <div class="fh"><h1>所持ゲーム</h1><span id="count" class="muted">読み込み中…</span><button id="nickBtn" class="fnick" hidden title="ニックネームを変える"></button><button id="setBtn" class="fset" aria-label="表示の設定">⚙ 表示</button></div>
   <div class="fbar">
     <input id="q" class="fq" type="search" placeholder="名前・英語名で探す" autocomplete="off" enterkeyhint="search">
@@ -177,7 +180,11 @@ main{padding-top:4px}
 
   // ---- ニックネーム：初めて開いたときに入れてもらう（この端末に保存）。開くたびに log_visit で「見た」を記録 ----
   function showNick() { $("nickBtn").hidden = !vname; $("nickBtn").textContent = vname ? `👤 ${vname}` : ""; }
+  // 持ち主が自分のアプリから開いたとき（?owner=1）：ニックネームを聞かず、見た人にも記録しない
+  const OWNER = qs.get("owner") === "1";
+  if (OWNER) $("backApp").hidden = false;
   function askNick(force) {
+    if (OWNER && !force) return;
     showNick();
     if (vname && !force) { rpc("log_visit", { p_voter: voter, p_name: vname }).catch(() => {}); return; }
     $("nickI").value = vname; $("nickW").hidden = false; document.body.classList.add("noscroll");

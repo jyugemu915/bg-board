@@ -213,11 +213,14 @@ function openVisits() {
   const vs = friendVisits || [];
   w.innerHTML = `<div class="sback" data-a="vx"></div><div class="sheet findsheet" role="dialog" aria-label="見た人">
     <div class="fhead"><h2>👀 見た人 <small class="muted">${vs.length}人</small></h2><button class="sx" data-a="vx" aria-label="閉じる">✕</button></div>
+    <div class="vtop"><button type="button" class="chip" data-a="vopen">👁 友人の見え方を開く</button><button type="button" class="chip" data-a="vshare">💬 友人に送る</button></div>
     ${vs.length ? `<ul class="ovisits">${vs.map((v) => `<li><b>${esc(v.name)}</b><span>最後に見た ${d(v.last_seen)}${v.n > 1 ? `・${v.n}日` : ""}</span></li>`).join("")}</ul>` : `<p class="muted">まだ誰も見ていません。⚙ 表示の設定の「友人に見せる」からURLを送れます</p>`}
     <p class="muted">見せる用ページを開いたときに入れてもらったニックネームです（新しく見た順）</p>
     <div class="ffoot"><button type="button" class="pill" data-a="vx">閉じる</button></div></div>`;
   w.hidden = false; document.body.classList.add("noscroll");
   w.querySelectorAll("[data-a=vx]").forEach((x) => x.onclick = () => { w.hidden = true; document.body.classList.remove("noscroll"); });
+  w.querySelector("[data-a=vopen]").onclick = openFriendPage;
+  w.querySelector("[data-a=vshare]").onclick = (e) => shareFriend(e.currentTarget);
 }
 const voteBlock = (g) => !voteTotal(g) ? "" : `<div class="svote" title="見せる用ページで友人が押したもの">友人の投票：${VOTE_KINDS.filter(([k]) => voteOf(g, k)?.n).map(([k, l]) => { const v = voteOf(g, k); return `<span>${l} <b>${v.n}</b>${v.names.length ? `（${esc(v.names.join("、"))}${v.names.length < v.n ? " ほか" : ""}）` : ""}</span>`; }).join("")}</div>`;
 function sortRows(rows) {
@@ -323,7 +326,7 @@ function buildOwnedPage(root) {
       <div class="frow"><span class="flbl">表記</span><div class="seg" id="oNm">${[["both", "両方"], ["ja", "日本語"], ["en", "English"]].map(([k, l]) => `<button data-v="${k}">${l}</button>`).join("")}</div></div>
       <div class="frow"><span class="flbl">箱の下</span><div class="seg" id="oMeta"><button data-v="on" title="箱の下に人数・時間を出す">人数・時間</button><button data-v="off" title="箱絵だけを敷き詰める">なし</button></div></div>
       </div>
-      <div class="ofriendbox"><button type="button" data-a="friend" class="chip ofriend" title="友人に見せる用の一覧（閲覧専用。状態・相場・メモは出ません）のURLを、LINEなどで送る">💬 友人に見せる</button><span class="muted">いまの並べ方・並び順・表記で開く一覧のURLを送ります（状態・相場・メモは出ません）</span></div>
+      <div class="ofriendbox"><button type="button" data-a="friend" class="chip ofriend" title="友人に見せる用の一覧（閲覧専用。状態・相場・メモは出ません）のURLを、LINEなどで送る">💬 友人に見せる</button><button type="button" data-a="friendview" class="chip ofriend" title="友人に見えている一覧を自分で開く（見た人には記録されません）">👁 見え方を開く</button></div><p class="muted ofriendnote">いまの並べ方・表記で開く一覧です（状態・相場・メモは出ません）</p>
       <div class="ffoot"><button type="button" class="pill" data-a="setx">閉じる</button></div>
     </div></div>
     <div id="oFind" class="sheetwrap findwrap" hidden><div class="sback" data-a="findx"></div><div class="sheet findsheet" role="dialog" aria-label="詳細検索">
@@ -373,6 +376,7 @@ function buildOwnedPage(root) {
   $("oAddBtn").onclick = () => { OS.adding = !OS.adding; drawAdd(); };
   root.querySelector("[data-a=sync]").onclick = (e) => copySync(e.currentTarget);
   root.querySelector("[data-a=friend]").onclick = (e) => shareFriend(e.currentTarget);
+  root.querySelector("[data-a=friendview]").onclick = openFriendPage;
   drawVisits();
   root.querySelector("[data-a=req]").onclick = async (e) => {
     const btn = e.currentTarget, txt = unregisteredText();
@@ -462,12 +466,14 @@ function syncText() {
 }
 // 友人に見せる（12/19。12/20 見出しの行から ⚙ 表示の設定の中へ・いまの表示を URL に）：閲覧専用の share.html のURLを共有シート（LINE など）で送る。共有できない端末はURLをコピー
 // share.html は data/share.json（config/owned.json から自動で作る）を読むので、画面だけで追加したものは申し送りの反映後に出る
+// 所持ゲームのいまの表示（並べ方・表記・箱の下）を share.html の URL に付ける。share.html にないもの（整列など）はモザイクに。並び順はいつも「新着・おすすめ順」
+const friendQuery = () => new URLSearchParams({ view: { mosaic: "mosaic", pack: "pack", shelf: "shelf", list: "list" }[OS.view] || "mosaic", sort: "rec", nm: nameMode, meta: OS.meta === "off" ? "off" : "on" });
+const friendUrl = (q) => new URL("share.html", location.href.split(/[?#]/)[0]).href + "?" + q;
+// 自分で友人の見え方を開く（12/31 ユーザー「共有ページを自分のアプリから見れるように」）：owner=1 でニックネームを聞かず「見た人」にも記録しない。左上に「← アプリに戻る」
+const openFriendPage = () => { const q = friendQuery(); q.set("owner", "1"); location.href = friendUrl(q); };
 async function shareFriend(btn) {
-  // 所持ゲームのいまの表示（並べ方・並び順・表記・箱の下）を share.html の URL に付ける。share.html にないもの（整列・自分の評価順など）は近いものに
-  const view = { mosaic: "mosaic", pack: "pack", shelf: "shelf", list: "list" }[OS.view] || "mosaic";
-  const sort = "rec";   // 並び順はいつも「おすすめ順」（おすすめ → 自分の評価 → 新着。12/31 ユーザー）
-  const q = new URLSearchParams({ view, sort, nm: nameMode, meta: OS.meta === "off" ? "off" : "on" });
-  const url = new URL("share.html", location.href.split(/[?#]/)[0]).href + "?" + q;
+  const q = friendQuery();
+  const url = friendUrl(q);
   if (navigator.share) { try { await navigator.share({ title: "所持ゲーム一覧", text: "持っているボードゲームの一覧です", url }); return; } catch (e) { if (e?.name === "AbortError") return; } }
   try { await navigator.clipboard.writeText(url); }
   catch { const ta = Object.assign(document.createElement("textarea"), { value: url }); document.body.append(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
