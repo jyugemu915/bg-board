@@ -4004,7 +4004,9 @@
    "bgg": "https://boardgamegeek.com/boardgame/168390",
    "maker": "SET Enterprises",
    "box": "S",
-   "bought": "2027-01"
+   "bought": "2027-01",
+   "img": "data/photos/set-mini-round.webp",
+   "skew": "n"
   }
  ],
  "remove": [
