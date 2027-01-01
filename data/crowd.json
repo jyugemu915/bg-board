@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T14:25:40.430Z",
+ "updatedAt": "2027-01-01T15:10:36.695Z",
  "status": [
   {
    "name": "ボドファン",
@@ -366,9 +366,9 @@
    "desc": "In 710, Emperor Shomu ordered the construction of the Todai-ji Temple in Nara. It was a colossal undertaking that would consume all the Empire's resources, triggering an unprecedented economic crisis. Will you be able to find the necessary resources and meet the deadline?",
    "owner": "giochix",
    "currency": "EUR",
-   "total": 14858,
-   "rate": 495,
-   "backers": 272,
+   "total": 14907,
+   "rate": 496,
+   "backers": 273,
    "start": "2026-12-29T15:30:00Z",
    "end": "2027-01-21T16:30:00Z",
    "seen": "2026-12-29T17:27:07.374Z"
@@ -494,9 +494,9 @@
    "desc": "Simple rules, tactical depth and tons of replayability! Love engine-building, tableau-building and asymmetric gameplay? Come to the island and discover a fresh take on worker placement!",
    "owner": "Steinbock-Brettspiele",
    "currency": "EUR",
-   "total": 44655,
-   "rate": 893,
-   "backers": 523,
+   "total": 44723,
+   "rate": 894,
+   "backers": 524,
    "start": "2026-12-17T16:00:00Z",
    "end": "2027-01-20T19:00:00Z",
    "seen": "2026-12-29T14:37:57.043Z"
@@ -693,7 +693,7 @@
    "desc": "A free-for-all, wild west themed board game with an innovative combat system and game breaking character abilities.",
    "owner": "Ryan",
    "start": "2026-12-12T00:00:00.000Z",
-   "backers": 65,
+   "backers": 66,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -828,9 +828,9 @@
    "desc": "Become one of the legendary Book Women who carried books on horseback through Appalachia during the Great Depression. Deliver books, build libraries, and support local communities in this strategic 1–4 player eurogame.",
    "owner": "SaltandPepper",
    "currency": "EUR",
-   "total": 152289,
-   "rate": 1015,
-   "backers": 2159,
+   "total": 152401,
+   "rate": 1016,
+   "backers": 2161,
    "start": "2026-12-01T15:00:00Z",
    "end": "2027-01-07T15:00:00Z",
    "seen": "2026-12-29T14:37:57.043Z"

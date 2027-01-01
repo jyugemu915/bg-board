@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T14:21:24.034Z",
+ "updatedAt": "2027-01-01T15:06:21.553Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -100,6 +100,16 @@
   }
  ],
  "items": [
+  {
+   "title": "Designer Diary: Class of '89",
+   "url": "https://boardgamegeek.com/blog/1/blogpost/195338/designer-diary-class-of-89",
+   "date": "2027-01-01T15:00:02.000Z",
+   "image": "https://cf.geekdo-images.com/vmm2TEZOMEfyqNcHbbXfZQ__small/img/qYR761wNffQZKfLAcLxcgdLqO9A=/fit-in/200x150/filters:strip_icc()/pic9741100.jpg",
+   "source": "BGG News",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
   {
    "title": "Meeple Mountain Year in Review – 2026",
    "url": "https://www.meeplemountain.com/articles/meeple-mountain-2026-year-in-review/",
@@ -1040,16 +1050,6 @@
    "url": "https://boardgamegeek.com/blog/1/blogpost/194818/a-day-in-the-office-withdevir",
    "date": "2026-12-14T07:00:02.000Z",
    "image": "https://cf.geekdo-images.com/5NWqSKhOR11gtzVGbsMBkQ__small/img/xLxIicFPj9wltYzwLGzI0dPRQ3k=/fit-in/200x150/filters:strip_icc()/pic9982856.jpg",
-   "source": "BGG News",
-   "kind": "blog",
-   "label": "記事",
-   "release": null
-  },
-  {
-   "title": "Design Diary: An Edible Expansion for Light Speed: Arena",
-   "url": "https://boardgamegeek.com/blog/1/blogpost/191121/design-diary-an-edible-expansion-for-light-speed-a",
-   "date": "2026-12-13T15:00:02.000Z",
-   "image": "https://cf.geekdo-images.com/W6V-4lyPAQskqIYw05D6jg__small/img/Z3E_o51YrNMjtLSsIv0OwSpDP0s=/fit-in/200x150/filters:strip_icc()/pic9779619.png",
    "source": "BGG News",
    "kind": "blog",
    "label": "記事",
