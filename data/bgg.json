@@ -5576,12 +5576,12 @@
   "ダークダンジョン": {
    "label": "ダークダンジョン",
    "miss": true,
-   "at": "2026-12-18T07:02:09.959Z"
+   "at": "2027-01-01T11:27:16.190Z"
   },
   "ヴォイニッチパズル": {
    "label": "ヴォイニッチ・パズル",
    "miss": true,
-   "at": "2026-12-18T07:02:12.631Z"
+   "at": "2027-01-01T11:27:18.783Z"
   },
   "epochscourseofcultures–middleeastandlatinamericaexpansion": {
    "label": "Epochs: Course of Cultures – Middle East and Latin America Expansion",
@@ -6022,5 +6022,5 @@
    "at": "2026-12-29T03:51:21.163Z"
   }
  },
- "updatedAt": "2027-01-01T02:01:56.287Z"
+ "updatedAt": "2027-01-01T11:27:18.787Z"
 }
