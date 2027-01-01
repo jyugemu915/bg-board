@@ -708,3 +708,7 @@ button.tstile{cursor:pointer}
 .ovisits li span{color:var(--muted);font-size:12px}
 .recbtn{display:inline-block;margin:4px 0 2px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 10px;font-size:12px;color:#6c675b;cursor:pointer}
 .recbtn.on{background:#f2b92e;border-color:#f2b92e;color:#4a3500;font-weight:600}
+.vh{font-size:15px;margin:16px 0 4px}
+.ovotes li{cursor:pointer;align-items:center}
+.ovotes .vk{font-size:12px;color:#7a3a2a;margin-top:2px}
+.ovotes .rd{color:var(--muted)}

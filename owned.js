@@ -194,7 +194,7 @@ const voteKey = (g) => bggId(g) || "n:" + norm(g.name);
 const voteOf = (g, k) => friendVotes[voteKey(g) + "|" + k];
 const voteTotal = (g) => VOTE_KINDS.reduce((a, [k]) => a + (voteOf(g, k)?.n || 0), 0);
 fetch("https://xotunpztmyeovywvgbfx.supabase.co/rest/v1/rpc/vote_counts", { method: "POST", headers: { apikey: "sb_publishable__qVhvrADNym2uumRzYDwkg_TuKj0LVa", "Content-Type": "application/json" }, body: "{}" })
-  .then((r) => r.json()).then((rows) => { friendVotes = {}; for (const r of rows || []) friendVotes[r.game + "|" + r.kind] = { n: +r.n, names: r.names || [] }; render(); }).catch(() => {});
+  .then((r) => r.json()).then((rows) => { friendVotes = {}; for (const r of rows || []) friendVotes[r.game + "|" + r.kind] = { n: +r.n, names: r.names || [] }; render(); drawVisits(); }).catch(() => {});
 // 見せる用ページを見た人（12/31）：開いたときに入れてもらうニックネーム。Supabase の visit_list（最後に見た順・日数）。⚙ 表示の設定の「友人に見せる」の下に出す
 let friendVisits = null;
 fetch("https://xotunpztmyeovywvgbfx.supabase.co/rest/v1/rpc/visit_list", { method: "POST", headers: { apikey: "sb_publishable__qVhvrADNym2uumRzYDwkg_TuKj0LVa", "Content-Type": "application/json" }, body: "{}" })
@@ -204,22 +204,29 @@ function drawVisits() {
   const b = document.getElementById("oVisitBtn");
   if (!b || !friendVisits) return;
   b.hidden = false;
-  b.innerHTML = `👀 <b>${friendVisits.length}</b>人<span class="tgo">›</span>`;
+  const nv = Object.values(friendVotes).reduce((a, v) => a + v.n, 0);
+  b.innerHTML = `👀 <b>${friendVisits.length}</b>人${nv ? `・♥<b>${nv}</b>` : ""}<span class="tgo">›</span>`;
+  b.title = "見せる用ページを見た人と、友人の投票";
 }
 function openVisits() {
   let w = document.getElementById("oVisitW");
   if (!w) { w = document.createElement("div"); w.id = "oVisitW"; w.className = "sheetwrap"; document.body.appendChild(w); }
   const d = (t) => { const x = new Date(t); return `${x.getMonth() + 1}/${x.getDate()} ${x.getHours()}:${String(x.getMinutes()).padStart(2, "0")}`; };
   const vs = friendVisits || [];
-  w.innerHTML = `<div class="sback" data-a="vx"></div><div class="sheet findsheet" role="dialog" aria-label="見た人">
+  // 友人の投票（1/1 ユーザー「投票だけをまとめた一覧」）：票の多い順。タップで詳細シート
+  const voted = ownedGroups().bases.filter((g) => voteTotal(g)).sort((a, b) => voteTotal(b) - voteTotal(a) || (voteOf(b, "play")?.n || 0) - (voteOf(a, "play")?.n || 0));
+  w.innerHTML = `<div class="sback" data-a="vx"></div><div class="sheet findsheet" role="dialog" aria-label="見た人と友人の投票">
     <div class="fhead"><h2>👀 見た人 <small class="muted">${vs.length}人</small></h2><button class="sx" data-a="vx" aria-label="閉じる">✕</button></div>
     <div class="vtop"><button type="button" class="chip" data-a="vopen">👁 友人の見え方を開く</button><button type="button" class="chip" data-a="vshare">💬 友人に送る</button></div>
     ${vs.length ? `<ul class="ovisits">${vs.map((v) => `<li><b>${esc(v.name)}</b><span>最後に見た ${d(v.last_seen)}${v.n > 1 ? `・${v.n}日` : ""}</span></li>`).join("")}</ul>` : `<p class="muted">まだ誰も見ていません。⚙ 表示の設定の「友人に見せる」からURLを送れます</p>`}
     <p class="muted">見せる用ページを開いたときに入れてもらったニックネームです（新しく見た順）</p>
+    <h3 class="vh">♥ 友人の投票 <small class="muted">${voted.length}件</small></h3>
+    ${voted.length ? `<ul class="ovisits ovotes">${voted.map((g, i) => `<li data-vi="${i}"><div><b>${esc(ownedTitle(g).main)}</b>${VOTE_KINDS.filter(([k]) => voteOf(g, k)?.n).map(([k, l]) => { const v = voteOf(g, k); return `<div class="vk">${l} <b>${v.n}</b>${v.names.length ? `　${esc(v.names.join("、"))}${v.names.length < v.n ? " ほか" : ""}` : ""}</div>`; }).join("")}</div><span class="rd">›</span></li>`).join("")}</ul>` : `<p class="muted">まだ投票はありません</p>`}
     <div class="ffoot"><button type="button" class="pill" data-a="vx">閉じる</button></div></div>`;
   w.hidden = false; document.body.classList.add("noscroll");
   w.querySelectorAll("[data-a=vx]").forEach((x) => x.onclick = () => { w.hidden = true; document.body.classList.remove("noscroll"); });
   w.querySelector("[data-a=vopen]").onclick = openFriendPage;
+  w.querySelectorAll("[data-vi]").forEach((li) => li.onclick = () => { w.hidden = true; document.body.classList.remove("noscroll"); openSheet(voted[+li.dataset.vi]); });
   w.querySelector("[data-a=vshare]").onclick = (e) => shareFriend(e.currentTarget);
 }
 const voteBlock = (g) => !voteTotal(g) ? "" : `<div class="svote" title="見せる用ページで友人が押したもの">友人の投票：${VOTE_KINDS.filter(([k]) => voteOf(g, k)?.n).map(([k, l]) => { const v = voteOf(g, k); return `<span>${l} <b>${v.n}</b>${v.names.length ? `（${esc(v.names.join("、"))}${v.names.length < v.n ? " ほか" : ""}）` : ""}</span>`; }).join("")}</div>`;
