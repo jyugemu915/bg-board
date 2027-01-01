@@ -30108,6 +30108,132 @@
    "maker": "Arclight Games",
    "at": "2026-11-30T02:45:44.988Z"
   },
+  "168390": {
+   "v": 5,
+   "id": "168390",
+   "type": "boardgame",
+   "best": "",
+   "rec": "",
+   "minTime": 20,
+   "maxTime": 20,
+   "age": 8,
+   "rating": 5.46,
+   "weight": 2,
+   "rank": 27261,
+   "mechanics": [
+    "Pattern Recognition",
+    "Set Collection"
+   ],
+   "categories": [
+    "Card Game",
+    "Print & Play",
+    "Puzzle",
+    "Real-time",
+    "Travel"
+   ],
+   "designers": [
+    "Marsha J. Falco"
+   ],
+   "artists": [],
+   "publishers": [
+    "Set Enterprises, Inc.",
+    "999 Games",
+    "AMIGO",
+    "Galápagos Jogos"
+   ],
+   "families": [
+    "Containers: Round Boxes",
+    "Game: Set"
+   ],
+   "desc": "Set Schnupperspiel or Set Demo Deck is a small, promotional copy of Set! containing 27 cards.\n\nIn SET, each card contains 1-3 objects, with all of the objects on a card having the same color, shape and shading. Colours, shapes, and shadings come in three different types: green, purple and red; oval, diamond and squiggle. As opposed to the original game, there is only one type of shading; solid.\n\nThe object of the game is to create sets of 3 cards that are either all alike or all different.\n\nThe Set Schnupperspiel, or Set Demo Deck, was available at the AMIGO Spiel + Freizeit GmbH booth, at Spiel '14, as a freebie.\n\nThe Set Schnupperspiel was also available in Stadt Land Spielt! Sonderdrucke 2018 as part of that games package.",
+   "expansions": [],
+   "bases": [],
+   "en": "SET Mini Round",
+   "ja": "",
+   "minp": 1,
+   "maxp": 8,
+   "time": 20,
+   "year": 2014,
+   "thumb": "https://cf.geekdo-images.com/dAD8-K7jjl93UJLito24jg__small/img/e0cYkq0LCsHSSkQjeYD4cJr64-8=/fit-in/200x150/filters:strip_icc()/pic2584722.jpg",
+   "image": "https://cf.geekdo-images.com/dAD8-K7jjl93UJLito24jg__original/img/utxPdDENqY1yznBz7xvEbCqJxjc=/0x0/filters:format(jpeg)/pic2584722.jpg",
+   "box": [
+    5.5,
+    5.5,
+    1.8
+   ],
+   "versions": [
+    {
+     "id": "536975",
+     "name": "Print and Play edition",
+     "year": 2020,
+     "lang": "Portuguese",
+     "thumb": "https://cf.geekdo-images.com/HxsA4HkdJMyg1R24mOlCIw__small/img/FwjwIQ8URu8IM6A_9uuLGEp590s=/fit-in/200x150/filters:strip_icc()/pic5805834.jpg",
+     "image": "https://cf.geekdo-images.com/HxsA4HkdJMyg1R24mOlCIw__original/img/FjbxJHVM0BHD8GKdFc0BDt8UMJ4=/0x0/filters:format(jpeg)/pic5805834.jpg",
+     "size": null,
+     "pub": [
+      "Galápagos Jogos"
+     ]
+    },
+    {
+     "id": "404252",
+     "name": "Dutch edition",
+     "year": 2016,
+     "lang": "Dutch",
+     "thumb": "https://cf.geekdo-images.com/nSZPfMPoikgKbyJx1CohTg__small/img/Qnz_cqTWGgeUywGzLKKYYOxIKqU=/fit-in/200x150/filters:strip_icc()/pic2947850.jpg",
+     "image": "https://cf.geekdo-images.com/nSZPfMPoikgKbyJx1CohTg__original/img/N7nUYDVO1MVyNidSzEOyC2QXc5I=/0x0/filters:format(jpeg)/pic2947850.jpg",
+     "size": [
+      5.5,
+      5.5,
+      1.8
+     ],
+     "pub": [
+      "999 Games"
+     ]
+    },
+    {
+     "id": "296917",
+     "name": "German second edition",
+     "year": 2016,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/DOu0PrZ_V_TtIGH4rF1BdQ__small/img/VZTw3BGH0tQmruDd0LXo9uXcv7o=/fit-in/200x150/filters:strip_icc()/pic6476890.png",
+     "image": "https://cf.geekdo-images.com/DOu0PrZ_V_TtIGH4rF1BdQ__original/img/rhwjUT2oGIxNTFl-sYJ2yQyQua4=/0x0/filters:format(png)/pic6476890.png",
+     "size": [
+      5.5,
+      5.5,
+      2.5
+     ],
+     "pub": [
+      "AMIGO"
+     ]
+    },
+    {
+     "id": "276418",
+     "name": "English edition",
+     "year": 2015,
+     "lang": "English",
+     "thumb": "https://cf.geekdo-images.com/dAD8-K7jjl93UJLito24jg__small/img/e0cYkq0LCsHSSkQjeYD4cJr64-8=/fit-in/200x150/filters:strip_icc()/pic2584722.jpg",
+     "image": "https://cf.geekdo-images.com/dAD8-K7jjl93UJLito24jg__original/img/utxPdDENqY1yznBz7xvEbCqJxjc=/0x0/filters:format(jpeg)/pic2584722.jpg",
+     "size": null,
+     "pub": [
+      "Set Enterprises, Inc."
+     ]
+    },
+    {
+     "id": "257678",
+     "name": "German first edition",
+     "year": 2014,
+     "lang": "German",
+     "thumb": "https://cf.geekdo-images.com/G3BbVGAoXFWiwnCew43fUg__small/img/70LcUbEyCU5TMwH2UNJY9gggOpg=/fit-in/200x150/filters:strip_icc()/pic2290880.jpg",
+     "image": "https://cf.geekdo-images.com/G3BbVGAoXFWiwnCew43fUg__original/img/Fb8TPmcq97KN8pb4eBtjB_FMHZA=/0x0/filters:format(jpeg)/pic2290880.jpg",
+     "size": null,
+     "pub": [
+      "AMIGO"
+     ]
+    }
+   ],
+   "maker": "AMIGO",
+   "at": "2027-01-01T14:17:37.034Z"
+  },
   "169654": {
    "v": 5,
    "id": "169654",
@@ -85022,7 +85148,7 @@
    "at": "2026-11-30T02:46:58.179Z"
   }
  },
- "updatedAt": "2027-01-01T11:27:18.851Z",
+ "updatedAt": "2027-01-01T14:17:41.164Z",
  "exps": {
   "5": {
    "id": "5",
@@ -101378,6 +101504,10 @@
      ]
     }
    ]
+  },
+  "168390": {
+   "at": "2027-01-01T14:17:39.662Z",
+   "sets": []
   },
   "169654": {
    "at": "2026-11-27T12:42:15.412Z",

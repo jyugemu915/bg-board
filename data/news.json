@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T11:22:22.808Z",
+ "updatedAt": "2027-01-01T14:12:55.395Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -100,6 +100,26 @@
   }
  ],
  "items": [
+  {
+   "title": "Meeple Mountain Year in Review – 2026",
+   "url": "https://www.meeplemountain.com/articles/meeple-mountain-2026-year-in-review/",
+   "date": "2027-01-01T14:00:28.000Z",
+   "image": "https://www.meeplemountain.com/wp-content/uploads/2026/12/yir-2025-sharing.jpg",
+   "source": "Meeple Mountain",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Quick Peaks – Bring Your Own Book, I C E (Second Edition), Pet Quartet, Music Nonsense, Crescendo",
+   "url": "https://www.meeplemountain.com/articles/quick-peaks-january-01-2027/",
+   "date": "2027-01-01T13:59:04.000Z",
+   "image": "https://www.meeplemountain.com/wp-content/uploads/2027/01/quick-peaks-2027-01-01-sharing.jpg",
+   "source": "Meeple Mountain",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
   {
    "title": "都道府県ボードゲームカフェバー・プレイスペースランキング2026",
    "url": "https://tgiw.info/2027/01/cafe-tgiw-visit2026.html",
@@ -464,26 +484,6 @@
     "exact": true,
     "kind": "発売"
    }
-  },
-  {
-   "title": "Fragments: Solara Game Review",
-   "url": "https://www.meeplemountain.com/reviews/fragments-solara/",
-   "date": "2026-12-25T14:00:21.000Z",
-   "image": "https://www.meeplemountain.com/wp-content/uploads/2026/12/fragments-solara-review-sharing.jpg",
-   "source": "Meeple Mountain",
-   "kind": "blog",
-   "label": "記事",
-   "release": null
-  },
-  {
-   "title": "Quick Peaks – Greylune, Bloom Kingdom, Lodge: Hospitality expansion, Dragon Overload, Oath: New Foundations",
-   "url": "https://www.meeplemountain.com/articles/quick-peaks-december-25-2026/",
-   "date": "2026-12-25T13:59:04.000Z",
-   "image": "https://www.meeplemountain.com/wp-content/uploads/2026/12/quick-peaks-2026-12-25-sharing.jpg",
-   "source": "Meeple Mountain",
-   "kind": "blog",
-   "label": "記事",
-   "release": null
   },
   {
    "title": "上下反転トリックテイキング『クライ・ベイビィ』日本語版、1月下旬発売",
@@ -11928,7 +11928,7 @@
   },
   "https://opinionatedgamers.com/2026/12/31/dale-yu-review-of-familiar-feat/": "https://opinionatedgamers.com/wp-content/uploads/2026/12/familiar-feat.webp",
   "https://tgiw.info/2026/12/spielbox2026.html": {
-   "failedAt": "2026-12-31T12:46:36.653Z"
+   "failedAt": "2027-01-01T14:12:55.395Z"
   },
   "https://www.meeplemountain.com/reviews/mazing/": "https://www.meeplemountain.com/wp-content/uploads/2026/12/Mazing-Header.jpeg",
   "https://www.meeplemountain.com/reviews/quietbell/": "https://www.meeplemountain.com/wp-content/uploads/2026/12/Quietbell-Sharing.jpeg",
