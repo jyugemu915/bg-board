@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T13:19:45.549Z",
+ "updatedAt": "2027-01-01T02:01:49.177Z",
  "status": [
   {
    "name": "ボドファン",
@@ -9,7 +9,7 @@
   {
    "name": "Gamefound",
    "ok": true,
-   "n": 14
+   "n": 13
   },
   {
    "name": "Kickstarterなどの新着（週1回のまとめ）",
@@ -38,9 +38,9 @@
    "title": "RPG風ゲーム第4.5弾！『Instant Legion（インスタントレギオン）』復刻プロジェクト",
    "url": "https://bodofun.hoobby.net/projects/instant-legion",
    "image": "https://subcdn.en-jine.com/projects/images/9034/0c0a79808c32018fb91a1db2fc62f53b.jpg?r=640x361&c=640x358",
-   "total": 241000,
+   "total": 262000,
    "goal": 500000,
-   "rate": 48,
+   "rate": 52,
    "currency": "¥",
    "end": "2027-02-25T14:00:00.000Z",
    "delivery": "2027年4月下旬",
@@ -94,9 +94,9 @@
    "title": "MOT COIN第三版を出版したい！",
    "url": "https://bodofun.hoobby.net/projects/mot-coin",
    "image": "https://subcdn.en-jine.com/projects/images/9038/a1a820e3cdc2a02e7de5fa82a9a623b8.jpg?r=640x360&c=640x358",
-   "total": 62000,
+   "total": 65500,
    "goal": 150000,
-   "rate": 41,
+   "rate": 43,
    "currency": "¥",
    "end": "2027-01-09T14:00:00.000Z",
    "delivery": "2027年4月",
@@ -108,11 +108,11 @@
    "title": "財宝か使命か……【第3弾　火脈の奔流】FOREST＆FORTUNE　ダイス系ダンジョン探索",
    "url": "https://bodofun.hoobby.net/projects/forest-fortune-3rd",
    "image": "https://subcdn.en-jine.com/projects/images/8819/50ed654df2e9fad43ed2dc756bace420.jpg?r=640x360&c=640x358",
-   "total": 579200,
+   "total": 590800,
    "goal": 500000,
-   "rate": 115,
+   "rate": 118,
    "currency": "¥",
-   "end": "2026-12-31T14:00:00.000Z",
+   "end": null,
    "delivery": "2027年5月頃",
    "owner": ""
   },
@@ -126,7 +126,7 @@
    "goal": 60000,
    "rate": 52,
    "currency": "¥",
-   "end": "2026-12-31T14:00:00.000Z",
+   "end": null,
    "delivery": "１月下旬に発送予定",
    "owner": ""
   },
@@ -366,9 +366,9 @@
    "desc": "In 710, Emperor Shomu ordered the construction of the Todai-ji Temple in Nara. It was a colossal undertaking that would consume all the Empire's resources, triggering an unprecedented economic crisis. Will you be able to find the necessary resources and meet the deadline?",
    "owner": "giochix",
    "currency": "EUR",
-   "total": 13788,
-   "rate": 459,
-   "backers": 254,
+   "total": 14602,
+   "rate": 486,
+   "backers": 267,
    "start": "2026-12-29T15:30:00Z",
    "end": "2027-01-21T16:30:00Z",
    "seen": "2026-12-29T17:27:07.374Z"
@@ -405,7 +405,7 @@
    "desc": "Bid for the world's busy airports, fly passengers and cargo, and buy the headlines that ground your rivals. For 2–5 players.",
    "owner": "YaECho",
    "start": "2026-12-19T00:00:00.000Z",
-   "backers": 3,
+   "backers": 4,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -447,18 +447,6 @@
   },
   {
    "site": "Kickstarter",
-   "id": "ks:rogueartistcreations/racer-escape-rooms-december",
-   "title": "RACER Escape Rooms – December!",
-   "url": "https://www.kickstarter.com/projects/rogueartistcreations/racer-escape-rooms-december",
-   "desc": "Our twelfth RACER campaign and the end of the Wheel of Fortune. Join us as we head to SPACE for a play-at-home puzzle adventure!",
-   "owner": "Andrew Prowse (Rogue Artist Creations)",
-   "start": "2026-12-19T00:00:00.000Z",
-   "backers": 3,
-   "state": "live",
-   "seen": "2026-12-29T14:37:57.043Z"
-  },
-  {
-   "site": "Kickstarter",
    "id": "ks:mikewofsey/tiptactoe-80-squares-9-grids-zero-balance",
    "title": "TipTacToe – 80 squares, 9 grids, zero balance",
    "url": "https://www.kickstarter.com/projects/mikewofsey/tiptactoe-80-squares-9-grids-zero-balance",
@@ -477,7 +465,7 @@
    "desc": "The Next Wargame in the Acclaimed, Award-Winning Napoleonic Series “Eagles of France”",
    "owner": "walter vejdovsky",
    "start": "2026-12-19T00:00:00.000Z",
-   "backers": 110,
+   "backers": 113,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -506,9 +494,9 @@
    "desc": "Simple rules, tactical depth and tons of replayability! Love engine-building, tableau-building and asymmetric gameplay? Come to the island and discover a fresh take on worker placement!",
    "owner": "Steinbock-Brettspiele",
    "currency": "EUR",
-   "total": 43980,
-   "rate": 879,
-   "backers": 514,
+   "total": 44492,
+   "rate": 889,
+   "backers": 521,
    "start": "2026-12-17T16:00:00Z",
    "end": "2027-01-20T19:00:00Z",
    "seen": "2026-12-29T14:37:57.043Z"
@@ -522,7 +510,7 @@
    "desc": "A race to the castle for 2–10 players. Discover secret passages, overcome challenges and ruin your rivals' plans. You're not even safe when it's someone else's turn.",
    "owner": "Barmik Games",
    "currency": "EUR",
-   "total": 456,
+   "total": 442,
    "rate": 3,
    "backers": 12,
    "start": "2026-12-15T16:00:00Z",
@@ -538,9 +526,9 @@
    "desc": "Command a squad of customizable mechs in EMBER: Obsidian Protocol, a tactical miniatures game for two players. This campaign introduces the Guardians of Freedom, a new faction with its own mechs and loadouts.",
    "owner": "Queti Tectonics",
    "currency": "USD",
-   "total": 78189,
-   "rate": 2606,
-   "backers": 323,
+   "total": 78899,
+   "rate": 2629,
+   "backers": 325,
    "start": "2026-12-15T12:00:00Z",
    "end": "2027-01-15T12:00:00Z",
    "seen": "2026-12-29T14:37:57.043Z"
@@ -597,7 +585,7 @@
    "desc": "A play-at-home murder mystery game from the award-winning designer David Middleton and the team behind The Detective Society",
    "owner": "The Detective Society",
    "start": "2026-12-12T00:00:00.000Z",
-   "backers": 125,
+   "backers": 126,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -633,7 +621,7 @@
    "desc": "A solo, cooperative, or competitive dungeon-crawl tabletop game with randomly generated dungeons for 1 to 5 players.",
    "owner": "ParaMythGames",
    "start": "2026-12-12T00:00:00.000Z",
-   "backers": 738,
+   "backers": 743,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -693,7 +681,7 @@
    "desc": "Collect! Cook! Conquer! Experience all the fun, mess and chaos of running your own bakery in this 2-6 Player Card Game!",
    "owner": "Plate-It! Games",
    "start": "2026-12-12T00:00:00.000Z",
-   "backers": 132,
+   "backers": 136,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -705,7 +693,7 @@
    "desc": "A free-for-all, wild west themed board game with an innovative combat system and game breaking character abilities.",
    "owner": "Ryan",
    "start": "2026-12-12T00:00:00.000Z",
-   "backers": 63,
+   "backers": 64,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -729,7 +717,7 @@
    "desc": "Take command of US infantry, weapons and tanks against an unrelenting and bitter enemy",
    "owner": "Matt White",
    "start": "2026-12-12T00:00:00.000Z",
-   "backers": 98,
+   "backers": 100,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -763,49 +751,13 @@
   },
   {
    "site": "Kickstarter",
-   "id": "ks:conjurers-coneys/conjurers-and-coneys",
-   "title": "Conjurers & Coneys",
-   "url": "https://www.kickstarter.com/projects/conjurers-coneys/conjurers-and-coneys",
-   "desc": "Conjure up the fun while you gather props to complete magic tricks and score coney points.",
-   "owner": "James Earnshaw",
-   "start": "2026-12-05T00:00:00.000Z",
-   "backers": 34,
-   "state": "live",
-   "seen": "2026-12-29T14:37:57.043Z"
-  },
-  {
-   "site": "Kickstarter",
    "id": "ks:b-b/delulu",
    "title": "DELULU",
    "url": "https://www.kickstarter.com/projects/b-b/delulu",
    "desc": "A strategic game of stealing and swapping as you race to get rid of your delusions and find your way back to reality.",
    "owner": "Arohi Jain",
    "start": "2026-12-05T00:00:00.000Z",
-   "backers": 199,
-   "state": "live",
-   "seen": "2026-12-29T14:37:57.043Z"
-  },
-  {
-   "site": "Kickstarter",
-   "id": "ks:2111315227/dragons-ascendant-a-fantasy-strategy-board-game",
-   "title": "Dragons Ascendant – A fantasy strategy board game",
-   "url": "https://www.kickstarter.com/projects/2111315227/dragons-ascendant-a-fantasy-strategy-board-game",
-   "desc": "Lead a faction, partner with a powerful dragon and brings your faction closer to ascension.",
-   "owner": "Fito Games",
-   "start": "2026-12-05T00:00:00.000Z",
-   "backers": 18,
-   "state": "live",
-   "seen": "2026-12-29T14:37:57.043Z"
-  },
-  {
-   "site": "Kickstarter",
-   "id": "ks:fafoparty/fafo-we-carry-your-party-in-a-pocket",
-   "title": "FAFO – We carry your party in a pocket",
-   "url": "https://www.kickstarter.com/projects/fafoparty/fafo-we-carry-your-party-in-a-pocket",
-   "desc": "Answer bold questions, take on dares, or play a Wild card to turn the tables. With four levels of intensity, how far will you go?",
-   "owner": "Carolos Merle",
-   "start": "2026-12-05T00:00:00.000Z",
-   "backers": 120,
+   "backers": 201,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -829,7 +781,7 @@
    "desc": "Swat flies. Steal Food. Organize your bench before the party's over.",
    "owner": "Kingpin Entertainment",
    "start": "2026-12-05T00:00:00.000Z",
-   "backers": 31,
+   "backers": 34,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -841,19 +793,7 @@
    "desc": "Turn your friends into lawyers, judges, and witnesses in a hilarious courtroom party game where every ridiculous case is up for debate.",
    "owner": "Judge Judge Lawyer Lawyer",
    "start": "2026-12-05T00:00:00.000Z",
-   "backers": 36,
-   "state": "live",
-   "seen": "2026-12-29T14:37:57.043Z"
-  },
-  {
-   "site": "Kickstarter",
-   "id": "ks:priscillamorrinzon/off-the-rails-a-card-game-for-daily-commute-survivors-0",
-   "title": "Off the Rails: A Card Game for Daily Commute Survivors",
-   "url": "https://www.kickstarter.com/projects/priscillamorrinzon/off-the-rails-a-card-game-for-daily-commute-survivors-0",
-   "desc": "A simple, fast and hilarious party card game for anyone who’s ever suffered through train delays, packed carriages or manspreaders.",
-   "owner": "Priscilla Morrinzon",
-   "start": "2026-12-05T00:00:00.000Z",
-   "backers": 29,
+   "backers": 37,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -865,18 +805,6 @@
    "desc": "Play with cats and dogs in a strategic, fast-paced card battle! Each 63-card deck includes 17 foils, plus 5 bonus Collector Cards.",
    "owner": "Up Studios",
    "start": "2026-12-05T00:00:00.000Z",
-   "seen": "2026-12-29T14:37:57.043Z"
-  },
-  {
-   "site": "Kickstarter",
-   "id": "ks:pitchoffgame/pitchoff-the-party-game-where-talk-wins",
-   "title": "PitchOff: The Party Game Where Talk Wins",
-   "url": "https://www.kickstarter.com/projects/pitchoffgame/pitchoff-the-party-game-where-talk-wins",
-   "desc": "Draw a problem. Pitch a business in 30 seconds. Let the table invest, or pass. 150 cards, 4 levels, 4–8 players.",
-   "owner": "PitchOff Games",
-   "start": "2026-12-05T00:00:00.000Z",
-   "backers": 24,
-   "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
   {
@@ -893,18 +821,6 @@
   },
   {
    "site": "Kickstarter",
-   "id": "ks:203294305/steamgear-outlaws-the-card-game",
-   "title": "Steamgear Outlaws – The Steampunk Western Game",
-   "url": "https://www.kickstarter.com/projects/203294305/steamgear-outlaws-the-card-game",
-   "desc": "A cutthroat push-your-luck game where bounty hunters duel for fame and fortune in a mechanical Wild West.",
-   "owner": "Diego Avalos",
-   "start": "2026-12-05T00:00:00.000Z",
-   "backers": 82,
-   "state": "live",
-   "seen": "2026-12-29T14:37:57.043Z"
-  },
-  {
-   "site": "Kickstarter",
    "id": "ks:alarqam/who-is-the-sahabi-an-islamic-family-card-game",
    "title": "Who Is the Sahani? An Islamic Family Card Game FR/EN/AR/DE",
    "url": "https://www.kickstarter.com/projects/alarqam/who-is-the-sahabi-an-islamic-family-card-game",
@@ -912,18 +828,6 @@
    "owner": "Abderaouf Gacem – Alarqam Games",
    "start": "2026-12-05T00:00:00.000Z",
    "backers": 6,
-   "state": "live",
-   "seen": "2026-12-29T14:37:57.043Z"
-  },
-  {
-   "site": "Kickstarter",
-   "id": "ks:markhwalker/a-primitive-madness",
-   "title": "A Primitive Madness",
-   "url": "https://www.kickstarter.com/projects/markhwalker/a-primitive-madness",
-   "desc": "Antietam, The Bloodiest Day in American history, told through Hermann Luttmann's Award-Winning 2-player Black Swan System.",
-   "owner": "Mark H. Walker",
-   "start": "2026-12-05T00:00:00.000Z",
-   "backers": 1070,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -936,9 +840,9 @@
    "desc": "FEEL LIKE A TRUE KING OR QUEEN! | CHOOSE YOUR FACTIONS! | COMMAND YOUR ROYAL COURT! |  GROW YOUR KINGDOM BY COLLECTING CARDS! | DEFEAT YOUR FRIENDS! | THE CHOICE IS YOURS IN THIS TRADITIONAL TRADING CARD GAME!",
    "owner": "B-E-S-I / Jacob Blake / John Kingdoms",
    "currency": "CAD",
-   "total": 6448,
-   "rate": 107,
-   "backers": 15,
+   "total": 7648,
+   "rate": 127,
+   "backers": 20,
    "start": "2026-12-01T21:30:00Z",
    "end": "2027-01-01T03:29:00Z",
    "seen": "2026-12-29T14:37:57.043Z"
@@ -952,9 +856,9 @@
    "desc": "Become one of the legendary Book Women who carried books on horseback through Appalachia during the Great Depression. Deliver books, build libraries, and support local communities in this strategic 1–4 player eurogame.",
    "owner": "SaltandPepper",
    "currency": "EUR",
-   "total": 150248,
-   "rate": 1001,
-   "backers": 2128,
+   "total": 151642,
+   "rate": 1010,
+   "backers": 2148,
    "start": "2026-12-01T15:00:00Z",
    "end": "2027-01-07T15:00:00Z",
    "seen": "2026-12-29T14:37:57.043Z"
@@ -1021,22 +925,6 @@
    "start": "2026-11-28T00:00:00.000Z",
    "backers": 15,
    "state": "live",
-   "seen": "2026-12-29T14:37:57.043Z"
-  },
-  {
-   "site": "Gamefound",
-   "id": "gf:aluzinov/low-orbit-online",
-   "title": "Low Orbit Online",
-   "url": "https://gamefound.com/projects/aluzinov/low-orbit-online",
-   "image": "https://imgcdn.gamefound.com/projectimage/projects/6372/bfc7923e-e2a3-4407-8853-56261d0c1e95.jpg",
-   "desc": "Low Orbit is a real‑time, multiplayer 3D space simulation where players pilot space shuttles to establish team dominance in space ",
-   "owner": "Andrei Luzinov",
-   "currency": "EUR",
-   "total": 13,
-   "rate": 2,
-   "backers": 1,
-   "start": "2026-11-24T16:00:00Z",
-   "end": "2026-12-31T22:00:00Z",
    "seen": "2026-12-29T14:37:57.043Z"
   },
   {

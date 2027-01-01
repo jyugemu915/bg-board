@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T13:15:12.112Z",
+ "updatedAt": "2027-01-01T01:56:14.760Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -70,8 +70,8 @@
    "name": "アークライト",
    "channel": "記事",
    "kind": "blog",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
+   "error": "",
    "feed": "https://arclightgames.jp/feed/"
   },
   {
@@ -100,6 +100,26 @@
   }
  ],
  "items": [
+  {
+   "title": "Mazing Game Review",
+   "url": "https://www.meeplemountain.com/reviews/mazing/",
+   "date": "2026-12-31T14:00:16.000Z",
+   "image": "https://www.meeplemountain.com/wp-content/uploads/2026/12/Mazing-Header.jpeg",
+   "source": "Meeple Mountain",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Quietbell Game Review",
+   "url": "https://www.meeplemountain.com/reviews/quietbell/",
+   "date": "2026-12-31T13:59:14.000Z",
+   "image": "https://www.meeplemountain.com/wp-content/uploads/2026/12/Quietbell-Sharing.jpeg",
+   "source": "Meeple Mountain",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
   {
    "title": "独シュピールボックス誌の評価ランキング2026",
    "url": "https://tgiw.info/2026/12/spielbox2026.html",
@@ -551,11 +571,21 @@
    "label": "ショップ"
   },
   {
-   "title": "Lemonade Wars Game Review",
-   "url": "https://www.meeplemountain.com/reviews/lemonade-wars/",
-   "date": "2026-12-24T14:00:23.000Z",
-   "image": "https://www.meeplemountain.com/wp-content/uploads/2026/12/lemonade-wars-review-sharing.jpg",
-   "source": "Meeple Mountain",
+   "title": "【エラッタ】ワイアームスパン拡張：ドラゴン・アカデミー",
+   "url": "https://arclightgames.jp/529adwer/?utm_source=rss&utm_medium=rss&utm_campaign=529adwer",
+   "date": "2026-12-24T08:55:36.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/2026/12/8fd0eb8d94d592252991b50f23bf5cdd-383x575.jpg",
+   "source": "アークライト",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【エラッタ】アンツ",
+   "url": "https://arclightgames.jp/843fqzer/?utm_source=rss&utm_medium=rss&utm_campaign=843fqzer",
+   "date": "2026-12-24T08:55:13.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/tcd-w/logo-resized.png?1798768579",
+   "source": "アークライト",
    "kind": "blog",
    "label": "記事",
    "release": null
@@ -591,16 +621,6 @@
    "date": "2026-12-23T17:00:02.000Z",
    "image": "https://cf.geekdo-images.com/dAp6spoA4lAG89dG0jwZkQ__small/img/nMCsyJTIIR0cGmSmvNtsIsu5OXI=/fit-in/200x150/filters:strip_icc()/pic9955873.jpg",
    "source": "BGG News",
-   "kind": "blog",
-   "label": "記事",
-   "release": null
-  },
-  {
-   "title": "Oil Rock Game Review",
-   "url": "https://www.meeplemountain.com/reviews/oil-rock/",
-   "date": "2026-12-23T14:00:43.000Z",
-   "image": "https://www.meeplemountain.com/wp-content/uploads/2026/12/Oil-Rock-2-1024x768.jpg",
-   "source": "Meeple Mountain",
    "kind": "blog",
    "label": "記事",
    "release": null
@@ -1053,7 +1073,7 @@
    "source": "BGG Store",
    "kind": "news",
    "label": "ショップ",
-   "vendor": "The Dice Tower"
+   "vendor": "Dire Wolf"
   },
   {
    "title": "同じ数字が4枚そろったらタップ！『タップ4』",
@@ -1107,6 +1127,16 @@
    "image": "https://assets.st-note.com/img/1796200507-4fXwrHNCgJj6lZU9OdsPe8AQ.jpg",
    "source": "ブルーフィンチゲームズ",
    "kind": "maker",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【サポート】マジカル・アスリート",
+   "url": "https://arclightgames.jp/908mnqsup/?utm_source=rss&utm_medium=rss&utm_campaign=908mnqsup",
+   "date": "2026-12-01T03:10:40.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/2026/11/DSC_2125-575x346.jpg",
+   "source": "アークライト",
+   "kind": "blog",
    "label": "記事",
    "release": null
   },
@@ -1726,6 +1756,16 @@
    "vendor": "Hans im Glück"
   },
   {
+   "title": "アークライトゲームズ2026年12月新商品発売スケジュール",
+   "url": "https://arclightgames.jp/schedule2612/?utm_source=rss&utm_medium=rss&utm_campaign=schedule2612",
+   "date": "2026-11-27T00:12:12.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/2026/06/a6e30810b74778665ba6b5e8db87789c-575x575.jpg",
+   "source": "アークライト",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
    "title": "Sushi Go Party!: Pickled Ginger Promo",
    "url": "https://boardgamegeekstore.com/products/sushi-go-party-pickled-ginger-promo",
    "image": "https://cdn.shopify.com/s/files/1/0220/1594/products/PickledGinger.png?v=1597681230",
@@ -1917,27 +1957,32 @@
    "release": null
   },
   {
-   "title": "Dominion: Farm",
-   "url": "https://boardgamegeekstore.com/products/dominion-farm",
-   "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/pic8342856.webp?v=1781105847",
-   "price": "$5.00",
-   "status": "sale",
-   "firstSeen": "2026-11-16T22:22:31.000Z",
-   "saleAt": null,
-   "restock": false,
-   "date": "2026-11-16T22:22:31.000Z",
-   "source": "BGG Store",
-   "kind": "news",
-   "label": "ショップ",
-   "vendor": "Rio Grande Games"
-  },
-  {
    "title": "Garden Trilogy エラッタ情報",
    "url": "https://note.com/uchibacoya/n/na7d8acad1a48",
    "date": "2026-11-13T11:52:45.000Z",
    "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/a3ca06e9566a577e6b03de16417a0b9d747b4d01.png",
    "source": "うちばこや",
    "kind": "maker",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【エラッタ】マジカル・アスリート",
+   "url": "https://arclightgames.jp/908mnqer/?utm_source=rss&utm_medium=rss&utm_campaign=908mnqer",
+   "date": "2026-11-13T08:55:22.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/tcd-w/logo-resized.png?1798768579",
+   "source": "アークライト",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "アークライトゲームズ2026年11月新商品発売スケジュール",
+   "url": "https://arclightgames.jp/schedule2611/?utm_source=rss&utm_medium=rss&utm_campaign=schedule2611",
+   "date": "2026-10-30T07:11:43.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/2026/05/MA_box_L_low_square-575x575.jpg",
+   "source": "アークライト",
+   "kind": "blog",
    "label": "記事",
    "release": null
   },
@@ -2022,6 +2067,36 @@
    "release": null
   },
   {
+   "title": "【エラッタ】ワイルド・タイルド・ウエスト",
+   "url": "https://arclightgames.jp/357utter/?utm_source=rss&utm_medium=rss&utm_campaign=357utter",
+   "date": "2026-10-14T09:00:46.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/2024/11/60f49aaea05f5b0f26ecee2627d24c1d.jpg",
+   "source": "アークライト",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【エラッタ】シャウティング・ポーカー",
+   "url": "https://arclightgames.jp/501asler/?utm_source=rss&utm_medium=rss&utm_campaign=501asler",
+   "date": "2026-10-14T09:00:35.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/tcd-w/logo-resized.png?1798768579",
+   "source": "アークライト",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "【エラッタ】クアックサルバー拡張 錬金術師たち",
+   "url": "https://arclightgames.jp/657alder/?utm_source=rss&utm_medium=rss&utm_campaign=657alder",
+   "date": "2026-10-14T09:00:00.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/tcd-w/logo-resized.png?1798768580",
+   "source": "アークライト",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
    "title": "【ゲムマまとめ】今週末はゲームマーケットですってよ。あのゲムマですよ？やっぱ楽しそう。楽しそう。。。楽しそうだよー(´;ω;`)ﾌﾞﾜｯ〈気になるボドゲ・ゲームマーケット2026秋〉vol.2",
    "url": "https://www.comonox.com/entry/boardgames/matome/20261013",
    "date": "2026-10-12T23:12:22.000Z",
@@ -2087,6 +2162,16 @@
    "date": "2026-10-01T14:39:53.000Z",
    "image": "https://cdn.image.st-hatena.com/image/scale/d0c8681bfacf36a1664504132e1db91d69e29e23/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fhobbyjapan.games%2Fwp-content%2Fuploads%2F2026%2F09%2FWineCheese_JP_SQ.jpg",
    "source": "ぼっちのホビーBlog",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "アークライトゲームズ2026年10月新商品発売スケジュール",
+   "url": "https://arclightgames.jp/schedule2610/?utm_source=rss&utm_medium=rss&utm_campaign=schedule2610",
+   "date": "2026-09-30T07:40:10.000Z",
+   "image": "https://arclightgames.jp/wp-content/uploads/2026/09/SP_box_L_square-575x575.jpg",
+   "source": "アークライト",
    "kind": "blog",
    "label": "記事",
    "release": null
@@ -11809,16 +11894,16 @@
    "failedAt": "2026-12-31T11:14:19.177Z"
   },
   "https://tgiw.info/2026/12/the-hobbitj.html": {
-   "failedAt": "2026-12-31T01:45:14.292Z"
+   "failedAt": "2027-01-01T01:56:14.760Z"
   },
   "https://tgiw.info/2026/12/bgcf2026.html": {
    "failedAt": "2026-12-31T11:14:19.177Z"
   },
   "https://tgiw.info/2026/12/bgawards2026.html": {
-   "failedAt": "2026-12-31T01:45:14.292Z"
+   "failedAt": "2027-01-01T01:56:14.760Z"
   },
   "https://tgiw.info/2026/12/jversion2026.html": {
-   "failedAt": "2026-12-31T01:45:14.292Z"
+   "failedAt": "2027-01-01T01:56:14.760Z"
   },
   "https://www.meeplemountain.com/reviews/chronocritters/": "https://www.meeplemountain.com/wp-content/uploads/2026/12/Chronocritters-Sharing.jpeg",
   "https://opinionatedgamers.com/2026/12/29/dale-yu-review-of-mazescape-versalles/": "https://opinionatedgamers.com/wp-content/uploads/2026/12/mazescape-versalles.webp",
@@ -11848,11 +11933,17 @@
   "https://www.comonox.com/entry/boardgames/news/20260721": "https://cdn.image.st-hatena.com/image/scale/9b9f1b293bf787f8c344c3a9f8e1505430293d4b/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fimgcdn.gamefound.com%2Frichtextimage%2Frichtext%2Fc4444ded-a998-42fe-b382-417035175cd8.png",
   "https://opinionatedgamers.com/2026/12/30/dale-yu-review-of-nebular-colors/": "https://opinionatedgamers.com/wp-content/uploads/2026/11/Nebular-colors.webp",
   "https://tgiw.info/2026/12/10bignews2026.html": {
-   "failedAt": "2026-12-31T01:45:14.292Z"
+   "failedAt": "2027-01-01T01:56:14.760Z"
   },
   "https://opinionatedgamers.com/2026/12/31/dale-yu-review-of-familiar-feat/": "https://opinionatedgamers.com/wp-content/uploads/2026/12/familiar-feat.webp",
   "https://tgiw.info/2026/12/spielbox2026.html": {
    "failedAt": "2026-12-31T12:46:36.653Z"
-  }
+  },
+  "https://www.meeplemountain.com/reviews/mazing/": "https://www.meeplemountain.com/wp-content/uploads/2026/12/Mazing-Header.jpeg",
+  "https://www.meeplemountain.com/reviews/quietbell/": "https://www.meeplemountain.com/wp-content/uploads/2026/12/Quietbell-Sharing.jpeg",
+  "https://arclightgames.jp/843fqzer/?utm_source=rss&utm_medium=rss&utm_campaign=843fqzer": "https://arclightgames.jp/wp-content/uploads/tcd-w/logo-resized.png?1798768579",
+  "https://arclightgames.jp/908mnqer/?utm_source=rss&utm_medium=rss&utm_campaign=908mnqer": "https://arclightgames.jp/wp-content/uploads/tcd-w/logo-resized.png?1798768579",
+  "https://arclightgames.jp/501asler/?utm_source=rss&utm_medium=rss&utm_campaign=501asler": "https://arclightgames.jp/wp-content/uploads/tcd-w/logo-resized.png?1798768579",
+  "https://arclightgames.jp/657alder/?utm_source=rss&utm_medium=rss&utm_campaign=657alder": "https://arclightgames.jp/wp-content/uploads/tcd-w/logo-resized.png?1798768580"
  }
 }
