@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T09:47:42.152Z",
+ "updatedAt": "2027-01-02T10:38:43.226Z",
  "status": [
   {
    "name": "ボドファン",
@@ -14,7 +14,7 @@
   {
    "name": "Kickstarterなどの新着（週1回のまとめ）",
    "ok": true,
-   "n": 0
+   "n": 18
   }
  ],
  "bodofun": [
@@ -38,9 +38,9 @@
    "title": "RPG風ゲーム第4.5弾！『Instant Legion（インスタントレギオン）』復刻プロジェクト",
    "url": "https://bodofun.hoobby.net/projects/instant-legion",
    "image": "https://subcdn.en-jine.com/projects/images/9034/0c0a79808c32018fb91a1db2fc62f53b.jpg?r=640x361&c=640x358",
-   "total": 286000,
+   "total": 301000,
    "goal": 500000,
-   "rate": 57,
+   "rate": 60,
    "currency": "¥",
    "end": "2027-02-25T14:00:00.000Z",
    "delivery": "2027年4月下旬",
@@ -358,6 +358,210 @@
  "watch": [],
  "world": [
   {
+   "site": "Kickstarter",
+   "id": "ks:absoluteguff/absolute-guff-the-football-banter-card-game",
+   "title": "Absolute Guff: The Football Banter Card Game",
+   "url": "https://www.kickstarter.com/projects/absoluteguff/absolute-guff-the-football-banter-card-game",
+   "desc": "Turn your mates into football phone-in legends. Defend ridiculous takes, call out absolute guff and win the show.",
+   "owner": "Matt Brennan",
+   "start": "2027-01-02T00:00:00.000Z",
+   "backers": 0,
+   "state": "live",
+   "seen": "2027-01-02T10:38:43.222Z"
+  },
+  {
+   "site": "Kickstarter",
+   "id": "ks:a4play/airtight-mars-base",
+   "title": "Airtight: Mars Base",
+   "url": "https://www.kickstarter.com/projects/a4play/airtight-mars-base",
+   "desc": "A roll-and-write game about building a base on Mars",
+   "owner": "Fern Flower Press",
+   "start": "2027-01-02T00:00:00.000Z",
+   "backers": 165,
+   "state": "live",
+   "seen": "2027-01-02T10:38:43.222Z"
+  },
+  {
+   "site": "Kickstarter",
+   "id": "ks:chesstress/ancient-stress-forgotten-games-of-the-world",
+   "title": "Ancient Stress: Forgotten Games of the World",
+   "url": "https://www.kickstarter.com/projects/chesstress/ancient-stress-forgotten-games-of-the-world",
+   "desc": "Pharaohs, Vikings, Aztec nobles and Mughal emperors played these games. We are bringing them back, sources and all, before they vanish.",
+   "owner": "ChesStresS",
+   "start": "2027-01-02T00:00:00.000Z",
+   "backers": 14,
+   "state": "live",
+   "seen": "2027-01-02T10:38:43.222Z"
+  },
+  {
+   "site": "Kickstarter",
+   "id": "ks:1223659008/arbitration-the-baseball-salary-game",
+   "title": "Arbitration – The Baseball Salary Game",
+   "url": "https://www.kickstarter.com/projects/1223659008/arbitration-the-baseball-salary-game",
+   "desc": "Same facts. Two arguments. One decision. A tabletop strategy game where you defend what a baseball player is worth.",
+   "owner": "Carlos Borelli",
+   "start": "2027-01-02T00:00:00.000Z",
+   "backers": 1,
+   "state": "live",
+   "seen": "2027-01-02T10:38:43.222Z"
+  },
+  {
+   "site": "Kickstarter",
+   "id": "ks:1252659076/between-legends",
+   "title": "Between Legends",
+   "url": "https://www.kickstarter.com/projects/1252659076/between-legends",
+   "desc": "A Trading Card Game with a chess-like game board , for 1 to 4 players, as well as PVE! Also available in Tabletop Simulator",
+   "owner": "Nui",
+   "start": "2027-01-02T00:00:00.000Z",
+   "backers": 5,
+   "state": "live",
+   "seen": "2027-01-02T10:38:43.222Z"
+  },
+  {
+   "site": "Kickstarter",
+   "id": "ks:bomberpig/bomber-pig",
+   "title": "Bomber Pig",
+   "url": "https://www.kickstarter.com/projects/bomberpig/bomber-pig",
+   "desc": "A party card game played like UNO where players use cards to control the Bomber Pig and single out the loser.",
+   "owner": "Skippy",
+   "start": "2027-01-02T00:00:00.000Z",
+   "backers": 2,
+   "state": "live",
+   "seen": "2027-01-02T10:38:43.222Z"
+  },
+  {
+   "site": "Kickstarter",
+   "id": "ks:printifact/brain-not-included-may-the-highest-iq-win",
+   "title": "Brain Not Included",
+   "url": "https://www.kickstarter.com/projects/printifact/brain-not-included-may-the-highest-iq-win",
+   "desc": "A ridiculously competitive print-and-play card game for 2–6 players. 180 cards. Unlimited stupidity.",
+   "owner": "Printifact",
+   "start": "2027-01-02T00:00:00.000Z",
+   "backers": 10,
+   "state": "live",
+   "seen": "2027-01-02T10:38:43.222Z"
+  },
+  {
+   "site": "Kickstarter",
+   "id": "ks:dealsagainstib/deals-against-investment-banking",
+   "title": "Deal Against Investment Bankers",
+   "url": "https://www.kickstarter.com/projects/dealsagainstib/deals-against-investment-banking",
+   "desc": "A corporate game for people that brag about their job ;)",
+   "owner": "Greedy Ventures",
+   "start": "2027-01-02T00:00:00.000Z",
+   "backers": 7,
+   "state": "live",
+   "seen": "2027-01-02T10:38:43.222Z"
+  },
+  {
+   "site": "Kickstarter",
+   "id": "ks:gobetwixttyson/go-betwixt",
+   "title": "Go-Betwixt!",
+   "url": "https://www.kickstarter.com/projects/gobetwixttyson/go-betwixt",
+   "desc": "A fast-paced tabletop game that’s super easy to learn and you can take anywhere and play anywhere!",
+   "owner": "G-Betwixt!",
+   "start": "2027-01-02T00:00:00.000Z",
+   "backers": 5,
+   "state": "live",
+   "seen": "2027-01-02T10:38:43.222Z"
+  },
+  {
+   "site": "Kickstarter",
+   "id": "ks:shinydragonstudios/golds-gambit",
+   "title": "Gold’s Gambit",
+   "url": "https://www.kickstarter.com/projects/shinydragonstudios/golds-gambit",
+   "desc": "Step into the dusty western frontier and face off in a high-stakes contest of luck, strategy, and nerve",
+   "owner": "Shiny Dragon Studios",
+   "start": "2027-01-02T00:00:00.000Z",
+   "backers": 4,
+   "state": "live",
+   "seen": "2027-01-02T10:38:43.222Z"
+  },
+  {
+   "site": "Kickstarter",
+   "id": "ks:gamesbydrellen/goldfish-brain-a-drawing-memory-game-for-silly-billies",
+   "title": "Goldfish Brain: a drawing memory game for silly billies",
+   "url": "https://www.kickstarter.com/projects/gamesbydrellen/goldfish-brain-a-drawing-memory-game-for-silly-billies",
+   "desc": "Draw 15 things in 45 seconds. Trade sketches and bet on your friends. Ridiculous games inspired by real neuroscience.",
+   "owner": "Goldfish Brain",
+   "start": "2027-01-02T00:00:00.000Z",
+   "backers": 1,
+   "state": "live",
+   "seen": "2027-01-02T10:38:43.222Z"
+  },
+  {
+   "site": "Kickstarter",
+   "id": "ks:linkogame/linko-project-build-block-align",
+   "title": "Linko – Project : Build, Block, Align",
+   "url": "https://www.kickstarter.com/projects/linkogame/linko-project-build-block-align",
+   "desc": "In LINKO, players build the playing area themselves, card by card!",
+   "owner": "JALF Games",
+   "start": "2027-01-02T00:00:00.000Z",
+   "backers": 23,
+   "state": "live",
+   "seen": "2027-01-02T10:38:43.222Z"
+  },
+  {
+   "site": "Kickstarter",
+   "id": "ks:strategicchess/stressstrategic-chess",
+   "title": "Stress… Strategic Chess",
+   "url": "https://www.kickstarter.com/projects/strategicchess/stressstrategic-chess",
+   "desc": "Stress is a new way to play an age old game with a new board configuration and options to play with up to 6 players simultaneously",
+   "owner": "Graham waites",
+   "start": "2027-01-02T00:00:00.000Z",
+   "backers": 3,
+   "state": "live",
+   "seen": "2027-01-02T10:38:43.222Z"
+  },
+  {
+   "site": "Kickstarter",
+   "id": "ks:thecursedrepublic/the-cursed-republic",
+   "title": "The Cursed Republic",
+   "url": "https://www.kickstarter.com/projects/thecursedrepublic/the-cursed-republic",
+   "desc": "Satire Dark (18+)Trading Card Game",
+   "owner": "The Cursed Republic",
+   "start": "2027-01-02T00:00:00.000Z",
+   "backers": 3,
+   "state": "live",
+   "seen": "2027-01-02T10:38:43.222Z"
+  },
+  {
+   "site": "Kickstarter",
+   "id": "ks:cleverandwittygames/the-tempo-series",
+   "title": "The Tempo Series",
+   "url": "https://www.kickstarter.com/projects/cleverandwittygames/the-tempo-series",
+   "desc": "Meet Tempo Beat! and Tempo Clash! Two competitive card games where rhythm, strategy and clever plays collide in a battle of wits.",
+   "owner": "Calixtus Ashley Wee",
+   "start": "2027-01-02T00:00:00.000Z",
+   "backers": 8,
+   "state": "live",
+   "seen": "2027-01-02T10:38:43.222Z"
+  },
+  {
+   "site": "Kickstarter",
+   "id": "ks:trailsandtails/trails-and-tails-the-board-game",
+   "title": "Trails & Tails – The board game",
+   "url": "https://www.kickstarter.com/projects/trailsandtails/trails-and-tails-the-board-game",
+   "desc": "A Super simple family-friendly roll-and-move adventure game with platformer-inspired exploration for all ages.",
+   "owner": "William Tjong",
+   "start": "2027-01-02T00:00:00.000Z",
+   "backers": 16,
+   "state": "live",
+   "seen": "2027-01-02T10:38:43.222Z"
+  },
+  {
+   "site": "Kickstarter",
+   "id": "ks:compassgames/mons-1914-the-mad-minute",
+   "title": "Mons, 1914: The Mad Minute",
+   "url": "https://www.kickstarter.com/projects/compassgames/mons-1914-the-mad-minute",
+   "desc": "The second game in the Rifle and Saber Series covering the first battle between British and German forces in WWI.",
+   "owner": "Compass Games",
+   "start": "2027-01-02T00:00:00.000Z",
+   "backers": 129,
+   "state": "live",
+   "seen": "2027-01-02T10:38:43.222Z"
+  },
+  {
    "site": "Gamefound",
    "id": "gf:gabe-barrett/solo-game-of-the-month-inventory-cleanout",
    "title": "[Solo Game of the Month] Inventory Cleanout!",
@@ -366,9 +570,9 @@
    "desc": "Miss a Solo Game of the Month campaign? Find extra copies here while supplies last!",
    "owner": "Gabe-Barrett",
    "currency": "USD",
-   "total": 112474,
+   "total": 112775,
    "rate": null,
-   "backers": 1238,
+   "backers": 1242,
    "start": "2027-01-01T18:00:00Z",
    "end": "2027-01-09T05:00:00Z",
    "seen": "2027-01-02T02:06:59.679Z"
@@ -382,9 +586,9 @@
    "desc": "In 710, Emperor Shomu ordered the construction of the Todai-ji Temple in Nara. It was a colossal undertaking that would consume all the Empire's resources, triggering an unprecedented economic crisis. Will you be able to find the necessary resources and meet the deadline?",
    "owner": "giochix",
    "currency": "EUR",
-   "total": 15880,
-   "rate": 529,
-   "backers": 291,
+   "total": 15946,
+   "rate": 531,
+   "backers": 292,
    "start": "2026-12-29T15:30:00Z",
    "end": "2027-01-21T16:30:00Z",
    "seen": "2026-12-29T17:27:07.374Z"
@@ -697,7 +901,7 @@
    "desc": "Collect! Cook! Conquer! Experience all the fun, mess and chaos of running your own bakery in this 2-6 Player Card Game!",
    "owner": "Plate-It! Games",
    "start": "2026-12-12T00:00:00.000Z",
-   "backers": 146,
+   "backers": 147,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -709,7 +913,7 @@
    "desc": "A free-for-all, wild west themed board game with an innovative combat system and game breaking character abilities.",
    "owner": "Ryan",
    "start": "2026-12-12T00:00:00.000Z",
-   "backers": 66,
+   "backers": 65,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -844,7 +1048,7 @@
    "desc": "Become one of the legendary Book Women who carried books on horseback through Appalachia during the Great Depression. Deliver books, build libraries, and support local communities in this strategic 1–4 player eurogame.",
    "owner": "SaltandPepper",
    "currency": "EUR",
-   "total": 155162,
+   "total": 155181,
    "rate": 1034,
    "backers": 2199,
    "start": "2026-12-01T15:00:00Z",
@@ -933,9 +1137,9 @@
   }
  ],
  "worldPages": [
+  "/columns/crowdfund-quest/crowdfund-quest-weekly-02-01-27-new-project-launches-over-the-last-week",
   "/columns/crowdfund-quest/crowdfund-quest-weekly-19-12-26-new-project-launches-over-the-last-week",
   "/columns/crowdfund-quest/crowdfund-quest-weekly-12-12-26-new-project-launches-over-the-last-week",
-  "/columns/crowdfund-quest/crowdfund-quest-weekly-05-12-26-new-project-launches-over-the-last-week",
-  "/columns/crowdfund-quest/crowdfund-quest-weekly-28-11-26-new-project-launches-over-the-last-week"
+  "/columns/crowdfund-quest/crowdfund-quest-weekly-05-12-26-new-project-launches-over-the-last-week"
  ]
 }
