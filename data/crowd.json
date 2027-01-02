@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T10:38:43.226Z",
+ "updatedAt": "2027-01-02T13:42:54.851Z",
  "status": [
   {
    "name": "ボドファン",
@@ -14,7 +14,7 @@
   {
    "name": "Kickstarterなどの新着（週1回のまとめ）",
    "ok": true,
-   "n": 18
+   "n": 0
   }
  ],
  "bodofun": [
@@ -497,7 +497,7 @@
    "desc": "In LINKO, players build the playing area themselves, card by card!",
    "owner": "JALF Games",
    "start": "2027-01-02T00:00:00.000Z",
-   "backers": 23,
+   "backers": 24,
    "state": "live",
    "seen": "2027-01-02T10:38:43.222Z"
   },
@@ -533,7 +533,7 @@
    "desc": "Meet Tempo Beat! and Tempo Clash! Two competitive card games where rhythm, strategy and clever plays collide in a battle of wits.",
    "owner": "Calixtus Ashley Wee",
    "start": "2027-01-02T00:00:00.000Z",
-   "backers": 8,
+   "backers": 7,
    "state": "live",
    "seen": "2027-01-02T10:38:43.222Z"
   },
@@ -570,9 +570,9 @@
    "desc": "Miss a Solo Game of the Month campaign? Find extra copies here while supplies last!",
    "owner": "Gabe-Barrett",
    "currency": "USD",
-   "total": 112775,
+   "total": 113376,
    "rate": null,
-   "backers": 1242,
+   "backers": 1252,
    "start": "2027-01-01T18:00:00Z",
    "end": "2027-01-09T05:00:00Z",
    "seen": "2027-01-02T02:06:59.679Z"
@@ -586,9 +586,9 @@
    "desc": "In 710, Emperor Shomu ordered the construction of the Todai-ji Temple in Nara. It was a colossal undertaking that would consume all the Empire's resources, triggering an unprecedented economic crisis. Will you be able to find the necessary resources and meet the deadline?",
    "owner": "giochix",
    "currency": "EUR",
-   "total": 15946,
-   "rate": 531,
-   "backers": 292,
+   "total": 16066,
+   "rate": 535,
+   "backers": 294,
    "start": "2026-12-29T15:30:00Z",
    "end": "2027-01-21T16:30:00Z",
    "seen": "2026-12-29T17:27:07.374Z"
@@ -685,7 +685,7 @@
    "desc": "The Next Wargame in the Acclaimed, Award-Winning Napoleonic Series “Eagles of France”",
    "owner": "walter vejdovsky",
    "start": "2026-12-19T00:00:00.000Z",
-   "backers": 118,
+   "backers": 119,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -714,9 +714,9 @@
    "desc": "Simple rules, tactical depth and tons of replayability! Love engine-building, tableau-building and asymmetric gameplay? Come to the island and discover a fresh take on worker placement!",
    "owner": "Steinbock-Brettspiele",
    "currency": "EUR",
-   "total": 45551,
-   "rate": 911,
-   "backers": 533,
+   "total": 45871,
+   "rate": 917,
+   "backers": 536,
    "start": "2026-12-17T16:00:00Z",
    "end": "2027-01-20T19:00:00Z",
    "seen": "2026-12-29T14:37:57.043Z"
@@ -746,9 +746,9 @@
    "desc": "Command a squad of customizable mechs in EMBER: Obsidian Protocol, a tactical miniatures game for two players. This campaign introduces the Guardians of Freedom, a new faction with its own mechs and loadouts.",
    "owner": "Queti Tectonics",
    "currency": "USD",
-   "total": 81826,
-   "rate": 2727,
-   "backers": 339,
+   "total": 82076,
+   "rate": 2735,
+   "backers": 340,
    "start": "2026-12-15T12:00:00Z",
    "end": "2027-01-15T12:00:00Z",
    "seen": "2026-12-29T14:37:57.043Z"
@@ -901,7 +901,7 @@
    "desc": "Collect! Cook! Conquer! Experience all the fun, mess and chaos of running your own bakery in this 2-6 Player Card Game!",
    "owner": "Plate-It! Games",
    "start": "2026-12-12T00:00:00.000Z",
-   "backers": 147,
+   "backers": 148,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -977,7 +977,7 @@
    "desc": "A strategic game of stealing and swapping as you race to get rid of your delusions and find your way back to reality.",
    "owner": "Arohi Jain",
    "start": "2026-12-05T00:00:00.000Z",
-   "backers": 206,
+   "backers": 207,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -1048,9 +1048,9 @@
    "desc": "Become one of the legendary Book Women who carried books on horseback through Appalachia during the Great Depression. Deliver books, build libraries, and support local communities in this strategic 1–4 player eurogame.",
    "owner": "SaltandPepper",
    "currency": "EUR",
-   "total": 155181,
-   "rate": 1034,
-   "backers": 2199,
+   "total": 155090,
+   "rate": 1033,
+   "backers": 2201,
    "start": "2026-12-01T15:00:00Z",
    "end": "2027-01-07T15:00:00Z",
    "seen": "2026-12-29T14:37:57.043Z"
