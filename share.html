@@ -17,7 +17,7 @@
      状態タグ・相場・メモ・評価などは出さない。所持ゲームページの ⚙ 表示の設定 →「友人に見せる」から、そのときの並べ方・並び順・表記を URL に付けて送る
      URL：?view=mosaic（既定）|pack|shelf|list &sort=name|new|rating|heavy|light|short|year|votes|rec（既定） &nm=both|ja|en &meta=on|name|off（見る人が ⚙ で変えられる）
      箱の並べ方（モザイク・詰める・棚）は owned.js の mosaicLayout / packLayout / groupGeom を写したもの。見た目は style.css の所持ゲームのクラスを使う -->
-<link rel="stylesheet" href="style.css?v=20270101a">
+<link rel="stylesheet" href="style.css?v=20270102b">
 <style>
 main{padding-top:4px}
 .fh{display:flex;align-items:center;gap:10px;margin:16px 2px 10px}
@@ -473,11 +473,11 @@ main{padding-top:4px}
     const facts = [pText(g) && `👥 ${pText(g)}${g.best ? `（ベスト${g.best}人）` : ""}`, tText(g) && `⏱ ${tText(g)}`, g.w && `重さ ${g.w.toFixed(1)} / 5`, g.y && `${g.y}年`].filter(Boolean);
     const w = $("detW");
     w.innerHTML = `<div class="sback" data-x></div><div class="sheet dsheet" role="dialog" aria-label="${esc(t.main)}"><button class="sx" data-x aria-label="閉じる">✕</button>
-      <div class="dsh">${g.i ? `<img src="${esc(g.i)}" alt="" referrerpolicy="no-referrer">` : ""}<div>${isNew(g) ? `<div class="drec dnew">NEW 最近手に入れたもの</div>` : ""}${g.f ? `<div class="drec">★ 持ち主のおすすめ</div>` : ""}<h2>${esc(g.n)}</h2>${g.e ? `<p class="en">${esc(g.e)}</p>` : ""}
+      <div class="dsh">${g.i ? `<img src="${esc(g.i)}" alt="" referrerpolicy="no-referrer">` : ""}<div>${isNew(g) ? `<div class="drec dnew">NEW 最近手に入れたもの</div>` : ""}${g.f ? `<div class="drec">★ 持ち主のおすすめ${g.x?.some((x) => x.f) ? `：${esc([...(g.fb ? [title(g).main] : []), ...g.x.filter((x) => x.f).map((x) => title(x).main)].join("、"))}` : ""}</div>` : ""}<h2>${esc(g.n)}</h2>${g.e ? `<p class="en">${esc(g.e)}</p>` : ""}
         <div class="facts">${facts.map((f) => `<span class="fact">${esc(f)}</span>`).join("")}</div>
         ${g.b ? `<a class="slink" href="${esc(g.b)}" target="_blank" rel="noopener">BoardGameGeek で見る ↗</a>` : ""}</div></div>
       <div class="vote"><div class="vbtns">${KINDS.map(([k, l]) => `<button class="vbtn${mine.has(g.k + "|" + k) ? " on" : ""}" data-vote="${k}" aria-pressed="${mine.has(g.k + "|" + k)}">${l}${vCount(g, k) ? `<b>${vCount(g, k)}</b>` : ""}</button>`).join("")}</div><div class="vmsg" id="vmsg">もう一度押すと取り消し</div></div>
-      ${g.x?.length ? `<div class="xs"><h3>いっしょに持っているもの（${g.x.length}）</h3>${g.x.map((x) => `<a class="xr" ${x.b ? `href="${esc(x.b)}" target="_blank" rel="noopener"` : ""}>${x.i ? `<img src="${esc(x.i)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}<div><div class="xt">${esc(title(x).main)}</div>${metaText(x) ? `<div class="xm">${esc(metaText(x))}</div>` : ""}</div></a>`).join("")}</div>` : ""}
+      ${g.x?.length ? `<div class="xs"><h3>いっしょに持っているもの（${g.x.length}）</h3>${g.x.map((x) => `<a class="xr" ${x.b ? `href="${esc(x.b)}" target="_blank" rel="noopener"` : ""}>${x.i ? `<img src="${esc(x.i)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}<div><div class="xt">${x.f ? `<span class="favmark" title="持ち主のおすすめ">★</span>` : ""}${esc(title(x).main)}</div>${metaText(x) ? `<div class="xm">${esc(metaText(x))}</div>` : ""}</div></a>`).join("")}</div>` : ""}
     </div>`;
     w.hidden = false;
     document.body.classList.add("noscroll");

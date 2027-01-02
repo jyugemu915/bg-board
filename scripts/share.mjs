@@ -72,7 +72,7 @@ function item(g, parent) {
     n: parent ? cut(cut(g.name, parent.name), oinfo(parent)?.en) : g.name,
     e: parent ? (en && cut(en, oinfo(parent)?.en)) : en,
     i: hq(u), a: aspect(u),
-    top: parent && (g.related || standalone(g)) ? 1 : null,
+    top: parent && (g.related || standalone(g)) ? 1 : null, f: parent && g.rec ? 1 : null,   // 拡張・関連作だけにおすすめ（1/2 ユーザー「関連作だけを選べない」）
     s: boxSize(g).t, cm: boxSize(g).L, tr: i.minTime && i.maxTime && i.minTime !== i.maxTime ? `${i.minTime}〜${i.maxTime}` : null, r: i.rating ? +i.rating.toFixed(2) : null,
     p: i.minp ? [i.minp, i.maxp || i.minp] : null, best: i.best, t: i.maxTime || i.time || i.minTime || null,
     w: i.weight ? +i.weight.toFixed(2) : null, y: i.year, b: bggId(g) ? `https://boardgamegeek.com/${isExp(g) ? "boardgameexpansion" : "boardgame"}/${bggId(g)}` : "",
@@ -81,7 +81,7 @@ function item(g, parent) {
 // 並びは config の順（登録順）。画面で「最近入った順」に使う
 // f＝おすすめ（画面の「👍 友人におすすめ」＝owned の rec。見せる用ページで先頭に。12/31）、mr＝自分の評価・bt＝買った時期（本体とまとめたもののいちばん新しいもの。おすすめ順の並びに使う。数値は画面に出さない）
 // k＝投票（友人の「プレイしたい！」「興味ある！」。Supabase の votes.game）の鍵：BGG ID か "n:"＋名前。owned.js の voteKey と同じ
-const list = bases.map((g, idx) => clean({ ...item(g), k: bggId(g) || "n:" + norm(g.name), o: idx, f: g.rec || (kids.get(g) || []).some((k) => k.rec) ? 1 : null, mr: +g.rate || null, bt: [g, ...(kids.get(g) || [])].map((x) => x.bought || "").sort().pop() || null, x: (kids.get(g) || []).map((k) => item(k, g)) }));
+const list = bases.map((g, idx) => clean({ ...item(g), k: bggId(g) || "n:" + norm(g.name), o: idx, f: g.rec || (kids.get(g) || []).some((k) => k.rec) ? 1 : null, fb: g.rec ? 1 : null, mr: +g.rate || null, bt: [g, ...(kids.get(g) || [])].map((x) => x.bought || "").sort().pop() || null, x: (kids.get(g) || []).map((k) => item(k, g)) }));
 const out = { updatedAt: new Date().toISOString(), count: list.length, expCount: list.reduce((s, g) => s + (g.x?.length || 0), 0), games: list };
 const prev = read("data/share.json", null);
 if (!prev || JSON.stringify({ ...prev, updatedAt: 0 }) !== JSON.stringify({ ...out, updatedAt: 0 })) writeFileSync("data/share.json", JSON.stringify(out));
