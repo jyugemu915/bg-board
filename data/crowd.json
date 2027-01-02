@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T15:10:36.695Z",
+ "updatedAt": "2027-01-02T02:06:59.686Z",
  "status": [
   {
    "name": "ボドファン",
@@ -359,6 +359,22 @@
  "world": [
   {
    "site": "Gamefound",
+   "id": "gf:gabe-barrett/solo-game-of-the-month-inventory-cleanout",
+   "title": "[Solo Game of the Month] Inventory Cleanout!",
+   "url": "https://gamefound.com/projects/gabe-barrett/solo-game-of-the-month-inventory-cleanout",
+   "image": "https://imgcdn.gamefound.com/projectimage/projects/13819/a6a71be3-69cc-40d1-8312-7683bd2d9bc1.png",
+   "desc": "Miss a Solo Game of the Month campaign? Find extra copies here while supplies last!",
+   "owner": "Gabe-Barrett",
+   "currency": "USD",
+   "total": 111227,
+   "rate": null,
+   "backers": 1216,
+   "start": "2027-01-01T18:00:00Z",
+   "end": "2027-01-09T05:00:00Z",
+   "seen": "2027-01-02T02:06:59.679Z"
+  },
+  {
+   "site": "Gamefound",
    "id": "gf:giochix/today-ji",
    "title": "Todai-ji",
    "url": "https://gamefound.com/projects/giochix/today-ji",
@@ -366,9 +382,9 @@
    "desc": "In 710, Emperor Shomu ordered the construction of the Todai-ji Temple in Nara. It was a colossal undertaking that would consume all the Empire's resources, triggering an unprecedented economic crisis. Will you be able to find the necessary resources and meet the deadline?",
    "owner": "giochix",
    "currency": "EUR",
-   "total": 14907,
-   "rate": 496,
-   "backers": 273,
+   "total": 15811,
+   "rate": 527,
+   "backers": 290,
    "start": "2026-12-29T15:30:00Z",
    "end": "2027-01-21T16:30:00Z",
    "seen": "2026-12-29T17:27:07.374Z"
@@ -453,7 +469,7 @@
    "desc": "Outwit your opponent and capture 3 grids-in-a-row. But don't tip it! Built for candy, gems, coins and competition.",
    "owner": "Mike Wofsey",
    "start": "2026-12-19T00:00:00.000Z",
-   "backers": 8,
+   "backers": 9,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -465,7 +481,7 @@
    "desc": "The Next Wargame in the Acclaimed, Award-Winning Napoleonic Series “Eagles of France”",
    "owner": "walter vejdovsky",
    "start": "2026-12-19T00:00:00.000Z",
-   "backers": 116,
+   "backers": 117,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -494,9 +510,9 @@
    "desc": "Simple rules, tactical depth and tons of replayability! Love engine-building, tableau-building and asymmetric gameplay? Come to the island and discover a fresh take on worker placement!",
    "owner": "Steinbock-Brettspiele",
    "currency": "EUR",
-   "total": 44723,
-   "rate": 894,
-   "backers": 524,
+   "total": 45356,
+   "rate": 907,
+   "backers": 531,
    "start": "2026-12-17T16:00:00Z",
    "end": "2027-01-20T19:00:00Z",
    "seen": "2026-12-29T14:37:57.043Z"
@@ -526,9 +542,9 @@
    "desc": "Command a squad of customizable mechs in EMBER: Obsidian Protocol, a tactical miniatures game for two players. This campaign introduces the Guardians of Freedom, a new faction with its own mechs and loadouts.",
    "owner": "Queti Tectonics",
    "currency": "USD",
-   "total": 79812,
-   "rate": 2660,
-   "backers": 330,
+   "total": 81305,
+   "rate": 2710,
+   "backers": 337,
    "start": "2026-12-15T12:00:00Z",
    "end": "2027-01-15T12:00:00Z",
    "seen": "2026-12-29T14:37:57.043Z"
@@ -542,9 +558,9 @@
    "desc": "En Akuma Studio y en Gallant Knight Games estamos de celebración. 10 años trayendo juegos a vuestras mesas y ¡qué mejor manera de celebrarlo que con una edición especial de Tiny Dungeon adecuada a las reglas actuales!",
    "owner": "Akuma Studio",
    "currency": "EUR",
-   "total": 3045,
-   "rate": 101,
-   "backers": 23,
+   "total": 3145,
+   "rate": 104,
+   "backers": 24,
    "start": "2026-12-15T11:15:00Z",
    "end": "2027-01-07T22:59:00Z",
    "seen": "2026-12-29T14:37:57.043Z"
@@ -585,7 +601,7 @@
    "desc": "A play-at-home murder mystery game from the award-winning designer David Middleton and the team behind The Detective Society",
    "owner": "The Detective Society",
    "start": "2026-12-12T00:00:00.000Z",
-   "backers": 126,
+   "backers": 128,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -597,7 +613,7 @@
    "desc": "Something in a trench coat is taking the plane apart — and it's definitely a passenger. Social deduction with no moderator and no night",
    "owner": "8-bit Bench",
    "start": "2026-12-12T00:00:00.000Z",
-   "backers": 14,
+   "backers": 15,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -621,7 +637,7 @@
    "desc": "A solo, cooperative, or competitive dungeon-crawl tabletop game with randomly generated dungeons for 1 to 5 players.",
    "owner": "ParaMythGames",
    "start": "2026-12-12T00:00:00.000Z",
-   "backers": 750,
+   "backers": 765,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -681,7 +697,7 @@
    "desc": "Collect! Cook! Conquer! Experience all the fun, mess and chaos of running your own bakery in this 2-6 Player Card Game!",
    "owner": "Plate-It! Games",
    "start": "2026-12-12T00:00:00.000Z",
-   "backers": 136,
+   "backers": 143,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -717,7 +733,7 @@
    "desc": "Take command of US infantry, weapons and tanks against an unrelenting and bitter enemy",
    "owner": "Matt White",
    "start": "2026-12-12T00:00:00.000Z",
-   "backers": 101,
+   "backers": 105,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -757,7 +773,7 @@
    "desc": "A strategic game of stealing and swapping as you race to get rid of your delusions and find your way back to reality.",
    "owner": "Arohi Jain",
    "start": "2026-12-05T00:00:00.000Z",
-   "backers": 203,
+   "backers": 205,
    "state": "live",
    "seen": "2026-12-29T14:37:57.043Z"
   },
@@ -828,9 +844,9 @@
    "desc": "Become one of the legendary Book Women who carried books on horseback through Appalachia during the Great Depression. Deliver books, build libraries, and support local communities in this strategic 1–4 player eurogame.",
    "owner": "SaltandPepper",
    "currency": "EUR",
-   "total": 152401,
-   "rate": 1016,
-   "backers": 2161,
+   "total": 154117,
+   "rate": 1027,
+   "backers": 2186,
    "start": "2026-12-01T15:00:00Z",
    "end": "2027-01-07T15:00:00Z",
    "seen": "2026-12-29T14:37:57.043Z"
@@ -913,22 +929,6 @@
    "backers": 1,
    "start": "2026-11-15T23:00:00Z",
    "end": "2027-01-14T23:00:00Z",
-   "seen": "2026-12-29T14:37:57.043Z"
-  },
-  {
-   "site": "Gamefound",
-   "id": "gf:hclivess/true-wind-the-sailing-sim-where-the-boat-is-computed",
-   "title": "True Wind: The Sailing Sim Where the Boat Is Computed",
-   "url": "https://gamefound.com/projects/hclivess/true-wind-the-sailing-sim-where-the-boat-is-computed",
-   "image": "https://imgcdn.gamefound.com/projectimage/projects/13474/257a9f53-cfa9-47f6-ae69-05d1a2d2551e.png",
-   "desc": "A physics-first sailing sim, already sailing in alpha. Back it to get True Wind on Steam for Windows, macOS and Linux, and grow it toward regattas, proper navigation, trading and life at sea.",
-   "owner": "hclivess",
-   "currency": "EUR",
-   "total": 316,
-   "rate": 1,
-   "backers": 6,
-   "start": "2026-11-02T16:00:00Z",
-   "end": "2027-01-01T16:00:00Z",
    "seen": "2026-12-29T14:37:57.043Z"
   }
  ],
