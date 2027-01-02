@@ -723,3 +723,13 @@ button.tstile{cursor:pointer}
 #oBring .osearch{margin-bottom:8px}
 .brtags .tag{margin-left:0}
 #oBringBtn{white-space:normal}#oBringBtn .brsum,.bringline .brsum{min-width:0}
+/* 一覧から直接選ぶ（bring.js の選ぶ状態） */
+.brgo{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.brgo .chip{padding:8px 13px;font-size:13px}
+#oPickBtn{flex:none}body.picking #oPickBtn{visibility:hidden}
+#oPickBar{position:fixed;left:0;right:0;bottom:0;z-index:18;background:var(--card);border-top:1px solid var(--line);box-shadow:0 -4px 16px #0002;padding:9px 14px calc(10px + env(safe-area-inset-bottom))}#oPickBar[hidden]{display:none}
+#oPickBar .pmsg{font-size:12.5px;color:#5d594f;margin-bottom:7px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#oPickBar .prow{display:flex;align-items:center;gap:8px;max-width:560px}#oPickBar .seg button{padding:7px 9px}#oPickBar .chip{padding:7px 11px;margin-left:auto}
+body.picking main{padding-bottom:110px}
+#oList .row.brpick{position:relative;background:#e4f0e2}
+#oList .gpart.brpick,#oList .abox.brpick,#oList .tile.brpick .tbox,#oList .omosaic .tile.brpick{outline:3px solid #3d8b37;outline-offset:-3px;border-radius:4px}
+#oList .brpick::before{content:"✓";position:absolute;top:3px;right:3px;z-index:4;width:22px;height:22px;border-radius:50%;background:#3d8b37;color:#fff;font:700 14px/22px sans-serif;text-align:center;box-shadow:0 1px 3px #0006}

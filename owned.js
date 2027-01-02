@@ -322,7 +322,7 @@ function buildOwnedPage(root) {
     <div class="obar otools"><button id="oAddBtn" class="chip tbtn" title="ゲームを追加">＋追加</button><button id="oFindBtn" class="chip tbtn findbtn" title="名前・人数・時間・重さ・状態・評価・カテゴリー・メカニクスで絞り込む"><span class="ic">🔍 </span>詳細検索</button><button id="oColBtn" class="chip tbtn" title="いま表示しているゲームの箱絵を並べた画像を作る（保存・共有）"><span class="ic">🖼 </span>コラージュ</button>
       <select id="oSort" title="並べ替え">${SORTS.map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select><button id="oIconBtn" class="chip tbtn iconbtn" title="箱絵の上の状態アイコン（未開封・未プレイなど）と★を表示／隠す" aria-label="状態アイコンと★の表示">${ICO('<g><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></g>')}<span class="slash"></span></button><button id="oSetBtn" class="chip tbtn setbtn" title="表示の設定（並べ方・名前の表記・箱の下の人数・時間）" aria-label="表示の設定">⚙</button></div>
     <div class="tsrow" id="oTsRow"><button type="button" id="oTsumiBtn" class="tsmini" title="積みゲー集計：未開封・未訳・未プレイの件数と推移"></button><button type="button" id="oVisitBtn" class="tsvisit" hidden title="見せる用ページを見た人（ニックネーム）"></button></div>
-    <div class="tsrow" id="oBrRow"><button type="button" id="oBringBtn" class="tsmini" title="ひよこの杜や友人との会に次回持って行くゲームと、ルール確認の印"></button></div>
+    <div class="tsrow" id="oBrRow"><button type="button" id="oBringBtn" class="tsmini" title="ひよこの杜や友人との会に次回持って行くゲームと、ルール確認の印"></button><button type="button" id="oPickBtn" class="chip">＋ 選ぶ</button></div>
     <div class="ohits"><span id="oHits" class="muted"></span><button id="oSaleBtn" class="chip" hidden title="売却候補の相場と合計額の一覧">💴 相場の一覧</button><button id="oClear" class="chip ghost" hidden>条件をクリア</button></div>
     <div id="oAdd"></div>
     <div id="oList"></div>
@@ -378,6 +378,7 @@ function buildOwnedPage(root) {
   $("oTsumiBtn").onclick = () => openTsumi();
   $("oVisitBtn").onclick = () => openVisits();
   $("oBringBtn").onclick = () => openBring();
+  $("oPickBtn").onclick = () => startPick();
   $("oSaleBtn").onclick = () => openSale();
   root.querySelector("[data-a=sale]").onclick = () => openSale();
   root.querySelector("[data-a=past]").onclick = () => openPast();
@@ -610,8 +611,8 @@ function drawOwned() {
   // 積みゲー集計への入口（絞り込み中は件数の行を出すので隠す。tsumi.js）
   $("oTsumiBtn").hidden = PLAY || active;
   $("oTsRow").hidden = PLAY || active;
-  $("oBrRow").hidden = !!active;   // 次回持って行く（bring.js）。プレイしたいのページにも出す
-  if (!active && typeof bringSummary === "function") $("oBringBtn").innerHTML = bringSummary();
+  // 次回持って行く（bring.js）。プレイしたいのページにも、絞り込み中にも出す（絞り込んでから「選ぶ」を押せるように）
+  if (typeof bringSummary === "function") $("oBringBtn").innerHTML = bringSummary();
   if (!$("oTsumiBtn").hidden && typeof tsumiCount === "function") { const c = tsumiCount("b"); $("oTsumiBtn").innerHTML = `📊 積みゲー ${TSUMI_KEYS.map(([, l], i) => `${l} <b>${c[i]}</b>`).join("・")}<span class="tgo">›</span>`; }
   const list = $("oList");
   list.className = ({ pack: "opack", shelf: "ogrid", mosaic: "omosaic", align: "oalign" }[OS.view] || "olist") + (OS.meta === "off" && OS.view !== "list" ? " nometa" : "") + (OS.icons === "off" ? " noicons" : "");
@@ -628,6 +629,7 @@ function drawOwned() {
     m.onclick = () => { OS.n += 60; drawOwned(); };
     list.appendChild(m);
   }
+  if (OS.pick) drawPick();   // 次回持って行くを選んでいる間の印（bring.js）
 }
 // 詰める表示：箱の縦横比に合わせて、いちばん短い列へ順に積む（左上から並ぶ順はおおむね保つ）
 // 箱の「長い辺」で大きさを決める：大中小＝大は列幅・中は8割・小は半分／実寸＝長い辺 30cm で列幅（比例）／そろえる＝全部列幅。
@@ -730,7 +732,7 @@ function alignLayout(list, rows) {
         b.innerHTML = img ? `<img src="${esc(img)}" alt="" loading="lazy" onload="noteAspect(this)">` : `<span class="tname">${esc(ownedTitle(g).main)}</span>`;
         if (g.flags?.length) b.insertAdjacentHTML("beforeend", `<div class="tflags">${flagIcons(g)}</div>`);
         b.onclick = () => openSheet(g);
-        b._g = g; b._face = face; b._px = pxcm; alignBoxes.push(b);
+        b._g = b._bg = g; b._face = face; b._px = pxcm; alignBoxes.push(b);
         bx.appendChild(b);
       }
       wrap.appendChild(c);
@@ -835,6 +837,7 @@ function noteAspect(img) {
 }
 
 function openSheet(g) {
+  if (OS.pick) return pickTap(g);   // 次回持って行くを選んでいる間（bring.js）
   if (!OS.sheet) history.pushState({ sheet: 1 }, "", location.hash || "#owned");
   OS.sheet = g; OS.edit = false; OS.sleeveEdit = false; OS.memo = false; OS.expN = 8; OS.link = null; drawSheet();
 }
@@ -857,7 +860,7 @@ function tile({ g, kids, kidHit, skewKid }) {
   else if (bs.manual) t.dataset.cm = { L: 30, M: 24, S: 13 }[bs.t];
   if (OS.boxes !== "same") t.classList.add("b" + t.dataset.box);
   t.title = tt.main;
-  t.onclick = () => openSheet(g);
+  t._bg = g; t.onclick = () => openSheet(g);
   return t;
 }
 // 本体＋拡張のまとまり（モザイク）：本体の箱絵の横か下に、拡張の箱絵を小さく並べ、同じ台（トレー）に載せて1つのまとまりに見せる
@@ -911,7 +914,7 @@ function groupTile({ g, kids: kids0, kidHit, skewKid }) {
   // 拡張のアイコンは本体と違う状態だけ（同じ印がずらっと並ばないように）
   [...t.children].slice(1).forEach((b, i) => { const fl = (kids[i].flags || []).filter((f) => !(g.flags || []).includes(f)); if (fl.length) b.insertAdjacentHTML("beforeend", `<div class="tflags">${flagIcons({ flags: fl })}</div>`); });
   const parts = [...t.children], all = [g, ...kids];
-  parts.forEach((b, i) => { b.onclick = () => openSheet(all[i]); });
+  parts.forEach((b, i) => { b._bg = all[i]; b.onclick = () => openSheet(all[i]); });
   const img = ownedImg(g);
   if (img) t.dataset.img = img;
   const bs = boxSize(g);
@@ -937,7 +940,7 @@ function listRow({ g, kids, kidHit, skewKid }) {
     <div class="t">${g.fav ? `<span class="favmark">★</span>` : ""}${esc(t.main)}${g.rate ? `<span class="tag rate">評価 ${g.rate}</span>` : ""}${kids.length ? `<span class="tag rel${kidHit || skewKid ? " hit" : ""}">拡張 ${kids.length}</span>` : ""}${g.includes ? `<span class="tag">${esc(g.includes)}</span>` : ""}${flagTags(g)}${(g.flags || []).includes("untranslated") && pgJa(pgOf(g)).any ? `<span class="tag pgja" title="play:game（PGDB）に和訳ルールがあります">和訳あり</span>` : ""}</div>
     ${t.sub ? `<div class="en">${esc(t.sub)}</div>` : ""}<div class="s">${esc(meta || (g.bgg ? "BGGの情報は自動取得のあとに表示" : "BGG未設定"))}</div></div><div class="rd">›</div>`;
   r.style.cursor = "pointer";
-  r.onclick = () => openSheet(g);
+  r._bg = g; r.onclick = () => openSheet(g);
   return r;
 }
 
