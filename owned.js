@@ -964,7 +964,7 @@ function drawSheet() {
     <div class="shero">${img ? `<img src="${esc(img)}" alt="">` : `<div class="noimg">${base ? "🧩" : "🎲"}</div>`}
       <div class="sttl"><h2><button class="favbtn${g.fav ? " on" : ""}" data-a="fav" aria-label="お気に入り" title="お気に入り">${g.fav ? "★" : "☆"}</button>${esc(t.main)}</h2>${t.sub ? `<div class="en">${esc(t.sub)}</div>` : ""}
         ${`<button class="recbtn${g.rec ? " on" : ""}" data-a="rec" aria-pressed="${!!g.rec}" title="友人に見せる用ページで先頭に出す（申し送りで反映）">👍 友人におすすめ${g.rec ? "中" : ""}</button>`}
-        ${isIncoming(g) ? "" : `<button class="recbtn${inBring(g) ? " on" : ""}" data-a="bring" aria-pressed="${inBring(g)}" title="次回持って行く一覧（いま選んでいる行き先）に入れる">🎒 次回持って行く（${brToJa()}）${inBring(g) ? "・入れた" : ""}</button>`}
+        ${isIncoming(g) || brThere(g) ? "" : `<button class="recbtn${inBring(g) ? " on" : ""}" data-a="bring" aria-pressed="${inBring(g)}" title="次回持って行く一覧（いま選んでいる行き先）に入れる">🎒 次回持って行く（${brToJa()}）${inBring(g) ? "・入れた" : ""}</button>`}
         ${base ? `<button class="plink" data-a="base">本体：${esc(ownedTitle(base).main)} ›</button>` : ""}
         ${isIncoming(g) ? `<div class="etarow">${FLAGS.find((x) => x[0] === "incoming")[2]} 到着予定${g.eta ? `：${esc(g.eta)}` : ""}<button data-a="arrived">届いた</button></div>` : ""}
         <div class="sflags">${FLAGS.map(([k, l, ic]) => `<button class="sflag f-${k}${(g.flags || []).includes(k) ? " on" : ""}" data-flag="${k}" aria-pressed="${(g.flags || []).includes(k)}">${ic}${l}</button>`).join("")}</div>

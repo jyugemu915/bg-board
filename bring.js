@@ -3,7 +3,7 @@
 // 友人と遊ぶときの持参リストも兼ねる（1/2 ユーザー）：行き先（BR_TO）ごとに別の一覧を持ち、上のボタンで切り替える
 // 選び方（1/2 ユーザー「直接所持リストやプレイしたいゲームから選んでいく方が直感的」）：所持ゲーム・プレイしたいの一覧を「選ぶ」状態（OS.pick）にし、タップで入れる・外す。拡張・関連作品も1つずつ選べる。絞り込み・並べ替えはいつもの操作のまま
 // この端末だけに保存（localStorage bgb.bring.v1）：{ to（いまの行き先）, lists: { <行き先>: { date, items: [okey], last: { date, names } } }, rules: { okey: true（ルール確認済み。行き先で共通） } }。申し送りには入れない
-// 状態「ひよこの杜」（hiyoko）のゲームは預けてあるので、持ち物の数に入れず別に出す。行き先がひよこの杜なら「持って行かなくてよい」、友人なら「手元にない」
+// 状態「ひよこの杜」（hiyoko）のゲームは店に置いてある：行き先がひよこの杜なら入れられない・一覧にも出さない（1/2 ユーザー「置いているものはあるのに持って行くのは変」）。友人なら「引き取りが必要」として別に出す
 const LS_BRING = "bgb.bring.v1";
 const BR_TO = [["hiyoko", "ひよこの杜"], ["friend", "友人と遊ぶ"]];
 const BRING = Object.assign({ to: "hiyoko", lists: {}, rules: {} }, store.get(LS_BRING, {}));
@@ -11,9 +11,11 @@ for (const [k] of BR_TO) BRING.lists[k] = Object.assign({ date: "", items: [], l
 const brCur = () => BRING.lists[BRING.to];
 const brToJa = () => BR_TO.find(([k]) => k === BRING.to)[1];
 const hasFlag = (g, k) => (g.flags || []).includes(k);
-const inBring = (g) => brCur().items.includes(okey(g));
+// 行き先がひよこの杜で、もう店に置いてあるもの
+const brThere = (g, to = BRING.to) => to === "hiyoko" && hasFlag(g, "hiyoko");
+const inBring = (g) => !brThere(g) && brCur().items.includes(okey(g));
 // 一覧の中身（所持から消えたゲームは出さない）
-const bringRows = (to = BRING.to) => BRING.lists[to].items.map((k) => owned.find((g) => okey(g) === k)).filter(Boolean);
+const bringRows = (to = BRING.to) => BRING.lists[to].items.map((k) => owned.find((g) => okey(g) === k)).filter((g) => g && !brThere(g, to));
 const saveBring = () => { store.set(LS_BRING, BRING); render(); drawBring(); };
 // どの一覧にもなくなったゲームは、ルール確認の印も消す（次に入れたときは確認し直し）
 function bringPrune() { for (const k of Object.keys(BRING.rules)) if (!BR_TO.some(([t]) => BRING.lists[t].items.includes(k))) delete BRING.rules[k]; }
@@ -103,19 +105,21 @@ function pickTap(g) {
   const name = ownedTitle(g).main;
   if (playList.includes(g)) OS.pickMsg = `「${name}」は持っていないゲームです`;
   else if (isIncoming(g) && !inBring(g)) OS.pickMsg = `「${name}」はまだ届いていません`;
+  else if (brThere(g)) OS.pickMsg = `「${name}」はひよこの杜に置いてあります`;
   else {
     bringSet(g);
-    OS.pickMsg = !inBring(g) ? `「${name}」を外しました` : `「${name}」を入れました${hasFlag(g, "hiyoko") ? (BRING.to === "friend" ? "（ひよこの杜に預けてあるので引き取りが必要）" : "（ひよこの杜に預けてあります）") : ""}`;
+    OS.pickMsg = !inBring(g) ? `「${name}」を外しました` : `「${name}」を入れました${hasFlag(g, "hiyoko") ? "（ひよこの杜から引き取りが必要）" : ""}`;
   }
   drawPick();
 }
 function drawPick() {
   document.body.classList.toggle("picking", !!OS.pick);
   document.querySelectorAll("#oList .brpick").forEach((e) => e.classList.remove("brpick"));
+  document.querySelectorAll("#oList .brthere").forEach((e) => e.classList.remove("brthere"));
   let bar = document.getElementById("oPickBar");
   if (!OS.pick) { if (bar) bar.hidden = true; return; }
-  const sel = new Set(brCur().items);
-  document.querySelectorAll("#oList .tile, #oList .gpart, #oList .abox, #oList .row").forEach((e) => { if (e._bg && !playList.includes(e._bg) && sel.has(okey(e._bg))) e.classList.add("brpick"); });
+  const sel = new Set(bringRows().map(okey));
+  document.querySelectorAll("#oList .tile, #oList .gpart, #oList .abox, #oList .row").forEach((e) => { if (e._bg && !playList.includes(e._bg) && sel.has(okey(e._bg))) e.classList.add("brpick"); else if (e._bg && brThere(e._bg)) e.classList.add("brthere"); });
   const top = document.getElementById("oBringBtn");
   if (top) top.innerHTML = bringSummary();
   if (!bar) {
@@ -153,17 +157,17 @@ function drawBring() {
   if (!w || !OS.bring) return;
   const $ = (id) => w.querySelector("#" + id);
   const rows = bringRows(), carry = rows.filter((g) => !hasFlag(g, "hiyoko")), there = rows.filter((g) => hasFlag(g, "hiyoko"));
-  const friend = BRING.to === "friend", lastRec = brCur().last;
+  const lastRec = brCur().last;
   w.querySelectorAll("#brTo button").forEach((b) => b.classList.toggle("on", b.dataset.v === BRING.to));
   if ($("brDate").value !== brCur().date) $("brDate").value = brCur().date;
-  $("brN").textContent = rows.length ? `${carry.length}件${there.length ? `＋杜に${there.length}件` : ""}` : "";
+  $("brN").textContent = rows.length ? `${carry.length}件${there.length ? `＋引き取り${there.length}件` : ""}` : "";
   const last = lastRec?.names?.length ? `<p class="muted salenote">前回${lastRec.date ? ` ${bringDay(lastRec.date)}` : ""}：${esc(lastRec.names.join("、"))}</p>` : "";
-  $("brList").innerHTML = (rows.length ? `${carry.length ? `<div class="salelist">${carry.map((g) => bringRow(g)).join("")}</div>` : ""}${there.length ? `<div class="pasthd">ひよこの杜に預けてある<small>${friend ? "手元にないので、先に引き取りが必要" : "持って行かなくてよいもの"}</small></div>${there.map((g) => bringRow(g)).join("")}` : ""}` : `<div class="empty">まだ決めていません。上の「＋ 所持ゲームから選ぶ」で、一覧からタップして選べます。</div>`) + last;
+  $("brList").innerHTML = (rows.length ? `${carry.length ? `<div class="salelist">${carry.map((g) => bringRow(g)).join("")}</div>` : ""}${there.length ? `<div class="pasthd">ひよこの杜に預けてある<small>手元にないので、先に引き取りが必要</small></div>${there.map((g) => bringRow(g)).join("")}` : ""}` : `<div class="empty">まだ決めていません。上の「＋ 所持ゲームから選ぶ」で、一覧からタップして選べます。</div>`) + last;
 }
 function bringText() {
   const rows = bringRows(), line = (g) => `・${g.name}${bringMeta(g) ? `（${bringMeta(g)}）` : ""}`;
   const carry = rows.filter((g) => !hasFlag(g, "hiyoko")), there = rows.filter((g) => hasFlag(g, "hiyoko"));
-  return [`次回持って行くゲーム（${[brToJa(), brCur().date && bringDay(brCur().date)].filter(Boolean).join("・")}）`, ...carry.map(line), ...(there.length ? [BRING.to === "friend" ? "ひよこの杜に預けてあるもの（引き取りが必要）" : "ひよこの杜にあるもの", ...there.map(line)] : [])].join("\n");
+  return [`次回持って行くゲーム（${[brToJa(), brCur().date && bringDay(brCur().date)].filter(Boolean).join("・")}）`, ...carry.map(line), ...(there.length ? ["ひよこの杜に預けてあるもの（引き取りが必要）", ...there.map(line)] : [])].join("\n");
 }
 
 window.addEventListener("hashchange", () => {

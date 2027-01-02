@@ -733,3 +733,4 @@ body.picking main{padding-bottom:110px}
 #oList .row.brpick{position:relative;background:#e4f0e2}
 #oList .gpart.brpick,#oList .abox.brpick,#oList .tile.brpick .tbox,#oList .omosaic .tile.brpick{outline:3px solid #3d8b37;outline-offset:-3px;border-radius:4px}
 #oList .brpick::before{content:"✓";position:absolute;top:3px;right:3px;z-index:4;width:22px;height:22px;border-radius:50%;background:#3d8b37;color:#fff;font:700 14px/22px sans-serif;text-align:center;box-shadow:0 1px 3px #0006}
+#oList .brthere{opacity:.35;filter:grayscale(.6)}#oList .tgroup.brthere{opacity:1;filter:none}
