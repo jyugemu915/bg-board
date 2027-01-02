@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T13:42:54.851Z",
+ "updatedAt": "2027-01-02T13:47:42.423Z",
  "status": [
   {
    "name": "ボドファン",
@@ -586,9 +586,9 @@
    "desc": "In 710, Emperor Shomu ordered the construction of the Todai-ji Temple in Nara. It was a colossal undertaking that would consume all the Empire's resources, triggering an unprecedented economic crisis. Will you be able to find the necessary resources and meet the deadline?",
    "owner": "giochix",
    "currency": "EUR",
-   "total": 16066,
-   "rate": 535,
-   "backers": 294,
+   "total": 16127,
+   "rate": 537,
+   "backers": 295,
    "start": "2026-12-29T15:30:00Z",
    "end": "2027-01-21T16:30:00Z",
    "seen": "2026-12-29T17:27:07.374Z"
