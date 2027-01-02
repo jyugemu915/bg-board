@@ -262,6 +262,7 @@ function ownedBox(b) {
   fb.onclick = () => { OS.find = true; location.hash = "#owned"; };
   el.appendChild(fb);
   if (typeof tsumiLine === "function") el.appendChild(tsumiLine()); // 積みゲー集計（tsumi.js）
+  if (typeof bringLine === "function") el.appendChild(bringLine()); // 次回持って行く（bring.js）
   // 到着予定（届く時期の順）
   const inc = owned.filter(isIncoming).sort((a, c) => etaKey(a.eta).localeCompare(etaKey(c.eta)));
   if (inc.length) {
@@ -321,6 +322,7 @@ function buildOwnedPage(root) {
     <div class="obar otools"><button id="oAddBtn" class="chip tbtn" title="ゲームを追加">＋追加</button><button id="oFindBtn" class="chip tbtn findbtn" title="名前・人数・時間・重さ・状態・評価・カテゴリー・メカニクスで絞り込む"><span class="ic">🔍 </span>詳細検索</button><button id="oColBtn" class="chip tbtn" title="いま表示しているゲームの箱絵を並べた画像を作る（保存・共有）"><span class="ic">🖼 </span>コラージュ</button>
       <select id="oSort" title="並べ替え">${SORTS.map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select><button id="oIconBtn" class="chip tbtn iconbtn" title="箱絵の上の状態アイコン（未開封・未プレイなど）と★を表示／隠す" aria-label="状態アイコンと★の表示">${ICO('<g><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></g>')}<span class="slash"></span></button><button id="oSetBtn" class="chip tbtn setbtn" title="表示の設定（並べ方・名前の表記・箱の下の人数・時間）" aria-label="表示の設定">⚙</button></div>
     <div class="tsrow" id="oTsRow"><button type="button" id="oTsumiBtn" class="tsmini" title="積みゲー集計：未開封・未訳・未プレイの件数と推移"></button><button type="button" id="oVisitBtn" class="tsvisit" hidden title="見せる用ページを見た人（ニックネーム）"></button></div>
+    <div class="tsrow" id="oBrRow"><button type="button" id="oBringBtn" class="tsmini" title="ひよこの杜や友人との会に次回持って行くゲームと、ルール確認の印"></button></div>
     <div class="ohits"><span id="oHits" class="muted"></span><button id="oSaleBtn" class="chip" hidden title="売却候補の相場と合計額の一覧">💴 相場の一覧</button><button id="oClear" class="chip ghost" hidden>条件をクリア</button></div>
     <div id="oAdd"></div>
     <div id="oList"></div>
@@ -375,6 +377,7 @@ function buildOwnedPage(root) {
   $("oColBtn").onclick = () => openCollage();
   $("oTsumiBtn").onclick = () => openTsumi();
   $("oVisitBtn").onclick = () => openVisits();
+  $("oBringBtn").onclick = () => openBring();
   $("oSaleBtn").onclick = () => openSale();
   root.querySelector("[data-a=sale]").onclick = () => openSale();
   root.querySelector("[data-a=past]").onclick = () => openPast();
@@ -595,7 +598,7 @@ function drawOwned() {
   const active = conds.length;
   // 詳細検索（ポップアップ）：開閉・件数・条件の数
   $("oFind").hidden = !OS.find;
-  document.body.classList.toggle("noscroll", !!OS.find || !!OS.set || !!OS.sheet || !!OS.col || !!OS.sale);
+  document.body.classList.toggle("noscroll", !!OS.find || !!OS.set || !!OS.sheet || !!OS.col || !!OS.sale || !!OS.bring);
   $("oFindGo").textContent = active ? `${rows.length}件を表示` : "閉じる";
   $("oClear2").hidden = !active;
   $("oFindBtn").innerHTML = `<span class="ic">🔍 </span>詳細検索${active ? `（${active}）` : ""}`;
@@ -607,6 +610,8 @@ function drawOwned() {
   // 積みゲー集計への入口（絞り込み中は件数の行を出すので隠す。tsumi.js）
   $("oTsumiBtn").hidden = PLAY || active;
   $("oTsRow").hidden = PLAY || active;
+  $("oBrRow").hidden = !!active;   // 次回持って行く（bring.js）。プレイしたいのページにも出す
+  if (!active && typeof bringSummary === "function") $("oBringBtn").innerHTML = bringSummary();
   if (!$("oTsumiBtn").hidden && typeof tsumiCount === "function") { const c = tsumiCount("b"); $("oTsumiBtn").innerHTML = `📊 積みゲー ${TSUMI_KEYS.map(([, l], i) => `${l} <b>${c[i]}</b>`).join("・")}<span class="tgo">›</span>`; }
   const list = $("oList");
   list.className = ({ pack: "opack", shelf: "ogrid", mosaic: "omosaic", align: "oalign" }[OS.view] || "olist") + (OS.meta === "off" && OS.view !== "list" ? " nometa" : "") + (OS.icons === "off" ? " noicons" : "");
@@ -945,7 +950,7 @@ function drawSheet() {
   if (!w) { w = document.createElement("div"); w.id = "oSheet"; w.className = "sheetwrap"; w.hidden = true; document.body.appendChild(w); }
   const g = OS.sheet;
   const known = g && (owned.includes(g) || playList.includes(g));
-  if (!known || !sheetPage()) { w.hidden = true; w.innerHTML = ""; document.body.classList.toggle("noscroll", (!!OS.find || !!OS.set || !!OS.col || !!OS.sale) && (page() === "owned" || page() === "play")); if (g && !known) OS.sheet = null; return; }
+  if (!known || !sheetPage()) { w.hidden = true; w.innerHTML = ""; document.body.classList.toggle("noscroll", (!!OS.find || !!OS.set || !!OS.col || !!OS.sale || !!OS.bring) && (page() === "owned" || page() === "play")); if (g && !known) OS.sheet = null; return; }
   if (playList.includes(g)) return drawPlaySheet(w, g);
   const keep = w.querySelector(".sheet")?.scrollTop || 0;
   const { kids, rootOf } = ownedGroups();
@@ -956,6 +961,7 @@ function drawSheet() {
     <div class="shero">${img ? `<img src="${esc(img)}" alt="">` : `<div class="noimg">${base ? "🧩" : "🎲"}</div>`}
       <div class="sttl"><h2><button class="favbtn${g.fav ? " on" : ""}" data-a="fav" aria-label="お気に入り" title="お気に入り">${g.fav ? "★" : "☆"}</button>${esc(t.main)}</h2>${t.sub ? `<div class="en">${esc(t.sub)}</div>` : ""}
         ${base ? "" : `<button class="recbtn${g.rec ? " on" : ""}" data-a="rec" aria-pressed="${!!g.rec}" title="友人に見せる用ページで先頭に出す（申し送りで反映）">👍 友人におすすめ${g.rec ? "中" : ""}</button>`}
+        ${isIncoming(g) ? "" : `<button class="recbtn${inBring(g) ? " on" : ""}" data-a="bring" aria-pressed="${inBring(g)}" title="次回持って行く一覧（いま選んでいる行き先）に入れる">🎒 次回持って行く（${brToJa()}）${inBring(g) ? "・入れた" : ""}</button>`}
         ${base ? `<button class="plink" data-a="base">本体：${esc(ownedTitle(base).main)} ›</button>` : ""}
         ${isIncoming(g) ? `<div class="etarow">${FLAGS.find((x) => x[0] === "incoming")[2]} 到着予定${g.eta ? `：${esc(g.eta)}` : ""}<button data-a="arrived">届いた</button></div>` : ""}
         <div class="sflags">${FLAGS.map(([k, l, ic]) => `<button class="sflag f-${k}${(g.flags || []).includes(k) ? " on" : ""}" data-flag="${k}" aria-pressed="${(g.flags || []).includes(k)}">${ic}${l}</button>`).join("")}</div>
@@ -1008,6 +1014,7 @@ function drawSheet() {
     saveOwned();
   });
   w.querySelector("[data-a=fav]").onclick = () => { g.fav = !g.fav; if (!g.fav) delete g.fav; saveOwned(); };
+  w.querySelector("[data-a=bring]")?.addEventListener("click", () => bringToggle(g));
   w.querySelector("[data-a=rec]")?.addEventListener("click", () => { g.rec = !g.rec; if (!g.rec) delete g.rec; saveOwned(); });
   w.querySelector("[data-a=edit]").onclick = () => { OS.edit = !OS.edit; drawSheet(); };
   w.querySelector("[data-a=base]")?.addEventListener("click", () => { OS.sheet = base; OS.edit = false; OS.sleeveEdit = false; drawSheet(); });

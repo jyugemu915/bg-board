@@ -712,3 +712,14 @@ button.tstile{cursor:pointer}
 .ovotes li{cursor:pointer;align-items:center}
 .ovotes .vk{font-size:12px;color:#7a3a2a;margin-top:2px}
 .ovotes .rd{color:var(--muted)}
+
+/* 次回持って行く（2027-01-02・bring.js） */
+.bringline{gap:4px}.bringline .tgo{margin-left:auto;color:var(--muted);font-size:16px}
+.brdate{display:flex;align-items:center;gap:8px;margin:2px 0 8px;font-size:13px;color:var(--muted)}.brdate input{font:inherit;font-size:16px;color:var(--ink);padding:5px 10px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.brrow{flex-wrap:wrap}.bropen{display:flex;align-items:center;gap:10px;flex:1 1 0;min-width:0;border:0;background:none;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.brtags{display:flex;flex-wrap:wrap;gap:3px}
+.pastact button.brrule.on{background:#3d6b36;border-color:#3d6b36}
+.brlinks{display:flex;flex-wrap:wrap;gap:4px 12px;width:100%;font-size:12px}.brlinks a{color:var(--accent);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#oBring .osearch{margin-bottom:8px}
+.brtags .tag{margin-left:0}
+#oBringBtn{white-space:normal}#oBringBtn .brsum,.bringline .brsum{min-width:0}
