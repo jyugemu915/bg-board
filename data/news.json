@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T02:01:23.311Z",
+ "updatedAt": "2027-01-02T09:43:27.867Z",
  "sources": [
   {
    "name": "ホヌゲームズ",
@@ -100,6 +100,26 @@
   }
  ],
  "items": [
+  {
+   "title": "ボードゲーム消費金額2026、平均は25万8千円",
+   "url": "https://tgiw.info/2027/01/buy2026.html",
+   "date": "2027-01-02T07:24:53.000Z",
+   "image": "",
+   "source": "Table Games in the World",
+   "kind": "news",
+   "label": "記事",
+   "release": null
+  },
+  {
+   "title": "Dale Yu: Review of Green City",
+   "url": "https://opinionatedgamers.com/2027/01/02/dale-yu-review-of-green-city/",
+   "date": "2027-01-02T06:07:10.000Z",
+   "image": "https://opinionatedgamers.com/wp-content/uploads/2026/12/green-city-1024x1024.webp",
+   "source": "Opinionated Gamers",
+   "kind": "blog",
+   "label": "記事",
+   "release": null
+  },
   {
    "title": "Designer Diary: Class of '89",
    "url": "https://boardgamegeek.com/blog/1/blogpost/195338/designer-diary-class-of-89",
@@ -471,16 +491,6 @@
    "release": null
   },
   {
-   "title": "Dale Yu: Review of The King Is Dead (2nd Ed, 2026)",
-   "url": "https://opinionatedgamers.com/2026/12/26/dale-yu-review-of-the-king-is-dead-2nd-ed-2026/",
-   "date": "2026-12-26T06:52:14.000Z",
-   "image": "https://opinionatedgamers.com/wp-content/uploads/2026/12/king-is-dead-814x1024.avif",
-   "source": "Opinionated Gamers",
-   "kind": "blog",
-   "label": "記事",
-   "release": null
-  },
-  {
    "title": "クニツィアのロール＆ライト『ホビットの冒険 ゆきて帰りし物語』日本語版、1月25日発売",
    "url": "https://tgiw.info/2026/12/the-hobbitj.html",
    "date": "2026-12-26T02:28:54.000Z",
@@ -607,16 +617,6 @@
    "image": "https://arclightgames.jp/wp-content/uploads/tcd-w/logo-resized.png?1798768579",
    "source": "アークライト",
    "kind": "blog",
-   "label": "記事",
-   "release": null
-  },
-  {
-   "title": "ボードゲームカフェバー2026：新規開店は2年連続減少",
-   "url": "https://tgiw.info/2026/12/bgcafe-open2026.html",
-   "date": "2026-12-24T04:13:16.000Z",
-   "image": "",
-   "source": "Table Games in the World",
-   "kind": "news",
    "label": "記事",
    "release": null
   },
@@ -770,7 +770,7 @@
    "url": "https://boardgamegeekstore.com/products/seti-search-for-extraterrestrial-intelligence-dlr-promo-card",
    "image": "https://cdn.shopify.com/s/files/1/0220/1594/files/pic9356295.webp?v=1787001374",
    "price": "$3.00",
-   "status": "sale",
+   "status": "sold",
    "firstSeen": "2026-08-19T07:28:32.000Z",
    "saleAt": "2026-12-16T23:57:18.160Z",
    "restock": true,
@@ -4571,8 +4571,8 @@
   },
   "https://boardgamegeekstore.com/products/seti-search-for-extraterrestrial-intelligence-dlr-promo-card": {
    "firstSeen": "2026-08-19T07:28:32.000Z",
-   "status": "sale",
-   "since": "2026-12-16T23:57:18.160Z",
+   "status": "sold",
+   "since": "2027-01-02T09:43:27.867Z",
    "saleAt": "2026-12-16T23:57:18.160Z"
   },
   "https://boardgamegeekstore.com/products/seti-space-agencies-space-agencies-promo-card": {
@@ -11876,9 +11876,6 @@
   "https://boardgamegeekstore.com/blogs/news/march-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.png?v=1683935162",
   "https://boardgamegeekstore.com/blogs/news/february-2023-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_CMS_and_Store_Top_Banner.webp?v=1683935398",
   "https://boardgamegeekstore.com/blogs/news/january-news-bites": "http://boardgamegeekstore.com/cdn/shop/articles/Store_Update_-_Hero_Image.webp?v=1683935578",
-  "https://tgiw.info/2026/12/bgcafe-open2026.html": {
-   "failedAt": "2027-01-01T11:22:22.808Z"
-  },
   "https://tgiw.info/2026/12/cry-babyj.html": {
    "failedAt": "2027-01-01T11:22:22.808Z"
   },
@@ -11901,7 +11898,6 @@
   "https://opinionatedgamers.com/2026/12/29/dale-yu-review-of-mazescape-versalles/": "https://opinionatedgamers.com/wp-content/uploads/2026/12/mazescape-versalles.webp",
   "https://opinionatedgamers.com/2026/12/28/dale-yu-review-of-carolus-magnus/": "https://opinionatedgamers.com/wp-content/uploads/2026/12/carolus-magnus-1024x1024.webp",
   "https://opinionatedgamers.com/2026/12/27/dale-yu-review-of-north-american-railways/": "https://opinionatedgamers.com/wp-content/uploads/2026/12/north-american-railways-731x1024.webp",
-  "https://opinionatedgamers.com/2026/12/26/dale-yu-review-of-the-king-is-dead-2nd-ed-2026/": "https://opinionatedgamers.com/wp-content/uploads/2026/12/king-is-dead-814x1024.avif",
   "https://www.comonox.com/entry/boardgames/open/ryugu": "https://cdn.image.st-hatena.com/image/scale/5217b1dff7efbcb7ccdb5573249716c7d06ca511/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcomonox%2F20261119%2F20261119185441.jpg",
   "https://www.comonox.com/entry/boardgames/news/20261026": "https://cdn.image.st-hatena.com/image/scale/d5c10702739d2ea728499af75887d390ae423957/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcmonjapan.shop%2Fcdn%2Fshop%2Ffiles%2FFG-S2-KV2-JP_1b4617b1-b91a-49da-aaa2-b683de11b041.jpg%3Fv%3D1789637161%26amp%3Bwidth%3D2400",
   "https://www.comonox.com/entry/boardgames/news/20261020": "https://cdn.image.st-hatena.com/image/scale/9767cbf7de5266e592ede02fa95e7744d37b8770/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fwww.chaosium.com%2Fproduct_images%2Fuploaded_images%2Fhotoe-cover-art-v07-main-square-kopia-with-titles-1-.jpg",
@@ -11939,6 +11935,10 @@
   "https://tgiw.info/2027/01/cafe-tgiw-visit2026.html": {
    "failedAt": "2027-01-01T11:22:22.808Z"
   },
-  "https://opinionatedgamers.com/2027/01/01/dale-yu-review-of-timespan-revisited/": "https://opinionatedgamers.com/wp-content/uploads/2026/10/timespan-1024x1024.webp"
+  "https://opinionatedgamers.com/2027/01/01/dale-yu-review-of-timespan-revisited/": "https://opinionatedgamers.com/wp-content/uploads/2026/10/timespan-1024x1024.webp",
+  "https://tgiw.info/2027/01/buy2026.html": {
+   "failedAt": "2027-01-02T09:43:27.867Z"
+  },
+  "https://opinionatedgamers.com/2027/01/02/dale-yu-review-of-green-city/": "https://opinionatedgamers.com/wp-content/uploads/2026/12/green-city-1024x1024.webp"
  }
 }
